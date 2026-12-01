@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-readme",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/main/README.md",
+  "accessed_at": "2026-10-21T13:22:10.802639+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/main/README.md",
+  "path": "sources/downloaded/foam-readme.txt",
+  "size_bytes": 4644,
+  "sha256": "864658cf5609a8bec0a9a5960edc0c518f2a6b5d274476a74f8472768bbea3f2",
+  "content_type": "text/plain; charset=utf-8"
+}

@@ -1,0 +1,6 @@
+{
+  "source_id": "foam-agent-commit",
+  "url": "https://api.github.com/repos/csml-rpi/Foam-Agent/commits/main",
+  "accessed_at": "2026-10-21T13:48:21.973886+00:00",
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+}

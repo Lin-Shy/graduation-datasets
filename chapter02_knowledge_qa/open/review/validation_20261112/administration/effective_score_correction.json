@@ -1,0 +1,56 @@
+{
+  "reason": "Initial packet accidentally read original-only scores instead of authorized November 11 overlays",
+  "changed_judge_records": [
+    {
+      "sample_id": "V-efb46b9fb84f",
+      "judge": "deepseek_flash",
+      "previous": {
+        "path": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b/deepseek_flash/result.json",
+        "sha256": "3e881dd66fe26f94c377b7205d91e2875adde94074e1493803facc053edd00dd"
+      },
+      "effective": {
+        "path": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b/deepseek_flash/result.json",
+        "sha256": "08f8d41598996fd452a4a32147939bcc38e09ccca72277355bb20e69c0af34a9"
+      }
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "judge": "deepseek_flash",
+      "previous": {
+        "path": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a/deepseek_flash/result.json",
+        "sha256": "3fcf33a5809c21ed0c83d9eacff8d9ec867caff736743ed73cd97217519cebc2"
+      },
+      "effective": {
+        "path": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a/deepseek_flash/result.json",
+        "sha256": "4a11ec8a51330f1ef747a88475ba19d1e5a46c34aca653389c080c1928c31ad1"
+      }
+    },
+    {
+      "sample_id": "V-83457f9b454f",
+      "judge": "deepseek_flash",
+      "previous": {
+        "path": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3/deepseek_flash/result.json",
+        "sha256": "8439d5310586b39d2cbf0d77abd5f729b482032e2890a50171223691d16b1eb3"
+      },
+      "effective": {
+        "path": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3/deepseek_flash/result.json",
+        "sha256": "1b0fd75b502ef71f9c8ea7aab44c32e3684b57621c0638afd0fd0bace64bed37"
+      }
+    },
+    {
+      "sample_id": "V-c6d52d68c1cb",
+      "judge": "gpt_sol",
+      "previous": {
+        "path": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73/gpt_sol/result.json",
+        "sha256": "dc51a78ddf6e3184b1083e459e6c4b86072a6d252b847ab8ebef7dd6a41e5e9a"
+      },
+      "effective": {
+        "path": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73/gpt_sol/result.json",
+        "sha256": "8184e185c8f754493721b0bb6e664fa8697905309cd885c0e1c72c7e5fb71ce6"
+      }
+    }
+  ],
+  "reviewer_files_unchanged": true,
+  "new_api_calls": 0,
+  "selected_answers_unchanged": true
+}

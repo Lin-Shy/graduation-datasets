@@ -1,0 +1,518 @@
+{
+  "results": [
+    {
+      "task_id": "A01",
+      "case_directory": "references/runs/20261022-conservative/A01",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/A01.yaml",
+        "sha256": "00b25974a8924424ad08aae3cf54a4ea1f08c93eff93e84944532606b9ddbed4"
+      },
+      "run": {
+        "path": "references/runs/20261022-conservative/A01-run.json",
+        "sha256": "5afa2d289dd9e60901d56233eee14750d3700f8ee31bd3b793d1db83d6108122"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "A03",
+      "case_directory": "references/runs/20261022-a03/A03",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/A03.yaml",
+        "sha256": "6e9f7249a5ac5fcea0a2349f8dc538bea115d2fb11b6040e9dbeaea6055864d1"
+      },
+      "run": {
+        "path": "references/runs/20261022-a03/A03-run.json",
+        "sha256": "a4c72e11058a0625b53be919749c7c8a20990ca3d7669f3f04b5dc6512089907"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "A10",
+      "case_directory": "references/runs/20261022-conservative/A10",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/A10.yaml",
+        "sha256": "41d6354a4c745db57a8703b23a5c39a695804dae85b6154b75ec8383d54a7e8c"
+      },
+      "run": {
+        "path": "references/runs/20261022-conservative/A10-run.json",
+        "sha256": "e93d93ca172ec68503d38b6f39773a1c74e0832a2dcfb0dd02748df5d213b299"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B01-1",
+      "case_directory": "references/runs/20261022-freefield/B01-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B01-1.yaml",
+        "sha256": "1f21e7475ba5bc99a3d25d36e517f1f3234334c6d001d470f87201b8681063a7"
+      },
+      "run": {
+        "path": "references/runs/20261022-freefield/B01-1-run.json",
+        "sha256": "3ac2635a2562556215efdcec6045734e76193455087bc4dc23f66f2715730ad9"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B01-2",
+      "case_directory": "references/runs/20261022-freefield/B01-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B01-2.yaml",
+        "sha256": "f17362fec3426b13e33fc56d41f443eca6af1926140d793722c5c2a689020441"
+      },
+      "run": {
+        "path": "references/runs/20261022-freefield/B01-2-run.json",
+        "sha256": "42faa9d45f9148460b89913bc8e20e6b052216b7dc2c2fc63011ea645e74c943"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B02-1",
+      "case_directory": "references/runs/20261022-fixed-b02/B02-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B02-1.yaml",
+        "sha256": "004e9d3ab536130e168d7850bbd1d288ff9f60535b5cb54d60473b33f47f9b64"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b02/B02-1-run.json",
+        "sha256": "e85e369e4f2944ae75a9dbe6834b44e6603223049e8418cd85d4fae5c8122b53"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B02-2",
+      "case_directory": "references/runs/20261022-fixed-b02/B02-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B02-2.yaml",
+        "sha256": "8a270be89afa156bdbd76930ca8337b1c13970973ab86588771eb65d687b0a09"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b02/B02-2-run.json",
+        "sha256": "498cb3412541e21d2d49a899c2e5f5deb38217d54bcf2921599b8ef341d1951a"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B03-1",
+      "case_directory": "references/runs/20261022-v1/B03-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": [
+          "unphysical_minimum:alpha.RDX"
+        ]
+      },
+      "components_passed": false,
+      "contract": {
+        "path": "references/contracts/B03-1.yaml",
+        "sha256": "1f542a2656b42b6099595a6105f2abb0883bf3cf7c155f2a8247639b7f227ed5"
+      },
+      "run": {
+        "path": "references/runs/20261022-v1/B03-1-run.json",
+        "sha256": "a3ef32e2faaccc0090b0c13c2aad6de0665b524a15bb44bf2f2618f86a2bd5e2"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B03-2",
+      "case_directory": "references/runs/20261022-v1/B03-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B03-2.yaml",
+        "sha256": "85a3e91502d881d2dddede00c7bf757b4e8c1c1cb9917b458c4b30c4bce45f3a"
+      },
+      "run": {
+        "path": "references/runs/20261022-v1/B03-2-run.json",
+        "sha256": "c177f7cc49e160787299211241074407fb496c7286d2ba5785bd33ee71b9b61b"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B04-1",
+      "case_directory": "references/runs/20261022-fixed-b04/B04-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B04-1.yaml",
+        "sha256": "07cc71eac0e8ae023feb9cb1abf5a28883447096961f6afcc7a40fdb3930f3b9"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b04/B04-1-run.json",
+        "sha256": "a783df52f05d57dc9bafe16ce2ea588b395f759fb42a19821f2de7250a5bcca5"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B04-2",
+      "case_directory": "references/runs/20261022-fixed-b04/B04-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B04-2.yaml",
+        "sha256": "ab863d0bdb06d71d3c20ae70962167fd55f881b3d63277a91e1778cd78798a8d"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b04/B04-2-run.json",
+        "sha256": "b82eabcbc59a385c62b70512a6d78d2ed58e2a1459dc72987c048ecdba9d8f38"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B05-1",
+      "case_directory": "references/runs/20261022-fixed-b05/B05-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B05-1.yaml",
+        "sha256": "7757a483d80f83db6623d7a7c3b9d4b141fb8bea474f3658b57a87b207a2b3d9"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b05/B05-1-run.json",
+        "sha256": "2a524ab9b9057828c5296394afadf43988c8f2e13997a2a11d088968ec221641"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B05-2",
+      "case_directory": "references/runs/20261022-fixed-b05/B05-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B05-2.yaml",
+        "sha256": "060d7e4f8501ee2d7ddcafa131a07abb823a29479722eb3f2accababb1b8648b"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b05/B05-2-run.json",
+        "sha256": "95ef621c9f00fc68a5a8647f78cdbb774819081fa157327bb0404adcc84c4e94"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B06-1",
+      "case_directory": "references/runs/20261022-fixed-b06/B06-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B06-1.yaml",
+        "sha256": "44266a18ce4124df9ad72b577f8d0763cd489f43e4df8ec9e3e9d3945c76166d"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b06/B06-1-run.json",
+        "sha256": "b5c884108d1bc01c370e737a5b703bfd67bab122b13a45b0cabd9c48fb743476"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B06-2",
+      "case_directory": "references/runs/20261022-fixed-b06/B06-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B06-2.yaml",
+        "sha256": "77e0b9d1aa8210a098cec9e0efdd5108467b3d6f5d1a228a2cb3cea1963d83f5"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b06/B06-2-run.json",
+        "sha256": "11c700f4ecb436cef7e44a4876e9b10366e9d0158e443cc292781b4b838ad579"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B07-1",
+      "case_directory": "references/runs/20261022-b07-round3-1/B07-1",
+      "checks": {
+        "E": [],
+        "O": [
+          "invalid_probe:P1:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P2:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P3:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P4:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P5:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P6:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P7:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P8:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'",
+          "invalid_probe:P9:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-b07-round3-1\\\\B07-1\\\\postProcessing\\\\probes\\\\0\\\\p'"
+        ],
+        "P": []
+      },
+      "components_passed": false,
+      "contract": {
+        "path": "references/contracts/B07-1.yaml",
+        "sha256": "fdc3f6ac4c93f0b3474cced3839c1b78a0f00b6a251312133ba002bef97c2144"
+      },
+      "run": {
+        "path": "references/runs/20261022-b07-round3-1/B07-1-run.json",
+        "sha256": "a818964b23508118f513898937d9e4d0c39d0be3f47442059de3de60bd8ed342"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B08-1",
+      "case_directory": "references/runs/20261022-fixed-b08/B08-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B08-1.yaml",
+        "sha256": "b132d011484a5ca9da8726a1e1d6194773b11e1a1d023e56f708678e7e236b0c"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b08/B08-1-run.json",
+        "sha256": "2d3a331424d75c991560ed1e62cd58c67c934ada3c5c0d72510abffe854d0e9c"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B08-2",
+      "case_directory": "references/runs/20261022-fixed-b08/B08-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B08-2.yaml",
+        "sha256": "88c22aaa5ce2bbf8601eb84285ca261a642c56e1d59fbe7e9508f46875da8594"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b08/B08-2-run.json",
+        "sha256": "910e5631782c66e5b64f9817d5c3bd06ce7e30318fb4d911b9114b5e6c068172"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B09-1",
+      "case_directory": "references/runs/20261022-fixed-b09/B09-1",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B09-1.yaml",
+        "sha256": "4b363499924d94bd4b61a6bbd4ffcc85ed3fa8a784848b0c77e2bf00aa6df6c2"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b09/B09-1-run.json",
+        "sha256": "7e94f987aca068465b0e799a13d4124edd2875a35843841302907f878db32088"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B09-2",
+      "case_directory": "references/runs/20261022-fixed-b09/B09-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B09-2.yaml",
+        "sha256": "2940d7aaa9d8b88b5e686aad36a6bf80469637c022d46bf8679c28eac1a5ea70"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b09/B09-2-run.json",
+        "sha256": "80bf1c7061a1057d18a95255519fc0e841b504acf9c82fdd022deb43281a09c3"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    },
+    {
+      "task_id": "B10-2",
+      "case_directory": "references/runs/20261022-fixed-b10/B10-2",
+      "checks": {
+        "E": [],
+        "O": [],
+        "P": []
+      },
+      "components_passed": true,
+      "contract": {
+        "path": "references/contracts/B10-2.yaml",
+        "sha256": "12e964c0db8d958ba2cca6a62ccffe2b6362914edf61933e8e85da051e6c7a02"
+      },
+      "run": {
+        "path": "references/runs/20261022-fixed-b10/B10-2-run.json",
+        "sha256": "75c42fb69277b0482c1c313877d081d23d3d344984faba60e1bf298694345db1"
+      },
+      "scope": "Actual E/O/P component checks only. No formal C/M/N score, scientific approval or readiness inference."
+    }
+  ],
+  "validator_source_files": [
+    {
+      "path": "evaluator/__init__.py",
+      "sha256": "e55a7d59a233164ce969174b378e66e7811e9e7b36d4d205f0f649b2373c58e1"
+    },
+    {
+      "path": "evaluator/case_validator.py",
+      "sha256": "1511d37f0b23cc5616b0a0b80abee9411a95e3339217352e3acdd625b370b961"
+    },
+    {
+      "path": "evaluator/cli.py",
+      "sha256": "9bebe39fe01948fa3e6ad565ac5e85064cd5e30854f30a2e0dfb32bf999fbfa8"
+    },
+    {
+      "path": "evaluator/collect_evidence.py",
+      "sha256": "f78eded26ce0af9a758f59621adcf51e995b44bc9929e4de1b412d115b864bc5"
+    },
+    {
+      "path": "evaluator/digitization.py",
+      "sha256": "6390d57ad6623fc578e4c5f58c1d6384237e1d78d56519964a206f06089b5e7d"
+    },
+    {
+      "path": "evaluator/execution_validator.py",
+      "sha256": "a7430a1b54183b0b4a01ada6b5466d02d8a231cf20351a867d3445eeebc40706"
+    },
+    {
+      "path": "evaluator/experimental_metrics.py",
+      "sha256": "ceee38cfbd274bf00671175a888ccdfa69e4aff673d6a8fcd1cc2ad6a75087d6"
+    },
+    {
+      "path": "evaluator/experimental_reference.py",
+      "sha256": "bf6558d84e9af40157c945932456d63bc89cd7155b6fc11b6401dab8bbef1307"
+    },
+    {
+      "path": "evaluator/foam_fields.py",
+      "sha256": "7be8d6ba97758936cc3da7fcc25abad6985745b13e7b85e13c5658939ad981c5"
+    },
+    {
+      "path": "evaluator/foam_mesh.py",
+      "sha256": "6dd50d6591deaa7b9682a2192e1cba2066c0816a4296f8524068eafefd4314f6"
+    },
+    {
+      "path": "evaluator/mesh_validator.py",
+      "sha256": "122da9dd8010462ecf069be8a2d4381866e01e00ee535f96e84e7265bb2e237a"
+    },
+    {
+      "path": "evaluator/numerical_metrics.py",
+      "sha256": "7b3f3351ec26ea0a8df270791e630842a24808622fcdb4d2cdd6effcf2cb018b"
+    },
+    {
+      "path": "evaluator/output_validator.py",
+      "sha256": "e9d3f0fb4c26326935664693e857e025f5ae2abd80b868aed10ab0086f95cb71"
+    },
+    {
+      "path": "evaluator/phase_closure.py",
+      "sha256": "7bd3693dd19d303caf77774c6ad46ca402207f1bb67f68d3b0f0f80d4831b27e"
+    },
+    {
+      "path": "evaluator/physical_validator.py",
+      "sha256": "039eb1c2e800876a61a42a23e0e323823b41881e9d93a72b907517ff25b92a27"
+    },
+    {
+      "path": "evaluator/reporting.py",
+      "sha256": "74a24a2487ad0f418a29bad1451994be971665c7d7563fd213ea504a98e2bd02"
+    },
+    {
+      "path": "evaluator/restart_lineage.py",
+      "sha256": "a8a49dc75d3c47d9075d81cc5ea2fb7b375dc1f2b08bceefa88bc3ec4346c583"
+    },
+    {
+      "path": "evaluator/schemas.py",
+      "sha256": "1f76508750e9e53795ad1315f5e391ce37e9eab95db93b60e3513d4d26e849c9"
+    },
+    {
+      "path": "evaluator/scientific_readiness.py",
+      "sha256": "d57650cd94c6e2afa2383de67fd0be815ffb7f5ca3f92f57135b9e203a406085"
+    },
+    {
+      "path": "evaluator/scoring.py",
+      "sha256": "448902a8fb3047c1ca033ded3fc93b500cb87ab67d2447a563dd934bf5636fdd"
+    },
+    {
+      "path": "evaluator/source_audit.py",
+      "sha256": "36528972bc1a31802f9d9703dcabab657ccae8087c36e510cc9e9e77bb7ac455"
+    },
+    {
+      "path": "evaluator/split_audit.py",
+      "sha256": "0ed73214bc7814520197f419fce994f4f1ea5a161c4f1809bf11a9aefc6a06a0"
+    },
+    {
+      "path": "evaluator/staging.py",
+      "sha256": "5e11037f2e66121baa56a9c91813a699263a3cade7dcaa80bdda266fa955a1bc"
+    },
+    {
+      "path": "evaluator/table_metrics.py",
+      "sha256": "00976976515001c793ae800de830d6fc7a71c0cbc87764f4fa2e4cbdb1d3d2ff"
+    },
+    {
+      "path": "evaluator/task_loader.py",
+      "sha256": "f543643e1c9e9a5e983a73861d5ff542a1ccd07d1dac8e8b7a4e45374db91204"
+    }
+  ],
+  "warning": "Failures are retained; this is neither a model experiment nor a formal ready score."
+}

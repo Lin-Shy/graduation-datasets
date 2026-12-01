@@ -1,0 +1,44 @@
+{
+  "basis": "u_t=nu*u_yy; zero internal initial state; u(0,t)=0,u(H,t)=U",
+  "exposure": "Previously developed steady Couette family; new transient task, not held-out family",
+  "gate": "Every configuration, provenance, native numerical, completeness and clean replay condition must pass; artifacts sealed before grading",
+  "independent_fv_check": {
+    "max_abs_errors_m_s": {
+      "0.05": 0.0005824649082723787,
+      "0.1": 0.00029955841512763204
+    },
+    "node_run": false,
+    "scheme": "cell-centered uniform finite volume, half-cell wall gradients, implicit Euler"
+  },
+  "reference": "u/U=eta+(2/pi)*sum((-1)^n*sin(n*pi*eta)*exp(-n^2*pi^2*nu*t/H^2)/n), n=1..100",
+  "settings": {
+    "H_m": 0.1,
+    "Lx_m": 0.05,
+    "Lz_m": 0.01,
+    "cells": [
+      2,
+      64,
+      1
+    ],
+    "deltaT_s": 0.001,
+    "endTime_s": 0.1,
+    "initial_internal_U": [
+      0,
+      0,
+      0
+    ],
+    "initial_p": 0,
+    "lower_U_m_s": 0,
+    "nu_m2_s": 0.01,
+    "output_times_s": [
+      0.05,
+      0.1
+    ],
+    "profile_max_abs_error_m_s": 0.002,
+    "reconstruction_abs_tolerance": 1e-10,
+    "task_id": "COUETTE-START01",
+    "transverse_max_abs_m_s": 1e-06,
+    "upper_U_m_s": 0.2,
+    "x_spread_max_abs_m_s": 1e-06
+  }
+}

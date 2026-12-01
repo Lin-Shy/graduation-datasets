@@ -6,13 +6,8 @@
   "completed_records": 60,
   "necessary_point_scores": 162,
   "missing_items": 0,
-  "unknown_items": 1,
-  "unknown_sample": {
-    "display_number": 35,
-    "sample_id": "R-98886a357967",
-    "item": "F",
-    "value": "unknown"
-  },
+  "unknown_items": 0,
+  "unknown_sample": null,
   "generation_failures": 1,
   "failed_sample": {
     "display_number": 49,
@@ -48,13 +43,34 @@
   },
   "labels_path": "graduation-datasets/chapter02_knowledge_qa/open/review/calibration/calibration/calibration_completed_human_labels.json",
   "completed_page_path": "graduation-datasets/chapter02_knowledge_qa/open/review/calibration/completed_review.html",
-  "labels_sha256": "0823df7703f7af219005dbe7ed488bf317cda85a44d999f49d3598d11c4670f4",
-  "completed_page_sha256": "e78e5917da4697e3b2f7483eb7467f83f018e8af914eced0a371f4f867ce26e7",
+  "labels_sha256": "7b9a55fc222b6fa10b2611df8006362459b503acb0bafa722ffad2039013248b",
+  "completed_page_sha256": "c9b22399f7149848f3305c4a571510619afad340c3ad94e0b49fa2995fbba2ed",
   "validation_path": "graduation-datasets/chapter02_knowledge_qa/open/review/calibration/calibration/human_labels_validation.json",
   "validation_sha256": "54fe504144e89e8bc9f409cc09ad0f990910467e2789fd163e320190feb8d000",
   "page_offline_validation_path": "graduation-datasets/chapter02_knowledge_qa/open/review/calibration/calibration/page_offline_validation.json",
   "page_offline_validation_sha256": "df89b29729ea8323e02e8725488a4a640f66130a67fbf2ae7e2fa8bf75ccc931",
   "transcription_script_sha256": "8bf29d3620af020fe01c10391b0d478369699c9f9e26b6fb905f25a3b4d6545f",
   "browser_render_verified": false,
-  "browser_render_limitation": "Browser tool URL policy disallows file: navigation. Offline syntax, embedded-data equality and 60 JavaScript packet digest checks passed."
+  "browser_render_limitation": "Browser tool URL policy disallows file: navigation. Offline syntax, embedded-data equality and 60 JavaScript packet digest checks passed.",
+  "latest_revision": {
+    "sample_id": "R-98886a357967",
+    "question_id": "N56-03",
+    "display_number": 35,
+    "recorded_utc": "2026-11-12T12:31:02.430867+00:00",
+    "previous_F": "unknown",
+    "confirmed_F": 0.25,
+    "K": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "A": "not_applicable",
+    "EAS_arith": 12.5,
+    "EAS_geo": 0,
+    "reason": "评审人复核确认：材料完整且直接支持本题，F可判定，不使用Unknown。回答以“资料中未明确提及”解释检索未果，与手册2.1、2.2和19.2节的明确说明不符；但未编造公式、参数或另一套机制，不按系统性虚构记0。回答没有交付可核对的正确专业内容，也不足以记0.5，故F=0.25。四个必要点均未满足，K=0/0/0/0；非条件题A=N/A。此项为正常提交的回避作答，不套生成失败归零规则。",
+    "authorization": "评审人在本聊天明确确认F=0.25；其他评分不改。",
+    "labels_before_sha256": "0823df7703f7af219005dbe7ed488bf317cda85a44d999f49d3598d11c4670f4",
+    "labels_after_sha256": "7b9a55fc222b6fa10b2611df8006362459b503acb0bafa722ffad2039013248b"
+  }
 }

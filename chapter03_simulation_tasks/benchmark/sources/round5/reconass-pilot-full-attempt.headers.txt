@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Sun, 25 Oct 2026 09:40:48 GMT
+Content-Type: application/pdf
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-powered-by: PHP/8.2.34
+etag: "e6aba79c3079bbb9e6820f2ec4a20937"
+Cache-Control: public, max-age=31536000
+last-modified: Sun, 25 Feb 2024 17:42:25 17FebGMT
+Server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: MISS
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8tucVxJTzF1k9Rq08aLKSIhIhrqqL%2FeV6BokAuvWX98SzhdfNj0hjvbmlt9vZuiZWzXRETMxzVOXL3WFzNaQpjDHpiQCyPhY4Xj%2F2hAUN4aA%2Bi1fqpF%2BK26pT%2FSEVQ%3D%3D"}]}
+CF-RAY: a500430608ab851a-HKG
+

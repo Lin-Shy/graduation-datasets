@@ -1,0 +1,63 @@
+{
+  "chapter": 3,
+  "family_count": 3,
+  "frozen": true,
+  "judge_sha256": {
+    "families.py": "20e68a015f089716fac5eedd17f30dadb35e93b293840a824ae5528b73a8c8d5",
+    "pack.py": "a368a297d509c27f919bd8cdbdda540ef276bea27d0c7de1386882a6a43a5647"
+  },
+  "sha256": {
+    "families.py": "20e68a015f089716fac5eedd17f30dadb35e93b293840a824ae5528b73a8c8d5",
+    "pack.py": "a368a297d509c27f919bd8cdbdda540ef276bea27d0c7de1386882a6a43a5647",
+    "research/build.py": "8bef282307db974ec61c0672bcd72193a722d57eadd570d0ace3f31d1618afd5",
+    "research/reference.json": "e4c1c48394439eb0862b8e14996213792cb744264f6b748d4992c2d9ace2ffef"
+  },
+  "task_count": 4,
+  "tasks": [
+    {
+      "archive": "packages/C3X15.zip",
+      "exposure": "previously_dispatched_exact",
+      "family": "coverage",
+      "id": "C3X15",
+      "sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "source": "C3X15",
+      "source_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "split": "development",
+      "stratum": "audit"
+    },
+    {
+      "archive": "packages/C3D01.zip",
+      "exposure": "new_variant_exposed_family",
+      "family": "coverage",
+      "id": "C3D01",
+      "sha256": "848f37ea78fa3a80f10782c09a7fc6b3e960878bab3efa55f6356c89c77be279",
+      "source": "C3X15",
+      "source_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "split": "development",
+      "stratum": "audit"
+    },
+    {
+      "archive": "packages/C3D02.zip",
+      "exposure": "new_variant_exposed_family",
+      "family": "balance",
+      "id": "C3D02",
+      "sha256": "b6258035da5725fad9898ea74136cd99199ffe1d43f27d84484c82ad5dba2741",
+      "source": "C3X22",
+      "source_sha256": "8b1e08efb0f08cbacec9307337dce5dd2b25a9e56a877959e95d4da0c913beab",
+      "split": "development",
+      "stratum": "engineering-readout"
+    },
+    {
+      "archive": "packages/C3D03.zip",
+      "exposure": "new_variant_exposed_family",
+      "family": "restart",
+      "id": "C3D03",
+      "sha256": "877e749a30959566e8baae066aed4bb5813eeab3426544b1f2542bc5ed9d3566",
+      "source": "C3X19",
+      "source_sha256": "120ddd50b3cc405c26ca7192cc3bb94bf4ff93315baf883d90b8c0812331b8e5",
+      "split": "development",
+      "stratum": "audit"
+    }
+  ],
+  "version": "1.0.0"
+}

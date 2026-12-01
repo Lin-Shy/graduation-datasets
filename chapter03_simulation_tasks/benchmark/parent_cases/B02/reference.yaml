@@ -1,0 +1,193 @@
+{
+  "id": "B02",
+  "name": "近地面空气爆炸",
+  "upstream_directory": "tutorials/blastFoam/freeField",
+  "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+  "snapshot": "public/parent_cases/B02/20261022-fixed-b02/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/alpha.c4",
+      "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/p",
+      "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/rho.air",
+      "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/rho.c4",
+      "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/T",
+      "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/0/U",
+      "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/constant/phaseProperties",
+      "sha256": "407027e06e6a45aa9d97844aec915c2502c6eb44e895aa5495b8770d8a75fd00"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/system/blockMeshDict",
+      "sha256": "79ed8b410b7739e1bbb02a6ed8cf3120070130b8f5197accef3834b9a66d3095"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/system/controlDict",
+      "sha256": "74d32e4d72750c0e16d0e966c88e810a8b3fe88235f6c4a8e115866f7b8b9157"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "public/parent_cases/B02/20261022-fixed-b02/case/system/setFieldsDict",
+      "sha256": "d4f314e66038d7aa99bcf9e85e91c910b53dd8bf4271c6c51100747150699fca"
+    }
+  ],
+  "runnable_verified": true,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "真实完整母案例输出已归档，科学验收仍待完成",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam"
+  ],
+  "source_family_id": "author-c4-cartesian-20261022",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "需验证离地爆源与地面反射条件，冻结两个变体目标及探针。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-fixed-b02/B02-parent",
+    "build_record": "references/construction/20261022-fixed-b02/B02-parent-build.json",
+    "sha256": "cfbc52019c2b0e991bcf27e65acb1113b7b335713b16de74b3fbbb9d5493b6fd",
+    "physical_input_identity_sha256": "6fc099ad101ae6253d26ae8d0ba8810143fc5253690b039264025b156fb36390",
+    "target_time_s": 0.0015
+  },
+  "complete_run_evidence": {
+    "path": "references/runs/20261022-fixed-b02/B02-parent-audit.json",
+    "sha256": "cd2b1d40b4b895633529beee1cccdc8a0b2cf3d28e0fb28124b3881dd3fb5f45"
+  },
+  "semantic_revision_20261022": {
+    "basis": "作者设计真实刚性地面反射：分别改变离地高度与水平源位置，旧B02-2改半径原型不用于评分。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B02-1",
+      "B02-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": "parent_cases/snapshots/freeField",
+    "files": [
+      {
+        "path": "parent_cases/snapshots/freeField/0/alpha.c4.orig",
+        "sha256": "c7b5831c1488dca025858eacac0c45a9cb45d6ba5cba42935452e73ce3e33fbe",
+        "size_bytes": 1161
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/0/p.orig",
+        "sha256": "78f7f9a60b0b23cdb786b7599e01b4861961f68019f42d10fbd7113195ae5067",
+        "size_bytes": 1161
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/0/rho.air.orig",
+        "sha256": "db341273fd547ce12bf067f3d1b153f0c924e8357afb85079032cba7b53fa5cd",
+        "size_bytes": 1186
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/0/rho.c4.orig",
+        "sha256": "f50bf6986cd0962edd37f72b52a5089ebe4a71f850a5f00605af7b0fc733b375",
+        "size_bytes": 1163
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/0/T.orig",
+        "sha256": "07c6271a54a5a707073d7ea68e5efd94533c0a855da6aeb14f2dd23827fdfea1",
+        "size_bytes": 1156
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/0/U.orig",
+        "sha256": "38f52566e7fd42476f445316f5cdf03b493ab2ef5275e222dcd4c9b4c1927fb9",
+        "size_bytes": 1235
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/Allclean",
+        "sha256": "2bbc1730d0bc9a7c465d19ca2878cd0531012e77856accb69af2d5fa17021e02",
+        "size_bytes": 230
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/Allrun",
+        "sha256": "59f0f285106758bd03a0912398323a187b3a50c3f8976fdcaa58188a03c1e473",
+        "size_bytes": 589
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/constant/dynamicMeshDict",
+        "sha256": "7684c259e142187b8ca548daf5885292cd660d7f9601c03c85bf4adb75ca1970",
+        "size_bytes": 1150
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/constant/phaseProperties",
+        "sha256": "f941d95e1d1b269dcda7a8092ad953bd15e96e756f1afe36dddc93100919e57c",
+        "size_bytes": 3276
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/README.md",
+        "sha256": "be7677c4bcb5adb6f8126df596f35816322f25bb8bb492b33475b5bbf646e4e3",
+        "size_bytes": 276
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/blockMeshDict",
+        "sha256": "47b28f58f2ba8c142722bc2f7aefa8ab4785216cc94e4f45706cc1afeee45855",
+        "size_bytes": 1677
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/controlDict",
+        "sha256": "41c60a3fb5b354c3fc9087ab00201e912b86348f5713ce107ffd3b207f47e356",
+        "size_bytes": 1293
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/decomposeParDict",
+        "sha256": "13e89b94101135d884d9fe2f85868d420fa6782864eafa15022abccfb63344c6",
+        "size_bytes": 1091
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/fvSchemes",
+        "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a",
+        "size_bytes": 1546
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/fvSolution",
+        "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4",
+        "size_bytes": 951
+      },
+      {
+        "path": "parent_cases/snapshots/freeField/system/setFieldsDict",
+        "sha256": "bd29d71b91adb780d335aff2f886b3638fb83d7fda195bb89fa20fac313915a4",
+        "size_bytes": 1172
+      }
+    ]
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-fixed-b02/B02-parent-audit.json",
+    "sha256": "cd2b1d40b4b895633529beee1cccdc8a0b2cf3d28e0fb28124b3881dd3fb5f45"
+  },
+  "restart_lineage_evidence": null
+}

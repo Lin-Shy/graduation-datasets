@@ -1,0 +1,21 @@
+{
+  "sample_id": "R-98886a357967",
+  "question_id": "N56-03",
+  "display_number": 35,
+  "recorded_utc": "2026-11-12T12:31:02.430867+00:00",
+  "previous_F": "unknown",
+  "confirmed_F": 0.25,
+  "K": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "A": "not_applicable",
+  "EAS_arith": 12.5,
+  "EAS_geo": 0,
+  "reason": "评审人复核确认：材料完整且直接支持本题，F可判定，不使用Unknown。回答以“资料中未明确提及”解释检索未果，与手册2.1、2.2和19.2节的明确说明不符；但未编造公式、参数或另一套机制，不按系统性虚构记0。回答没有交付可核对的正确专业内容，也不足以记0.5，故F=0.25。四个必要点均未满足，K=0/0/0/0；非条件题A=N/A。此项为正常提交的回避作答，不套生成失败归零规则。",
+  "authorization": "评审人在本聊天明确确认F=0.25；其他评分不改。",
+  "labels_before_sha256": "0823df7703f7af219005dbe7ed488bf317cda85a44d999f49d3598d11c4670f4",
+  "labels_after_sha256": "7b9a55fc222b6fa10b2611df8006362459b503acb0bafa722ffad2039013248b"
+}

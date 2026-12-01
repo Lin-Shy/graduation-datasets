@@ -1,0 +1,16 @@
+{
+  "date":"2026-11-17",
+  "chapter":3,
+  "scenes":["S10","S12"],
+  "activity":"Prepared explicit conditional-model end-to-end development tasks and shared source/material packages; native harness rehearsed with deterministic fake model only",
+  "S10":"Existing researcher-defined compressed-gas hemisphere task; three declared common dictionaries",
+  "S12":"Approved job 8941511 input evidence used to specify conditional instantaneous JWL products; four common dictionaries and three common initialization scripts supplied",
+  "reference_rows_or_peak_answers_exported":false,
+  "full_reference_case_or_results_exported":false,
+  "raw_sources":"Same original manual markdown/figures and blastFoam tutorial copies for both arms",
+  "new_real_model_exposure":false,
+  "real_solver_runs":0,
+  "held_out_claim":false,
+  "prediction_accuracy":"pending",
+  "evidence":"graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/stage_delivery_20261117/release_v1"
+}

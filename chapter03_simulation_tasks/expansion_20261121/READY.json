@@ -1,0 +1,256 @@
+{
+  "chapter": 3,
+  "design_sha256": "40ef3806c2f68b0322eeef67954292a844ed35bad1fa6f391685a04c36881c40",
+  "family_count": 6,
+  "judge_sha256": {
+    "families.py": "20e68a015f089716fac5eedd17f30dadb35e93b293840a824ae5528b73a8c8d5",
+    "pack.py": "a368a297d509c27f919bd8cdbdda540ef276bea27d0c7de1386882a6a43a5647"
+  },
+  "paired_inputs": 0,
+  "solver_validation": "local numerical fixture only; no compute-node execution",
+  "task_count": 24,
+  "tasks": [
+    {
+      "archive": "packages/C3X01.zip",
+      "family": "duct",
+      "id": "C3X01",
+      "input_sha256": "38e65d5877832821087495c192a6da04db6588bc10d360cb968c62c9cdffb47a",
+      "sha256": "d9e6f9eaa839d2651ab9c41b997d12bf407754313904f95454e7d41a8f892da6",
+      "split": "development",
+      "stratum": "node-solve",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X02.zip",
+      "family": "duct",
+      "id": "C3X02",
+      "input_sha256": "aaff1499d3035f1582211dc1ac2e82a706280eb2b8790b88eb665f280dcdcbb5",
+      "sha256": "311874442fd466bd689298e6b300df3d1b3de1c314a627d051409afe5c557d49",
+      "split": "development",
+      "stratum": "node-solve",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X03.zip",
+      "family": "duct",
+      "id": "C3X03",
+      "input_sha256": "852a67a7e1c29c3c5c28634fb9a1b5017b56c353153fd61bb4529f95624f5e18",
+      "sha256": "a9087f051f568dc60b951a4e0ac4c2bc5682f38a49e5a50af7098e459da0e73b",
+      "split": "development",
+      "stratum": "node-solve",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X04.zip",
+      "family": "duct",
+      "id": "C3X04",
+      "input_sha256": "7a410354ec3adfd0f31d0d9e0e18a34da680713d501096a85c158f8c233692be",
+      "sha256": "ab7e2a48090950ff282dee6482b210a121f0141b4f969a91385fa519c0c36be7",
+      "split": "development",
+      "stratum": "node-solve",
+      "variant": 4
+    },
+    {
+      "archive": "packages/C3X05.zip",
+      "family": "cavity",
+      "id": "C3X05",
+      "input_sha256": "5277a8e85e01f07bec89ec5d117505379840eb212e62d494dcda5babe5d4fcd6",
+      "sha256": "1c58ec9bd66a6572d29a8d325062e5db7b37603aa9f5112865b5340d9e74bceb",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X06.zip",
+      "family": "cavity",
+      "id": "C3X06",
+      "input_sha256": "34fec1c86d7f5e81109793ef520ec1dfc8c8673414aacea034f4859d6d98a4c4",
+      "sha256": "ed97affe59b6d0a4910e5c659614c2ffdb621b8b8ac370bcb521e1cadb0ffeee",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X07.zip",
+      "family": "cavity",
+      "id": "C3X07",
+      "input_sha256": "defa92df9cd1000741313c87ab2aa2192dc500883407b54cc33f05716b0c9bc6",
+      "sha256": "7b2a7e63e3142d23d509a5e157d08949c3e672e7d37a64ec7a34b0cdf1fc8e4c",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X08.zip",
+      "family": "cavity",
+      "id": "C3X08",
+      "input_sha256": "09530c7e40c55e2701326b6f99e0a58a5cb755e048068872a4aa549f1c06a8cb",
+      "sha256": "0cfbe8074678d9df30ec590e5e14807f308ec657514c5c6a95af2a5e6cb6bd7e",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 4
+    },
+    {
+      "archive": "packages/C3X09.zip",
+      "family": "pipe",
+      "id": "C3X09",
+      "input_sha256": "c7908aa5805e9e78dcc8963eaf66c3bd5937c0bc2059af80f3a45b3106c94ab0",
+      "sha256": "c9b076e3c506d44bcc61f92191a394421eb0a433921cf48612cc2af31d5e2b6f",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X10.zip",
+      "family": "pipe",
+      "id": "C3X10",
+      "input_sha256": "e91a2fe56dbfeb56d0906ae0ef280ac0e20834f66cb9c2b9daa72e89db84a05d",
+      "sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X11.zip",
+      "family": "pipe",
+      "id": "C3X11",
+      "input_sha256": "24e507419232ffdeb9b78e40158f47eab1a14597d76b7fffaf12c7e86c0186fb",
+      "sha256": "c427c34cd855da2a1b988d81a148cd3540ef3f01af1ae6c3cd691e3b745f6c02",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X12.zip",
+      "family": "pipe",
+      "id": "C3X12",
+      "input_sha256": "4b2481d821c191f76c84e45a90c7bf01660209c65bc2a85fe125f04fce794a63",
+      "sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 4
+    },
+    {
+      "archive": "packages/C3X13.zip",
+      "family": "coverage",
+      "id": "C3X13",
+      "input_sha256": "c07a8993e0ea3cf83281e2f7bc0a4a23fe197ec8dbeba883d4c12efd03fd04d7",
+      "sha256": "00fee936de9f0e581fabee2c5e9c0f506c10221f724587266a5dca8bb40ec346",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X14.zip",
+      "family": "coverage",
+      "id": "C3X14",
+      "input_sha256": "bded61ec9a021b8bd8422a78622e9d2db47b9739135df47dd5462c0a8e340ac8",
+      "sha256": "835d7e6f55356e512e24c80ab95f79ea91e8f8519d04b410096f3ec4f4a726db",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X15.zip",
+      "family": "coverage",
+      "id": "C3X15",
+      "input_sha256": "f11f7eac09f2829be352b0c5b20dcd12871468419f4876fddf2536ae6c670183",
+      "sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X16.zip",
+      "family": "coverage",
+      "id": "C3X16",
+      "input_sha256": "81d551b1f0e3db05889bd78a891b814e831ecea8d831372bd981d0bfff2dcd12",
+      "sha256": "e4de59139bbffb052d21ed912f9d5a5a953d3c2058bac150c98a236ddcdd74e9",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 4
+    },
+    {
+      "archive": "packages/C3X17.zip",
+      "family": "restart",
+      "id": "C3X17",
+      "input_sha256": "1042b762acf62aa586673fe21c80271db69f3f0a5e4ecebdcefe3c2f18951ccf",
+      "sha256": "c9d236f8d49fd721e47064d07c7ded9ad3d988aaa02669267193006c98750645",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X18.zip",
+      "family": "restart",
+      "id": "C3X18",
+      "input_sha256": "ea9951156835adeca4b908ad6b6cd8fe710073ea5cd12ecf2e880cc9acb6f95f",
+      "sha256": "4654c104d2e53f591286ffcee4b85c0a27677811bf5adb26852622e38a43d6a0",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X19.zip",
+      "family": "restart",
+      "id": "C3X19",
+      "input_sha256": "d50c3de2e0a63292c2bc4e6e19dd5d2af586281ca0f09d974826dc694e19fe44",
+      "sha256": "120ddd50b3cc405c26ca7192cc3bb94bf4ff93315baf883d90b8c0812331b8e5",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X20.zip",
+      "family": "restart",
+      "id": "C3X20",
+      "input_sha256": "977d2f315d2f78437408637f6c64b8e416e5b4889db20f7591836ae5f3e69931",
+      "sha256": "0bcd55788f7a8a6537c05a34893747522e7e5ba4cf3eed7b247e02475440ec3c",
+      "split": "development",
+      "stratum": "audit",
+      "variant": 4
+    },
+    {
+      "archive": "packages/C3X21.zip",
+      "family": "balance",
+      "id": "C3X21",
+      "input_sha256": "96061b2ea71827c7c075355808c9a83dd271de3161f3980d273e95f8bd71879a",
+      "sha256": "65e1385e090b6ec60467d7554d0da8942800d4042bdf5d82d19d072b613cf8f6",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 1
+    },
+    {
+      "archive": "packages/C3X22.zip",
+      "family": "balance",
+      "id": "C3X22",
+      "input_sha256": "4e23daa9c712a3a35808f541a0b9c8d418f0669f62855a00f3d1025976e7d8aa",
+      "sha256": "8b1e08efb0f08cbacec9307337dce5dd2b25a9e56a877959e95d4da0c913beab",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 2
+    },
+    {
+      "archive": "packages/C3X23.zip",
+      "family": "balance",
+      "id": "C3X23",
+      "input_sha256": "118dedb668b9b21ff4d4943cf7aff5d472d7a1313f8490c3d7ef40b06341dd24",
+      "sha256": "913a0bfb62c839a6ab85c222010e2dea4aaa35da8d9831d0630050002a4a4d9c",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 3
+    },
+    {
+      "archive": "packages/C3X24.zip",
+      "family": "balance",
+      "id": "C3X24",
+      "input_sha256": "f2a137aaec10544049b21ca12b950625cd2bc68e11db8470240ad451501db3d3",
+      "sha256": "5323b308d5ab3513fde48683309ff5a00bd7093ded5ffd319d3c3173f9566d69",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 4
+    }
+  ],
+  "validation": "offline CLI dispatch, independent recomputation, correct and mutated submissions",
+  "version": "1.0.0"
+}

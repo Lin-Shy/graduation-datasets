@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "file": "johansson-msb450-2012.pdf",
+      "status": "existing_not_refetched",
+      "sha256": "0eec43f9465518750b552e930b1bbdb656b530aa89d3368343893f0736e5103d"
+    },
+    {
+      "requested_url": "https://www.nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf",
+      "transport_exit_code": 60,
+      "http_and_final_url": "000\nhttps://www.nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf\n",
+      "bytes": 0,
+      "pdf_signature": false
+    },
+    {
+      "file": "hexomax-jwl-publisher.html",
+      "status": "existing_not_refetched",
+      "sha256": "f92bd14e33926a0ce45c515f63eaa3d336b1befffe5037400c11409d21f9edc3"
+    },
+    {
+      "requested_url": "https://www.dpi-proceedings.com/index.php/ballistics30/article/download/16921/16427",
+      "transport_exit_code": 0,
+      "http_and_final_url": "200\nhttps://www.dpi-proceedings.com/index.php/ballistics30/login?source=%2Findex.php%2Fballistics30%2Farticle%2Fdownload%2F16921%2F16427&loginMessage=payment.loginRequired.forArticle\n",
+      "bytes": 13540,
+      "pdf_signature": false
+    },
+    {
+      "requested_url": "https://nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf",
+      "transport_exit_code": 7,
+      "http_and_final_url": "000\nhttps://nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf\n",
+      "bytes": 0,
+      "pdf_signature": false
+    }
+  ],
+  "official_task_source_identity_replaced": false
+}

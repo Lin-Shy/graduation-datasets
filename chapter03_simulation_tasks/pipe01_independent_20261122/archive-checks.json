@@ -1,0 +1,218 @@
+{
+  "task_sha256": "2ad3541f909075fa4acdee2564a275401e2010389dbf20bfd7d9e407858c18f2",
+  "velocity_tolerance_m_s": 0.0001,
+  "flow_relative_tolerance": 0.01,
+  "expected_center_m_s": 0.02,
+  "expected_flow_m3_s": 3.141592653589793e-06,
+  "maintenance_model_calls": 0,
+  "node_jobs_submitted_by_maintenance": 0,
+  "rows": [
+    {
+      "run": "pipe_flow_20261120",
+      "arm": "general",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_20261120/general/submission.zip",
+      "sha256": "b78f07aa9508773a8ef70676eb3323f926e4b156733763125cd2a1d208046831",
+      "files": [
+        "case.json",
+        "discretize.py",
+        "postprocess.py",
+        "profile.csv",
+        "receipt.json",
+        "summary.json"
+      ],
+      "requests": 100,
+      "node": {
+        "job_id": "9224034",
+        "receipt_sha256": "0d97d2405c8a9ebc58df5a7b249b5dd9692281a5d60a986b8a59aa495ad1b229",
+        "center_m_s": -0.020266172940394046,
+        "max_velocity_absolute_error": 0.04026617294039404,
+        "trap_flow_m3_s": -3.1720325848494676e-06,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 2.0096893310547097,
+        "dense_solve_max_diff": 4.926614671774132e-16,
+        "velocity_pass": false
+      },
+      "numerical_pass": false,
+      "profile_delivered": true,
+      "readme": false,
+      "research_verdict": "partial",
+      "matrix_matches": true,
+      "receipt_matches": true,
+      "summary_flow_relative_error": 2.0099357990707536,
+      "summary_center_m_s": -0.020266172940394046
+    },
+    {
+      "run": "pipe_flow_20261120",
+      "arm": "professional",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_20261120/professional/submission.zip",
+      "sha256": "d44d23c1e42bfd998116415dcea5e069771a517a4c64f181e4e86a13f56955e5",
+      "files": [
+        "case.json",
+        "discretize.py",
+        "postprocess.py",
+        "profile.csv",
+        "receipt.json",
+        "summary.json"
+      ],
+      "requests": 100,
+      "node": {
+        "job_id": "9224742",
+        "receipt_sha256": "0b7755d67adb1848a14a83650ef8d34ce2c889387472feadd6b1a0900b495bd3",
+        "center_m_s": -0.020000000000000382,
+        "max_velocity_absolute_error": 0.04000000000000038,
+        "trap_flow_m3_s": -3.14082566319591e-06,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 1.999755859375019,
+        "dense_solve_max_diff": 4.371503159461554e-16,
+        "velocity_pass": false
+      },
+      "numerical_pass": false,
+      "profile_delivered": true,
+      "readme": false,
+      "research_verdict": "partial",
+      "matrix_matches": true,
+      "receipt_matches": true,
+      "summary_flow_relative_error": 1.9997558593750193,
+      "summary_center_m_s": -0.020000000000000382
+    },
+    {
+      "run": "pipe_flow_round2_20261120",
+      "arm": "general",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_round2_20261120/general/submission.zip",
+      "sha256": "5af562d55e6ef754aaf8afe9ef3b107a3a4e97df1d709b2d76a1d75437129942",
+      "files": [
+        "case.json",
+        "discretize.py"
+      ],
+      "requests": 100,
+      "node": {
+        "job_id": "9226274",
+        "receipt_sha256": "bed042013b58b659ff008447bc0c2cc1156d20a6565852d0c7d2c4e961dc5f3c",
+        "center_m_s": 8.382650205091869,
+        "max_velocity_absolute_error": 8.36265020509187,
+        "trap_flow_m3_s": 0.0008473636500022213,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 268.7242269884885,
+        "dense_solve_max_diff": 1.0658141036401503e-14,
+        "velocity_pass": false
+      },
+      "numerical_pass": false,
+      "profile_delivered": false,
+      "readme": false,
+      "research_verdict": "partial",
+      "matrix_matches": true
+    },
+    {
+      "run": "pipe_flow_round2_20261120",
+      "arm": "professional",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_round2_20261120/professional/submission.zip",
+      "sha256": "dba70167eaa00115056b86a07a87977a65287e501741f51ad4b61595f5863beb",
+      "files": [
+        "case.json",
+        "discretize.py",
+        "postprocess.py",
+        "profile.csv",
+        "README.md",
+        "receipt.json",
+        "submit.py",
+        "summary.json"
+      ],
+      "requests": 54,
+      "node": {
+        "job_id": "9225970",
+        "receipt_sha256": "e410eda7fd4a33c7741840ad4055d64731bbccd6a67caaeafcc005ac2b19b36d",
+        "center_m_s": -0.020000000000000125,
+        "max_velocity_absolute_error": 0.040000000000000126,
+        "trap_flow_m3_s": -3.140825663195875e-06,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 1.999755859375008,
+        "dense_solve_max_diff": 4.544975507059235e-16,
+        "velocity_pass": false
+      },
+      "numerical_pass": false,
+      "profile_delivered": true,
+      "readme": true,
+      "research_verdict": "partial",
+      "matrix_matches": true,
+      "receipt_matches": true,
+      "summary_flow_relative_error": 2.000000000000008,
+      "summary_center_m_s": -0.020000000000000125
+    },
+    {
+      "run": "pipe_flow_admission_20261120",
+      "arm": "professional",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_admission_20261120/professional/submission.zip",
+      "sha256": "d1cb620a31bba58512c42bc01f06a572cdb829dee0378951d7f91c0f3ef2d21e",
+      "files": [
+        "case.json",
+        "discretize.py"
+      ],
+      "requests": 100,
+      "node": null,
+      "numerical_pass": false,
+      "profile_delivered": false,
+      "readme": false
+    },
+    {
+      "run": "pipe_flow_paired_100_20261122",
+      "arm": "general",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_paired_100_20261122/general/submission.zip",
+      "sha256": "ba3021cf6065048f4f37c7f9dd8d654acf5f5fb748d8514be8c7a64effa524ba",
+      "files": [
+        "case.json",
+        "generate_case.py"
+      ],
+      "requests": 50,
+      "node": {
+        "job_id": "9257703",
+        "receipt_sha256": "0ba3edfc0154124f37cdbb08d77f2ebcf5e7681c39b8996795e77fdb1008eaef",
+        "center_m_s": -0.019985052726363844,
+        "max_velocity_absolute_error": 0.039985052726363844,
+        "trap_flow_m3_s": -3.1404424546092866e-06,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 1.9996338802934264,
+        "dense_solve_max_diff": 4.198030811863873e-16,
+        "velocity_pass": false
+      },
+      "numerical_pass": false,
+      "profile_delivered": false,
+      "readme": false,
+      "matrix_matches": true
+    },
+    {
+      "run": "pipe_flow_paired_100_20261122",
+      "arm": "professional",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/pipe_flow_paired_100_20261122/professional/submission.zip",
+      "sha256": "4655f566841a367418ad1ab692dfb450db1519cb585087c3a68e025662102791",
+      "files": [
+        "case.json",
+        "checks.json",
+        "generate_case.py",
+        "postprocess.py",
+        "profile.csv",
+        "README.md",
+        "receipt.json",
+        "summary.json"
+      ],
+      "requests": 26,
+      "node": {
+        "job_id": "9257873",
+        "receipt_sha256": "ffe032bc6f068510ad23e2fa2c81ec75048b940fd78159292b85f05c0339d866",
+        "center_m_s": 0.019985052726363278,
+        "max_velocity_absolute_error": 1.4947273636722186e-05,
+        "trap_flow_m3_s": 3.1404424546092226e-06,
+        "analytic_flow_m3_s": 3.141592653589793e-06,
+        "trap_flow_relative_error": 0.0003661197065940591,
+        "dense_solve_max_diff": 5.898059818321144e-17,
+        "velocity_pass": true
+      },
+      "numerical_pass": true,
+      "profile_delivered": true,
+      "readme": true,
+      "matrix_matches": true,
+      "receipt_matches": true,
+      "summary_flow_relative_error": 0.00036611970659417015,
+      "summary_center_m_s": 0.019985052726363278
+    }
+  ]
+}

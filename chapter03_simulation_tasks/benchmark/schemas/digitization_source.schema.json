@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experimental figure extraction source and review metadata",
+  "type": "object",
+  "required": ["sensor_id", "curve_id", "source_figure", "extraction_method", "line_width_px", "localization_px"],
+  "properties": {
+    "data_tier": {"const": "R3"},
+    "paper_title": {"type": "string"},
+    "authors": {"type": "array", "items": {"type": "string"}},
+    "year": {"type": "integer"},
+    "doi": {"type": ["string", "null"]},
+    "source_url": {"type": "string"},
+    "page": {"type": ["string", "integer"]},
+    "sensor_id": {"type": "string", "minLength": 1},
+    "curve_id": {"type": "string", "minLength": 1},
+    "source_figure": {"type": "string", "minLength": 1},
+    "extraction_method": {"type": "string", "minLength": 1},
+    "line_width_px": {"type": "number", "minimum": 0},
+    "localization_px": {"type": "number", "minimum": 0},
+    "time_basis": {"type": "object"},
+    "pressure_basis": {"type": "object"},
+    "physical_match": {"type": "object"},
+    "redistribution_policy": {"type": "string"}
+  },
+  "$comment": "This schema permits incomplete extraction candidates. It does not grant quantitative eligibility; the evaluator requires evidence-backed R3 review and physical matching."
+}

@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-26",
+  "admission_protocol": "v2_high_fidelity_3d_20261126",
+  "scope": "2026-11-26 high-fidelity 3D blastFoam review addendum (A4, B9, B5); prior 20 admitted frozen files remain untouched",
+  "prior_admitted_count": 20,
+  "this_round_admitted_count": 3,
+  "cumulative_admitted_count": 23,
+  "cases": [
+    {
+      "scene_id": "V2-12",
+      "case_directory": "A04",
+      "title": "A04 Gajewski 2020 200 g TNT 砖形源双朝向拐角（全三维高保真）",
+      "decision": "../case_reviews/A04/human_decision_v2_20261126_3d.json",
+      "status": "admitted_v2_high_fidelity_3d",
+      "reviewed_job_id": "9359424+9359853 (立放 Edge) / 9359422+9359852 (平放 Flat)",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "V2-13",
+      "case_directory": "Denny2025-AccurateSiloes",
+      "title": "Denny 2025 1:250 32 柱曲面钢构粮仓群（全三维高保真）",
+      "decision": "../case_reviews/Denny2025-AccurateSiloes/human_decision_v2_20261126_3d.json",
+      "status": "admitted_v2_high_fidelity_3d",
+      "reviewed_job_id": "9360034 (ch3-3d-b9-denny2025-fine, phobos 88核, 01:11:22)",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "V2-14",
+      "case_directory": "Tyas2011-FiniteTarget-6m",
+      "title": "Tyas 2011 6 m 有限刚性靶面边缘卸载（全三维高保真 HLLC+vanLeer 优选版）",
+      "decision": "../case_reviews/Tyas2011-FiniteTarget-6m/human_decision_v2_20261126_3d.json",
+      "status": "admitted_v2_high_fidelity_3d",
+      "reviewed_job_id": "9361878 (ch3-3d-b5-tyas-hllc, HLLC+vanLeer, phobos 88核, 01:49:06; 优于初审 Tadmor 作业 9359832)",
+      "formal_gold": false
+    }
+  ],
+  "files": [
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/human_decision_v2_20261126_3d.json",
+      "bytes": 1542,
+      "sha256": "87c85f7489410349e9147a1a513d748485c9a625a5968b27e5c6e817232592a3"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261126_3d/V2_12_A04_Gajewski2020.md",
+      "bytes": 1243,
+      "sha256": "02adb639347ed180fd70aff24c02081695b18e175a7cbad4d47b34f645230f77"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_review_20261126.png",
+      "bytes": 368046,
+      "sha256": "90e7fce61b3c0406d489dd7171440ca58ba2cf6a93ac81638f4bca0b532e7e0a"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/logs/blastFoam_cont_summary.log",
+      "bytes": 2965,
+      "sha256": "f831f441ba2c236b6f71f2e34831b06a50f8d6761b79a99994a64d4c311a042c"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/logs/blastFoam_summary.log",
+      "bytes": 3017,
+      "sha256": "28fc9beaf7de8cbe21841ebce339dffb936a34164cffe1daae4e4e3799b48635"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/logs/checkMesh.log",
+      "bytes": 3714,
+      "sha256": "619f656a078dd6315626a95dc25ea63bdd9f85ba387092e8bd22c45a870a1993"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/logs/setFields.log",
+      "bytes": 1310,
+      "sha256": "2a4a93d8a87b92d3d22a16b36fc7b5b4e0284047ff5947808055ec28f362a78e"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/postProcessing/probes_AB/0/p",
+      "bytes": 384044,
+      "sha256": "e84a71599ca97e1d0a142f3fca872fd219d4fb3f8f591ced49d4a71b90ff384c"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/postProcessing/probes_AB/0.004/p",
+      "bytes": 282164,
+      "sha256": "e12d66581f03cd253a27a9026fe0425102985b9fa195694eaf6b829b51216782"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-edge-r3/submission_receipt.json",
+      "bytes": 294,
+      "sha256": "ebfbe3604291e6dce78a8e6fee535a49ce93814f4c578ffeafc243a6a353d6bd"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/logs/blastFoam_cont_summary.log",
+      "bytes": 2963,
+      "sha256": "0a16ea2950311e191d2db3db24e2c85f222987b10b8b603c9954228580d09ce9"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/logs/blastFoam_summary.log",
+      "bytes": 3007,
+      "sha256": "0a80ab93814eaa9b45c3743cd031ed69c1babc2120b88ddefb1e4b31484270b0"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/logs/checkMesh.log",
+      "bytes": 3715,
+      "sha256": "444bbe29e813f8bdea548c37cb57b4f26342edacd780e07a26f78edf8b9c0772"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/logs/setFields.log",
+      "bytes": 1310,
+      "sha256": "77bb2ca6cb6abde4a6849da597e8726d2e2d0296ae0bb7247e5788b989fa6c01"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/postProcessing/probes_AB/0/p",
+      "bytes": 389534,
+      "sha256": "8ce19f91c1143fb9c82d3e5ca047434d7f892a5f09c85bc0e883ab11e612c44c"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/postProcessing/probes_AB/0.004/p",
+      "bytes": 301604,
+      "sha256": "eb6b17b2ef137f9930cf35e2421f77baf0ed22a8836557897b441d01c5ef1440"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/high_fidelity_3d_20261126/ch3-3d-a04-flat-r3/submission_receipt.json",
+      "bytes": 294,
+      "sha256": "050aad37ddc188c497addcad866e4bbd11ea702752084a34834f96570b7890d6"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/human_decision_v2_20261126_3d.json",
+      "bytes": 1564,
+      "sha256": "d3cae90514028e003e1e0b092de88448bcbcc3e4a9cbbb735080d1819835436a"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261126_3d/V2_13_Denny2025_AccurateSiloes.md",
+      "bytes": 1347,
+      "sha256": "17dd0a486f98bf30c1e87e48ce3078e34cf29018146eaf4fecd32b429a902dd5"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_review_20261126.png",
+      "bytes": 464005,
+      "sha256": "6f8f738e68445835fb89efad0610c79a4cb0dc7282537ed6b659b40fcffb1d00"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/logs/blastFoam_summary.log",
+      "bytes": 2971,
+      "sha256": "cbbdc77574dc41d90bc4937d87f1e4238dbb8bf91a3a5439d80c8a3372575f1b"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/logs/checkMesh.log",
+      "bytes": 4065,
+      "sha256": "8b2c1dc8e4179fa8f706038fbeb5d0389a496791483adde188af28969dea42f8"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/logs/setFields.log",
+      "bytes": 1283,
+      "sha256": "8ae18ebf6f189954140fc668c2e936412767cdab4469c81726b2f33ee8eb036e"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/logs/snappyHexMesh.log",
+      "bytes": 21430,
+      "sha256": "348a070292e2c6c674a4e1fbfa92f5f39497e419c87cbe5f4de10ab0a10cda50"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/postProcessing/ground_patch/0/p",
+      "bytes": 1616047,
+      "sha256": "83114757a3ea7d76f9627c59176d71726ee7ac122d2d49f5638538d795450dad"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/postProcessing/ground_probes/0/p",
+      "bytes": 1616095,
+      "sha256": "a447ee91729759a45f17a01306c0d326185f8952ee0305f8a568ac44775e8045"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2025-AccurateSiloes/high_fidelity_3d_20261126/ch3-3d-b9-denny2025-fine/submission_receipt.json",
+      "bytes": 307,
+      "sha256": "9c3aa1421d9cb2933cfc8880b4e9023b4acb67aa8fa75a6f2027cbc45c171013"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/human_decision_v2_20261126_3d.json",
+      "bytes": 2081,
+      "sha256": "a85cab3200b3d95ce421f7176ae890317c474c3d0403afd11db05185a87b3bee"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261126_3d/V2_14_Tyas2011_FiniteTarget_6m.md",
+      "bytes": 1647,
+      "sha256": "b999c1d847720a6cef1a400966f7d3558413cbb46e25c59ae8fe2f200894329b"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_review_20261126.png",
+      "bytes": 286135,
+      "sha256": "258c7ceb9ecd5d8962a2192a3ce4d495849d2ec64a393b988efc5e9b653e66db"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/logs/blastFoam_summary.log",
+      "bytes": 2962,
+      "sha256": "275e6c3f98c79598a8fa0c7a481aec4d5929d94ee412bf4b7ec0811e20c621c3"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/logs/checkMesh.log",
+      "bytes": 3922,
+      "sha256": "4c56ebd6a0a5eb3227709b6c87cd6083bf701b2330db7028c869bc372de3617c"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/logs/setFields.log",
+      "bytes": 1278,
+      "sha256": "33187f9fef0d2a83be220943acab33a8bae229edbbf8e72cb46172424910a9af"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/postProcessing/G1_patch/0/p",
+      "bytes": 669483,
+      "sha256": "6e0ff61834965553d032925d226f71b59a70c00cab28abf8f371d4a28845a85c"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/postProcessing/G1_probe/0/p",
+      "bytes": 1673756,
+      "sha256": "fef08c2211fd3a39498639ca3dd4fdef204c89c80527c8303267b678d90d5a63"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Tyas2011-FiniteTarget-6m/high_fidelity_3d_20261126/ch3-3d-b5-tyas-hllc/submission_receipt.json",
+      "bytes": 297,
+      "sha256": "6dee0b0417244f5abf74e66e523026951cd643f8088ee541ffdada8918cd054e"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261126_3d/README.md",
+      "bytes": 2506,
+      "sha256": "4a89319850bd1a0d8e30c0ab15b2d54aad17f2940d9c855201c66c3c57ed3841"
+    }
+  ]
+}

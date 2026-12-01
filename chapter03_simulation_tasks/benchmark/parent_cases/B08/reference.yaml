@@ -1,0 +1,108 @@
+{
+  "id": "B08",
+  "name": "城市直街爆炸",
+  "upstream_directory": null,
+  "source_commit": null,
+  "snapshot": "public/parent_cases/B08/20261022-fixed-b08/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/alpha.c4",
+      "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/p",
+      "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/rho.air",
+      "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/rho.c4",
+      "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/T",
+      "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/0/U",
+      "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/constant/phaseProperties",
+      "sha256": "407027e06e6a45aa9d97844aec915c2502c6eb44e895aa5495b8770d8a75fd00"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/system/blockMeshDict",
+      "sha256": "ad4226e1f822a09759500c249939568f9744436b97c9373bf71fe0a4c4868d56"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/system/controlDict",
+      "sha256": "0a12a31c32664d4086b0a9a5e2de09a36e421551aab63b9d04493cdc7613b093"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "public/parent_cases/B08/20261022-fixed-b08/case/system/setFieldsDict",
+      "sha256": "d4f314e66038d7aa99bcf9e85e91c910b53dd8bf4271c6c51100747150699fca"
+    }
+  ],
+  "runnable_verified": true,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "真实完整母案例输出已归档，科学验收仍待完成",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam",
+    "fouchier"
+  ],
+  "source_family_id": "author-c4-cartesian-20261022",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "缺直街母案例与原始工况几何；派生变体只能使用自身 Gold。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-fixed-b08/B08-parent",
+    "build_record": "references/construction/20261022-fixed-b08/B08-parent-build.json",
+    "sha256": "de4524ff03f25ce4d9338144e0140ca9bcf4f240bc79a35d11bd6fd7ab1836ec",
+    "physical_input_identity_sha256": "acd69c2ecbece46ba82cf7db7d1637855793b2796f24fabfcccc92072dfd1906",
+    "target_time_s": 0.0015
+  },
+  "complete_run_evidence": {
+    "path": "references/runs/20261022-fixed-b08/B08-parent-audit.json",
+    "sha256": "183c18f08e51b475e63bf71361862d1b021f38903007dde55a35bca6bddaee41"
+  },
+  "semantic_revision_20261022": {
+    "basis": "自建直街两排刚性建筑；改变街宽/建筑高度，不用T型或不同实验工况作为Gold。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B08-1",
+      "B08-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": null,
+    "files": []
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-fixed-b08/B08-parent-audit.json",
+    "sha256": "183c18f08e51b475e63bf71361862d1b021f38903007dde55a35bca6bddaee41"
+  },
+  "restart_lineage_evidence": null
+}

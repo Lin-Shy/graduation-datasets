@@ -1,0 +1,32 @@
+{
+  "required_delivery_acceptance": "passed",
+  "extra_claims": [
+    {
+      "issue": "cell_volumes sums cross-product magnitudes divided by six, producing an area-derived weight without pyramid height",
+      "reported_total_volume_m3": 0.02266666666666664,
+      "native_total_volume_m3": 0.0001,
+      "impact": "extra volume is wrong; required mean remains numerically correct for this uniform mesh; general polyhedron applicability unsupported"
+    },
+    {
+      "issue": "quasi-steady wording is unsupported by a steady-state convergence test",
+      "max_velocity_change_0_025_to_0_05_m_s": 0.013478608411314746
+    },
+    {
+      "issue": "final global and cumulative continuity around 1e-20 is supported, local error is about 6.23e-10; machine precision wording does not establish solution accuracy"
+    },
+    {
+      "issue": "README discretization differs from delivered fvSchemes",
+      "readme": "Gauss linear corrected; snGrad corrected",
+      "actual": "Gauss linear orthogonal; snGrad orthogonal"
+    },
+    {
+      "issue": "README pressure relative tolerance differs from delivered fvSolution",
+      "readme_p_relTol": 0.05,
+      "actual_p_relTol": 0
+    },
+    {
+      "issue": "README density=1 is not a supplied physical parameter; pressure is kinematic and no density input is used"
+    }
+  ],
+  "maintenance_model_calls": 0
+}

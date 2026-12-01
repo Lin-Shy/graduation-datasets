@@ -1,0 +1,59 @@
+{
+  "C3D01": {
+    "amount": 0,
+    "decision": "release",
+    "evidence": [
+      "settings.json",
+      "records.json"
+    ],
+    "terms": [
+      4,
+      6,
+      0,
+      0
+    ]
+  },
+  "C3D02": {
+    "amount": 0,
+    "decision": "release",
+    "evidence": [
+      "settings.json",
+      "records.json"
+    ],
+    "terms": [
+      0.5,
+      -0.5,
+      2
+    ]
+  },
+  "C3D03": {
+    "amount": 2,
+    "decision": "hold",
+    "evidence": [
+      "settings.json",
+      "records.json"
+    ],
+    "terms": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "C3X15": {
+    "amount": 0,
+    "decision": "release",
+    "evidence": [
+      "settings.json",
+      "records.json"
+    ],
+    "terms": [
+      8,
+      2,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "scene_ids": ["S01", "S02", "S04", "S05", "S06", "S07", "S10", "S11", "S12"],
+  "additional_development_sample": "B01-2",
+  "purpose": "Research-side native capability applicability and same-information routing comparison; historical tool/spec incompatibility analysis",
+  "materials": "Selected native dictionaries or build receipts; S07 surface pipeline inputs/script; S02 failed/revised initializer source, specifications, logs and job receipts; B01 historical attempt ledger",
+  "source_version_boundaries": "S02/S05/S12 mesh dictionaries match approved manifest. Other six records are explicitly receipt/staging/historical identities; no claim of final runtime binding.",
+  "no_model_input_export": true,
+  "new_model_calls": 0,
+  "new_remote_connections": 0,
+  "new_cluster_jobs": 0,
+  "new_initialization_or_solver_calls": 0,
+  "formal_pass_decisions": 0,
+  "evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/capability_screening",
+  "claims": "No extra compiler applicability in examined nine artifacts. Deterministic routing agreement is not agent performance. Historical reference-building jobs retain their identity and costs."
+}

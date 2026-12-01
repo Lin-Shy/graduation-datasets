@@ -1,0 +1,3053 @@
+{
+  "captured_at": "2026-10-22",
+  "tasks": [
+    {
+      "id": "A01",
+      "name": "双箱体或双建筑障碍物爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "dev",
+      "parent_case_id": null,
+      "source_family_id": "self-double-obstacle",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "self-designed"
+      ],
+      "scenario_tags": [
+        "multi_building",
+        "barrier"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "self_designed_pending_validation",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立双箱体或双建筑障碍物爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A01.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A01/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "Gold-only；需独立设计并验证几何和目标工况。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A02",
+      "name": "半圆柱障碍物冲击波反射与绕射",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "gavart-hemicylinder",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "gavart"
+      ],
+      "scenario_tags": [
+        "curved_obstacle"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立半圆柱障碍物冲击波反射与绕射的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A02.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A02/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "published_figures_not_extracted",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "论文两尺度条件须选择其一；原始波形未取得，禁止以图代原始数据。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A03",
+      "name": "半受限钢筒内部爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "kristoffersen-cylinder",
+      "experiment_id": "mendeley-zv7y78twd9-v2-Di200-series1",
+      "asset_hashes": [],
+      "source_refs": [
+        "mendeley"
+      ],
+      "scenario_tags": [
+        "internal_blast",
+        "venting"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot",
+        "positive_impulse"
+      ],
+      "status": "blocked",
+      "source_verification": "raw_data_and_geometry_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录复现 Kristoffersen 等公开 Di200mm/series1 的固定钢筒内部爆炸工况。钢筒内径 0.2 m、长 3 m、两端开放，按公开图2设置源区与 Pi02/Pi03/Pi04 壁面测点，测点轴向距离分别为 0.6/1.3/1.4 m。创建完整几何、网格、物性和求解配置，输出刚性壁面压力历史、峰值、到达时间和经冻结窗口定义的正冲量。具体物性、触发基准及有效时间窗尚未冻结，本候选暂不可执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": {
+          "source": "public experiment Di200mm/series1; primary repeat 001; nominal 20g spherical C-4 plus published cap equivalent uncertainty",
+          "cylinder_inner_diameter_m": 0.2,
+          "cylinder_length_m": 3.0,
+          "source_at_axis_center": true,
+          "active_sensors": [
+            "Pi02",
+            "Pi03",
+            "Pi04"
+          ],
+          "axial_sensor_distances_m": [
+            0.6,
+            1.3,
+            1.4
+          ],
+          "pressure_history_window_s": null,
+          "material_eos": null
+        },
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A03.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A03/reference.yaml",
+        "experiment_refs": [
+          "references/experiments/mendeley-zv7y78twd9-v2/experiment_metadata.yaml"
+        ],
+        "experimental_available_form": "raw_timeseries",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "已选择 Di200mm/series1 四次重复试验；测点映射、基准压强、触发与有效窗口待核验。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A04",
+      "name": "直角建筑转角后方爆炸载荷",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "dev",
+      "parent_case_id": null,
+      "source_family_id": "gajewski-corner",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "gajewski"
+      ],
+      "scenario_tags": [
+        "building_external",
+        "barrier"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot",
+        "positive_impulse"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立直角建筑转角后方爆炸载荷的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A04.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A04/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "published_figures_not_extracted",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需选择一个固定实验工况并转录表格；原始传感器文件未取得。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A05",
+      "name": "1:5 缩尺城市十字路口爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "johansson-intersection",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "johansson"
+      ],
+      "scenario_tags": [
+        "junction",
+        "multi_building"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立1:5 缩尺城市十字路口爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A05.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A05/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unverified",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "作者机构页面确认 25 测点；缺全文、几何及可分发数值数据。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A06",
+      "name": "1:200 缩尺 T 型街口爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "fouchier-urban",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "fouchier"
+      ],
+      "scenario_tags": [
+        "junction",
+        "street_canyon"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot",
+        "positive_impulse"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立1:200 缩尺 T 型街口爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A06.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A06/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unverified",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "DOI 元数据已核对；全文、工况、测点及定量数据未验证。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A07",
+      "name": "1:50 缩尺复杂城市街区爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "brittle-city",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "brittle"
+      ],
+      "scenario_tags": [
+        "complex_cityscape"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立1:50 缩尺复杂城市街区爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A07.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A07/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unverified",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "原论文获取被拒；题名、学位类型与单位不得依据冲突的二手引文定案。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A08",
+      "name": "RECONASS 全尺度建筑外部爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "reconass-fullscale",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "reconass"
+      ],
+      "scenario_tags": [
+        "full_scale",
+        "building_external"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立RECONASS 全尺度建筑外部爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A08.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A08/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unverified",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "官方说明不是可下载完整 case；缺几何和原始压力记录。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A09",
+      "name": "两层坡屋顶建筑爆炸载荷",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "xiao-gable",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "xiao"
+      ],
+      "scenario_tags": [
+        "full_scale",
+        "building_external"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立两层坡屋顶建筑爆炸载荷的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A09.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A09/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unverified",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "只评价刚性壁面爆炸流场载荷；全文、33 测点细节与原始文件待核验。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "A10",
+      "name": "地下双腔室连通通道爆炸",
+      "version": "1.0.0-candidate",
+      "level": "advanced",
+      "split": "test",
+      "parent_case_id": null,
+      "source_family_id": "self-underground-chambers",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "self-designed"
+      ],
+      "scenario_tags": [
+        "internal_blast",
+        "venting"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "boundary",
+        "materials",
+        "time_controls",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "self_designed_pending_validation",
+      "agent_input": {
+        "instruction_zh": "从空白 case 目录建立地下双腔室连通通道爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+        "input_mode": "empty_case",
+        "initial_case_manifest": null,
+        "permitted_reference_policy": "docs_only",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/A10.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/A10/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "Gold-only；需设计并验证双腔室与连通通道，禁止虚构实验。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B01-1",
+      "name": "自由场单爆源：改变爆源区域尺度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B01",
+      "source_family_id": "free-field",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "open_field"
+      ],
+      "change_dimensions": [
+        "source",
+        "mesh"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 自由场单爆源 母案例副本中，改变爆源区域尺度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B01/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B01-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B01-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "官方 freeField 含 ground wall 和两个 symmetry 边界，不是无地面自由场；必须派生并验证真正自由场母案例。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B01-2",
+      "name": "自由场单爆源：改变爆源空间位置并更新观测测点",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B01",
+      "source_family_id": "free-field",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "open_field"
+      ],
+      "change_dimensions": [
+        "source",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 自由场单爆源 母案例副本中，改变爆源空间位置并更新观测测点。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B01/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B01-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B01-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "官方 freeField 含 ground wall 和两个 symmetry 边界，不是无地面自由场；必须派生并验证真正自由场母案例。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B02-1",
+      "name": "近地面空气爆炸：改变爆源离地高度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B02",
+      "source_family_id": "free-field",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "ground_reflection"
+      ],
+      "change_dimensions": [
+        "source",
+        "boundary",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 近地面空气爆炸 母案例副本中，改变爆源离地高度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B02/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B02-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B02-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需验证离地爆源与地面反射条件，冻结两个变体目标及探针。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B02-2",
+      "name": "近地面空气爆炸：改变爆源相对地面和测点的位置关系",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B02",
+      "source_family_id": "free-field",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "ground_reflection"
+      ],
+      "change_dimensions": [
+        "source",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 近地面空气爆炸 母案例副本中，改变爆源相对地面和测点的位置关系。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B02/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B02-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B02-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需验证离地爆源与地面反射条件，冻结两个变体目标及探针。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B03-1",
+      "name": "双装药多相爆轰：改变两个装药区的几何相对关系",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "dev",
+      "parent_case_id": "B03",
+      "source_family_id": "two-charge",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "multi_charge"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "materials"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 双装药多相爆轰 母案例副本中，改变两个装药区的几何相对关系。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B03/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B03-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B03-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需完整母案例运行、两个变化工况和跨文件起爆模型核对。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B03-2",
+      "name": "双装药多相爆轰：改变第二装药激活或起爆模型目标配置",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "dev",
+      "parent_case_id": "B03",
+      "source_family_id": "two-charge",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "multi_charge"
+      ],
+      "change_dimensions": [
+        "source",
+        "materials",
+        "time_controls"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 双装药多相爆轰 母案例副本中，改变第二装药激活或起爆模型目标配置。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B03/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B03-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B03-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需完整母案例运行、两个变化工况和跨文件起爆模型核对。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B04-1",
+      "name": "竖直防护墙后爆炸载荷：改变防护墙高度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B04",
+      "source_family_id": "beyer-wall",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "beyer"
+      ],
+      "scenario_tags": [
+        "barrier"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 竖直防护墙后爆炸载荷 母案例副本中，改变防护墙高度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B04/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B04-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B04-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "锁定版无 blastWall 教程；需依据 Beyer 原报告恢复同类型母案例，不改变物理覆盖。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B04-2",
+      "name": "竖直防护墙后爆炸载荷：改变爆源与墙体相对距离",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B04",
+      "source_family_id": "beyer-wall",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "beyer"
+      ],
+      "scenario_tags": [
+        "barrier"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 竖直防护墙后爆炸载荷 母案例副本中，改变爆源与墙体相对距离。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B04/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B04-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B04-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "锁定版无 blastWall 教程；需依据 Beyer 原报告恢复同类型母案例，不改变物理覆盖。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B05-1",
+      "name": "单体建筑外部爆炸：改变建筑高度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B05",
+      "source_family_id": "building-tutorial",
+      "experiment_id": null,
+      "asset_hashes": [
+        "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0"
+      ],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "building_external"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 单体建筑外部爆炸 母案例副本中，改变建筑高度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B05/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B05-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B05-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "目录包含 L_Wall.stl；需独立核实几何是否满足单体建筑目标及完整运行。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B05-2",
+      "name": "单体建筑外部爆炸：改变建筑与爆源相对位置",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B05",
+      "source_family_id": "building-tutorial",
+      "experiment_id": null,
+      "asset_hashes": [
+        "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0"
+      ],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "building_external"
+      ],
+      "change_dimensions": [
+        "source",
+        "geometry",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 单体建筑外部爆炸 母案例副本中，改变建筑与爆源相对位置。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B05/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B05-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B05-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "目录包含 L_Wall.stl；需独立核实几何是否满足单体建筑目标及完整运行。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B06-1",
+      "name": "建筑群外部爆炸：改变建筑间距",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B06",
+      "source_family_id": "building-tutorial",
+      "experiment_id": null,
+      "asset_hashes": [
+        "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0"
+      ],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "multi_building",
+        "building_external"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 建筑群外部爆炸 母案例副本中，改变建筑间距。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B06/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B06-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B06-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "Workshop 存在不等于建筑群已验证；需构建多建筑母案例并核对独立性。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B06-2",
+      "name": "建筑群外部爆炸：改变建筑布局与对应观测要求",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B06",
+      "source_family_id": "building-tutorial",
+      "experiment_id": null,
+      "asset_hashes": [
+        "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0"
+      ],
+      "source_refs": [
+        "blastfoam"
+      ],
+      "scenario_tags": [
+        "multi_building",
+        "building_external"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 建筑群外部爆炸 母案例副本中，改变建筑布局与对应观测要求。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B06/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B06-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B06-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "Workshop 存在不等于建筑群已验证；需构建多建筑母案例并核对独立性。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B07-1",
+      "name": "ERDC 内部空气爆炸：改变内部爆源位置",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "dev",
+      "parent_case_id": "B07",
+      "source_family_id": "erdc",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "erdc",
+        "joachim"
+      ],
+      "scenario_tags": [
+        "internal_blast"
+      ],
+      "change_dimensions": [
+        "source",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 ERDC 内部空气爆炸 母案例副本中，改变内部爆源位置。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B07/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B07-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B07-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "锁定版无 expValidation；internalDetonation 不能自动认定 ERDC 同工况，需恢复报告匹配案例。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B07-2",
+      "name": "ERDC 内部空气爆炸：改变内部通道或开口几何参数",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "dev",
+      "parent_case_id": "B07",
+      "source_family_id": "erdc",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "erdc",
+        "joachim"
+      ],
+      "scenario_tags": [
+        "internal_blast"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 ERDC 内部空气爆炸 母案例副本中，改变内部通道或开口几何参数。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B07/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B07-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B07-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "锁定版无 expValidation；internalDetonation 不能自动认定 ERDC 同工况，需恢复报告匹配案例。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B08-1",
+      "name": "城市直街爆炸：改变街道宽度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B08",
+      "source_family_id": "fouchier-urban",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "fouchier"
+      ],
+      "scenario_tags": [
+        "street_canyon"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 城市直街爆炸 母案例副本中，改变街道宽度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B08/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B08-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B08-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "缺直街母案例与原始工况几何；派生变体只能使用自身 Gold。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B08-2",
+      "name": "城市直街爆炸：改变两侧建筑高度",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B08",
+      "source_family_id": "fouchier-urban",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "fouchier"
+      ],
+      "scenario_tags": [
+        "street_canyon"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 城市直街爆炸 母案例副本中，改变两侧建筑高度。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B08/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B08-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B08-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "缺直街母案例与原始工况几何；派生变体只能使用自身 Gold。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B09-1",
+      "name": "通风受限房间爆炸：改变通风开口面积",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B09",
+      "source_family_id": "self-vented-room",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "self-designed"
+      ],
+      "scenario_tags": [
+        "internal_blast",
+        "venting"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "self_designed_pending_validation",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 通风受限房间爆炸 母案例副本中，改变通风开口面积。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B09/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B09-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B09-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需自建可运行母案例并冻结内部、开口、外部测点，实验来源明确 unavailable。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B09-2",
+      "name": "通风受限房间爆炸：改变室内爆源位置",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B09",
+      "source_family_id": "self-vented-room",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "self-designed"
+      ],
+      "scenario_tags": [
+        "internal_blast",
+        "venting"
+      ],
+      "change_dimensions": [
+        "source",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "self_designed_pending_validation",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 通风受限房间爆炸 母案例副本中，改变室内爆源位置。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B09/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B09-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B09-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需自建可运行母案例并冻结内部、开口、外部测点，实验来源明确 unavailable。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B10-1",
+      "name": "双防护墙爆炸：改变两墙间距",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B10",
+      "source_family_id": "beyer-wall",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "beyer"
+      ],
+      "scenario_tags": [
+        "barrier",
+        "ground_reflection"
+      ],
+      "change_dimensions": [
+        "geometry",
+        "mesh",
+        "boundary",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 双防护墙爆炸 母案例副本中，改变两墙间距。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B10/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B10-1.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B10-1/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需依据防护墙资料派生双墙母案例并验证二次反射时间窗。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    },
+    {
+      "id": "B10-2",
+      "name": "双防护墙爆炸：改变爆源相对双墙位置",
+      "version": "1.0.0-candidate",
+      "level": "basic",
+      "split": "test",
+      "parent_case_id": "B10",
+      "source_family_id": "beyer-wall",
+      "experiment_id": null,
+      "asset_hashes": [],
+      "source_refs": [
+        "blastfoam",
+        "beyer"
+      ],
+      "scenario_tags": [
+        "barrier",
+        "ground_reflection"
+      ],
+      "change_dimensions": [
+        "source",
+        "mesh",
+        "probe/postprocess"
+      ],
+      "scorable_quantities": [
+        "pressure_history",
+        "peak_overpressure",
+        "arrival_time",
+        "field_snapshot"
+      ],
+      "status": "blocked",
+      "source_verification": "partially_verified",
+      "agent_input": {
+        "instruction_zh": "在提供的已验证 双防护墙爆炸 母案例副本中，改变爆源相对双墙位置。按冻结的目标工况更新相关配置和网格，真实执行 blastFoam，交付压力时程、峰值和到达时间及最终场；不得修改其他指定物理条件。当前候选的精确参数尚未核验，禁止直接作为正式题面执行。",
+        "input_mode": "existing_case",
+        "initial_case_manifest": "parent_cases/B10/reference.yaml",
+        "permitted_reference_policy": "case_and_docs",
+        "allowed_geometry_assets": [],
+        "target_conditions": null,
+        "required_deliverables": [
+          "complete_case",
+          "solver_outputs",
+          "pressure_histories",
+          "postprocessing_report"
+        ],
+        "public_materials": []
+      },
+      "runtime": {
+        "blastfoam_version": "6.2.0",
+        "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "openfoam_version": "9",
+        "solver": "blastFoam",
+        "resource_profile_id": null
+      },
+      "private_contract": "references/contracts/B10-2.yaml",
+      "reference": {
+        "gold_status": "pending_gold",
+        "gold_manifest": "references/gold/B10-2/reference.yaml",
+        "experiment_refs": [],
+        "experimental_available_form": "unavailable",
+        "thresholds_frozen": false
+      },
+      "provenance": {
+        "source_commit": null,
+        "input_sha256": null,
+        "curated_by": "Codex / specification v1.0; not human scientific validation"
+      },
+      "unresolved": [
+        "需依据防护墙资料派生双墙母案例并验证二次反射时间窗。",
+        "目标参数、测点、时间窗和资源契约未冻结；缺任务匹配 Gold、敏感性与重复性复核。"
+      ],
+      "readiness_evidence": [],
+      "protocol_id": "docs_only"
+    }
+  ],
+  "contracts": {
+    "A01": {
+      "task_id": "A01",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A02": {
+      "task_id": "A02",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A03": {
+      "task_id": "A03",
+      "frozen": false,
+      "condition_id": "mendeley-zv7y78twd9-v2-Di200-series1",
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A04": {
+      "task_id": "A04",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A05": {
+      "task_id": "A05",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A06": {
+      "task_id": "A06",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A07": {
+      "task_id": "A07",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A08": {
+      "task_id": "A08",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A09": {
+      "task_id": "A09",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "A10": {
+      "task_id": "A10",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B01-1": {
+      "task_id": "B01-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B01-2": {
+      "task_id": "B01-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B02-1": {
+      "task_id": "B02-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B02-2": {
+      "task_id": "B02-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B03-1": {
+      "task_id": "B03-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B03-2": {
+      "task_id": "B03-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B04-1": {
+      "task_id": "B04-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B04-2": {
+      "task_id": "B04-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B05-1": {
+      "task_id": "B05-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B05-2": {
+      "task_id": "B05-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B06-1": {
+      "task_id": "B06-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B06-2": {
+      "task_id": "B06-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B07-1": {
+      "task_id": "B07-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B07-2": {
+      "task_id": "B07-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B08-1": {
+      "task_id": "B08-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B08-2": {
+      "task_id": "B08-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B09-1": {
+      "task_id": "B09-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B09-2": {
+      "task_id": "B09-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B10-1": {
+      "task_id": "B10-1",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    },
+    "B10-2": {
+      "task_id": "B10-2",
+      "frozen": false,
+      "condition_id": null,
+      "required_files": [
+        "system/controlDict",
+        "system/fvSchemes",
+        "system/fvSolution",
+        "constant/phaseProperties"
+      ],
+      "configuration_assertions": [],
+      "geometry_assertions": [],
+      "required_fields": [
+        "p",
+        "rho",
+        "U"
+      ],
+      "minimum_physical_end_time_s": null,
+      "probes": [],
+      "comparisons": [],
+      "field_bounds": [],
+      "resources": null,
+      "coordinate_system": null,
+      "pressure_definition": null,
+      "initial_input_sha256": null,
+      "threshold_policy": "per-task evidence and sensitivity review; no universal 10 percent default"
+    }
+  },
+  "note": "Prior manifests preserved before continuation reconciliation; no previous run files modified."
+}

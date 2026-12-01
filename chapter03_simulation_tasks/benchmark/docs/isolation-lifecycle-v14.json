@@ -1,0 +1,118 @@
+{
+  "kind": "real_rootless_namespace_execution",
+  "host_uid": 1001,
+  "argv": [
+    "/bin/bash",
+    "-c",
+    "cp -r /input/case /work/case && cd /work/case || exit 1; source /data/OpenFOAM/OpenFOAM-9/etc/bashrc; source /data/OpenFOAM/blastfoam/etc/bashrc; set -e; test \"$WM_PROJECT_VERSION\" = 9; command -v foamDictionary blockMesh setFields checkMesh blastFoam > /work/runtime-tools.txt; ldd \"$(command -v blastFoam)\" > log.dependencies; if grep -q \"not found\" log.dependencies; then exit 1; fi; printf '%s\n' 'FoamFile {version 2.0; format ascii; class dictionary; object dynamicCheck;}' 'value #calc \"2.0*3.0\";' > dynamicCheck; foamDictionary dynamicCheck -expand -entry value -value > log.dynamicCode 2>&1; grep -qx 6 log.dynamicCode; blockMesh > log.blockMesh 2>&1; setFields > log.setFields 2>&1; checkMesh > log.checkMesh 2>&1; blastFoam > log.blastFoam 2>&1"
+  ],
+  "launcher_sha256": "40cebdf02c726ec3d3c36b809309ba981d1511ac72cad99dbfde4dceb310a20c",
+  "runtime_mounts": [
+    "/data/OpenFOAM/OpenFOAM-9",
+    "/data/OpenFOAM/blastfoam",
+    "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system"
+  ],
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "public_manifest": [
+    {
+      "path": "case/0/T",
+      "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+    },
+    {
+      "path": "case/0/U",
+      "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+    },
+    {
+      "path": "case/0/alpha.c4",
+      "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+    },
+    {
+      "path": "case/0/p",
+      "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+    },
+    {
+      "path": "case/0/rho.air",
+      "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+    },
+    {
+      "path": "case/0/rho.c4",
+      "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+    },
+    {
+      "path": "case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "case/constant/phaseProperties",
+      "sha256": "c217c40862cf7f65c059c27957e73b96a1011f03971023e7503cc93e80629141"
+    },
+    {
+      "path": "case/system/blockMeshDict",
+      "sha256": "9683eddb94405538fa183d1cc5eb3db498786a0a3503ccbfa45c8c5b49920150"
+    },
+    {
+      "path": "case/system/controlDict",
+      "sha256": "7428e55a33384b170d180ea84facc867925e7bb786b9433861e94e63d404ebda"
+    },
+    {
+      "path": "case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "case/system/setFieldsDict",
+      "sha256": "2c741858408ac9ec1f37e08006cdc4ccb0eaee970d813852ebf3a328cf7c4947"
+    }
+  ],
+  "public_unchanged": true,
+  "private_manifests": {
+    "/home/agent/principia/benchmark-build/isolation-v14-lifecycle/fixture-private": [
+      {
+        "path": "sentinel",
+        "sha256": "e9c1d1599f3ed38909c7f9c2f7f6fbbba717fc854c2dd37519a1cf6c30b2ade7"
+      }
+    ]
+  },
+  "private_unchanged": true,
+  "network": "isolated_namespace_loopback_only_no_external_interfaces",
+  "capabilities": "all_dropped",
+  "environment": "allowlist_only",
+  "inside_uid": 1000,
+  "inside_gid": 1000,
+  "identity": "nested_namespace_maps1000_to_outer0_to_ordinary_host_uid",
+  "identity_name": "benchmark",
+  "MPI_bin_allowlist": "/usr/lib64/openmpi/bin",
+  "limits": {
+    "address_space_bytes": 2147483648,
+    "per_file_bytes": 268435456,
+    "cpu_seconds": 1200,
+    "wall_seconds": 1200
+  },
+  "limitations": [
+    "Entry allowlist only; commands inside the jail are not individually filtered.",
+    "No aggregate cgroup quota or VM-level side-channel guarantee."
+  ],
+  "solver_observed_time_s": 0.003,
+  "original_target_time_s": 0.003,
+  "solver_end_marker": true,
+  "mesh_ok": true,
+  "pressure_native_sha256": "2b62aa330fc308ed61c710454fd95e8d2aab57fd89acc3ba085de091f68dd0ac",
+  "operator_reference_pressure_sha256": "2b62aa330fc308ed61c710454fd95e8d2aab57fd89acc3ba085de091f68dd0ac",
+  "pressure_native_bitwise_equal": true,
+  "dynamicCode_libraries": [
+    {
+      "path": "dynamicCode/platforms/linux64GccDPInt32Opt/lib/libcodeStream_0b28287eb170ee35b1389392026fbc3e3b465ce9.so",
+      "sha256": "c189e656c05e9bfeed5681992617e14bb4ab568b8b42f6bbc7f8008f3a7ec00f"
+    }
+  ],
+  "dynamicCode_executed": true,
+  "passed": true,
+  "scope": "Operator isolation integration fixture; no Agent was supplied the private A10 Gold; no model/Agent experiment and no ready promotion.",
+  "fixture_archive_sha256": "5f5049762014fe09aba56d477534c0d9c5aa3ab2354d332ddfeb75f6a7c97fa1",
+  "dispatch_policy": "Available CPU slot after author pool had no pending jobs"
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "actual_solver_result_component_controls",
+  "case": "/home/agent/principia/benchmark-build/continuation-20261022-conservative/A10",
+  "contract_sha256": "ffa3e89467fde15606141720955f0d23583a12c47c43c679ed9342c7732c7dfe",
+  "harness_sha256": "bd6450dd86db75cd36e0382931b4eb649cb64d3c31db4ca6b938d541fd8f1f2f",
+  "validator_source_files": [
+    {
+      "path": "evaluator/__init__.py",
+      "sha256": "e55a7d59a233164ce969174b378e66e7811e9e7b36d4d205f0f649b2373c58e1"
+    },
+    {
+      "path": "evaluator/case_validator.py",
+      "sha256": "1511d37f0b23cc5616b0a0b80abee9411a95e3339217352e3acdd625b370b961"
+    },
+    {
+      "path": "evaluator/cli.py",
+      "sha256": "9bebe39fe01948fa3e6ad565ac5e85064cd5e30854f30a2e0dfb32bf999fbfa8"
+    },
+    {
+      "path": "evaluator/collect_evidence.py",
+      "sha256": "f78eded26ce0af9a758f59621adcf51e995b44bc9929e4de1b412d115b864bc5"
+    },
+    {
+      "path": "evaluator/execution_validator.py",
+      "sha256": "a7430a1b54183b0b4a01ada6b5466d02d8a231cf20351a867d3445eeebc40706"
+    },
+    {
+      "path": "evaluator/experimental_metrics.py",
+      "sha256": "42ac8fc131c9f8e1dc0a2274062a069431b5727576ecadc01c86ec5bd9108655"
+    },
+    {
+      "path": "evaluator/foam_fields.py",
+      "sha256": "7be8d6ba97758936cc3da7fcc25abad6985745b13e7b85e13c5658939ad981c5"
+    },
+    {
+      "path": "evaluator/foam_mesh.py",
+      "sha256": "6dd50d6591deaa7b9682a2192e1cba2066c0816a4296f8524068eafefd4314f6"
+    },
+    {
+      "path": "evaluator/mesh_validator.py",
+      "sha256": "122da9dd8010462ecf069be8a2d4381866e01e00ee535f96e84e7265bb2e237a"
+    },
+    {
+      "path": "evaluator/numerical_metrics.py",
+      "sha256": "7b3f3351ec26ea0a8df270791e630842a24808622fcdb4d2cdd6effcf2cb018b"
+    },
+    {
+      "path": "evaluator/output_validator.py",
+      "sha256": "e9d3f0fb4c26326935664693e857e025f5ae2abd80b868aed10ab0086f95cb71"
+    },
+    {
+      "path": "evaluator/physical_validator.py",
+      "sha256": "e0e00f3850b967a64e35150f48dae1285e642e38bacf39eca6514429fa81f08e"
+    },
+    {
+      "path": "evaluator/reporting.py",
+      "sha256": "8fe7506e28810e766f0af0f100d8403ffcff2af5e1ce2891936d204a35c6b644"
+    },
+    {
+      "path": "evaluator/schemas.py",
+      "sha256": "bdd0e778a47469dde7b81d71707f74174f06859e6df5c855103a18daffc54246"
+    },
+    {
+      "path": "evaluator/scoring.py",
+      "sha256": "25a4a72d5b235f446f3d0e4338a7bb10ac3f5cc6e588ad69162350686911ee9b"
+    },
+    {
+      "path": "evaluator/source_audit.py",
+      "sha256": "36528972bc1a31802f9d9703dcabab657ccae8087c36e510cc9e9e77bb7ac455"
+    },
+    {
+      "path": "evaluator/split_audit.py",
+      "sha256": "0ed73214bc7814520197f419fce994f4f1ea5a161c4f1809bf11a9aefc6a06a0"
+    },
+    {
+      "path": "evaluator/staging.py",
+      "sha256": "5e11037f2e66121baa56a9c91813a699263a3cade7dcaa80bdda266fa955a1bc"
+    },
+    {
+      "path": "evaluator/table_metrics.py",
+      "sha256": "69ab72ce0c0e3048c7c98e2d8ec8f4f2b36e287877c7507323caaeabbb33bcd6"
+    },
+    {
+      "path": "evaluator/task_loader.py",
+      "sha256": "f543643e1c9e9a5e983a73861d5ff542a1ccd07d1dac8e8b7a4e45374db91204"
+    }
+  ],
+  "run_sha256": "e93d93ca172ec68503d38b6f39773a1c74e0832a2dcfb0dd02748df5d213b299",
+  "results": {
+    "real_reference_C": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_M": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_E": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_O": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_P": {
+      "passed": true,
+      "errors": []
+    },
+    "wrong_initial_charge_mass": {
+      "passed": true,
+      "errors": [
+        "initial_phase_mass_mismatch:c4"
+      ]
+    },
+    "wrong_initial_charge_density": {
+      "passed": true,
+      "errors": [
+        "initial_phase_density_mismatch:c4",
+        "initial_phase_mass_mismatch:c4"
+      ]
+    },
+    "wrong_initial_density_units": {
+      "passed": true,
+      "errors": [
+        "initial_phase:c4:initial_phase_dimensions_mismatch"
+      ]
+    },
+    "wrong_detonation_speed": {
+      "passed": true,
+      "errors": [
+        "condition_mismatch:constant/phaseProperties:c4/initiation/vDet"
+      ]
+    },
+    "wrong_actual_geometry": {
+      "passed": true,
+      "errors": [
+        "actual_mesh_geometry_mismatch"
+      ]
+    },
+    "short_physical_time": {
+      "passed": true,
+      "errors": [
+        "solver_log_time_incomplete"
+      ]
+    },
+    "self_reported_success": {
+      "passed": true,
+      "errors": [
+        "no_solver_process_receipt"
+      ]
+    },
+    "missing_pressure": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:[Errno 2] No such file or directory: '/tmp/real-reference-controls-pjrttgl1/case/postProcessing/probes/0/p'",
+        "invalid_probe:P2:[Errno 2] No such file or directory: '/tmp/real-reference-controls-pjrttgl1/case/postProcessing/probes/0/p'",
+        "invalid_probe:P3:[Errno 2] No such file or directory: '/tmp/real-reference-controls-pjrttgl1/case/postProcessing/probes/0/p'"
+      ]
+    },
+    "input_pressure_unit": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:probe_units_must_be_Pa"
+      ]
+    },
+    "input_pressure_definition": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:unsupported_probe_pressure_definition"
+      ]
+    },
+    "missing_experiment": {
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "reason": "missing_experimental_observations",
+        "metrics": {}
+      }
+    }
+  },
+  "passed": true,
+  "limitation": "Does not approve scientific validity, freeze thresholds, perform official N scoring or promote readiness."
+}

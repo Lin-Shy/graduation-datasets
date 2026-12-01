@@ -1,0 +1,610 @@
+{
+  "id": "A05",
+  "name": "1:5 缩尺城市十字路口爆炸",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "test",
+  "parent_case_id": null,
+  "source_family_id": "johansson-intersection",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "johansson"
+  ],
+  "scenario_tags": [
+    "junction",
+    "multi_building"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot"
+  ],
+  "status": "blocked",
+  "source_verification": "partially_verified",
+  "agent_input": {
+    "instruction_zh": "从空白 case 目录建立1:5 缩尺城市十字路口爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [
+      {
+        "path": "assets/A05/four_boxes.stl",
+        "name": "four_boxes.stl",
+        "sha256": "332bfc1c347eda7662da8a87a2e44bd276f01b66f562836c29fdc7bbe30c2ac2"
+      }
+    ],
+    "target_conditions": {
+      "source": "sources/downloaded/johansson-pdf-20261022.pdf",
+      "source_sha256": "60e1d44c49cf2f18fc947d032f2c7e9c889229fc0902f5756d889c26734068c2",
+      "evidence": "PDF pp2-3, Figures1-2; explicit author coordinate transform",
+      "coordinate_system": "right-handed: x right, y up in top view, z vertical; origin at source location #4 on ground",
+      "condition": "0.4 kg Sprangdeg m/46 at location #4, height0.2m",
+      "source_m": [
+        0,
+        0,
+        0.2
+      ],
+      "boxes": [
+        {
+          "id": "A",
+          "min_m": [
+            -3.45,
+            1.15,
+            0.0
+          ],
+          "max_m": [
+            -1.1500000000000004,
+            3.4499999999999997,
+            2.3
+          ]
+        },
+        {
+          "id": "B",
+          "min_m": [
+            1.15,
+            1.15,
+            0.0
+          ],
+          "max_m": [
+            3.4499999999999997,
+            3.4499999999999997,
+            2.3
+          ]
+        },
+        {
+          "id": "C",
+          "min_m": [
+            -3.45,
+            -3.45,
+            0.0
+          ],
+          "max_m": [
+            -1.1500000000000004,
+            -1.1500000000000004,
+            2.3
+          ]
+        },
+        {
+          "id": "D",
+          "min_m": [
+            1.15,
+            -3.45,
+            0.0
+          ],
+          "max_m": [
+            3.4499999999999997,
+            -1.1500000000000004,
+            2.3
+          ]
+        }
+      ],
+      "sensors": [
+        {
+          "sensor_id": "BA1L",
+          "position_m": [
+            -2.3,
+            3.45,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA1C",
+          "position_m": [
+            -2.3,
+            3.45,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA2L",
+          "position_m": [
+            -1.15,
+            2.3,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA3L",
+          "position_m": [
+            -2.3,
+            1.15,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA3C",
+          "position_m": [
+            -2.3,
+            1.15,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA4L",
+          "position_m": [
+            -3.4499999999999997,
+            2.3,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA4C",
+          "position_m": [
+            -3.4499999999999997,
+            2.3,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA5R",
+          "position_m": [
+            -2.3,
+            2.3,
+            2.3
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "sensor_id": "BB1L",
+          "position_m": [
+            2.3,
+            3.45,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB1C",
+          "position_m": [
+            2.3,
+            3.45,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB2L",
+          "position_m": [
+            3.4499999999999997,
+            2.3,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB3L",
+          "position_m": [
+            2.3,
+            1.15,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB3C",
+          "position_m": [
+            2.3,
+            1.15,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB4L",
+          "position_m": [
+            1.15,
+            2.3,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB4C",
+          "position_m": [
+            1.15,
+            2.3,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BB5R",
+          "position_m": [
+            2.3,
+            2.3,
+            2.3
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "sensor_id": "BA6L",
+          "position_m": [
+            -3.25,
+            1.15,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BA7L",
+          "position_m": [
+            -3.45,
+            1.35,
+            0.2
+          ],
+          "normal_from_solid_to_fluid": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BC2C",
+          "position_m": [
+            -1.15,
+            -2.3,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "BD2C",
+          "position_m": [
+            3.45,
+            -2.3,
+            1.15
+          ],
+          "normal_from_solid_to_fluid": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "sensor_id": "FF01",
+          "position_m": [
+            -1.15,
+            0,
+            0.0
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ],
+          "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+        },
+        {
+          "sensor_id": "FF02",
+          "position_m": [
+            -2.3,
+            0,
+            0.0
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ],
+          "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+        },
+        {
+          "sensor_id": "FF03",
+          "position_m": [
+            -4.6,
+            0,
+            0.0
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ],
+          "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+        },
+        {
+          "sensor_id": "FF12",
+          "position_m": [
+            -6.9,
+            0,
+            0.0
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ],
+          "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+        },
+        {
+          "sensor_id": "FF13",
+          "position_m": [
+            -4.6,
+            2.3,
+            0.0
+          ],
+          "normal_from_solid_to_fluid": [
+            0,
+            0,
+            1
+          ],
+          "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+        }
+      ],
+      "source_level": "primary paper, factual reconstruction; no raw waves",
+      "review": "awaiting independent geometry/transcription review",
+      "limitations": [
+        "The paper states explosive mixture1500kg/m3 but numerical PETN1770kg/m3; JWL A/B/R coefficients not in Table1.",
+        "Do not mislabel remapped AUTODYN initial states as a blastFoam Gold.",
+        "No source scaling to 1:200; A05 remains1:5."
+      ],
+      "published_AUTODYN_table1_SI": {
+        "air_rho0_kg_m3": 1.226,
+        "air_gamma": 1.4,
+        "air_p0_Pa": 101300,
+        "PETN_rho0_kg_m3": 1770,
+        "CJ_velocity_m_s": 8300,
+        "CJ_energy_density_J_m3": 10100000000.0,
+        "CJ_pressure_Pa": 33500000000.0,
+        "JWL_A_B_R1_R2_omega": null,
+        "warning": "Table1 surrogate numerical model differs from experimental Sprangdeg m46; CJdata do not uniquely define JWL coefficients."
+      }
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": null
+  },
+  "private_contract": "references/contracts/A05.yaml",
+  "reference": {
+    "gold_status": "pending_gold",
+    "gold_manifest": "references/gold/A05/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "R2_published_table_and_R3_extracted_figures_review_pending",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "A05全部25个原坐标已通过原生patchProbes表面身份测试；保留location4/FF02确认。仍缺m/46到纯PETN近似的完整初场/JWL转气体模型、独立触发时钟及到达算法；FF02首正相67与50ms累计正冲量141Pa·s不得混用。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": null,
+    "source_verified": false,
+    "contract_frozen": false,
+    "reference_input_built": false,
+    "reference_run_complete": false,
+    "gold_generated": false,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "已保存可复核的公开数值表与来源定位，未冒称原始测量波形",
+      "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：johansson_location4_FF02；不代表科学批准",
+      "第三轮已从合法原图提取4组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+    ],
+    "evidence": [
+      {
+        "path": "references/experiments/round3-digitization/johansson_location4_FF02/visual_review_user_confirmation.json",
+        "sha256": "530e57b67f656786c06eaa3ed65214f6584e7b4210a17f0a02afb16a3d3632c5"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.csv",
+        "sha256": "4488ad1c851f1e63780109345907da9bee7d1fb06ff74105b0b9dfd8bbe2aa5d"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_quality.json",
+        "sha256": "77422775b5b2f10eec4123e9ef2d31e6e392743ef780d3f483d7c0618f6a520a"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.csv",
+        "sha256": "6076efc4024d4d8aacaedc15f1f50b01ef1a157406e75be84631775a910a9b58"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_quality.json",
+        "sha256": "86ad580c1645898f4586f2cc07eb357e65a3dec1cbbfb4603a43a3263411c244"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+        "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_quality.json",
+        "sha256": "8e25410a7aa05c9aa63887861f214ec6038656538c4bce7a7f9e5b505a886c39"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.csv",
+        "sha256": "16b4d59d2514c5a47286b8123ee5bd73fc6159f56bb455c461d7d863cb47e09b"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_quality.json",
+        "sha256": "ff1613fadc666b3d016acfbd5350fa68d68e9452fac8335dbb23da622bc33af2"
+      }
+    ],
+    "blocked_reasons": [
+      "A05全部25个原坐标已通过原生patchProbes表面身份测试；保留location4/FF02确认。仍缺m/46到纯PETN近似的完整初场/JWL转气体模型、独立触发时钟及到达算法；FF02首正相67与50ms累计正冲量141Pa·s不得混用。",
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": "digitization_review_required",
+    "numerical_review_status": null,
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A05.json",
+        "sha256": "ce19d0cb44c9c2f9c0f9d61c7d84c8b67b4d13cdba762c70f5237706a1440ac9"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "保留location4/FF02原确认。新取得官方MSB450扩展报告，作者0.344kg纯PETN近似及shot10/location4的25测点标量已映射，24行实验可靠；FF02首正相67与至50ms总正冲量141Pa-s分开。完整JWL/转气体初场、表中到达算法及独立时钟仍未闭合。"
+    },
+    "round4_blocked_reasons_retained": [
+      "已取得主管机构原文，恢复四个2.3m箱体和位置#4的25测点，并转录15测点Table2实验列。",
+      "缺PETN JWL完整系数及blastFoam起爆映射、实际网格和50ms完整参考求解；表格/几何仍待独立复核。",
+      "未获用户视觉确认的R3资产仍待审核：johansson_location1_BA3L, johansson_location2_BA3L, johansson_location3_BB3L",
+      "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A05.json",
+        "sha256": "4910ae86db8788e988693610a6becbc7038a5efdf92e05c619a5ce932abfc2da"
+      },
+      "next_evidence": "A05全部25个原坐标已通过原生patchProbes表面身份测试；保留location4/FF02确认。仍缺m/46到纯PETN近似的完整初场/JWL转气体模型、独立触发时钟及到达算法；FF02首正相67与50ms累计正冲量141Pa·s不得混用。",
+      "common_C4_transport_risk": false
+    }
+  }
+}

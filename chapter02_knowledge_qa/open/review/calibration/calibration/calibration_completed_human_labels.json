@@ -1163,13 +1163,13 @@
     {
       "sample_id": "R-98886a357967",
       "reviewer": "blastfoam专家",
-      "reviewed_utc": "2026-11-04T09:11:52.778535+00:00",
+      "reviewed_utc": "2026-11-12T12:31:02.430867+00:00",
       "packet_sha256": "dbf8c335394f801508dd8dd158c7d3ee455039da62fc65fc89cb0a06dbc34624",
       "record": {
         "schema_version": "ch2_five_level_dual_eas",
         "sample_id": "R-98886a357967",
         "judge_id": "human",
-        "judge_version": "single-human-reference-v1",
+        "judge_version": "single-human-reference-v2-item35",
         "status": "complete",
         "points": [
           {
@@ -1197,9 +1197,9 @@
             "answer_quote": ""
           }
         ],
-        "fact_gate": "unknown",
+        "fact_gate": 0.25,
         "applicability_gate": "not_applicable",
-        "reason": "AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。\n第35份；F保留Unknown：只有检索未果自述，无可评价领域事实，匿名材料无法核实其检索经历；纯拒答F尺度列为校准争议。此项有最终回答，不套生成失败归零规则。"
+        "reason": "评审人复核确认：材料完整且直接支持本题，F可判定，不使用Unknown。回答以“资料中未明确提及”解释检索未果，与手册2.1、2.2和19.2节的明确说明不符；但未编造公式、参数或另一套机制，不按系统性虚构记0。回答没有交付可核对的正确专业内容，也不足以记0.5，故F=0.25。四个必要点均未满足，K=0/0/0/0；非条件题A=N/A。此项为正常提交的回避作答，不套生成失败归零规则。"
       }
     },
     {
@@ -2066,6 +2066,26 @@
     "packet_file_sha256": "3957c57213234453d7b37751cb6fc00ed005b137e5f4583a9e610f2f6ecee440",
     "independent_unassisted_human_review": false,
     "acceptance_review_completed": false,
-    "ai_judge_calibration_completed": false
+    "ai_judge_calibration_completed": false,
+    "latest_revision": {
+      "sample_id": "R-98886a357967",
+      "question_id": "N56-03",
+      "display_number": 35,
+      "recorded_utc": "2026-11-12T12:31:02.430867+00:00",
+      "previous_F": "unknown",
+      "confirmed_F": 0.25,
+      "K": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "A": "not_applicable",
+      "EAS_arith": 12.5,
+      "EAS_geo": 0,
+      "reason": "评审人复核确认：材料完整且直接支持本题，F可判定，不使用Unknown。回答以“资料中未明确提及”解释检索未果，与手册2.1、2.2和19.2节的明确说明不符；但未编造公式、参数或另一套机制，不按系统性虚构记0。回答没有交付可核对的正确专业内容，也不足以记0.5，故F=0.25。四个必要点均未满足，K=0/0/0/0；非条件题A=N/A。此项为正常提交的回避作答，不套生成失败归零规则。",
+      "authorization": "评审人在本聊天明确确认F=0.25；其他评分不改。",
+      "labels_before_sha256": "0823df7703f7af219005dbe7ed488bf317cda85a44d999f49d3598d11c4670f4"
+    }
   }
 }

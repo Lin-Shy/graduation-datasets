@@ -1,0 +1,9 @@
+{
+  "id": "CH3-DEV-C02",
+  "version": "1.0.0",
+  "family": "sod-tang-2008",
+  "lane": "CFD",
+  "title": "建立理想气体激波管的平面校验算例",
+  "exposure": "归档论文已用于第 3 章，具体对第 6.2 节的模型暴露未知",
+  "zip": "CH3-DEV-C02-1.0.0.zip"
+}

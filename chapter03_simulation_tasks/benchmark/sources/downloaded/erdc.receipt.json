@@ -1,0 +1,11 @@
+{
+  "source_id": "erdc",
+  "url": "https://www.blastfoam.org/examples/erdc-internal-blast-test/",
+  "accessed_at": "2026-10-21T13:36:32.719137+00:00",
+  "http_status": 200,
+  "final_url": "https://www.blastfoam.org/examples/erdc-internal-blast-test/",
+  "path": "sources/downloaded/erdc.html",
+  "size_bytes": 117750,
+  "sha256": "627794507f36f89496651b94f853d533e08506bd79d662a80455c3cfaee23cc6",
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "not_evaluable",
+  "formal_scoring_eligible": false,
+  "comparison_kind": "gold_vs_experiment",
+  "data_tier": "R3",
+  "reasons": [
+    "digitization_human_review_required",
+    "review_not_bound_to_digitized_curve",
+    "unverified_physical_match",
+    "unverified_time_basis",
+    "unverified_pressure_basis",
+    "digitization_uncertainty_not_qualified"
+  ],
+  "metrics": {}
+}

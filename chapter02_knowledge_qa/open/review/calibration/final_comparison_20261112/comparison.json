@@ -1,0 +1,846 @@
+{
+  "records": 60,
+  "source": "current/index.json final valid scores",
+  "statuses": {
+    "gpt_sol": {
+      "complete": 60
+    },
+    "deepseek_flash": {
+      "complete": 60
+    }
+  },
+  "comparisons": {
+    "gpt_sol": {
+      "EAS_arith": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 7.025462962962965,
+        "bias_AI_minus_human": 2.21064814814815,
+        "rmse": 10.045469542700996,
+        "exact_rate": 0.36666666666666664,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          7.0254629629629655,
+          7.0254629629629655
+        ],
+        "fixed_denominator_bias_bounds": [
+          2.2106481481481497,
+          2.2106481481481497
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            5.040322580645163,
+            9.123563218390807
+          ],
+          "bias_interval": [
+            -0.27777777777777657,
+            4.6815134099616875
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "EAS_geo": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 7.1346018254281445,
+        "bias_AI_minus_human": 0.7296409611304945,
+        "rmse": 11.866832606462621,
+        "exact_rate": 0.4666666666666667,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          7.134601825428145,
+          7.134601825428145
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.7296409611304945,
+          0.7296409611304945
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            4.641529961709294,
+            9.925505092504544
+          ],
+          "bias_interval": [
+            -2.2347913208875014,
+            3.5079520650679696
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "K": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.05833333333333334,
+        "bias_AI_minus_human": 0.027777777777777783,
+        "rmse": 0.09742043287083435,
+        "exact_rate": 0.5333333333333333,
+        "within_025_rate": 0.9833333333333333,
+        "within_025_full_denominator": 0.9833333333333333,
+        "fixed_denominator_mae_bounds": [
+          0.058333333333333355,
+          0.058333333333333355
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.027777777777777783,
+          0.027777777777777783
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.037634408602150546,
+            0.08125000000000002
+          ],
+          "bias_interval": [
+            0.0043103448275862094,
+            0.05158730158730159
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "F": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.09583333333333334,
+        "bias_AI_minus_human": 0.020833333333333332,
+        "rmse": 0.15478479684172258,
+        "exact_rate": 0.6166666666666667,
+        "within_025_rate": 1.0,
+        "within_025_full_denominator": 1.0,
+        "fixed_denominator_mae_bounds": [
+          0.09583333333333334,
+          0.09583333333333334
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.020833333333333332,
+          0.020833333333333332
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.06557377049180328,
+            0.12719298245614036
+          ],
+          "bias_interval": [
+            -0.020491803278688523,
+            0.0625
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "A": {
+        "full_denominator": 30,
+        "identified_pairs": 30,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.08333333333333333,
+        "bias_AI_minus_human": 0.016666666666666666,
+        "rmse": 0.15811388300841897,
+        "exact_rate": 0.7,
+        "within_025_rate": 0.9666666666666667,
+        "within_025_full_denominator": 0.9666666666666667,
+        "fixed_denominator_mae_bounds": [
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.016666666666666666,
+          0.016666666666666666
+        ],
+        "uncertainty": {
+          "questions": 26,
+          "mae_interval": [
+            0.03787878787878788,
+            0.13392857142857142
+          ],
+          "bias_interval": [
+            -0.041666666666666664,
+            0.0703125
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "Strict": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.03333333333333333,
+        "bias_AI_minus_human": 0,
+        "rmse": 0.18257418583505536,
+        "exact_rate": 0.9666666666666667,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.0,
+          0.0
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0,
+            0.0847457627118644
+          ],
+          "bias_interval": [
+            -0.05084745762711865,
+            0.04838709677419355
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      }
+    },
+    "deepseek_flash": {
+      "EAS_arith": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 5.752314814814815,
+        "bias_AI_minus_human": -2.372685185185185,
+        "rmse": 9.350104117947613,
+        "exact_rate": 0.45,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          5.752314814814815,
+          5.752314814814815
+        ],
+        "fixed_denominator_bias_bounds": [
+          -2.372685185185185,
+          -2.372685185185185
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            3.9077212806026362,
+            7.739695340501792
+          ],
+          "bias_interval": [
+            -4.435483870967742,
+            -0.3038194444444441
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "EAS_geo": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 5.562828445758535,
+        "bias_AI_minus_human": -2.2021239516877595,
+        "rmse": 11.132888453954907,
+        "exact_rate": 0.55,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          5.562828445758533,
+          5.562828445758533
+        ],
+        "fixed_denominator_bias_bounds": [
+          -2.2021239516877595,
+          -2.2021239516877595
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            3.2382600864486037,
+            8.267153952176987
+          ],
+          "bias_interval": [
+            -4.751207546176822,
+            0.19204568183008563
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "K": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.04930555555555556,
+        "bias_AI_minus_human": -0.020138888888888887,
+        "rmse": 0.0858980338670346,
+        "exact_rate": 0.6,
+        "within_025_rate": 1.0,
+        "within_025_full_denominator": 1.0,
+        "fixed_denominator_mae_bounds": [
+          0.04930555555555556,
+          0.04930555555555556
+        ],
+        "fixed_denominator_bias_bounds": [
+          -0.020138888888888883,
+          -0.020138888888888883
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.033469945355191266,
+            0.06666666666666668
+          ],
+          "bias_interval": [
+            -0.041666666666666664,
+            4.185364576959915e-18
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "F": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.075,
+        "bias_AI_minus_human": -0.05,
+        "rmse": 0.13693063937629152,
+        "exact_rate": 0.7,
+        "within_025_rate": 1.0,
+        "within_025_full_denominator": 1.0,
+        "fixed_denominator_mae_bounds": [
+          0.075,
+          0.075
+        ],
+        "fixed_denominator_bias_bounds": [
+          -0.05,
+          -0.05
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.045454545454545456,
+            0.10483870967741936
+          ],
+          "bias_interval": [
+            -0.08196721311475409,
+            -0.020161290322580645
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "A": {
+        "full_denominator": 30,
+        "identified_pairs": 30,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.1,
+        "bias_AI_minus_human": 0.016666666666666666,
+        "rmse": 0.19364916731037085,
+        "exact_rate": 0.7,
+        "within_025_rate": 0.9,
+        "within_025_full_denominator": 0.9,
+        "fixed_denominator_mae_bounds": [
+          0.1,
+          0.1
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.016666666666666666,
+          0.016666666666666666
+        ],
+        "uncertainty": {
+          "questions": 26,
+          "mae_interval": [
+            0.044642857142857144,
+            0.1590909090909091
+          ],
+          "bias_interval": [
+            -0.058333333333333334,
+            0.08333333333333333
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "Strict": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.03333333333333333,
+        "bias_AI_minus_human": 0,
+        "rmse": 0.18257418583505536,
+        "exact_rate": 0.9666666666666667,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.0,
+          0.0
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0,
+            0.08196721311475409
+          ],
+          "bias_interval": [
+            -0.05084745762711865,
+            0.04838709677419355
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      }
+    },
+    "dual_mean": {
+      "EAS_arith": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 5.8796296296296315,
+        "bias_AI_minus_human": -0.08101851851851774,
+        "rmse": 8.202091535428972,
+        "exact_rate": 0.25,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          5.879629629629634,
+          5.879629629629634
+        ],
+        "fixed_denominator_bias_bounds": [
+          -0.0810185185185178,
+          -0.0810185185185178
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            4.313794726930321,
+            7.552083333333335
+          ],
+          "bias_interval": [
+            -2.0528752436647166,
+            1.938657407407409
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "EAS_geo": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 6.061433689973052,
+        "bias_AI_minus_human": -0.7362414952786324,
+        "rmse": 10.133691008591654,
+        "exact_rate": 0.36666666666666664,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          6.061433689973051,
+          6.061433689973051
+        ],
+        "fixed_denominator_bias_bounds": [
+          -0.7362414952786323,
+          -0.7362414952786323
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            3.889362409525437,
+            8.368481561760388
+          ],
+          "bias_interval": [
+            -3.2343060471130496,
+            1.6469018672390554
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "K": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.04965277777777778,
+        "bias_AI_minus_human": 0.0038194444444444504,
+        "rmse": 0.07477783453027399,
+        "exact_rate": 0.4,
+        "within_025_rate": 1.0,
+        "within_025_full_denominator": 1.0,
+        "fixed_denominator_mae_bounds": [
+          0.04965277777777778,
+          0.04965277777777778
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.0038194444444444487,
+          0.0038194444444444487
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.0346045197740113,
+            0.06638418079096045
+          ],
+          "bias_interval": [
+            -0.016163793103448267,
+            0.02352150537634409
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "F": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.08541666666666667,
+        "bias_AI_minus_human": -0.014583333333333334,
+        "rmse": 0.12395395650536263,
+        "exact_rate": 0.4666666666666667,
+        "within_025_rate": 1.0,
+        "within_025_full_denominator": 1.0,
+        "fixed_denominator_mae_bounds": [
+          0.08541666666666667,
+          0.08541666666666667
+        ],
+        "fixed_denominator_bias_bounds": [
+          -0.014583333333333334,
+          -0.014583333333333334
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0.0625,
+            0.11041666666666666
+          ],
+          "bias_interval": [
+            -0.046610169491525424,
+            0.016666666666666666
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "A": {
+        "full_denominator": 30,
+        "identified_pairs": 30,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.08333333333333333,
+        "bias_AI_minus_human": 0.016666666666666666,
+        "rmse": 0.15138251770487457,
+        "exact_rate": 0.6,
+        "within_025_rate": 0.9333333333333333,
+        "within_025_full_denominator": 0.9333333333333333,
+        "fixed_denominator_mae_bounds": [
+          0.08333333333333333,
+          0.08333333333333333
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.016666666666666666,
+          0.016666666666666666
+        ],
+        "uncertainty": {
+          "questions": 26,
+          "mae_interval": [
+            0.041666666666666664,
+            0.12962962962962962
+          ],
+          "bias_interval": [
+            -0.03879310344827586,
+            0.06944444444444445
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      },
+      "Strict": {
+        "full_denominator": 60,
+        "identified_pairs": 60,
+        "unknown_or_missing_pairs": 0,
+        "mae": 0.03333333333333333,
+        "bias_AI_minus_human": 0.0,
+        "rmse": 0.15811388300841897,
+        "exact_rate": 0.95,
+        "within_025_rate": null,
+        "within_025_full_denominator": null,
+        "fixed_denominator_mae_bounds": [
+          0.03333333333333333,
+          0.03333333333333333
+        ],
+        "fixed_denominator_bias_bounds": [
+          0.0,
+          0.0
+        ],
+        "uncertainty": {
+          "questions": 50,
+          "mae_interval": [
+            0,
+            0.07627118644067797
+          ],
+          "bias_interval": [
+            -0.03508771929824561,
+            0.044642857142857144
+          ],
+          "resamples": 2000,
+          "seed": 20261021,
+          "interpretation": "Small-sample diagnostic cluster bootstrap, not reliability certification"
+        }
+      }
+    }
+  },
+  "point_agreement": {
+    "gpt_sol": {
+      "n": 162,
+      "unknown_pairs": 0,
+      "exact": 0.7654320987654321,
+      "mae": 0.06635802469135803,
+      "bias_right_minus_left": 0.023148148148148147,
+      "max_absolute_difference": 0.5,
+      "left_distribution": {
+        "0": 40,
+        "0.25": 21,
+        "0.5": 22,
+        "0.75": 24,
+        "1": 55
+      },
+      "right_distribution": {
+        "0": 35,
+        "0.25": 21,
+        "0.5": 23,
+        "0.75": 27,
+        "1": 56
+      },
+      "confusion": [
+        {
+          "left": 0,
+          "right": 0,
+          "count": 33
+        },
+        {
+          "left": 0,
+          "right": 0.25,
+          "count": 5
+        },
+        {
+          "left": 0,
+          "right": 0.5,
+          "count": 2
+        },
+        {
+          "left": 0.25,
+          "right": 0,
+          "count": 1
+        },
+        {
+          "left": 0.25,
+          "right": 0.25,
+          "count": 12
+        },
+        {
+          "left": 0.25,
+          "right": 0.5,
+          "count": 7
+        },
+        {
+          "left": 0.25,
+          "right": 0.75,
+          "count": 1
+        },
+        {
+          "left": 0.5,
+          "right": 0,
+          "count": 1
+        },
+        {
+          "left": 0.5,
+          "right": 0.25,
+          "count": 4
+        },
+        {
+          "left": 0.5,
+          "right": 0.5,
+          "count": 9
+        },
+        {
+          "left": 0.5,
+          "right": 0.75,
+          "count": 8
+        },
+        {
+          "left": 0.75,
+          "right": 0.5,
+          "count": 4
+        },
+        {
+          "left": 0.75,
+          "right": 0.75,
+          "count": 17
+        },
+        {
+          "left": 0.75,
+          "right": 1,
+          "count": 3
+        },
+        {
+          "left": 1,
+          "right": 0.5,
+          "count": 1
+        },
+        {
+          "left": 1,
+          "right": 0.75,
+          "count": 1
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "count": 53
+        }
+      ],
+      "quadratic_kappa": 0.9351637895881473,
+      "kappa_status": "defined"
+    },
+    "deepseek_flash": {
+      "n": 162,
+      "unknown_pairs": 0,
+      "exact": 0.7654320987654321,
+      "mae": 0.06635802469135803,
+      "bias_right_minus_left": -0.023148148148148147,
+      "max_absolute_difference": 0.5,
+      "left_distribution": {
+        "0": 40,
+        "0.25": 21,
+        "0.5": 22,
+        "0.75": 24,
+        "1": 55
+      },
+      "right_distribution": {
+        "0": 40,
+        "0.25": 26,
+        "0.5": 28,
+        "0.75": 12,
+        "1": 56
+      },
+      "confusion": [
+        {
+          "left": 0,
+          "right": 0,
+          "count": 35
+        },
+        {
+          "left": 0,
+          "right": 0.25,
+          "count": 5
+        },
+        {
+          "left": 0.25,
+          "right": 0,
+          "count": 5
+        },
+        {
+          "left": 0.25,
+          "right": 0.25,
+          "count": 12
+        },
+        {
+          "left": 0.25,
+          "right": 0.5,
+          "count": 3
+        },
+        {
+          "left": 0.25,
+          "right": 0.75,
+          "count": 1
+        },
+        {
+          "left": 0.5,
+          "right": 0.25,
+          "count": 7
+        },
+        {
+          "left": 0.5,
+          "right": 0.5,
+          "count": 15
+        },
+        {
+          "left": 0.75,
+          "right": 0.25,
+          "count": 2
+        },
+        {
+          "left": 0.75,
+          "right": 0.5,
+          "count": 8
+        },
+        {
+          "left": 0.75,
+          "right": 0.75,
+          "count": 10
+        },
+        {
+          "left": 0.75,
+          "right": 1,
+          "count": 4
+        },
+        {
+          "left": 1,
+          "right": 0.5,
+          "count": 2
+        },
+        {
+          "left": 1,
+          "right": 0.75,
+          "count": 1
+        },
+        {
+          "left": 1,
+          "right": 1,
+          "count": 52
+        }
+      ],
+      "quadratic_kappa": 0.9368797141722905,
+      "kappa_status": "defined"
+    }
+  },
+  "correlations": {
+    "gpt_sol": {
+      "n": 60,
+      "pearson": 0.9530982759610749,
+      "spearman": 0.9532736466021761
+    },
+    "deepseek_flash": {
+      "n": 60,
+      "pearson": 0.9639338815150431,
+      "spearman": 0.9668366391998484
+    },
+    "dual_mean": {
+      "n": 60,
+      "pearson": 0.9676138415816906,
+      "spearman": 0.9682207913782083
+    }
+  },
+  "human_unknown": []
+}

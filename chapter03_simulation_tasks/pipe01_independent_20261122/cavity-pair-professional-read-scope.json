@@ -1,0 +1,12 @@
+{
+  "arm": "professional",
+  "trace_sha256": "996bdfa6db50f15ff4b830f765deee4e5db4343fd49fac89f176a56aa37ea5c3",
+  "tool_calls_reviewed": 75,
+  "file_tool_paths_within_workspace": true,
+  "shell_commands_manually_reviewed": 22,
+  "observed_parent_or_sibling_data_reads": 0,
+  "observed_reference_or_score_reads": 0,
+  "local_solver_invocations_observed": 0,
+  "scope": "visible native tool calls; not OS-wide tracing",
+  "maintenance_model_calls": 0
+}

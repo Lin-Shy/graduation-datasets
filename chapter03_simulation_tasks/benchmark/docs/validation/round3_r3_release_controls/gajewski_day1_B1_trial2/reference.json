@@ -1,0 +1,147 @@
+{
+  "data_tier": "R3",
+  "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+  "sensor_id": "B1_trial2",
+  "time_unit": "s",
+  "pressure_unit": "Pa",
+  "digitization": {
+    "data_tier": "R3",
+    "quality_status": "low_confidence",
+    "operator": "Codex actual source inspection and reproducible programmatic extraction; no independent human approval",
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "files": []
+    },
+    "physical_match": {
+      "status": "pending",
+      "evidence": []
+    },
+    "time_basis": {
+      "status": "verified_from_article",
+      "definition": "Original article §3: synchronized time axes zero at detonation. No shift applied.",
+      "evidence": []
+    },
+    "pressure_basis": {
+      "status": "verified_from_article",
+      "definition": "Incident overpressure in kPa; pencil probe B1, 1.35m above ground, axis perpendicular to probe A; DOI §2 and Fig3",
+      "evidence": []
+    },
+    "uncertainty": {
+      "status": "limits_not_predeclared",
+      "limits_evidence": [],
+      "half_pixel_pressure_Pa": 86.45533141210375,
+      "half_pixel_time_s": 8.928571428571428e-06,
+      "line_width_pixels": "variable; per-column range saved",
+      "interpretation": "Graphic bounds, not statistical intervals. Ambiguous thin/thick crossings need human inspection."
+    },
+    "formal_scoring_eligible": false,
+    "independent_human_repeat": {
+      "status": "pending"
+    },
+    "partial_curve": true,
+    "valid_visible_window_s": [
+      0.0015,
+      0.004660714285714285
+    ],
+    "forbidden_operations": [
+      "Do not fill hidden second peak.",
+      "Do not extend the partial history to 8ms or compute full-window NRMSE/impulse.",
+      "Do not use same-color thin integrated impulse as pressure."
+    ],
+    "curve_confusion": {
+      "thick_multiple_cluster_columns": [
+        976,
+        979,
+        980,
+        989,
+        990,
+        991,
+        992,
+        993,
+        994,
+        995,
+        999,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1042,
+        1050,
+        1062
+      ],
+      "thin_impulse_same_color": true,
+      "legend_hides_secondary_peak": true
+    },
+    "published_table_crosscheck": {
+      "trial": 2,
+      "position": "B1",
+      "table_peak_kPa": 50.1,
+      "extracted_upper_visible_stroke_edge_kPa": 50.17291066282421,
+      "difference_kPa": 0.07291066282420644,
+      "table_arrival_ms": 2.61,
+      "table_impulse_kPa_ms": 25.9,
+      "uses_R2_for_formal_scalar": true
+    },
+    "formal_metrics_after_review": [
+      "Partial fixed-window pressure NRMSE only if independent manual trace review passes; R2 preferred for peak/arrival/impulse"
+    ],
+    "overlay": {
+      "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_overlay.png",
+      "sha256": "ad62365b46daf0aebcb008e0e88ad3c0c6bf10384d215f2b429c613a8feedeed"
+    },
+    "centerline_peak_Pa": 45936.59942363112,
+    "native_stroke_upper_peak_Pa": 50172.91066282421,
+    "provenance": [
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_panel.png",
+        "sha256": "f55887ec841a66cb1ffefa24008421c1377de0e396aec8534631eab6985c8d06",
+        "role": "source_image"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/calibration.json",
+        "sha256": "ae9ce6b5e53c4610ca67bcd12c65392cc912429cca9a5dbefc3e52bdb4860183",
+        "role": "calibration"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/pixel_points.csv",
+        "sha256": "fdf990b9b97719413e72ab3b81902e82f120512f21a41b70a844188ad856f08f",
+        "role": "picked_points"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+        "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7",
+        "role": "digitized_csv"
+      }
+    ]
+  },
+  "control_scope": "No verified Gold condition mapping. This is a real-source rejection control only."
+}

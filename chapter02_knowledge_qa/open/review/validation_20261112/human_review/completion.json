@@ -1,0 +1,28 @@
+{
+  "records": 60,
+  "points": 164,
+  "conditional": 30,
+  "nonconditional": 30,
+  "pending": 0,
+  "unknown": 0,
+  "existing_judge_files_verified": 120,
+  "human_labels_sha256": "c3bfc83a13ef70a5456f86575fc337dd2b3570569f997792d57ae2502a1db38f",
+  "comparison": "comparison/c3bfc83a13ef/comparison.json",
+  "analysis": "comparison/c3bfc83a13ef/diagnostic_analysis_20261112/REPORT.md",
+  "process": "independent scoring by a different domain expert from stage 1; no discrepancy diagnostics consulted",
+  "EAS_arithmetic_correction_orders": [
+    3,
+    22,
+    24,
+    31,
+    40,
+    47,
+    55
+  ],
+  "sample_ID_normalization_orders": [
+    14,
+    57
+  ],
+  "existing_scores_unchanged": true,
+  "new_api_calls": 0
+}

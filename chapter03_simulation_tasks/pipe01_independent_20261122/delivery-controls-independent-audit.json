@@ -1,0 +1,26 @@
+{
+  "independent_normal_entry_passed": true,
+  "actual_shell_execution_count": 9,
+  "blocked_shell_calls": 2,
+  "guard_marker_lines": 4,
+  "changing_marker_lines": 5,
+  "input_unchanged": true,
+  "real_receipt_matched": 33,
+  "default_tool_absent": true,
+  "original_scores_and_archives_unchanged": true,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "source_hashes": {
+    "start.py": "8f379f5fac35048b7d64e0ae7bbde7c9e84ec8eeded4e06af5917d697ea23446",
+    "driver.mjs": "87b7acfebefef84041a73ffdca60bb58174214920fa9c251bea5f4e52ca8d3d5",
+    "delivery-controls.mjs": "acfd5ad201ce80377f96dcd8ad3d3260e4937d8bc50f8d75781cebb76f0a8e20",
+    "delivery-check-core.mjs": "46905d56dae5a7c92d22ad2e40b2175ba3a8128587df6e77a40e21e0878e7b26"
+  },
+  "acceptance_sha256": "64cefbc25f6ae7f553e1ba5eb8630ca250bea9b0ab187f1943df24e5fd29cb7e",
+  "limitations": [
+    "Does not establish semantic redundancy or absence of changed external state",
+    "Waiting alone does not clear guard state; different tool action resets it",
+    "Cannot ensure model stops requesting rejected actions",
+    "No evidence of improved model delivery rate"
+  ]
+}

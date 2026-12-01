@@ -1,0 +1,21 @@
+{
+  "analytic_fixture_pass": true,
+  "rejected": [
+    "binary",
+    "wrong_count",
+    "nonfinite",
+    "steady_instead_of_transient",
+    "wrong_sign",
+    "transverse_velocity",
+    "x_spread",
+    "missing_time_field",
+    "wrong_initial_state",
+    "profile_row_order",
+    "incorrect_summary"
+  ],
+  "solver_calls": 0,
+  "mesh_tool_calls": 0,
+  "native_mesh_parser_verified": false,
+  "scope": "Offline parser and numeric/readout gates; full provenance/replay awaits node archive",
+  "grade_sha256": "60776e5879fd883ef60b9a60ae78ae7c3d87bf5a4f7d6d036a33dbaaeee5a326"
+}

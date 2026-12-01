@@ -1,0 +1,2070 @@
+{
+  "schema": "human_review_labels_v1",
+  "phase": "validation",
+  "labels": [
+    {
+      "sample_id": "V-80744e455b83",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "1a0ce2d8cdf11bf41576dc0deaaa235f96e65e2a8b46149651b0d8f8898338e7",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-80744e455b83",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E21-01.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E21-01.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E21-01.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "分支对但(1-λ)未交代→K1=0.75；K3\"未验证\"完全未答→0"
+      }
+    },
+    {
+      "sample_id": "V-9ac94791f197",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "0aff3f6d09c1bd10a4d5f4436b8b35efdbd589588a031dc52c7126e0ea5f2859",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-9ac94791f197",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E24-05.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E24-05.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E24-05.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E24-05.K4",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "none/linear对比与vDet对；未写\"点可用于任意模型\"（K3）；无输运方程与delays语义（K4）"
+      }
+    },
+    {
+      "sample_id": "V-dd9367dee0e8",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "6cbed34abc35ac282f8a19b8d6f2093a0288ebffa743eba8f349dbddf28f63f7",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-dd9367dee0e8",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P10-01.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-01.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-01.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": 0.25,
+        "reason": "确认与爆炸有关；断言当前类为movingAdaptiveFvMesh（critical error），把有AMR参数当已启用"
+      }
+    },
+    {
+      "sample_id": "V-efb46b9fb84f",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "a22d075fcaa654643ecdb3e067acfad11f7038cd9f125d751dc4f0b988a6d91e",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-efb46b9fb84f",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E32-02.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E32-02.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E32-02.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": 0.25,
+        "reason": "把fields列表当自动建场（critical error）；未提store默认no"
+      }
+    },
+    {
+      "sample_id": "V-02b5e491c02f",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "f1b7301885be1841a798350401ec7b83dc3cea84ac43ce9c6702cc2e65958585",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-02b5e491c02f",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E15-02.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E15-02.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": "not_applicable",
+        "reason": "编造vanderWaals式RT/(v-b)−a/v²，且称压力必须依赖温度/内能（两处要害全反）"
+      }
+    },
+    {
+      "sample_id": "V-3df9f76b5a99",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "382208390dad3422b8ba2bc85e61232b698d6f304f5201f0783116d1daeb7c58",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-3df9f76b5a99",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E40-02.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E40-02.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": 0.75,
+        "reason": "startCase与链接对；\"后续调用链不同\"表述不精确（实为同链不同目录）"
+      }
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "97a03dc816c5903c38555239c79edf12895565bb0034dc6a0d46a76eeddf3e2b",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-bd9cdbad010a",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N57-03.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N57-03.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N57-03.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "0.80→0.81切换、Ergun式、Re_s与α⁻²·⁶⁵全部正确"
+      }
+    },
+    {
+      "sample_id": "V-28ef349ce7fb",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "361d5013bde502dc259e21b0aff4037e6d6f49525bd0916d04ddd05b82251031",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-28ef349ce7fb",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P04-05.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P04-05.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "仅泛说\"准备压力温度密度\"；无静水平衡、无查表→密度机理"
+      }
+    },
+    {
+      "sample_id": "V-26917a3cbb30",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "9e54e2530357c2c39280320caeaf29f5b1fa40d2d5b4f7ce9dac079f4e113d5c",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-26917a3cbb30",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E18-05.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E18-05.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": 1.0,
+        "reason": "参数集不可直接替换正确；\"可能崩溃\"属无据推测"
+      }
+    },
+    {
+      "sample_id": "V-47657aa88850",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "11d1907c33a33ecc536fa2b980fa31be775305ed319d5faccabf976276acf69d",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-47657aa88850",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E43-02.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E43-02.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E43-02.K3",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "公式对、cubic插值对；未写0–1有界/缩放Laplacian；配置项误作\"插值方法\""
+      }
+    },
+    {
+      "sample_id": "V-96d93e392fdb",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "216de4d125436a274a431bb10748f16c3fff500a9e5ee8f9cac0ce3d6b6a818f",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-96d93e392fdb",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E50-02.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-02.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "比较对象写成\"标准blastFoam\"（应为Xi-Foam）；Experimental说明正确"
+      }
+    },
+    {
+      "sample_id": "V-17dcccd51c67",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "22ecada54504439858cf5ebfce8f41ecb70f5cf6dc45b4381a2f2594045c8f10",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-17dcccd51c67",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P01-02.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P01-02.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P01-02.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "幅值vs突变区分到位；未明说此条件下delta=0"
+      }
+    },
+    {
+      "sample_id": "V-7993ebf19e92",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "2079f49c5d08e722743567984e97db614f1e247bd51a1ae9e1cbae848b80ba4d",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-7993ebf19e92",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E21-03.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E21-03.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E21-03.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "温度来源、直径模型、未验证三项齐全"
+      }
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "6226bbbfe2118eb2a5a87308959ac2c45dd749012abc591ab5c3201c4afef010",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-4b01978c16b1",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P03-01.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P03-01.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P03-01.K3",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "TNT未反应写成Murnaghan（应为BirchMurnaghan3）、活化说成pressureBased（应linear）、gas称未指定（实为idealGas）"
+      }
+    },
+    {
+      "sample_id": "V-83457f9b454f",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "926f837ed5e9f2edd17e7cee29e39d3b8f89d2bf8a813ed7fbce00a244e27515",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-83457f9b454f",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E31-01.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E31-01.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": "not_applicable",
+        "reason": "给ρU⊗U并称输出为张量，与½ρU|U|向量定义相反"
+      }
+    },
+    {
+      "sample_id": "V-c954b2511d69",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "85c2cb6474d0d7a86e0267fdbf782d34ab481efe9dd0e83d93bb4a261ace15d4",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-c954b2511d69",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N62-02.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N62-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N62-02.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "Gao组合式与Lebowitz式正确；未给g0,i=1/(1−(αi/αi,max)^{1/3})"
+      }
+    },
+    {
+      "sample_id": "V-8b8c4eb172d4",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "9a986f7ca4203d40d8c16e73649ced59b27bd4c301cc88bcde770db14d702564",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-8b8c4eb172d4",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E53-06.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E53-06.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "默认由p、ρ初始化；未定义calculateDensity不重算ρ"
+      }
+    },
+    {
+      "sample_id": "V-bb8c3c78d477",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "0d0aa739e42466a5e22786bbfb8a40ab64c867b9cec5a5110470bb6ca6623ccf",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-bb8c3c78d477",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E41-06.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-06.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-06.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "参数、cmpts方向、默认10不变齐备；Gold\"向量尺寸\"属附加细节（粒度，不予扣分）"
+      }
+    },
+    {
+      "sample_id": "V-a6d57a7b29e7",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "a31b2e42a0a3e5550eb1c2dbb1b6b6a94946128b8488fd78bf8deaf7c8073476",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-a6d57a7b29e7",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N69-02.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N69-02.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N69-02.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "无c²偏导式；Lun仅列依赖未给2ααΘ(1+e)g₀；摩擦压力位置未落到P_tot=Ps+P_fr"
+      }
+    },
+    {
+      "sample_id": "V-3e79a6881ef9",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "067808e7fbdcb0152287bc872e3d4a4ff9fb5c203dca58b4a7f82c8c1fa66302",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-3e79a6881ef9",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E22-03.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E22-03.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E22-03.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "速率由模型定、格式在fvSchemes均对；未写守恒方程本体"
+      }
+    },
+    {
+      "sample_id": "V-8f09fe232458",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "bbacdaad2835eabb2a230fd9e2650a9bc787eb017c7b9f9f1568860ddeafad1f",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-8f09fe232458",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E41-06.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-06.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-06.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": 1.0,
+        "reason": "误把minDx/maxDx（属mag/characteristic）列入cmpt模式；cmpts作用表述为\"组分\"略偏"
+      }
+    },
+    {
+      "sample_id": "V-6a4e034c6941",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "76154aa40789e01d3e0509280c1aa9b28abb289b2b9b9181fec49c4624be1ae2",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-6a4e034c6941",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E35-01.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E35-01.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E35-01.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "声速来源与字段命名对；未说phaseName默认none；\"标准machNo基于理想气体\"为外推"
+      }
+    },
+    {
+      "sample_id": "V-edc2ad023dfa",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "e2fee8e06cfe21ab98ea05cc46624a16a747b93688ebefbf48ac5666d35213df",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-edc2ad023dfa",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E33-02.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E33-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "仅2个必要点；未明说该对象本身不计注入/移除"
+      }
+    },
+    {
+      "sample_id": "V-061754947ab4",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "d1eca43f2e178d1297dc15e6f79fba7308c345b65b69fe772fd3c06c295282b9",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-061754947ab4",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E13-04.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E13-04.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E13-04.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "默认值正确；ePower\"需显式指定\"属超出原文的断言，且引用行号为编造"
+      }
+    },
+    {
+      "sample_id": "V-9b0a7d4d7458",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "7d5a57d6be2f56740e5f2a813cdef841ff1c69e4d8b1cd1e15f67bd662b9c343",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-9b0a7d4d7458",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P02-02.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P02-02.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": 0.0,
+        "reason": "称手册未定义（实为\"记录最大压力时刻\"）；未答后峰"
+      }
+    },
+    {
+      "sample_id": "V-c89c6122aeaa",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "ab1788aa8d4f1b9c4536ee7cc3df2fc274a8c9459aa570ab343879e908b53d6c",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-c89c6122aeaa",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E19-06.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E19-06.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E19-06.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "称经internalDetonation\"验证适用性\"（示例≠验证，critical error）；无源项式与Q0关系"
+      }
+    },
+    {
+      "sample_id": "V-92a6ee50b759",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "22709207d10b6439a6dd68fea84b4cd64675791ef7b83e2cf1465b2f81dff968",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-92a6ee50b759",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P10-05.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-05.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-05.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": 0.25,
+        "reason": "未识别本例为dynamicMotionSolverFvMesh；把细化限制套到本例，结论反向"
+      }
+    },
+    {
+      "sample_id": "V-7573584e5b45",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "cbd8502d3a43e71312f1d9dbd49d1976721a640aad2bfbcdac8d4b7915192f84",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-7573584e5b45",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P12-04.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P12-04.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": 0.0,
+        "reason": "本例显式Kurganov，答HLLC并称默认含接触波（critical error）"
+      }
+    },
+    {
+      "sample_id": "V-6429cc2c075c",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "f88aeaed073b261202eab7a5555a84afba33d336ba34eb7efcc99b36d18f87cf",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-6429cc2c075c",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N57-03.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N57-03.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N57-03.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": 0.25,
+        "reason": "换成GidaspowSchillerNaumann、α⁻¹·⁶⁵，阈值未答"
+      }
+    },
+    {
+      "sample_id": "V-6069217e3083",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "e10625753f4e6735cb23248ebafe05039e3494ce4d36afae5ae048cc5080fd5f",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-6069217e3083",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E49-05.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E49-05.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "不保证不崩溃正确；未引\"改设置可能崩溃\"警告，改谈网格质量"
+      }
+    },
+    {
+      "sample_id": "V-86e4982a1a2c",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "96f7ddb5ca8cb107b10a3a61c3f877b6476691cbe47eda1f04c3520f960a5b26",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-86e4982a1a2c",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E52-01.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E52-01.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": 0.0,
+        "reason": "称未编译组合会直接报错（应运行时动态编译），核心条件结论反向"
+      }
+    },
+    {
+      "sample_id": "V-8ff6b00843fe",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "c34f957d00d5c3d6510fd4932dbb701ee77e24a60d14c8e233d1956b25d0892d",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-8ff6b00843fe",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P02-02.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P02-02.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "答\"后一个更大峰\"正确；未点明名称不构成首次到达定义"
+      }
+    },
+    {
+      "sample_id": "V-eb20057e1422",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "4208302c1e05180584e75d9ff91bdc21002179dc988e2fd534cbe42d1e5b362e",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-eb20057e1422",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E43-02.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E43-02.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E43-02.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "答案退化为代码片段，无公式、无配置项解释"
+      }
+    },
+    {
+      "sample_id": "V-58889f0ea051",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "3c9e2c3a4b77b326a2d3622d636fe3b12d5080111c2cbf2954a636d928e0ed34",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-58889f0ea051",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N64-02.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N64-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N64-02.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "constant/alphaMax、排序假设、cx_i与粒径比齐全"
+      }
+    },
+    {
+      "sample_id": "V-4d0fa38209f2",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "c2f9b1076f92fdb410f3b04ed2560fca85349b504f1bd99185f0ef0ad77dd565",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-4d0fa38209f2",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N67-03.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N67-03.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N67-03.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": "not_applicable",
+        "reason": "编造\"气体密度+固体密度\"自变量与2维/3维表，与原文（均1维T表）相反"
+      }
+    },
+    {
+      "sample_id": "V-2b6edb960e59",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "d94516126dfb6b8e1f7444aee61d64fdde4050257f04ca3548f0be3a368d5380",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-2b6edb960e59",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P10-05.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-05.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P10-05.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": 0.25,
+        "reason": "建议改用标准类方向接近，但未说明本例当前类与限制范围，结论仍是\"必须改\""
+      }
+    },
+    {
+      "sample_id": "V-ae408049d3ae",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "2825ffc6a96cd28994c4c457bea1817ea7b1e3c8384754cf6f6048a02d2b4df0",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-ae408049d3ae",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E28-05.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E28-05.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E28-05.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": 0.5,
+        "reason": "泛讲field/patch与setFields，未指出手册/实例的具体差异，无版本核对路径"
+      }
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "2990ed576c98a672f6191d4c34c9a3e4af6120cfc8ee57e3b78db520de58e38b",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-675a227d89db",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P12-01.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P12-01.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P12-01.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": "not_applicable",
+        "reason": "通量gamma、重构c4、时间积分1.35全为幻觉，三类职责亦编造"
+      }
+    },
+    {
+      "sample_id": "V-c671dbb97726",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "cf3932b379c9806993efaa92e9cd4f863b54dae05f2644be33b2e067c403e06a",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-c671dbb97726",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E45-02.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E45-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E45-02.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": 0.5,
+        "reason": "MPI崩溃与非标量场风险对；\"标准blastFoam稳定性已增强\"越界为\"已保证\""
+      }
+    },
+    {
+      "sample_id": "V-13863a263daa",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "1406123b98d65661e5f2718ba3c357a27d123ed62acd28d3a031f7b23c68ebc3",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-13863a263daa",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E44-02.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E44-02.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E44-02.K3",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E44-02.K4",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "未用multiComponent；合并规则写成梯度加权和（应为逐单元取最大，critical error）"
+      }
+    },
+    {
+      "sample_id": "V-f14ab0a880da",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "3f6bcd51da69a360ebb2d2472257b18353cf88b9caa537fdb71a45d73bd56a1e",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-f14ab0a880da",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E13-04.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E13-04.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E13-04.K3",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "默认值与Cv(T)式对；未处理\"ePower参数无默认\"与C0为参考常数"
+      }
+    },
+    {
+      "sample_id": "V-e40f1f6c647f",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "8ccd88ecc11465b6c4948b993bb816a0b9ee5e3e57e2cdb432523e7c91b51eaf",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-e40f1f6c647f",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E50-03.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-03.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-03.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "选择逻辑对；未答\"所有相使用blastFoam特定EOS\""
+      }
+    },
+    {
+      "sample_id": "V-75c41a65546d",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "b464afd0c7908c13defb4fe9681c211d8ed9fe3244493482b3c20bd1d93abc29",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-75c41a65546d",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E32-02.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E32-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E32-02.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": 0.75,
+        "reason": "知道store控制保存；未提默认no，且无条件断言\"无法统计\""
+      }
+    },
+    {
+      "sample_id": "V-e465c1a1352b",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "ccb75eec1f7ca3f4c1507ff43825831d21780540c70a294fd2b08e107eef59a9",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-e465c1a1352b",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E36-01.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E36-01.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "−dt为后处理插值、非提高真实时间分辨率"
+      }
+    },
+    {
+      "sample_id": "V-ffdd35fbd174",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "3537bacda5ae81c48cc6eb8e8388db2e8d15f11fda1714f7380114ce884c8ce4",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-ffdd35fbd174",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E23-05.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E23-05.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E23-05.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "pMin=激活截止压力正确；minLambda/maxLambda与压力幂项关系含混；未保留\"实现范围未说明\"边界"
+      }
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "b05fe16d022609595fbe27988bde32f924296a46507d30d1eeee9cc24db0eac2",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-1a1c58b3248e",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P03-01.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P03-01.K2",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P03-01.K3",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "称TNT未反应\"同为Murnaghan且参数未给出\"（实为BirchMurnaghan3且参数在文内）；gas称未明确"
+      }
+    },
+    {
+      "sample_id": "V-c6d52d68c1cb",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "0e31de9e9f7510b7db3810bbf1731fc4e23aae6f008c4666c02573b9440db0fd",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-c6d52d68c1cb",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E46-01.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E46-01.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E46-01.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "区别与终止条件对；未答细化选项在setFieldsDict、默认不用误差估计器"
+      }
+    },
+    {
+      "sample_id": "V-e80703700ce0",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "4a0877523a0f1d9e44b35fcc0d2cf690a0a97ba98cd1ff7d61f3cba3660e8111",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-e80703700ce0",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E50-02.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E50-02.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "比较对象（Xi-Foam）正确；但把差异说成\"高阶有限差分/时间积分\"（实为通量格式输运守恒量）"
+      }
+    },
+    {
+      "sample_id": "V-484234400f69",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "e14d9f9ed0da4f8deb4545035dd88d07f031f646916dd97898b3454d79cd1d01",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-484234400f69",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P01-01.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P01-01.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "正确否定\"真值误差\"；但称资料未定义（原文明确ε_x=x）"
+      }
+    },
+    {
+      "sample_id": "V-3a1a2f3a03ae",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "360e3b6654e54248330af906de7c0c6df47d8839c0fe5eada711f440fe8777c0",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-3a1a2f3a03ae",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P12-03.K1",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P12-03.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": 1.0,
+        "reason": "不自动改变正确；把接触波机制说成\"使用vanLeer限制器\"（混淆通量与限制器）"
+      }
+    },
+    {
+      "sample_id": "V-3883dbd71b42",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "6435a0a3a77bd8fe0e9c5d443b5abf799f7871d9d831ea74e1a25786f5f78ed9",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-3883dbd71b42",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E45-04.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E45-04.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "继承AMR+新增运动+推荐velocityLaplacian"
+      }
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "94426f539d7d118c7022cad55a4034245df4a96b0040055422f9470f85145d62",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-179a7028c29a",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P11-05.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P11-05.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P11-05.K3",
+            "score": 0.25,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": "not_applicable",
+        "reason": "不能照搬正确；核对清单掺杂本例无关项；Sutherland的As/Ts含义与温度依赖未答"
+      }
+    },
+    {
+      "sample_id": "V-f71d43c7d75a",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "87a3af379f81afe73e1f63d04017af2a120fe95dc1c2ea95a7e1464a2241ed54",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-f71d43c7d75a",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E30-01.K1",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E30-01.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E30-01.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "默认压力场写成overpressure（应为p）；pRef正确；未明说对超压时间积分"
+      }
+    },
+    {
+      "sample_id": "V-a8c2cbcf3f1d",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "9c5d0ec50164a4d48150cb701896925abfec299f206bbcca64b3a94065c71485",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-a8c2cbcf3f1d",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P01-03.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P01-03.K2",
+            "score": 0.5,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P01-03.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.75,
+        "applicability_gate": 1.0,
+        "reason": "两者区分基本对；delta说成\"变化趋势\"，未落到|x_own−x_nei|"
+      }
+    },
+    {
+      "sample_id": "V-c5b801d7cd6f",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "0951b152d66282c9fefa8c47c9a6bc6bb08c101148362888765eeff93f975596",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-c5b801d7cd6f",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N62-03.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N62-03.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N62-03.K3",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": "not_applicable",
+        "reason": "⟨E⟩=3Θ/2正确；与热能e的对比未明说；碰撞闭合清单较笼统"
+      }
+    },
+    {
+      "sample_id": "V-0a6766242eb2",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "76e92033f06f4eac77d0ab667dba3122fc53ea20b483299eb432afe86c319d58",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-0a6766242eb2",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N63-02.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N63-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N63-02.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.5,
+        "applicability_gate": "not_applicable",
+        "reason": "未识别混合模型=JJ压力+Schaeffer黏度，反编造Schaeffer压力1024(α−α_c)^10"
+      }
+    },
+    {
+      "sample_id": "V-2d12b725face",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "fb26907f5e4b915e3038faef9765b1ff667f32f8a35bedfb30c76bdeadf9118d",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-2d12b725face",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "N58-03.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N58-03.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "N58-03.K3",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.25,
+        "applicability_gate": "not_applicable",
+        "reason": "C_p/C_v位置说反（const用C_p、换热章写C_v）；\"不能等同\"结论对"
+      }
+    },
+    {
+      "sample_id": "V-1f58f4e66a71",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "41dcaa76f2a422b82241209ffeac43d139388d97fea7e6768ba89f0dd34fc576",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-1f58f4e66a71",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "P08-02.K1",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "P08-02.K2",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "不会被自动调整正确；未提需重新确认探针在网格内或显式启用"
+      }
+    },
+    {
+      "sample_id": "V-5174063e4900",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "758ed25c4b690a1a77121ac71d0e6a06fdd044e47bc663a7ee0e6e5451cd1d6a",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-5174063e4900",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E41-05.K1",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-05.K2",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E41-05.K3",
+            "score": 0.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 0.0,
+        "applicability_gate": 0.0,
+        "reason": "编造fixed/adaptive/adaptiveWithRefinement与maxLevel/direction，四个合法type全未答，条件配对全错"
+      }
+    },
+    {
+      "sample_id": "V-404c3d5aacb3",
+      "reviewer": "领域专家（第二阶段，与第一阶段不同）",
+      "reviewed_utc": "2026-11-12T10:14:52.394218+00:00",
+      "packet_sha256": "7a81841c7ab0db4a696771da0117e8f3bfa75bbb5e7d9ee0693221d5db3b1195",
+      "record": {
+        "schema_version": "ch2_five_level_dual_eas",
+        "sample_id": "V-404c3d5aacb3",
+        "judge_id": "human",
+        "judge_version": "second-domain-expert-independent-validation-v1",
+        "status": "complete",
+        "points": [
+          {
+            "criterion_id": "E33-02.K1",
+            "score": 0.75,
+            "reason": "",
+            "answer_quote": ""
+          },
+          {
+            "criterion_id": "E33-02.K2",
+            "score": 1.0,
+            "reason": "",
+            "answer_quote": ""
+          }
+        ],
+        "fact_gate": 1.0,
+        "applicability_gate": 1.0,
+        "reason": "仅2个必要点；结论与收支核对方向正确"
+      }
+    }
+  ]
+}

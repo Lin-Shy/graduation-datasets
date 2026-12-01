@@ -1,0 +1,35 @@
+{
+  "status": "READY_TASK_AND_GRADING",
+  "version": "1.1",
+  "task_id": "COUETTE-START01",
+  "public_archive": "v1.1/public.zip",
+  "public_sha256": "93c90e6610a3c518034cc2079fed479c7a128ab0a7e15ed3d4c231c71b5bec0d",
+  "files": {
+    "v1.1/public.zip": "93c90e6610a3c518034cc2079fed479c7a128ab0a7e15ed3d4c231c71b5bec0d",
+    "v1.1/lock.json": "f8cbcbbff930fc00679fd42bb252d35ca1ece12095befaeff273c831dd5d5dc0",
+    "grading/definition.json": "51c6525df60e4e760ae0bb431c53403d96c5a53e0f030c6ebc5e1c571e729ac5",
+    "grading/grade.py": "6d5e86ee1a145d4ad9283e23923f2404be1b7e29e89ef15a99b711a24c968b62",
+    "grading/check_grade.py": "f92e5cf90bdbb0564b713afd2a17addc295c1820de5a598910fb5f5a875836ff",
+    "grading/check_archived.py": "16be365b84c953b6b2d6ce352f08b68a7b7d7000b64bc477f4f5de336de1107c",
+    "grading/score_delivery.py": "a33ccd3daac0d1befe7af851443256ba624f1d408e3c07c1fbcfc3d52c7a4807",
+    "grading/REVIEW_GUIDE.md": "abdf3ec7416700401d96b1f8b262880ee4f800ebb07a5e5877f3a88cd01e6825",
+    "grading/native-readiness.json": "5522bbfdcb3458ab6ff5f86f548b7eeb6a8620a1f7dfc5483b90fadccdefda36",
+    "grading/archived-checks.json": "42c0c974fd041a7c4d6371dded54d0c28025acbf949fbc7c63c6d9fca0634982",
+    "grading/offline-checks-6d5e86ee1a14.json": "6631c561160fda80f626896eddb9054ee6a5d916d5923df68485549c23b5f68c",
+    "DEVIATION_RECORD.md": "715b99e4cc781307fe094726d8210d978c60173cfdbde822a9c5e772f7e7474c"
+  },
+  "maintenance_job": "9264449",
+  "maintenance_jobs": 1,
+  "maintenance_runtime_seconds": 4,
+  "maintenance_model_calls": 0,
+  "evidence": {
+    "graduation-experiment-results\\chapter3_end_to_end_evaluation\\dsh\\cross_family_preparation_20261122\\operator-readiness\\plan.json": "7c6e3e0aeeaadef584979fcd8b884adcbe8564165cf0f4c002231a2078a73a4f",
+    "graduation-experiment-results\\chapter3_end_to_end_evaluation\\dsh\\cross_family_preparation_20261122\\operator-readiness\\terminal.json": "91e430e82afc4dfcaaa7bce219557d844f36d5e0377a8c68dfcbba80d05ea2e7",
+    "graduation-experiment-results\\chapter3_end_to_end_evaluation\\dsh\\cross_family_preparation_20261122\\operator-readiness\\operator\\collected.tar": "ea74c781f3d4180f296817fad8be87671010fee2c7502f184cb75696858fef90"
+  },
+  "numeric_threshold_changed_after_node": false,
+  "agent_runs": 0,
+  "agent_delivery_replay_tested": false,
+  "scope": "Task and grading readiness only; model protocol/budget/information boundary require separate preflight",
+  "deviation": "Prior local 1D numerical advancement violated no-local-solve constraint; retained and excluded from readiness/agent evidence"
+}

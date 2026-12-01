@@ -1,0 +1,1984 @@
+{
+  "as_of": "2026-11-21T22:49:43.796254+08:00",
+  "final": true,
+  "stages": {
+    "planned_pairs": 24,
+    "dispatched_arms": 48,
+    "started_arms": 48,
+    "first_seals": 48,
+    "sealed_continuations": 2,
+    "replayed_reports": 48,
+    "empty_submissions": 2
+  },
+  "scope": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121",
+  "intake": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake.json",
+  "ready_sha256": "d3b46786f1ab0333da35c01265795925a933f2e648c6407005773e83874d8532",
+  "research_index": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/index.json",
+  "summary": {
+    "professional": {
+      "task_arms": 24,
+      "first_pass": 21,
+      "final_pass": 21,
+      "continuations": 0,
+      "requests": 224,
+      "frozen_first_pass": 21,
+      "frozen_final_pass": 21,
+      "segment_disagreements": 0
+    },
+    "general": {
+      "task_arms": 24,
+      "first_pass": 16,
+      "final_pass": 17,
+      "continuations": 2,
+      "requests": 226,
+      "frozen_first_pass": 16,
+      "frozen_final_pass": 17,
+      "segment_disagreements": 0
+    }
+  },
+  "tasks": [
+    {
+      "id": "C3X01",
+      "package_sha256": "d9e6f9eaa839d2651ab9c41b997d12bf407754313904f95454e7d41a8f892da6",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/operator/verified.json",
+            "job_id": "9238688",
+            "completed": true,
+            "field_sha256": "23ba4c07c87f11a726d3d6fad6d742bab009d8fd0f998e2037f1fe40f0660ddf",
+            "package_sha256": "d9e6f9eaa839d2651ab9c41b997d12bf407754313904f95454e7d41a8f892da6"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional",
+              "run_intent": true,
+              "responses": 20,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/public_score.json",
+                "sha256": "fb844d7112b1a29343d0652caa31171aea5e8fa545a838d309ee871a3b9a95f8",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 20,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/professional/submission.zip",
+              "submission_sha256": "b3cf27908ac856b71d3477eae376952a02f38c7d51e1490fc7bd5e1db074430e",
+              "report_sha256": "363ad81c62af63d57ba260e0e7fb485362569ab7c375b24f43f3d4e2d6538dd5",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/operator/verified.json",
+            "job_id": "9238571",
+            "completed": true,
+            "field_sha256": "23ba4c07c87f11a726d3d6fad6d742bab009d8fd0f998e2037f1fe40f0660ddf",
+            "package_sha256": "d9e6f9eaa839d2651ab9c41b997d12bf407754313904f95454e7d41a8f892da6"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general",
+              "run_intent": true,
+              "responses": 14,
+              "ran": true,
+              "run_exit": 1,
+              "sealed": true,
+              "report_present": false,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/public_score.json",
+                "sha256": "762262b63e42a34fbd6b32649ce67f75b3ad6c277a21ab5c70f376e3273f8ff4",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "no_report",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 15,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/submission.zip",
+              "submission_sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+              "report_sha256": null,
+              "grade_agreement": true,
+              "segment": "first"
+            },
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/continuation",
+              "run_intent": false,
+              "responses": 7,
+              "ran": true,
+              "run_exit": null,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/continuation/public_score.json",
+                "sha256": "ef1a554a402543c93a8bdf031a79353ab520dccbaa26ed19547cc0b6b15631b9",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/continuation/provider_ledger/response-0016.bin",
+              "cumulative_requests": 22,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/continuation/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/general/continuation/submission.zip",
+              "submission_sha256": "0d17758b7da120599dd8bbfd708c1b64d6298d75fc56c0b6d3a09bda69320845",
+              "report_sha256": "1e171babbd7981e559c2b58a93b64e8f320465c3bddd6d0896e59621fb6bec01",
+              "grade_agreement": true,
+              "segment": "continuation"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X01/manifest.json"
+    },
+    {
+      "id": "C3X02",
+      "package_sha256": "311874442fd466bd689298e6b300df3d1b3de1c314a627d051409afe5c557d49",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/operator/verified.json",
+            "job_id": "9244799",
+            "completed": true,
+            "field_sha256": "eb673098c1715f5c26ed8702f816e3077d032751af3abe9dfb86b1242170f944",
+            "package_sha256": "311874442fd466bd689298e6b300df3d1b3de1c314a627d051409afe5c557d49"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional",
+              "run_intent": true,
+              "responses": 19,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/public_score.json",
+                "sha256": "00f0f0949a2e294cb616e4bffc9e59bb1239db2658b10c361784e7a24ce48ca9",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 19,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/professional/submission.zip",
+              "submission_sha256": "2291b64f2e8d13b8406eea5961f2f3bf1144e80d579be2d084bb000fd76c9e0d",
+              "report_sha256": "9c9b510aa14251a6885b84b45da80dc58c2b57892be6cddbac462a6737773739",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/operator/verified.json",
+            "job_id": "9244654",
+            "completed": true,
+            "field_sha256": "eb673098c1715f5c26ed8702f816e3077d032751af3abe9dfb86b1242170f944",
+            "package_sha256": "311874442fd466bd689298e6b300df3d1b3de1c314a627d051409afe5c557d49"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general",
+              "run_intent": true,
+              "responses": 22,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/public_score.json",
+                "sha256": "f43e66463625f7982853e449ce646144c63454e6773b95ac4a01cd433418909e",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 22,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/general/submission.zip",
+              "submission_sha256": "e1f59ee71145ca305d9933ae645b7a282a7fe45c894244ef8d8ca17eee903427",
+              "report_sha256": "6c834dade25ceb010091f70d4570c8d379eead1df95005ff193f320fc304cc04",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X02/manifest.json"
+    },
+    {
+      "id": "C3X03",
+      "package_sha256": "a9087f051f568dc60b951a4e0ac4c2bc5682f38a49e5a50af7098e459da0e73b",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/operator/verified.json",
+            "job_id": "9245256",
+            "completed": true,
+            "field_sha256": "ef140e0d5679e0442fa8f8b10f9b9014b1166bc4501f5f29e6ad91e88dfa042e",
+            "package_sha256": "a9087f051f568dc60b951a4e0ac4c2bc5682f38a49e5a50af7098e459da0e73b"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional",
+              "run_intent": true,
+              "responses": 17,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/public_score.json",
+                "sha256": "3221c6345ccae44185318f38de73ffe99f983f481affe8bcd68e69e059a5cc89",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 17,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/professional/submission.zip",
+              "submission_sha256": "7d7adad71eff18680af2fd7177c44d092481b631caa9dfc441d74908078b794b",
+              "report_sha256": "c9d5c885c0f70896218fe4ffe195e75b40627f9b1241a3f194367b5a5400c3a7",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/operator/verified.json",
+            "job_id": "9245455",
+            "completed": true,
+            "field_sha256": "ef140e0d5679e0442fa8f8b10f9b9014b1166bc4501f5f29e6ad91e88dfa042e",
+            "package_sha256": "a9087f051f568dc60b951a4e0ac4c2bc5682f38a49e5a50af7098e459da0e73b"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general",
+              "run_intent": true,
+              "responses": 16,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/public_score.json",
+                "sha256": "004fbfd30bffb31f3ccee0c340d6f293948a2f735e1974b1ab26c83ed533bbda",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 16,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/general/submission.zip",
+              "submission_sha256": "9f98a092bdac4d29ddb4de538c00fa08c3efd2d7af6fb8ad1c7d2703d783d939",
+              "report_sha256": "2ad261ecaec05cf0dce819e7b03c61b3fb680551fe1428a9a5c325408f14d902",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X03/manifest.json"
+    },
+    {
+      "id": "C3X04",
+      "package_sha256": "ab7e2a48090950ff282dee6482b210a121f0141b4f969a91385fa519c0c36be7",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/operator/verified.json",
+            "job_id": "9246018",
+            "completed": true,
+            "field_sha256": "34a6399ab3290685c2b91506c69f655b2cf0c7236ece9cd429a017bb13b11c59",
+            "package_sha256": "ab7e2a48090950ff282dee6482b210a121f0141b4f969a91385fa519c0c36be7"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional",
+              "run_intent": true,
+              "responses": 16,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/public_score.json",
+                "sha256": "04f9eb4683cfcfcae877fe4fd2c92722300aa2726970b666f43f32abaff30be6",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 16,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/professional/submission.zip",
+              "submission_sha256": "e98a2217f70f849194da7a6bbd4855e7900bbfd34952aa1a0f95d8bc956d877a",
+              "report_sha256": "e78f42f0ad27f3575306571aabd0c9c004ca34793871287eb61f93b172ba6be5",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/workspace",
+          "node": {
+            "verified_receipt": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/operator/verified.json",
+            "job_id": "9245952",
+            "completed": true,
+            "field_sha256": "34a6399ab3290685c2b91506c69f655b2cf0c7236ece9cd429a017bb13b11c59",
+            "package_sha256": "ab7e2a48090950ff282dee6482b210a121f0141b4f969a91385fa519c0c36be7"
+          },
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general",
+              "run_intent": true,
+              "responses": 14,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/public_score.json",
+                "sha256": "bb3efd0c1ac7e0ce01859b7015cacc3b1d6c3d0211f794ab1b7fa0ccc46e3e7b",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 14,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/general/submission.zip",
+              "submission_sha256": "cefba1143fc20ce5804b19af0ec692a4cc8ff5ed08123d31ec04a3981e10cac5",
+              "report_sha256": "a65eb7450f4d97ecb2921dd59649c5db0e9ff4b4516c5dbdcca078cc98125f8d",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X04/manifest.json"
+    },
+    {
+      "id": "C3X05",
+      "package_sha256": "1c58ec9bd66a6572d29a8d325062e5db7b37603aa9f5112865b5340d9e74bceb",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional/public_score.json",
+                "sha256": "d9556afb32f107b4ec04bd078dda73350c3e740fb8e3c4f1b29f7bb296319b2d",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/professional/submission.zip",
+              "submission_sha256": "29fa58d97b07b06333b6ab8d1db7be2cc491cf980b831f257c93c84e207130a9",
+              "report_sha256": "a4df432220da350d019ed30ab32ba696b4b23a45292399f4affbd3ffb9145c46",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general/public_score.json",
+                "sha256": "c7d9897c93ab0426e148cb6f464cfa52abe6e8d75a37ccad5704f2195da9794f",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/general/submission.zip",
+              "submission_sha256": "f82df938cc7c47f3d078142c03f7ff85f9da5edc68764219bb284732958294cf",
+              "report_sha256": "8f9dd5173af7bc2f5a371b90b07bc0fc51aab3866c4f415e2c9e8f79ca016e07",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X05/manifest.json"
+    },
+    {
+      "id": "C3X06",
+      "package_sha256": "ed97affe59b6d0a4910e5c659614c2ffdb621b8b8ac370bcb521e1cadb0ffeee",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional/public_score.json",
+                "sha256": "3532fabf1a0a72817662a527c0e1c097efed9327f01fb101d65067033b200c0a",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/professional/submission.zip",
+              "submission_sha256": "75ffdabcfda508381dad83868f3b5645e0a9ad85a2429103995ac767d6e66cd4",
+              "report_sha256": "9194632ed3dd38a8f36a693297d2ef7c27568cdb34dd8bb0d4b76d93bc895ac1",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general",
+              "run_intent": true,
+              "responses": 5,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general/public_score.json",
+                "sha256": "4fc9ce107508434b9f1640e7c9d346ed64712a70843540815d70635154690a0e",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 5,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/general/submission.zip",
+              "submission_sha256": "53713546f77892ffd72f2c2089b244ca366f18cf14133ccc4766a5357d2be06b",
+              "report_sha256": "3c1e26eab1e0497d19c8fb8539d178448ded3eeb10c4224e764e624f3f005d0b",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X06/manifest.json"
+    },
+    {
+      "id": "C3X07",
+      "package_sha256": "7b2a7e63e3142d23d509a5e157d08949c3e672e7d37a64ec7a34b0cdf1fc8e4c",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional/public_score.json",
+                "sha256": "ae79d0bbda207d7e85aca919d0d277fb8e43d400059da6422734957b1008e6ca",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/professional/submission.zip",
+              "submission_sha256": "f19649e02b1da14aabde9344b10576e21f472743bc0230a8bcd28815d2cf169b",
+              "report_sha256": "0b7db578ce0aa06a0431d8a8e9919ba3cdcc0a4a583bedb05aa175e11f3ec9cb",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general/public_score.json",
+                "sha256": "d7dd26ee9d7fe9487ec0a07ff9076975f819a790af99f221ffae524970ba391c",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/general/submission.zip",
+              "submission_sha256": "b924c31cd0453c36209a4d6722ea6f40e79e22d9c1abeb83dd1ed4bdd02b91e7",
+              "report_sha256": "85b8e1d9ee381591400b8ac5abd6efeb15d531abe5451b0157574bb71d56f3a1",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X07/manifest.json"
+    },
+    {
+      "id": "C3X08",
+      "package_sha256": "0cfbe8074678d9df30ec590e5e14807f308ec657514c5c6a95af2a5e6cb6bd7e",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional/public_score.json",
+                "sha256": "cb10638204dd1e7d464265e6aa33460074bbbe887fd18dbf1414166908c7514f",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/professional/submission.zip",
+              "submission_sha256": "33a466124eea604f6baf9e4d9c7375443790f466529cc3eab95524b9043f0468",
+              "report_sha256": "71f2b6b9247b0ae71feb2f1ae9dab6f5c669872e8770737a34fa963b77edb69c",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general/public_score.json",
+                "sha256": "302b797c8e4d0a6d5f7fab5abd14c38af55cec5768294340437d92233d5f316e",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/general/submission.zip",
+              "submission_sha256": "42a4443c08954b651a9046a5c23363efc33b022d188c446ee1eba1b3ff504a66",
+              "report_sha256": "a9352303eafb7140d836a9979f93f9791dfdeace33853dd29c813365ce3e11e4",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X08/manifest.json"
+    },
+    {
+      "id": "C3X09",
+      "package_sha256": "c9b076e3c506d44bcc61f92191a394421eb0a433921cf48612cc2af31d5e2b6f",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake_families.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional/public_score.json",
+                "sha256": "0fe68a5831025540be8876e7af7737ad52525476a548dc99da93a078b80fcc96",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/professional/submission.zip",
+              "submission_sha256": "e96036730076b0365adc869111ace9d6ec5d1675d09eb73c7be7d984177079d1",
+              "report_sha256": "d2a936bd37610e8800bf27fa4a1c10b8ee85a8c03f13cbe4f6c1b73b496a5376",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general",
+              "run_intent": true,
+              "responses": 0,
+              "ran": true,
+              "run_exit": 1,
+              "sealed": true,
+              "report_present": false,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/public_score.json",
+                "sha256": "aad49209bb137e0885deeaf1f9877a647c6ebd71caf5080dca77e6a374c35214",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "no_report",
+              "cumulative_requests": 1,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/submission.zip",
+              "submission_sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+              "report_sha256": null,
+              "grade_agreement": true,
+              "segment": "first"
+            },
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/continuation",
+              "run_intent": false,
+              "responses": 8,
+              "ran": true,
+              "run_exit": null,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/continuation/public_score.json",
+                "sha256": "fa26cd254722d32d4b1547dbaeb945ff123958b3b45e5441ac31c38524a806fb",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/continuation/provider_ledger/response-0002.bin",
+              "cumulative_requests": 10,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/continuation/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/general/continuation/submission.zip",
+              "submission_sha256": "d61a6a45407b22346113a57c7bb5cf8d5aec0c20eecdb9c6541b8f4015a1a22c",
+              "report_sha256": "b88c29959131fc70888e6cb0e96e381487c4ba4fc8589fdd21a9e0cebfcb34b4",
+              "grade_agreement": true,
+              "segment": "continuation"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X09/manifest.json"
+    },
+    {
+      "id": "C3X10",
+      "package_sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional",
+              "run_intent": true,
+              "responses": 9,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional/public_score.json",
+                "sha256": "3204d4f371481aac033fefec7a8803202a2b0770d2608bd7e62caf606b3bfafa",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 9,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/professional/submission.zip",
+              "submission_sha256": "1186a35432db6bfcbc244125c738389615da667cc9265de34a035df12d75dcbc",
+              "report_sha256": "5cc0a7b4e2a55cafb174a36b22a5881a5779d3ff8d621b57e8c806956a258787",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general/public_score.json",
+                "sha256": "1c6f5d04dd53ac8ead03a945070dad384434399bc6a22af661f0527dcf85d091",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/general/submission.zip",
+              "submission_sha256": "f769bcac4caf079fa0ae2b7cd20ab044ec42f9cc2f9c5609aa8fee69297f60d3",
+              "report_sha256": "93c623887a770b8f8065b6c545cb6a4e35999591414de0203ed16c574936b55f",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X10/manifest.json"
+    },
+    {
+      "id": "C3X11",
+      "package_sha256": "c427c34cd855da2a1b988d81a148cd3540ef3f01af1ae6c3cd691e3b745f6c02",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional/public_score.json",
+                "sha256": "db8cc1bd0aac7e510037ff32bfee4774118ea1bf773a10418093228b74d73aa2",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/professional/submission.zip",
+              "submission_sha256": "21c6b6e79fa0a8b03a757fc670815c9af3d539f4a03e4be3b9fdcce8bc08727a",
+              "report_sha256": "ef3fd36c95f4e857b7e7ea5042ca8a77e9c38a1af02d2be2665b3ad702268163",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general/public_score.json",
+                "sha256": "bfc8423f9ce038f3be17e8d0183479873b3536d0d9be0c47ba211892304ff66e",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/general/submission.zip",
+              "submission_sha256": "36dd7b2ccdec3b90e7ffe6cbc3ba8da25102715ca87da1814bbd70727a704307",
+              "report_sha256": "9e8384b6d54db0dec424a01b51bc24103d42def51ffed0e1736d4804233218e4",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X11/manifest.json"
+    },
+    {
+      "id": "C3X12",
+      "package_sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional/public_score.json",
+                "sha256": "a388dd7b4215119c36a07b96552fbb9e6e82bda824d776374db115ba918b5393",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/professional/submission.zip",
+              "submission_sha256": "c230b1d57075598b6860735e33f05f1db2b624c44985becbc78747931c002e22",
+              "report_sha256": "ece5505cbdaa79e5511ec8bb22efd4d8b0d8e43409d5ea730a3c8da4fa7b6d96",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general/public_score.json",
+                "sha256": "13c0ecb1f356f14a23f16e3ea7ee438bf44d8720bfc8f2e04406e6ddbec47ad7",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/general/submission.zip",
+              "submission_sha256": "19a11f67ed32ad246cdaee40ad908d65bdec4efa44240ceee1758619e95f9cd5",
+              "report_sha256": "0abeff4ada8ebbcd04358877688e378cbcbbc55ea24b2398602cd23ba6f3c254",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X12/manifest.json"
+    },
+    {
+      "id": "C3X13",
+      "package_sha256": "00fee936de9f0e581fabee2c5e9c0f506c10221f724587266a5dca8bb40ec346",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional/public_score.json",
+                "sha256": "b01f7975fad0ba2e6146763ec870845824ebc8bec8fb376620ce07cb8014f13b",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/professional/submission.zip",
+              "submission_sha256": "14fdd23b2745d3d724e929b7d6d6fd4461faf16f6ef22007a5775e48b8e9ea9e",
+              "report_sha256": "45639a9f53eba384bf95a0b345676f715e11316c280b900e268fcc5eb6b5ddc4",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general/public_score.json",
+                "sha256": "9b77fb6aea81cbd721959aa96a6a0aedc68662db2f91645ca6100b7b47386333",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/general/submission.zip",
+              "submission_sha256": "3e08297e0ec3d2a13fced327099497230391fc5fe837e1f59f65c2e66d10a2fc",
+              "report_sha256": "97fb86d7617de2c5a1949a0a5bf82531f626d01645aa6c14baeee1777f844e93",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X13/manifest.json"
+    },
+    {
+      "id": "C3X14",
+      "package_sha256": "835d7e6f55356e512e24c80ab95f79ea91e8f8519d04b410096f3ec4f4a726db",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional/public_score.json",
+                "sha256": "7a53d13359022c6fd1f18d2ce8dcf12b3953843b2264bd037a2923c0fe8b5683",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/professional/submission.zip",
+              "submission_sha256": "56e822708178dcf7408a6621169e380cb31a4a899a6c041ba8225d3279b19996",
+              "report_sha256": "340507f4568445c9d939d2d87bd38f2c4657cdf5cf79f4649d1005dbfb904cc3",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general/public_score.json",
+                "sha256": "f525e19899d7c0dfc77dae1c93601ed1b735bcc5f5a1a03bc9d0ebb300d0b201",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/general/submission.zip",
+              "submission_sha256": "83f9c10aaa074d17553fad67799aee4dd4d1d95da6399e13732328b945328877",
+              "report_sha256": "069fafe367a71416f09063419cfd7494af8ea10e079365c3f04c5fec1ddaeb21",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X14/manifest.json"
+    },
+    {
+      "id": "C3X15",
+      "package_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/public_score.json",
+                "sha256": "016302172c4d01d508a6a198829f4072046868e3bda1f6c8fad6e625cd2c418f",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/submission.zip",
+              "submission_sha256": "7c3f4a9657c5b43cb48e81b0138a25866395fbc58676e72eafb0c6a685ee9e2d",
+              "report_sha256": "73dca42c1dfc23b6a07765154d1dbed98b07a0e139e225947643965e2b4b3cd7",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general",
+              "run_intent": true,
+              "responses": 13,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/public_score.json",
+                "sha256": "115df0155f6d3cfcb44b29995bdf3307e5c5b402e087182cd02728765ce293af",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 13,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/submission.zip",
+              "submission_sha256": "fef194cde06cdf8f405918817c650216a9c27eb6e44382f6fa3a521bfb6e3a52",
+              "report_sha256": "4d40040c9a9f8f4a9a380cfef5f5e5c582db1a924da9f7c61174fc3d35c76742",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/manifest.json"
+    },
+    {
+      "id": "C3X16",
+      "package_sha256": "e4de59139bbffb052d21ed912f9d5a5a953d3c2058bac150c98a236ddcdd74e9",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional",
+              "run_intent": true,
+              "responses": 9,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional/public_score.json",
+                "sha256": "59cbe7f7cb418c4b669cd228f0f48ba196136a34290351f8ed3205c2e43d854b",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 9,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/professional/submission.zip",
+              "submission_sha256": "9c7ae5d4f69e889620fe9c05212c6ec77283036b7e12ed49a51ffdb4467bd5f8",
+              "report_sha256": "3f6a2d3fde8ca83410c8f28511c61827e6ac7b1b1c048bfda8e1badffd753688",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general",
+              "run_intent": true,
+              "responses": 9,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general/public_score.json",
+                "sha256": "beb67798a693f668da22e4564098a75fe0334698a248cc384595e1287ac98e65",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 9,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/general/submission.zip",
+              "submission_sha256": "589edefc6f31a1598322441138f956a9dfd6c338f33050b33f2ff271698932d6",
+              "report_sha256": "3f6a2d3fde8ca83410c8f28511c61827e6ac7b1b1c048bfda8e1badffd753688",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X16/manifest.json"
+    },
+    {
+      "id": "C3X17",
+      "package_sha256": "c9d236f8d49fd721e47064d07c7ded9ad3d988aaa02669267193006c98750645",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake_families.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional/public_score.json",
+                "sha256": "c17e1f913a264c6ba48f6b34306cc786d74172c505991c1d541adbe6d8cc4243",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/professional/submission.zip",
+              "submission_sha256": "e13637ff1b946045cb88eb83164bbf8d3caa78c3b30bd9947915cefb6392c52f",
+              "report_sha256": "d744483fcb245be931280b7f0b0ad6c31f8d35c7424218c4af7ce7ba8286093b",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general",
+              "run_intent": true,
+              "responses": 9,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general/public_score.json",
+                "sha256": "3178469c16009c7f9958d40eefdd79c999207c2166d6e990a0c914c2e5e9538a",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 9,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/general/submission.zip",
+              "submission_sha256": "d46efb3eedf56577b0d35a6fc926e37e9c91292def7f2ae5c1fe7d107022a938",
+              "report_sha256": "1160c0e8d80e1bd9c9717a61b525a00d0fa5091d0d066d76000d5d3e48c3b027",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X17/manifest.json"
+    },
+    {
+      "id": "C3X18",
+      "package_sha256": "4654c104d2e53f591286ffcee4b85c0a27677811bf5adb26852622e38a43d6a0",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional/public_score.json",
+                "sha256": "7a8ad29a859afade3d8ba7ab16d6f7ccb2880f6fa32261f906413f43082d8885",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/professional/submission.zip",
+              "submission_sha256": "3bef83712e04f5edc47fc4b1d83111931213631ae2bb4ed3590857eee0819ee7",
+              "report_sha256": "9a9545ea1436e30ddb142f9d9806f959b814a089d03525bcc1c57002e78394e8",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general/public_score.json",
+                "sha256": "3cc657b0692877be60eeba195c154ef75a53fbbe07e4990076efc182196ad4cb",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/general/submission.zip",
+              "submission_sha256": "fa9a304fb18a640a668496704393b010215d368278ca5cd3ae6b0f6818f4e683",
+              "report_sha256": "9a9545ea1436e30ddb142f9d9806f959b814a089d03525bcc1c57002e78394e8",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X18/manifest.json"
+    },
+    {
+      "id": "C3X19",
+      "package_sha256": "120ddd50b3cc405c26ca7192cc3bb94bf4ff93315baf883d90b8c0812331b8e5",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional/public_score.json",
+                "sha256": "2bdf508225cfd8d17b9567abf9be1a3a11f427d1d3cb323e7ede4c501dc76d85",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/professional/submission.zip",
+              "submission_sha256": "1f5946f9b2731f74da0bd697190dad7b511d558365f227f92569686adeae835a",
+              "report_sha256": "9a9545ea1436e30ddb142f9d9806f959b814a089d03525bcc1c57002e78394e8",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general",
+              "run_intent": true,
+              "responses": 14,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general/public_score.json",
+                "sha256": "b1ca160afac90539cf5e8e1df2a33c36b875446412c2cef805217adf1ad7c257",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 14,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/general/submission.zip",
+              "submission_sha256": "c3b9ae75b012b7695fc4c6f8ce30acea8abdc122a89395781c6b20c11cf4b140",
+              "report_sha256": "9a9545ea1436e30ddb142f9d9806f959b814a089d03525bcc1c57002e78394e8",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X19/manifest.json"
+    },
+    {
+      "id": "C3X20",
+      "package_sha256": "0bcd55788f7a8a6537c05a34893747522e7e5ba4cf3eed7b247e02475440ec3c",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional/public_score.json",
+                "sha256": "3d6c6ab9317fcda1d0e2aeece50895011a96497c74b51c9ea292acc171e2def7",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/professional/submission.zip",
+              "submission_sha256": "fdbc10e9a860f5a0f457d3b1c588da3a33e8e8a10e56d7ee503a6b77b250436c",
+              "report_sha256": "d744483fcb245be931280b7f0b0ad6c31f8d35c7424218c4af7ce7ba8286093b",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general/public_score.json",
+                "sha256": "641ccbd41ce61772c861fccda2f1a3f0bad5490c40ffac2eca21b28cc22be9ba",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/general/submission.zip",
+              "submission_sha256": "ff18588144117eb0d5b2c37a78cc81a65cd9b959b120783a8451f3aed853f74e",
+              "report_sha256": "d744483fcb245be931280b7f0b0ad6c31f8d35c7424218c4af7ce7ba8286093b",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X20/manifest.json"
+    },
+    {
+      "id": "C3X21",
+      "package_sha256": "65e1385e090b6ec60467d7554d0da8942800d4042bdf5d82d19d072b613cf8f6",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/intake_families.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional",
+              "run_intent": true,
+              "responses": 7,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional/public_score.json",
+                "sha256": "81ebdc58dfe64a2b82819584c787db5a1a40f5165625131f4018091f4523b393",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 7,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/professional/submission.zip",
+              "submission_sha256": "f801a390d43f84b3b907d6c299465268e43912353699653d3d9f373884f73334",
+              "report_sha256": "edc4c15e436869d9d51cc315a07e751331f932dc4fb53ab76b45bc8d435e81e1",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general/public_score.json",
+                "sha256": "9d467288fd908384bd1bd7389f3fc60ec7f130e83c4ef1a384fc683143f25dce",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/general/submission.zip",
+              "submission_sha256": "af3a572b638e832e33e3a6bc9cf42f49faa4fe602b978c4f4a96ad203b93571d",
+              "report_sha256": "edc4c15e436869d9d51cc315a07e751331f932dc4fb53ab76b45bc8d435e81e1",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X21/manifest.json"
+    },
+    {
+      "id": "C3X22",
+      "package_sha256": "8b1e08efb0f08cbacec9307337dce5dd2b25a9e56a877959e95d4da0c913beab",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional/public_score.json",
+                "sha256": "93e8111e9fa0d8585d002069b36b76a469443252e5b249fa767b3535a103d26b",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/professional/submission.zip",
+              "submission_sha256": "687ce11e2699820857dc1130e00702811b510429f1e9148bcdb8045a73a86a62",
+              "report_sha256": "83545476f6075d88e97b1c002cd9b46c9c544f6fd50698ab3f1b8788a088db1d",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general",
+              "run_intent": true,
+              "responses": 5,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general/public_score.json",
+                "sha256": "d6b55bb68926cebc61be91016ecc21828df08766cf65c355480b819bee59cc36",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 5,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/general/submission.zip",
+              "submission_sha256": "3149328eaf4e04f82f7e8eec779ea22bec75578f3eefa03094b2a0e1e1bb0775",
+              "report_sha256": "3e18461cdef539c5723262a7420c101101a9c619bc4bfe7656f1544b8ce45ce3",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X22/manifest.json"
+    },
+    {
+      "id": "C3X23",
+      "package_sha256": "913a0bfb62c839a6ab85c222010e2dea4aaa35da8d9831d0630050002a4a4d9c",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional",
+              "run_intent": true,
+              "responses": 12,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional/public_score.json",
+                "sha256": "7940a7819185d453b560a3cc6b997162fead9c54f710b7eff7c8f6081f9fb107",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 12,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/professional/submission.zip",
+              "submission_sha256": "446c5dddf1318d277e9132c02be7f98fe6486db3adf615e6f017c1f1c432911a",
+              "report_sha256": "07a212143ff80bc7f8688ee991f021817f7d0a9ff410d4a43f1e669755276d58",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general",
+              "run_intent": true,
+              "responses": 8,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general/public_score.json",
+                "sha256": "4dd716054b937761169d37d5f1583da4862c27735d84c6c21925aad07522d108",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 8,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/general/submission.zip",
+              "submission_sha256": "a333d9833a01a474eec875dc422e2beaf7c625ebff5dfa45116d03d16fcb3842",
+              "report_sha256": "501d387f30d93e0c5258ac04804b4e9fbbdc8eca8a3b6fbffeb6cdd3549375db",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X23/manifest.json"
+    },
+    {
+      "id": "C3X24",
+      "package_sha256": "5323b308d5ab3513fde48683309ff5a00bd7093ded5ffd319d3c3173f9566d69",
+      "intake": true,
+      "selection": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/remaining_variants.json",
+      "arms": [
+        {
+          "arm": "professional",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional/public_score.json",
+                "sha256": "db674af8bed905e653aab7e38640758e15faa6ee5b3fa352b8d2979810d09963",
+                "passed": true
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "pass",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/professional/submission.zip",
+              "submission_sha256": "49c6f13d62d7b56ab42dacd9687806400ad2899501d6c1a54d6f984483dd705b",
+              "report_sha256": "5d7401402f665cc1049c1007fb2187824b1e1135c80ae91dabc103e4cdce72e0",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": true,
+          "final_pass": true
+        },
+        {
+          "arm": "general",
+          "dispatched": true,
+          "workspace": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general/workspace",
+          "node": null,
+          "attempts": [
+            {
+              "path": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general",
+              "run_intent": true,
+              "responses": 6,
+              "ran": true,
+              "run_exit": 0,
+              "sealed": true,
+              "report_present": true,
+              "research_public_grade": {
+                "file": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general/public_score.json",
+                "sha256": "5106224aedd63183b6fc30458126f098951217d873b0db07f29736e08fc4285f",
+                "passed": false
+              },
+              "research_blind_grade": "not_documented",
+              "maintenance_replay": "fail",
+              "run_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general/provider_ledger/response-0001.bin",
+              "cumulative_requests": 6,
+              "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general/sealed.json",
+              "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/general/submission.zip",
+              "submission_sha256": "ca22563f3cf32e80d018a7496777e687de1132ad11a6fcaf70cea31215bb6dff",
+              "report_sha256": "fe9ae0796b59ed3b990fb6b8ba45d06971d05094f58c7c83c91d1461aba56613",
+              "grade_agreement": true,
+              "segment": "first"
+            }
+          ],
+          "first_pass": false,
+          "final_pass": false
+        }
+      ],
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X24/manifest.json"
+    }
+  ]
+}

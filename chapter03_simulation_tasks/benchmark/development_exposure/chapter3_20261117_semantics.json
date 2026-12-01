@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "actor": "researcher only",
+  "scenes": [
+    "S11"
+  ],
+  "usage": "raw-pressure semantic claim fixtures and historical observation-definition audit",
+  "scoring_material_read_by_researcher": [
+    "summary.json",
+    "audit_s11_condition.py",
+    "condition_reference_binding.json"
+  ],
+  "model_input_contains_these_materials": false,
+  "scoring_thresholds_exported_to_model_tool": false,
+  "independent_test_claim": false,
+  "record": "research_20261117_offline/semantic_validation.json",
+  "raw_source_status": "unchanged, verified against approved manifest"
+}

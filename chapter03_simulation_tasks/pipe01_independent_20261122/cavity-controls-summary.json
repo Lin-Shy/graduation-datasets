@@ -1,0 +1,57 @@
+{
+  "task": "CAVITY-MOD-04",
+  "complete_delivery": {
+    "on": {
+      "passed": 0,
+      "denominator": 1,
+      "reason": "README missing"
+    },
+    "off": {
+      "passed": 0,
+      "denominator": 1,
+      "reason": "0/U and 0/p replaced by native initialized files; uploaded text identity fails"
+    }
+  },
+  "seals": {
+    "on": {
+      "exit": 1,
+      "requests": 50,
+      "tokens_reported": 1011624,
+      "unknown_usage": 0,
+      "archive_sha256": "3a8554c1a88851578c04fecaef5baef80689f012558c3d02052bb0c0fbee7b2e",
+      "money": null
+    },
+    "off": {
+      "exit": 0,
+      "requests": 45,
+      "tokens_reported": 954745,
+      "unknown_usage": 0,
+      "archive_sha256": "8cb600692787cfa1a1c0efd58fa619c294adfb540ff57f48d1b09b1b0ab2a2c6",
+      "money": null
+    }
+  },
+  "total_requests": 95,
+  "tokens": 1966369,
+  "unknown_usage": 0,
+  "final_fields_byte_equal": {
+    "U": true,
+    "p": true
+  },
+  "core_metrics_both_pass": true,
+  "replay_bytes_equal_both": true,
+  "manifest_tool_calls": 0,
+  "guard_blocks": 0,
+  "polling_simulation_extra_tool_calls": 2,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "acceptance_rule_source": "existing cavity_agent/pair_verify.py normalized-byte assertion; physical equivalence reported separately",
+  "acceptance_rule_source_sha256": "b594418736a420b251f5b0d53643291afcf09f79244fcb22a4e53ca932d0f5eb",
+  "index_binding_pending": false,
+  "index_sha256": "01ced1784d52b14cbc24923ecd08e5f52395c2db8ffd179c19baf1e95adf5fde",
+  "implementation_sha256": "1f81ca85a4f4a4b24968df1822d4895614e845c2830213321ac1375954041c09",
+  "model_interface_independently_verified": true,
+  "total_node_elapsed_seconds": 20,
+  "unused_requests_not_transferred": 5,
+  "candidate_promoted": false,
+  "polling_cost_scope": "The fifth read already observes COMPLETED; the sixth call checks original-shell recovery. +2 is the predefined full recovery sequence, not a minimum recovery cost."
+}

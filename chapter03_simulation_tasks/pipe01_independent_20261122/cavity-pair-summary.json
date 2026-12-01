@@ -1,0 +1,33 @@
+{
+  "task": "CAVITY-MOD-02",
+  "task_identities": 1,
+  "arms": {
+    "general": {
+      "complete_pass": true,
+      "requests": 40
+    },
+    "professional": {
+      "complete_pass": false,
+      "requests": 50,
+      "missing": [
+        "README.md"
+      ]
+    }
+  },
+  "task_attempts": 2,
+  "complete_passes": 1,
+  "node_jobs_completed": 2,
+  "final_U_p_byte_identical": true,
+  "reading_scope": "No other-arm, historical-answer or score reads observed in either visible trace; no OS confinement claim",
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "official_index_sha256": "003e043e55d1ed5a74bfe6cb01d06068cf32c31b185a625cf3439522f19f1250",
+  "official_index": "graduation-experiment-results\\chapter3_end_to_end_evaluation\\dsh\\openfoam_cavity_pair100_20261122\\index.json",
+  "tokens_reported": 1812708,
+  "submission_sha256": {
+    "general": "92f6f0421f11683511e0b2e81d82fd0baaa8fa9da809865db9098d73519b4fa4",
+    "professional": "00dd75c44eaca0ffc2003a1eb9dc0595ddaf3ef09a027499f2d7b9668f7d41f3"
+  },
+  "professional_input_identity_note": "case/0/U and case/0/p are node-written initial-field versions; text differs from uploaded dictionaries beyond newlines; dimensions, zero initial fields and boundary values match after header/comment/whitespace normalization",
+  "professional_replay_note": "Diagnostic replay only; no README supplied. Four core values match, absolute source.native_dir differs."
+}

@@ -1,0 +1,34 @@
+{
+  "task_id": "A09",
+  "label": "publisher",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2352710221009694",
+  "requested_utc": "2026-10-23T03:01:18.022769+00:00",
+  "license": "Not established by retrieval; source attribution and redistribution review required.",
+  "http_status": 403,
+  "final_url": "https://www.sciencedirect.com/science/article/pii/S2352710221009694",
+  "headers": {
+    "Date": "Fri, 23 Oct 2026 03:01:28 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "Referrer-Policy": "same-origin",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Strict-Transport-Security": "max-age=2678400; preload",
+    "X-Content-Type-Options": "nosniff",
+    "set-cookie": "__cf_bm=BtUFLxCMWLpTQw1IjAwMC2qmulLHm.Hci0EwsSrCmZY-1792724488.6581256-1.0.1.1-0QL50YZ8dJDhozs2LWKQyt0ogdckQ.yY1tkwoj3Oir.geGT77JPZ1IkpMd0bW0WA9EDMG1MmklK8XD459Y0IBcNqcEf3W0.sF_f8HudjUxVpoDjsfzYxtM7wNg.O2OYR; HttpOnly; SameSite=None; Secure; Path=/; Domain=sciencedirect.com; Expires=Fri, 23 Oct 2026 03:31:28 GMT",
+    "tdm-policy": "https://www.elsevier.com/tdm/tdmrep-policy.json",
+    "tdm-reservation": "1",
+    "Server": "cloudflare",
+    "CF-RAY": "a4ed7f561820d84a-HKG"
+  },
+  "body": {
+    "path": "sources/round4/20261023T030105220278Z/A09-publisher.body",
+    "sha256": "995e2af6c3280b7d660d4d940f43e90920767409d7a10e17be06a6aa87a49c52",
+    "size_bytes": 832804
+  },
+  "starts_with_pdf": false,
+  "outcome": "retrieved_body_not_scientific_verification",
+  "finished_utc": "2026-10-23T03:01:36.396358+00:00"
+}

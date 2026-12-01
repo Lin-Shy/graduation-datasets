@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-nmse",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/nmse_report.py",
+  "accessed_at": "2026-10-21T13:36:30.033511+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/nmse_report.py",
+  "path": "sources/downloaded/foam-nmse.txt",
+  "size_bytes": 4338,
+  "sha256": "cff2eaa93952efce0183cf1c71071944284b8cbaa41cd08b842504141ef796c5",
+  "content_type": "text/plain; charset=utf-8"
+}

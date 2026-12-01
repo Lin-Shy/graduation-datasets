@@ -1,0 +1,44 @@
+{
+  "scope": "operator-authored full OpenFOAM infrastructure chain",
+  "solve_attempts": 2,
+  "successful_solve_attempts": 1,
+  "cavity_total_jobs_including_readiness": 4,
+  "agent_autonomous_success_measured": false,
+  "flow_accuracy_against_independent_reference_verified": false,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "rows": [
+    {
+      "run": "openfoam_cavity_solve_20261122",
+      "job": "9259212",
+      "scheduler": "FAILED",
+      "pipeline_exit": "1",
+      "time_step_entries": 1,
+      "archive_sha256": "ab03687471e5b7e9d76d9816660eb4f73b43dceb3c9594e8c6009013f63fff36",
+      "solver_completed": false
+    },
+    {
+      "run": "openfoam_cavity_solve_20261122_r2",
+      "job": "9259284",
+      "scheduler": "COMPLETED",
+      "pipeline_exit": "0",
+      "time_step_entries": 100,
+      "archive_sha256": "c381134fcbc21cc2bc4c94966f93a11fb025ac6949baac4c5b667eed1b450e97",
+      "fields": {
+        "U": {
+          "cells": 400,
+          "min": -0.3686124422,
+          "max": 0.8526666609
+        },
+        "p": {
+          "cells": 400,
+          "min": -4.366660317,
+          "max": 4.848535175
+        }
+      },
+      "final_time": 0.5,
+      "delivery_fields_match": true,
+      "solver_completed": true
+    }
+  ]
+}

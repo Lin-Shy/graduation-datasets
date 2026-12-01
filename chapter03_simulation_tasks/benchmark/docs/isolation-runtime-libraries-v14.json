@@ -1,0 +1,44 @@
+{
+  "purpose": "Scotch dependency directory added read-only; no tutorial/case/reference data admitted",
+  "library_files": [
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libptscotch.so",
+      "sha256": "3b4f9da31a91543d3a1496830e82c05c9e59dcc29eaf437a942e91ebbb73c4d2"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libptscotcherr.so",
+      "sha256": "b9db8f852a89e07388a0331f40ce03a74c372bd050448e7415eaa8cb49253fb5"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libptscotcherrexit.so",
+      "sha256": "ba98147856b4b5dc0c03ba35b0903f9256992b7ca4ab9fe47a3b1b1df9dbc724"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libptscotchparmetis.so",
+      "sha256": "c319e791a756d8dac4b714e1b57134c99d14b74ff5c84d9970f25aa2363beb7b"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libscotch.so",
+      "sha256": "6f56c565788e7cc097fc81e8058ca50c92296d7e682b44d91be1f923dd6e7595"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libscotcherr.so",
+      "sha256": "26d011d43f3c6fe837f66a0e0c0f5bcd841a56f24b5103f80642d31241c39e49"
+    },
+    {
+      "path": "/data/OpenFOAM/ThirdParty-9/platforms/linux64GccDPInt32/lib/openmpi-system/libscotcherrexit.so",
+      "sha256": "96aeac8bc73fbada9095474f79adde394fd2bb25121f87e94bc5557452cc7d40"
+    }
+  ],
+  "launcher_sha256": "40cebdf02c726ec3d3c36b809309ba981d1511ac72cad99dbfde4dceb310a20c",
+  "harnesses": [
+    {
+      "path": "check_linux_isolation.py",
+      "sha256": "30f9a0b173602f9757a686966c479a71038449644fed76e735efd8c75198d9b4"
+    },
+    {
+      "path": "check_sandbox_dynamic.py",
+      "sha256": "14afea451cd44fa3cb9e9a8705a3a5dffbd1b1abcd2bcea083a708328e5f8819"
+    }
+  ]
+}

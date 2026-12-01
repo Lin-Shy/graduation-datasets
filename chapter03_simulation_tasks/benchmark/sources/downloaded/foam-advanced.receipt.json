@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-advanced",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_advanced.json",
+  "accessed_at": "2026-10-21T13:36:27.728412+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_advanced.json",
+  "path": "sources/downloaded/foam-advanced.txt",
+  "size_bytes": 321050,
+  "sha256": "2e97ce1bd1444909000c4c6337c187c2237b7cdd81c3e2ef9f0ab8c0ea10c22b",
+  "content_type": "text/plain; charset=utf-8"
+}

@@ -1,0 +1,23 @@
+{
+  "sample_id": "C3-DEV-FF-001",
+  "date": "2026-11-02",
+  "scope": "single end-to-end development sample",
+  "task_specification": "prepared",
+  "public_inputs": "prepared",
+  "acceptance_specification": "prepared",
+  "reference_accuracy_gate": "blocked",
+  "agent_executed": true,
+  "new_solver_executed": true,
+  "solver_modified": false,
+  "formal_ready": false,
+  "original_tasks_modified": false,
+  "reference_audit_verdict": "engineering_only_accuracy_blocked",
+  "agent_execution_status": "model_anomaly_stop",
+  "agent_execution_evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/development_samples/b01_2_dsh/README.md",
+  "new_solver_execution_evidence": "run_20261102_v11/remote_result/submission/logs/06.blastFoam.log; operator_model_stop.json",
+  "accuracy_scoring": false,
+  "conditions": "fail",
+  "case_conditions": "pass",
+  "completion": "fail_or_incomplete",
+  "delivery": "incomplete"
+}

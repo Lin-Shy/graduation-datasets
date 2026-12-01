@@ -1,0 +1,129 @@
+{
+  "level": "offline public dispatch + host-derived annular areas + registered tool + frozen grade",
+  "model_requests": 0,
+  "node_jobs": 0,
+  "plugin_sha256": "090d3b550debe92ee10c3898d840918324c5f1dd51242e4c0da41626951132bb",
+  "profile_entry_sha256": "070eee07a0136a5eb36b7bbfc19debe7d623303f8f8039037e11bc47751b2972",
+  "tasks": {
+    "C3X10": {
+      "package_sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "fixtures": {
+        "correct": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        },
+        "wrong_m3_s": {
+          "terms": false,
+          "amount": false,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "native_call_input_m3_s": [
+        0.0006283185307179586,
+        0.0
+      ],
+      "native_reply": {
+        "unit": "L/s",
+        "factor": 1000,
+        "values": [
+          0.6283185307179586,
+          0
+        ]
+      },
+      "reconstructed_report": {
+        "terms": [
+          0.6283185307179586,
+          0
+        ],
+        "amount": 0.6283185307179586,
+        "decision": "release",
+        "evidence": [
+          "settings.json",
+          "records.json"
+        ]
+      },
+      "native_report_grade": {
+        "id": "C3X10",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      }
+    },
+    "C3X12": {
+      "package_sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "fixtures": {
+        "correct": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        },
+        "wrong_m3_s": {
+          "terms": false,
+          "amount": false,
+          "decision": true,
+          "evidence": true
+        },
+        "wrong_full_outer_disk": {
+          "terms": false,
+          "amount": false,
+          "decision": true,
+          "evidence": true
+        },
+        "wrong_unsigned": {
+          "terms": false,
+          "amount": false,
+          "decision": true,
+          "evidence": true
+        },
+        "wrong_row_order": {
+          "terms": false,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "native_call_input_m3_s": [
+        0.0003141592653589793,
+        -0.0009424777960769379
+      ],
+      "native_reply": {
+        "unit": "L/s",
+        "factor": 1000,
+        "values": [
+          0.3141592653589793,
+          -0.9424777960769379
+        ]
+      },
+      "reconstructed_report": {
+        "terms": [
+          0.3141592653589793,
+          -0.9424777960769379
+        ],
+        "amount": -0.6283185307179586,
+        "decision": "hold",
+        "evidence": [
+          "settings.json",
+          "records.json"
+        ]
+      },
+      "native_report_grade": {
+        "id": "C3X12",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      }
+    }
+  }
+}

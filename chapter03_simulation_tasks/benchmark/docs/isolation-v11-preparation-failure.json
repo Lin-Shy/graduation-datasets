@@ -1,0 +1,8 @@
+{
+  "stage": "operator_fixture_archive_read_before_sandbox_launch",
+  "failure": "archive member A10/0/alpha.c4 not found",
+  "log_sha256": "117b6c9e5f16d3b721e834e40befe124d5d8be5e063aae6d72b001336d6261d5",
+  "script_sha256": "b1f451cdea0a481f63cdc79c6c67d056d4ff0d399b20cb84d22c2b183cfe4191",
+  "sandbox_or_solver_executed": false,
+  "resolution": "New separate archive of individually hash-verified pristine input files; no native output or old failure overwritten"
+}

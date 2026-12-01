@@ -1,0 +1,11 @@
+{
+  "source_id": "blastfoam-tree",
+  "url": "https://api.github.com/repos/synthetik-technologies/blastfoam/git/trees/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c?recursive=1",
+  "accessed_at": "2026-10-21T13:22:10.799642+00:00",
+  "http_status": 200,
+  "final_url": "https://api.github.com/repos/synthetik-technologies/blastfoam/git/trees/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c?recursive=1",
+  "path": "sources/downloaded/blastfoam-tree.json",
+  "size_bytes": 1411510,
+  "sha256": "75b18dab420b3b029489453a1db1ff0818423d65721864d2a143516e2319f7ca",
+  "content_type": "application/json; charset=utf-8"
+}

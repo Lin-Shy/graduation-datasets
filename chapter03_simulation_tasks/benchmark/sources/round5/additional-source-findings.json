@@ -1,0 +1,29 @@
+{
+  "updated_utc": "2026-10-25T09:46:45.410358+00:00",
+  "A09": {
+    "publisher_url": "https://www.sciencedirect.com/science/article/pii/S2352710221009694",
+    "doi": "10.1016/j.jobe.2021.103111",
+    "preview_supports": [
+      "five full-scale experiments",
+      "33 envelope pressure gauges",
+      "essentially closed isolated building",
+      "gable-side/eave-side charge conditions"
+    ],
+    "full_geometry_source_map_or_pressure_data_acquired": false,
+    "excluded_related_dissertation": {
+      "url": "https://athene-forschung.unibw.de/doc/127854/127854.pdf",
+      "author": "Weifang Xiao",
+      "year": 2019,
+      "title": "Experimental and Numerical Investigations on the Effectiveness of Protective Barriers against Air Blast",
+      "same_as_A09_2021_gable_roof_article": false,
+      "not_downloaded_or_used_to_fill_A09_parameters": true
+    }
+  },
+  "A02_Hexomax_JWL": {
+    "publisher_url": "https://www.dpi-proceedings.com/index.php/ballistics30/article/view/16921",
+    "doi": "10.12783/ballistics2017/16921",
+    "pdf_url_returned_login_HTML": true,
+    "coefficients_acquired": false
+  },
+  "source_policy": "No old source identity is replaced; no access controls bypassed; engineering metadata are not experimental pressure measurements."
+}

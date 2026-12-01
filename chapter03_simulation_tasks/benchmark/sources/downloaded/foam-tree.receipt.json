@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-tree",
+  "url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/git/trees/main?recursive=1",
+  "accessed_at": "2026-10-21T13:22:10.802639+00:00",
+  "http_status": 200,
+  "final_url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/git/trees/main?recursive=1",
+  "path": "sources/downloaded/foam-tree.json",
+  "size_bytes": 419965,
+  "sha256": "98df6e3e2f83de12a2cf8784481b2ca98624906c847bd72d7c24409a1a78249e",
+  "content_type": "application/json; charset=utf-8"
+}

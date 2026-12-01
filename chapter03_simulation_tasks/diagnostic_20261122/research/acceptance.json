@@ -1,0 +1,64 @@
+{
+  "C3X15": [
+    {
+      "terms": true,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    },
+    {
+      "terms": false,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    }
+  ],
+  "C3D01": [
+    {
+      "terms": true,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    },
+    {
+      "terms": false,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    }
+  ],
+  "C3D02": [
+    {
+      "terms": true,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    },
+    {
+      "terms": false,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    }
+  ],
+  "C3D03": [
+    {
+      "terms": true,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    },
+    {
+      "terms": true,
+      "amount": true,
+      "decision": false,
+      "evidence": true
+    },
+    {
+      "terms": false,
+      "amount": true,
+      "decision": true,
+      "evidence": true
+    }
+  ]
+}

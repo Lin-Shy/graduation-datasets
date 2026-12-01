@@ -1,0 +1,9 @@
+{
+  "files": {
+    "graduation-datasets\\chapter02_knowledge_qa\\open\\review\\calibration\\calibration\\calibration_completed_human_labels.json": "7b9a55fc222b6fa10b2611df8006362459b503acb0bafa722ffad2039013248b",
+    "graduation-datasets\\chapter02_knowledge_qa\\open\\review\\calibration\\calibration\\human_labels_validation.json": "6dc8fbfb2e2821b952c498d0e9f47f19fb66cc8db2aa2dc2527273b983e06ef9",
+    "graduation-datasets\\chapter02_knowledge_qa\\open\\review\\calibration\\calibration\\human_review_completion.json": "f1a2ba5d0932cdfb0cd1b0681e24d0c7fbe7fa3ca41afabea8729b40ee7295ee",
+    "graduation-datasets\\chapter02_knowledge_qa\\open\\review\\calibration\\calibration\\item35_review_revision_20261112.json": "d2b0dd53fff715bb308e6f4c7cd8e6bc437391527430e916152587bf494f46e1"
+  },
+  "scope": "Only user-confirmed item 35 F revision and derived validation receipts"
+}

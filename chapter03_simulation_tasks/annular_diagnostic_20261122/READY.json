@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "frozen": true,
+  "chapter": 3,
+  "task_count": 2,
+  "new_instances": 0,
+  "family_count": 1,
+  "source_release": "../expansion_20261121/READY.json",
+  "source_ready_sha256": "d3b46786f1ab0333da35c01265795925a933f2e648c6407005773e83874d8532",
+  "tasks": [
+    {
+      "archive": "packages/C3X10.zip",
+      "family": "pipe",
+      "id": "C3X10",
+      "input_sha256": "e91a2fe56dbfeb56d0906ae0ef280ac0e20834f66cb9c2b9daa72e89db84a05d",
+      "sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 2,
+      "exposure": "previously_dispatched_exact"
+    },
+    {
+      "archive": "packages/C3X12.zip",
+      "family": "pipe",
+      "id": "C3X12",
+      "input_sha256": "4b2481d821c191f76c84e45a90c7bf01660209c65bc2a85fe125f04fce794a63",
+      "sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "split": "development",
+      "stratum": "engineering-readout",
+      "variant": 4,
+      "exposure": "previously_dispatched_exact"
+    }
+  ],
+  "judge_sha256": {
+    "families.py": "20e68a015f089716fac5eedd17f30dadb35e93b293840a824ae5528b73a8c8d5",
+    "pack.py": "a368a297d509c27f919bd8cdbdda540ef276bea27d0c7de1386882a6a43a5647"
+  },
+  "sha256": {
+    "pack.py": "a368a297d509c27f919bd8cdbdda540ef276bea27d0c7de1386882a6a43a5647",
+    "families.py": "20e68a015f089716fac5eedd17f30dadb35e93b293840a824ae5528b73a8c8d5",
+    "research/fixtures.json": "6d08d97ef78c8fb2ba82ee2022061e9de7de34d26b736419e811d36ffb0d7673",
+    "research/accept.py": "99acf18b531603288cf651655ae472c3ddc492b9bd69cfb16457d415cbefae2e"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "requested_url": "https://www.dpi-proceedings.com/index.php/ballistics30/article/view/16921",
+  "captured_utc": "2026-10-25T09:18:34.590465+00:00",
+  "transport_exit_code": 0,
+  "http_and_final_url": "200\nhttps://www.dpi-proceedings.com/index.php/ballistics30/article/view/16921\n",
+  "stderr": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\n  0      0   0      0   0      0      0      0                              0\n  0      0   0      0   0      0      0      0           00:01              0\n100  17903   0  17903   0      0  10577      0           00:01          13951\n100  17903   0  17903   0      0  10576      0           00:01          13951\n100  17903   0  17903   0      0  10576      0           00:01          13951\n",
+  "bytes": 17903,
+  "sha256": "f92bd14e33926a0ce45c515f63eaa3d336b1befffe5037400c11409d21f9edc3",
+  "pdf_signature": false,
+  "scope": "A02 relevant Hexomax JWL paper landing page; no coefficients inferred from abstract",
+  "redistribution_license": "Not established; private research/construction evidence only."
+}

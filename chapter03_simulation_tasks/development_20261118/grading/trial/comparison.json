@@ -1,0 +1,20 @@
+[
+  {
+    "file": "blastFoam_shockTube_rho.eps",
+    "sha256": "800bdcee09de625eae9278ff85555441e6546169e3bb85ae8fed6259b11312c6",
+    "original": "graduation-datasets/raw-corpus/blastfoam/blastFoam_tutorials/blastFoam/shockTube_tabulated/validation/referencePlots/blastFoam_shockTube_rho.eps",
+    "byte_equal": true
+  },
+  {
+    "file": "blastFoam_shockTube_validation_p.eps",
+    "sha256": "58268c939a0bb721272598a8984d09fa3cb43ad6be9fd6392298a3f351f57ed2",
+    "original": "graduation-datasets/raw-corpus/blastfoam/blastFoam_tutorials/blastFoam/shockTube_tabulated/validation/referencePlots/blastFoam_shockTube_validation_p.eps",
+    "byte_equal": true
+  },
+  {
+    "file": "blastFoam_shockTube_validation_Ux.eps",
+    "sha256": "d81e37ee626b02f9dcbf2f078c2b9b978e829845a7d7b77f0c3a09d2ea4426a5",
+    "original": "graduation-datasets/raw-corpus/blastfoam/blastFoam_tutorials/blastFoam/shockTube_tabulated/validation/referencePlots/blastFoam_shockTube_validation_Ux.eps",
+    "byte_equal": true
+  }
+]

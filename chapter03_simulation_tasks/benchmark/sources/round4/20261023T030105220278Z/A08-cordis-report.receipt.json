@@ -1,0 +1,38 @@
+{
+  "task_id": "A08",
+  "label": "cordis-report",
+  "url": "https://cordis.europa.eu/project/id/312718/reporting",
+  "requested_utc": "2026-10-23T03:01:16.505995+00:00",
+  "license": "Not established by retrieval; source attribution and redistribution review required.",
+  "http_status": 200,
+  "final_url": "https://cordis.europa.eu/project/id/312718/reporting",
+  "headers": {
+    "Date": "Fri, 23 Oct 2026 03:01:36 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Vary": "Accept-Encoding",
+    "Cache-Control": "max-age=0, must-revalidate, private",
+    "Expires": "Fri, 23 Oct 2026 03:01:36 GMT",
+    "Set-Cookie": "PHPSESSID=963baf8b7774596b4e87bc9074d9239c; expires=Fri, 23 Oct 2026 11:01:36 GMT; Max-Age=28800; path=/; secure; httponly; samesite=strict",
+    "Link": "</.well-known/api-catalog>; rel=\"api-catalog\"",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Access-Control-Allow-Credentials": "true",
+    "Access-Control-Allow-Header": "Access-Control-Allow-Headers, Origin,Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers",
+    "Access-Control-Allow-Methods": "GET,HEAD,OPTIONS,POST,PUT",
+    "Access-Control-Allow-Origin": "*",
+    "Expect-CT": "max-age=0",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SameOrigin",
+    "X-XSS-Protection": "1; mode=block",
+    "Content-Security-Policy": "default-src https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://ec.europa.eu:443 https://opanalytics.containers.piwik.pro/consent/stats https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu data:; base-uri https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; style-src 'unsafe-inline' https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://europa.eu:443 https://webtools.europa.eu:443; font-src data: https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; img-src data: https://pbs.twimg.com:443 https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://webtools.europa.eu:443 https://webanalytics.europa.eu:443 https://webgate.ec.europa.eu/fpfis/piwik/ https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu https://gisco-services.ec.europa.eu/maps/tiles/; media-src data: https://video.twimg.com:443 https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://webtools.europa.eu:443; script-src 'unsafe-eval' 'unsafe-inline' https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://ec.europa.eu:443 https://webtools.europa.eu:443 https://webanalytics.europa.eu:443 https://webgate.ec.europa.eu/fpfis/piwik/ https://opanalytics.containers.piwik.pro https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu; form-action https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; frame-ancestors https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; object-src 'none'; connect-src https://jackson.webtools.europa.eu/rest/etrans/translate https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://analytics.webanalytics.op.europa.eu/ https://opanalytics.containers.piwik.pro/ https://opanalytics.piwik.pro/ https://gisco-services.ec.europa.eu/api https://webanalytics.europa.eu/piwik.php https://webtools.europa.eu https://europa.eu https://sentry.ingest.ppe.k8s.iisahost.net; frame-src https://webtools.europa.eu/crs/iframe/ https://www.youtube-nocookie.com/embed/ https://europa.eu https://cordis.europa.eu/previewer/preview/ https://www.cordis.europa.eu/previewer/preview/ https://cordis.europa.eu/ https://www.cordis.europa.eu https://audiovisual.ec.europa.eu/embed/index.html https://audiovisual.ec.europa.eu/corporateplayer/index.html https://op.helpdesk.iisahost.net/contact/; report-uri https://cordis.europa.eu/csp-report/report; "
+  },
+  "body": {
+    "path": "sources/round4/20261023T030105220278Z/A08-cordis-report.body",
+    "sha256": "91a35c4287cb1bf0e3f5c87a956c33f66b82f7f19bdc68e84e65829d6e0f4678",
+    "size_bytes": 215943
+  },
+  "starts_with_pdf": false,
+  "outcome": "retrieved_body_not_scientific_verification",
+  "finished_utc": "2026-10-23T03:01:38.493172+00:00"
+}

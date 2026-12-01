@@ -1,0 +1,12 @@
+{
+  "status": "not_evaluable",
+  "formal_scoring_eligible": false,
+  "comparison_kind": "gold_vs_experiment",
+  "data_tier": "R2",
+  "reasons": [
+    "unverified_experimental_physical_match",
+    "unverified_experimental_sensor_mapping",
+    "unverified_experimental_time_basis"
+  ],
+  "metrics": {}
+}

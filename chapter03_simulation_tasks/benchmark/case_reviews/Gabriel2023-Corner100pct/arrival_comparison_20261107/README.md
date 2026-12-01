@@ -2,7 +2,7 @@
 
 两档独立仿真都完整交付 A、B1、B2、B3 的 0–5 ms 压力时程。实验组取 Gabriel 等表 A1 的 14 条非零到达时间，论文数值组取表 6 的四条同尺度 Viper 到达时间。原表试次 2 的 A 与试次 4 的 B3 缺测，两点仍属于独立仿真的必交测点。[实测原表](../sources/table-a1.png) · [Viper 原表](../sources/tables-5-6.png) · [实验与点位](../index.html)
 
-![两档网格的四点到达时间与固定实测和论文参考](arrival_comparison.png)
+![两档网格的四点到达时间与固定实测和论文参考](arrival_comparison_review_20261111.png)
 
 | C 集群作业 | 传波区目标间距 | 实测到达时间 MAPE（14 项） | Viper 到达时间 MAPE（4 项） |
 | --- | ---: | ---: | ---: |

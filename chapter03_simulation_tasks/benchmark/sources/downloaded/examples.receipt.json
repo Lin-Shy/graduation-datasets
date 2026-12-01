@@ -1,0 +1,11 @@
+{
+  "source_id": "examples",
+  "url": "https://www.blastfoam.org/examples/",
+  "accessed_at": "2026-10-21T13:22:27.808390+00:00",
+  "http_status": 200,
+  "final_url": "https://www.blastfoam.org/examples/",
+  "path": "sources/downloaded/examples.html",
+  "size_bytes": 26900,
+  "sha256": "8aeca2e2b946e0fd8cb8b6a47eb7c41a5274c92905d0cc48961bc140c6837d98",
+  "content_type": "text/html; charset=UTF-8"
+}

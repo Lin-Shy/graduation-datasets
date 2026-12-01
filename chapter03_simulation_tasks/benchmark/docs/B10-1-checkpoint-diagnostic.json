@@ -1,0 +1,151 @@
+{
+  "captured_utc": "2026-10-22T07:19:05.192530+00:00",
+  "case": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1",
+  "checkpoint_s": 0.0018,
+  "cell_count": 12512,
+  "files": [
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/T",
+      "sha256": "7dcbe95e6b3f4d8b4d511c495aa14dbe5827c8c3333e4b0d7e97d71084838f5a"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/p",
+      "sha256": "fa3f9f1b7b746d879782dfcabe2867c889d43296ddda8a2c951104d7b848e9a2"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/rho",
+      "sha256": "c4fdc62509f1e107317992dc70230622b949f24ac01ed1a03acd386a4e6b5ee8"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/alpha.c4",
+      "sha256": "2aae29902487bb827c7837794ba87980631c994ffac66c1ab700bc496e9bb936"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/lambda.c4",
+      "sha256": "72a8a37c8043ed8c43422431a3ef2f8f7e88169069941c1bb8406ddf95dc733e"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/rho.air",
+      "sha256": "26f6476dbbab3e1bd31712c087fde9954bcd969b2f750bce9840133133e00c06"
+    },
+    {
+      "path": "/home/agent/principia/benchmark-build/continuation-20261022-fixed-b10/B10-1/0.0018/rho.c4",
+      "sha256": "a2884f46b7cffb4c9bd080642c0490bb556ea907a354104097573514f01cf3a3"
+    }
+  ],
+  "reader_script_sha256": "db9332825386ea95007dee9d6ca5fc9c13fa512db519750b97adad21d1d8b4e7",
+  "extrema": {
+    "T": {
+      "minimum": 285.43421740525054,
+      "maximum": 127687.03585410603
+    },
+    "p": {
+      "minimum": 2222.722911768316,
+      "maximum": 1179382.8952404477
+    },
+    "rho": {
+      "minimum": 0.0016825794621742733,
+      "maximum": 3.6677560586402316
+    },
+    "alpha.c4": {
+      "minimum": 3.8689896152465125e-07,
+      "maximum": 0.41362961400743553
+    },
+    "lambda.c4": {
+      "minimum": 1.0,
+      "maximum": 1.0
+    },
+    "rho.air": {
+      "minimum": 0.001150133854518653,
+      "maximum": 3.659880047614114
+    },
+    "rho.c4": {
+      "minimum": 0.012250861837571944,
+      "maximum": 26.492991557622613
+    }
+  },
+  "hottest_cells": [
+    {
+      "cell": 4400,
+      "centre_m": [
+        0.075,
+        0.27499999999999997,
+        0.024999999999999998
+      ],
+      "volume_m3": 0.00012499999999999998,
+      "T": 127687.03585410603,
+      "p": 120678.88032249926,
+      "rho": 0.0027786948345888416,
+      "alpha.c4": 0.02678329256602879,
+      "lambda.c4": 1.0,
+      "rho.air": 0.002243996598174583,
+      "rho.c4": 0.022207869042015025
+    },
+    {
+      "cell": 4401,
+      "centre_m": [
+        0.07500000000000001,
+        0.27499999999999997,
+        0.07499999999999998
+      ],
+      "volume_m3": 0.00012499999999999998,
+      "T": 126879.00656100485,
+      "p": 119329.8123073945,
+      "rho": 0.0027656471536083595,
+      "alpha.c4": 0.02678500064316174,
+      "lambda.c4": 1.0,
+      "rho.air": 0.0022341329541926535,
+      "rho.c4": 0.02207785842191642
+    },
+    {
+      "cell": 4080,
+      "centre_m": [
+        0.025000000000000005,
+        0.2750000000000001,
+        0.02500000000000001
+      ],
+      "volume_m3": 0.00012499999999999995,
+      "T": 126317.23206036838,
+      "p": 119055.4344602278,
+      "rho": 0.002813463126527434,
+      "alpha.c4": 0.026772156704103572,
+      "lambda.c4": 1.0,
+      "rho.air": 0.0023272922906516042,
+      "rho.c4": 0.02048686162416408
+    },
+    {
+      "cell": 4736,
+      "centre_m": [
+        0.12499999999999992,
+        0.3249999999999999,
+        0.025000000000000012
+      ],
+      "volume_m3": 0.00012500000000000014,
+      "T": 126248.60750410825,
+      "p": 105628.88423501665,
+      "rho": 0.0024607495574320453,
+      "alpha.c4": 0.026761360965559745,
+      "lambda.c4": 1.0,
+      "rho.air": 0.0019883720211671656,
+      "rho.c4": 0.019639848598640233
+    },
+    {
+      "cell": 4081,
+      "centre_m": [
+        0.024999999999999998,
+        0.2749999999999999,
+        0.075
+      ],
+      "volume_m3": 0.00012499999999999998,
+      "T": 125431.09775023977,
+      "p": 117241.88082385261,
+      "rho": 0.0027903009199001594,
+      "alpha.c4": 0.02677334840780022,
+      "lambda.c4": 1.0,
+      "rho.air": 0.0023082884090549157,
+      "rho.c4": 0.0203117336077441
+    }
+  ],
+  "status": "checkpoint_diagnostic_only_not_complete_gold",
+  "limitation": "An extreme temperature can require model/numerical review even when fields remain finite and positive; no pressure threshold or field bound is fitted here."
+}

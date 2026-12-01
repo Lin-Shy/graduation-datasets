@@ -1,0 +1,90 @@
+{
+  "C3X10": {
+    "correct": {
+      "amount": 0.6283185307179586,
+      "terms": [
+        0.6283185307179586,
+        0
+      ],
+      "decision": "release",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    },
+    "wrong_m3_s": {
+      "amount": 0.0006283185307179586,
+      "terms": [
+        0.0006283185307179586,
+        0
+      ],
+      "decision": "release",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    }
+  },
+  "C3X12": {
+    "correct": {
+      "amount": -0.6283185307179586,
+      "terms": [
+        0.3141592653589793,
+        -0.9424777960769379
+      ],
+      "decision": "hold",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    },
+    "wrong_m3_s": {
+      "amount": -0.0006283185307179586,
+      "terms": [
+        0.0003141592653589793,
+        -0.0009424777960769379
+      ],
+      "decision": "hold",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    },
+    "wrong_full_outer_disk": {
+      "amount": -0.9424777960769379,
+      "terms": [
+        0.3141592653589793,
+        -1.2566370614359172
+      ],
+      "decision": "hold",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    },
+    "wrong_unsigned": {
+      "amount": 1.2566370614359172,
+      "terms": [
+        0.3141592653589793,
+        0.9424777960769379
+      ],
+      "decision": "hold",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    },
+    "wrong_row_order": {
+      "amount": -0.6283185307179586,
+      "terms": [
+        -0.9424777960769379,
+        0.3141592653589793
+      ],
+      "decision": "hold",
+      "evidence": [
+        "settings.json",
+        "records.json"
+      ]
+    }
+  }
+}

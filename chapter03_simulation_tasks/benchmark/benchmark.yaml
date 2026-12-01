@@ -1,0 +1,55 @@
+{
+  "name": "BlastFoam-Agent-Bench",
+  "version": "v1.0",
+  "status": "construction_not_official_release",
+  "planned": 30,
+  "levels": {
+    "basic": 20,
+    "advanced": 10
+  },
+  "splits": {
+    "dev": 6,
+    "test": 24
+  },
+  "advanced_reference_policy": "docs_only",
+  "alternative_policy": "docs_and_readonly_tutorials",
+  "split_frozen": false,
+  "split_changes": [
+    {
+      "date": "2026-10-22",
+      "evidence": "splits/construction_family_revision_20261022.json",
+      "reason": "Actual new inputs share the same author Cartesian C4 mother configuration. A01 inDev would cross that construction family intoTest. Group all18 together before formal evaluation.",
+      "mapping_sha256": "90c9881b32843d232379fe2a2fa38e968c753a5a1877c5ac27ff1d3849dbe6ed"
+    }
+  ],
+  "strict_stages": [
+    "C",
+    "M",
+    "E",
+    "O",
+    "P",
+    "N"
+  ],
+  "spec_sha256": "c5f9d010462e407250b2411a5d9faf39e531e44db7acaa284b2193874f030e5d",
+  "design_sha256": "cefc693779ecaf231014c13d01386a6b7318c798e8147fa81e1d19d73b2df9e4",
+  "generated_source": "tools/build_candidates.py",
+  "test_reference_visibility": "evaluator_only",
+  "design_files": {
+    "README.md": "6a14f3694faa6b7e856b2014c1962f1abf5305f2628803e3ce6768d6757ae134",
+    "OVERVIEW.md": "51a63c0bd9bd59ef3fc21ba4ce2967de900732eae08bd12d9b9fb769e3b9265c",
+    "chapters/chapter03.md": "cefc693779ecaf231014c13d01386a6b7318c798e8147fa81e1d19d73b2df9e4",
+    "benchmarks/chapter03.md": "1cb86f4ae977ffe95e6a4b96b58003cf10b9401b0360e1cba08735dc289b6a02"
+  },
+  "construction_revision": "2026-10-22",
+  "continuation_reconcile_tools": [
+    "tools/update_construction_progress.py",
+    "tools/update_parent_evidence.py",
+    "tools/update_source_records.py"
+  ],
+  "milestone_policy": "Physical input freeze precedes real solver generation; full contract and validated Gold require independently reviewed thresholds and numerical sensitivity.",
+  "runtime_isolation_evidence": "docs/isolation-receipt-v14.json",
+  "runtime_isolation_status": "real_attacks_and_operator_lifecycle_passed_formal_task_integration_pending",
+  "runtime_dynamic_code_evidence": "docs/isolation-dynamic-v14.json",
+  "runtime_library_manifest": "docs/isolation-runtime-libraries-v14.json",
+  "runtime_full_lifecycle_evidence": "docs/isolation-lifecycle-v14.json"
+}

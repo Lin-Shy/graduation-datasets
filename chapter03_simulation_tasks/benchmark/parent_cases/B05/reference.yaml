@@ -1,0 +1,208 @@
+{
+  "id": "B05",
+  "name": "单体建筑外部爆炸",
+  "upstream_directory": "tutorials/blastFoam/building3D",
+  "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+  "snapshot": "public/parent_cases/B05/20261022-fixed-b05/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/alpha.c4",
+      "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/p",
+      "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/rho.air",
+      "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/rho.c4",
+      "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/T",
+      "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/0/U",
+      "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/constant/phaseProperties",
+      "sha256": "407027e06e6a45aa9d97844aec915c2502c6eb44e895aa5495b8770d8a75fd00"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/system/blockMeshDict",
+      "sha256": "3216c37686e0872a5cd15b578290a2974a9e77af5bc9275cba75f2abc71eb612"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/system/controlDict",
+      "sha256": "a94386c171d3debe8c7f67da235c98bc61acc21c4b7648e33395b430e6411802"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "public/parent_cases/B05/20261022-fixed-b05/case/system/setFieldsDict",
+      "sha256": "d4f314e66038d7aa99bcf9e85e91c910b53dd8bf4271c6c51100747150699fca"
+    }
+  ],
+  "runnable_verified": true,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "真实完整母案例输出已归档，科学验收仍待完成",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam"
+  ],
+  "source_family_id": "author-c4-cartesian-20261022",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "目录包含 L_Wall.stl；需独立核实几何是否满足单体建筑目标及完整运行。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-fixed-b05/B05-parent",
+    "build_record": "references/construction/20261022-fixed-b05/B05-parent-build.json",
+    "sha256": "f2dd0be957f4fa55a4f6cbc3058a5824ac5f71f8dcd270f83bba305574f885df",
+    "physical_input_identity_sha256": "fa2c0cf3728aa9e7ca440157e3ecb51e0ea9968aa667eb2eff8ec698a655ebe3",
+    "target_time_s": 0.0015
+  },
+  "complete_run_evidence": {
+    "path": "references/runs/20261022-fixed-b05/B05-parent-audit.json",
+    "sha256": "3948b9b8844ee575523d1925e80be588ca063d5baa0e53f81cd404e668cae710"
+  },
+  "semantic_revision_20261022": {
+    "basis": "L_Wall是内部L形建筑；另建外部单体建筑，改变建筑高度/源位置。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B05-1",
+      "B05-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": "parent_cases/snapshots/building3D",
+    "files": [
+      {
+        "path": "parent_cases/snapshots/building3D/0/alpha.c4.orig",
+        "sha256": "7ff5d853cff54b5e6b51f0334c8318f6363db17452875557f13202fba694d979",
+        "size_bytes": 1264
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/0/p.orig",
+        "sha256": "08ea43ada424a25d62ebcffa4914387f4c896b04f3f8f6101d79195e42e05f73",
+        "size_bytes": 1259
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/0/rho.air.orig",
+        "sha256": "673432f5014e4e1ae67f68849b3ec45b77a80205c2cf08ebb60be79a35abdcec",
+        "size_bytes": 1263
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/0/rho.c4.orig",
+        "sha256": "7f429a40d7a2cebb8aa1984fbea9d857d2c964abbf032eb2dc5974d291e60a42",
+        "size_bytes": 1261
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/0/T.orig",
+        "sha256": "0a220e96270ba9167eaf2dd01e428914f486176dae073297b25be2380cabf021",
+        "size_bytes": 1254
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/0/U.orig",
+        "sha256": "2fb52a909d2059136b7ef0cce379be2fa9159acc0ecaf80461dc056a423a3c01",
+        "size_bytes": 1243
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/Allclean",
+        "sha256": "2bbc1730d0bc9a7c465d19ca2878cd0531012e77856accb69af2d5fa17021e02",
+        "size_bytes": 230
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/Allrun",
+        "sha256": "4adcdd258aa089741dcd2cf47a1cd8974b1a679734b9df8b4e18f5a2eb92ad0e",
+        "size_bytes": 715
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/constant/dynamicMeshDict",
+        "sha256": "c4b5cb5443a7e50497526636a36262b60ccdfa37dedcb9afd7a6ccbffa3af72f",
+        "size_bytes": 1098
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/constant/phaseProperties",
+        "sha256": "b088d351e1d95e511affadb2424acd4cc2e8806a2951a56be99dc77e5a8e9afe",
+        "size_bytes": 4107
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/constant/triSurface/L_Wall.stl",
+        "sha256": "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0",
+        "size_bytes": 4493
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/README.md",
+        "sha256": "34cac0ccab18b6628be98ae6075bcd93053ac795355710b9723f9c4f5102b642",
+        "size_bytes": 333
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/blockMeshDict",
+        "sha256": "d95d48595a236d7f0804ab7f05df663a148dca325da9807b67a493bd4d335f44",
+        "size_bytes": 1497
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/controlDict",
+        "sha256": "9163678f42d35ec30f545dd6243d6dff78d7b4524b8279f6a31b6797cf7dca1e",
+        "size_bytes": 1858
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/decomposeParDict",
+        "sha256": "fdea4390fdafc31b1d4008b4a5db1e6866e09d551e76f703842148cc7d004a36",
+        "size_bytes": 1084
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/fvSchemes",
+        "sha256": "4509cdb8f05685c91325b0b932fa11f62aa15f7d7bc6ce79f7545214253729f5",
+        "size_bytes": 1629
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/fvSolution",
+        "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4",
+        "size_bytes": 951
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/setFieldsDict",
+        "sha256": "30d8926264b97e6b62d898d9595a30812d079f0a9e0fe883f73fab9edda46426",
+        "size_bytes": 1393
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/snappyHexMeshDict",
+        "sha256": "af1e1c706f4ff61201c2e8ff658f34284cea28df82b5b7fb8c3f07b46f7420a1",
+        "size_bytes": 4968
+      },
+      {
+        "path": "parent_cases/snapshots/building3D/system/surfaceFeaturesDict",
+        "sha256": "aa3d3b029889ef9086296b33debca789a6eb766863988384008fc2176e52f93a",
+        "size_bytes": 1160
+      }
+    ]
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-fixed-b05/B05-parent-audit.json",
+    "sha256": "3948b9b8844ee575523d1925e80be588ca063d5baa0e53f81cd404e668cae710"
+  },
+  "restart_lineage_evidence": null
+}

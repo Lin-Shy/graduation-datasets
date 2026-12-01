@@ -1,0 +1,88 @@
+[
+  {
+    "run": "pipe_flow_20261120",
+    "arm": "general",
+    "discretize.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    }
+  },
+  {
+    "run": "pipe_flow_20261120",
+    "arm": "professional",
+    "discretize.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    }
+  },
+  {
+    "run": "pipe_flow_round2_20261120",
+    "arm": "general",
+    "discretize.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": "absent"
+  },
+  {
+    "run": "pipe_flow_round2_20261120",
+    "arm": "professional",
+    "discretize.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    }
+  },
+  {
+    "run": "pipe_flow_admission_20261120",
+    "arm": "professional",
+    "discretize.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": "absent"
+  },
+  {
+    "run": "pipe_flow_paired_100_20261122",
+    "arm": "general",
+    "generate_case.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": "absent"
+  },
+  {
+    "run": "pipe_flow_paired_100_20261122",
+    "arm": "professional",
+    "generate_case.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    },
+    "postprocess.py": {
+      "exit": 0,
+      "byte_equal": true,
+      "json_equal": true
+    }
+  }
+]

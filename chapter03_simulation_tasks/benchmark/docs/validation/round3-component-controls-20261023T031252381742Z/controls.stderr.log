@@ -1,0 +1,14 @@
+/data/OpenFOAM/OpenFOAM-9/etc/config.sh/functions: line 45: .: /data/miniconda3/bin/python3: cannot execute binary file
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 1: Component positive/negative controls on a real solver result, not a ready score.: No such file or directory
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 2: from: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 3: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 4: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 5: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 6: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 7: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 8: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 9: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 10: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 11: import: command not found
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 12: syntax error near unexpected token `('
+/home/agent/principia/benchmark-build/round3-evaluator-controls-20261023T031252381742Z/tools/check_real_reference_controls.py: line 12: `ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))'

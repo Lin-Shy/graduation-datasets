@@ -1,0 +1,4 @@
+parent_cases/snapshots/** -text
+sources/downloaded/** -text
+references/experiments/** -text
+*.py text eol=lf

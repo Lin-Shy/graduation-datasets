@@ -1,0 +1,19 @@
+{
+  "benchmark_id": "chapter3-blast-multitier-benchmark-v1",
+  "scorecard_schema": "c3-scorecard-four-group-v1",
+  "batch_summary_schema": "c3-batch-summary-four-group-v1",
+  "total_tasks": 48,
+  "positive_passed": 48,
+  "negative_total": 213,
+  "negative_rejected": 213,
+  "batch_aggregation_verified": true,
+  "mixed_batch_cost_per_solved_check": {
+    "requests_per_solved_task": 16.0,
+    "known_tokens_per_solved_task": 27600.0,
+    "local_wall_seconds_per_solved_task": 7.396,
+    "hpc_requested_core_hours_per_solved_task": 0.366667,
+    "unknown_usage_requests_in_batch": 0
+  },
+  "all_verified": true,
+  "failures": []
+}

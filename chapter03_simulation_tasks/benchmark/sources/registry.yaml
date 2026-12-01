@@ -1,0 +1,2259 @@
+{
+  "version": "1.0.0",
+  "sources": [
+    {
+      "source_id": "blastfoam",
+      "title": "blastFoam 6.2.0",
+      "url": "https://github.com/synthetik-technologies/blastfoam",
+      "source_kind": "repository",
+      "license": "GPL-3.0-or-later",
+      "can_redistribute": true,
+      "verification_status": "verified",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/blastfoam-commit.json",
+          "sha256": "b49d5075344971a46516472e670d773a0550721bd49f801025c98dd82ab066c5",
+          "size_bytes": 6471
+        },
+        {
+          "path": "sources/downloaded/blastfoam-tree.json",
+          "sha256": "75b18dab420b3b029489453a1db1ff0818423d65721864d2a143516e2319f7ca",
+          "size_bytes": 1411510
+        },
+        {
+          "path": "sources/downloaded/blastfoam-license.txt",
+          "sha256": "74e01350ac0c72f8c136ca43c03fede053cfaca93b3acc33c65c9fe060e8eda6",
+          "size_bytes": 71212
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "blastfoam-commit",
+          "url": "https://api.github.com/repos/synthetik-technologies/blastfoam/commits/master",
+          "accessed_at": "2026-10-21T13:22:10.800641+00:00",
+          "http_status": 200,
+          "final_url": "https://api.github.com/repos/synthetik-technologies/blastfoam/commits/master",
+          "path": "sources/downloaded/blastfoam-commit.json",
+          "size_bytes": 6471,
+          "sha256": "b49d5075344971a46516472e670d773a0550721bd49f801025c98dd82ab066c5",
+          "content_type": "application/json; charset=utf-8"
+        },
+        {
+          "source_id": "blastfoam-tree",
+          "url": "https://api.github.com/repos/synthetik-technologies/blastfoam/git/trees/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c?recursive=1",
+          "accessed_at": "2026-10-21T13:22:10.799642+00:00",
+          "http_status": 200,
+          "final_url": "https://api.github.com/repos/synthetik-technologies/blastfoam/git/trees/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c?recursive=1",
+          "path": "sources/downloaded/blastfoam-tree.json",
+          "size_bytes": 1411510,
+          "sha256": "75b18dab420b3b029489453a1db1ff0818423d65721864d2a143516e2319f7ca",
+          "content_type": "application/json; charset=utf-8"
+        },
+        {
+          "source_id": "blastfoam-license",
+          "url": "https://raw.githubusercontent.com/synthetik-technologies/blastfoam/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/COPYING",
+          "accessed_at": "2026-10-21T13:22:10.800641+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/synthetik-technologies/blastfoam/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/COPYING",
+          "path": "sources/downloaded/blastfoam-license.txt",
+          "size_bytes": 71212,
+          "sha256": "74e01350ac0c72f8c136ca43c03fede053cfaca93b3acc33c65c9fe060e8eda6",
+          "content_type": "text/plain; charset=utf-8"
+        }
+      ],
+      "available_form": "simulation_example",
+      "task_ids": [
+        "B01-1",
+        "B01-2",
+        "B02-1",
+        "B02-2",
+        "B03-1",
+        "B03-2",
+        "B04-1",
+        "B04-2",
+        "B05-1",
+        "B05-2",
+        "B06-1",
+        "B06-2",
+        "B07-1",
+        "B07-2",
+        "B08-1",
+        "B08-2",
+        "B10-1",
+        "B10-2"
+      ],
+      "authors_year": "blastFoam developers, 2019–2023",
+      "doi": null,
+      "version": "6.2.0",
+      "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "foambench",
+      "title": "CFDLLMBench / FoamBench",
+      "url": "https://github.com/NLR-Theseus/cfdllmbench",
+      "source_kind": "benchmark",
+      "license": "BSD-3-Clause",
+      "can_redistribute": true,
+      "verification_status": "verified",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/foam-commit.json",
+          "sha256": "5d2e4c23ab9db81ee3038dabfcf12b21484059e4673cdba0132148b2c422d0f8",
+          "size_bytes": 4149
+        },
+        {
+          "path": "sources/downloaded/foam-tree.json",
+          "sha256": "98df6e3e2f83de12a2cf8784481b2ca98624906c847bd72d7c24409a1a78249e",
+          "size_bytes": 419965
+        },
+        {
+          "path": "sources/downloaded/foam-readme.txt",
+          "sha256": "864658cf5609a8bec0a9a5960edc0c518f2a6b5d274476a74f8472768bbea3f2",
+          "size_bytes": 4644
+        },
+        {
+          "path": "sources/downloaded/foam-basic.txt",
+          "sha256": "18e225a44b2c4462e138e21b1d2785a2c3ac841bec5d75a370cf71a2dc6d157f",
+          "size_bytes": 2010277
+        },
+        {
+          "path": "sources/downloaded/foam-advanced.txt",
+          "sha256": "2e97ce1bd1444909000c4c6337c187c2237b7cdd81c3e2ef9f0ab8c0ea10c22b",
+          "size_bytes": 321050
+        },
+        {
+          "path": "sources/downloaded/foam-scores.txt",
+          "sha256": "b9b7f2215db77e6152bcabc10df4f1fa40210d9680c54b4897eb23512fa5253d",
+          "size_bytes": 1701
+        },
+        {
+          "path": "sources/downloaded/foam-nmse.txt",
+          "sha256": "cff2eaa93952efce0183cf1c71071944284b8cbaa41cd08b842504141ef796c5",
+          "size_bytes": 4338
+        },
+        {
+          "path": "sources/downloaded/foam-execution.txt",
+          "sha256": "ba5e07bd92548366a8f1c3b5de32f4901fa71a679419cb23fac3e9469df8fb43",
+          "size_bytes": 3905
+        },
+        {
+          "path": "sources/downloaded/foam-guide.txt",
+          "sha256": "53452f5358f2e1d5f8ccec58b75b738413396874ad4b031f626532b2d87ffaa9",
+          "size_bytes": 4777
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "foam-commit",
+          "url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/commits/main",
+          "accessed_at": "2026-10-21T13:22:10.801641+00:00",
+          "http_status": 200,
+          "final_url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/commits/main",
+          "path": "sources/downloaded/foam-commit.json",
+          "size_bytes": 4149,
+          "sha256": "5d2e4c23ab9db81ee3038dabfcf12b21484059e4673cdba0132148b2c422d0f8",
+          "content_type": "application/json; charset=utf-8"
+        },
+        {
+          "source_id": "foam-tree",
+          "url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/git/trees/main?recursive=1",
+          "accessed_at": "2026-10-21T13:22:10.802639+00:00",
+          "http_status": 200,
+          "final_url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/git/trees/main?recursive=1",
+          "path": "sources/downloaded/foam-tree.json",
+          "size_bytes": 419965,
+          "sha256": "98df6e3e2f83de12a2cf8784481b2ca98624906c847bd72d7c24409a1a78249e",
+          "content_type": "application/json; charset=utf-8"
+        },
+        {
+          "source_id": "foam-readme",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/main/README.md",
+          "accessed_at": "2026-10-21T13:22:10.802639+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/main/README.md",
+          "path": "sources/downloaded/foam-readme.txt",
+          "size_bytes": 4644,
+          "sha256": "864658cf5609a8bec0a9a5960edc0c518f2a6b5d274476a74f8472768bbea3f2",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-basic",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_basic.json",
+          "accessed_at": "2026-10-21T13:36:25.852261+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_basic.json",
+          "path": "sources/downloaded/foam-basic.txt",
+          "size_bytes": 2010277,
+          "sha256": "18e225a44b2c4462e138e21b1d2785a2c3ac841bec5d75a370cf71a2dc6d157f",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-advanced",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_advanced.json",
+          "accessed_at": "2026-10-21T13:36:27.728412+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/Dataset/FoamBench_advanced.json",
+          "path": "sources/downloaded/foam-advanced.txt",
+          "size_bytes": 321050,
+          "sha256": "2e97ce1bd1444909000c4c6337c187c2237b7cdd81c3e2ef9f0ab8c0ea10c22b",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-scores",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/score_calculation.py",
+          "accessed_at": "2026-10-21T13:36:28.811639+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/score_calculation.py",
+          "path": "sources/downloaded/foam-scores.txt",
+          "size_bytes": 1701,
+          "sha256": "b9b7f2215db77e6152bcabc10df4f1fa40210d9680c54b4897eb23512fa5253d",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-nmse",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/nmse_report.py",
+          "accessed_at": "2026-10-21T13:36:30.033511+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/nmse_report.py",
+          "path": "sources/downloaded/foam-nmse.txt",
+          "size_bytes": 4338,
+          "sha256": "cff2eaa93952efce0183cf1c71071944284b8cbaa41cd08b842504141ef796c5",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-execution",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/execution_report.py",
+          "accessed_at": "2026-10-21T13:36:30.872372+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/execution_report.py",
+          "path": "sources/downloaded/foam-execution.txt",
+          "size_bytes": 3905,
+          "sha256": "ba5e07bd92548366a8f1c3b5de32f4901fa71a679419cb23fac3e9469df8fb43",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-guide",
+          "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/README.md",
+          "accessed_at": "2026-10-21T13:36:31.676785+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/README.md",
+          "path": "sources/downloaded/foam-guide.txt",
+          "size_bytes": 4777,
+          "sha256": "53452f5358f2e1d5f8ccec58b75b738413396874ad4b031f626532b2d87ffaa9",
+          "content_type": "text/plain; charset=utf-8"
+        }
+      ],
+      "available_form": "benchmark_definitions",
+      "task_ids": [],
+      "authors_year": "Nithin Somasekharan et al., 2025 v1 / 2026 publication",
+      "doi": null,
+      "version": "current V2; local paper is 2025 v1",
+      "source_commit": "40807ed0c3539561f4f06e513329998b85b5bade",
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "agentbench",
+      "title": "AgentBench (THUDM)",
+      "url": "https://github.com/THUDM/AgentBench",
+      "source_kind": "benchmark",
+      "license": "Apache-2.0",
+      "can_redistribute": true,
+      "verification_status": "verified",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/agentbench-commit.json",
+          "sha256": "0c0ec279caea1514f3b694455003584da3ba9168269a259ccbaf8defb5d282ec",
+          "size_bytes": 14604
+        },
+        {
+          "path": "sources/downloaded/agentbench-readme.txt",
+          "sha256": "1b7d1f1cd7a74ac9497c639324ec342dd3f8769e9c0c4cd2cd92a4eb6740ac98",
+          "size_bytes": 11704
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "agentbench-commit",
+          "url": "https://api.github.com/repos/THUDM/AgentBench/commits/main",
+          "accessed_at": "2026-10-21T13:22:13.013656+00:00",
+          "http_status": 200,
+          "final_url": "https://api.github.com/repos/THUDM/AgentBench/commits/main",
+          "path": "sources/downloaded/agentbench-commit.json",
+          "size_bytes": 14604,
+          "sha256": "0c0ec279caea1514f3b694455003584da3ba9168269a259ccbaf8defb5d282ec",
+          "content_type": "application/json; charset=utf-8"
+        },
+        {
+          "source_id": "agentbench-readme",
+          "url": "https://raw.githubusercontent.com/THUDM/AgentBench/main/README.md",
+          "accessed_at": "2026-10-21T13:22:12.948238+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/THUDM/AgentBench/main/README.md",
+          "path": "sources/downloaded/agentbench-readme.txt",
+          "size_bytes": 11704,
+          "sha256": "1b7d1f1cd7a74ac9497c639324ec342dd3f8769e9c0c4cd2cd92a4eb6740ac98",
+          "content_type": "text/plain; charset=utf-8"
+        }
+      ],
+      "available_form": "split_documentation",
+      "task_ids": [],
+      "authors_year": "Xiao Liu et al., 2023 / ICLR2024",
+      "doi": null,
+      "version": "current FC repository with original v0.2 description",
+      "source_commit": "d1e4a10db08c87075c78972e48ecc182be03e2d5",
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "mendeley",
+      "title": "Pressure measurements from internal/confined blast loading using C-4 charges",
+      "url": "https://data.mendeley.com/datasets/zv7y78twd9/2",
+      "source_kind": "dataset",
+      "license": "CC-BY-4.0",
+      "can_redistribute": true,
+      "verification_status": "verified",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/mendeley.html",
+          "sha256": "4c994397936d9b17e8ab73786d3d9ce5aa8ba6712f0c63baba075edfe05de074",
+          "size_bytes": 127157
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/C4_20g001.txt",
+          "sha256": "a5a85b8ba9ebff3a44e9c5bf1e2e557556408fc9525721de41815cf2d12a967b",
+          "size_bytes": 2161569,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/77384d48-7791-4b86-a937-6945acf006cd/file_downloaded",
+          "publisher_file_id": "77384d48-7791-4b86-a937-6945acf006cd",
+          "publisher_sha256": "a5a85b8ba9ebff3a44e9c5bf1e2e557556408fc9525721de41815cf2d12a967b",
+          "retrieved_at": "2026-10-21T13:30:21.308699+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/C4_20g002.txt",
+          "sha256": "bea97cbaf94e5c5d44b1b964c944fe4c7d80d3f7d9c09836c29cc126750fcefb",
+          "size_bytes": 2151266,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/69452992-78b1-49f5-ad33-56361687e976/file_downloaded",
+          "publisher_file_id": "69452992-78b1-49f5-ad33-56361687e976",
+          "publisher_sha256": "bea97cbaf94e5c5d44b1b964c944fe4c7d80d3f7d9c09836c29cc126750fcefb",
+          "retrieved_at": "2026-10-21T13:30:21.321298+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/C4_20g003.txt",
+          "sha256": "2d6ed3dbb75d1e4851d5d749e1a4796ab92c0f96b681ba5cb7313589403fd47c",
+          "size_bytes": 2148482,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/20e4c990-a0f3-4f8d-858c-801ac151b952/file_downloaded",
+          "publisher_file_id": "20e4c990-a0f3-4f8d-858c-801ac151b952",
+          "publisher_sha256": "2d6ed3dbb75d1e4851d5d749e1a4796ab92c0f96b681ba5cb7313589403fd47c",
+          "retrieved_at": "2026-10-21T13:30:21.318211+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/C4_20g004.txt",
+          "sha256": "4b96ebd2722cc81806ce3410fe2bce220b64e2c0692e256e3c17ddafc427e7e6",
+          "size_bytes": 2129956,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/15ef4a73-2fd2-4ca0-ac75-bfa3a55165e3/file_downloaded",
+          "publisher_file_id": "15ef4a73-2fd2-4ca0-ac75-bfa3a55165e3",
+          "publisher_sha256": "4b96ebd2722cc81806ce3410fe2bce220b64e2c0692e256e3c17ddafc427e7e6",
+          "retrieved_at": "2026-10-21T13:30:43.973807+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/setup_sketch_200mm_1.pdf",
+          "sha256": "29c5f002bc39682dd27b0ec3f87bf029a2d0daeda604af3174ad16cc8cc64d12",
+          "size_bytes": 151006,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/8666c274-fed2-4ff3-98e3-254dcab14759/file_downloaded",
+          "publisher_file_id": "8666c274-fed2-4ff3-98e3-254dcab14759",
+          "publisher_sha256": "29c5f002bc39682dd27b0ec3f87bf029a2d0daeda604af3174ad16cc8cc64d12",
+          "retrieved_at": "2026-10-21T13:30:43.020080+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/Kristoffersen et al - 2024 SW - Semi-confined blast loading.pdf",
+          "sha256": "3acaacff8ae4b44b44e6a38689c69d5ab5da3c99ff21123036a6df83e4e7935b",
+          "size_bytes": 4323788,
+          "url": "https://data.mendeley.com/public-files/datasets/zv7y78twd9/files/cf821c08-09cd-4ca6-9ff2-e521a670ded5/file_downloaded",
+          "publisher_file_id": "cf821c08-09cd-4ca6-9ff2-e521a670ded5",
+          "publisher_sha256": "3acaacff8ae4b44b44e6a38689c69d5ab5da3c99ff21123036a6df83e4e7935b",
+          "retrieved_at": "2026-10-21T13:30:43.949268+00:00",
+          "license": "CC-BY-4.0",
+          "attribution": "Kristoffersen, Martin; Hauge, Knut Ove (2024), Mendeley Data V2, doi:10.17632/zv7y78twd9.2"
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/trigger_and_baseline_audit.json",
+          "sha256": "0ea33e49f296dbebf1b613b8b8aaa72ae6db9253ba64dda3b3583ae1d2c1a37a",
+          "size_bytes": 9164
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/processed_si_v2/lineage.json",
+          "sha256": "a5cd7bbed1ce845389a6543a7ad4d6fb297f10eae36b205f22f2bbd438914d5e",
+          "size_bytes": 6669
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "mendeley",
+          "url": "https://data.mendeley.com/datasets/zv7y78twd9/2",
+          "accessed_at": "2026-10-21T13:22:13.746499+00:00",
+          "http_status": 200,
+          "final_url": "https://data.mendeley.com/datasets/zv7y78twd9/2",
+          "path": "sources/downloaded/mendeley.html",
+          "size_bytes": 127157,
+          "sha256": "4c994397936d9b17e8ab73786d3d9ce5aa8ba6712f0c63baba075edfe05de074",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": false
+        }
+      ],
+      "available_form": "raw_timeseries",
+      "task_ids": [
+        "A03"
+      ],
+      "authors_year": "Kristoffersen & Hauge (dataset, 2024); Kristoffersen et al. (article, 2024)",
+      "doi": "10.17632/zv7y78twd9.2",
+      "version": 2,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [
+        "Di200mm/series1/20g-repeatability"
+      ],
+      "units": {
+        "raw": "s, Bar",
+        "processed": "s, Pa recorded pressure"
+      },
+      "sensor_coordinates": "references/experiments/mendeley-zv7y78twd9-v2/mapping.yaml (candidate)",
+      "pressure_definition": null,
+      "sampling_hz": 500000,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "raw columns Pi02,Pi03,Pi04; Bar -> Pa; no baseline/time fitting",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "kristoffersen",
+      "title": "Semi-confined blast loading: experiments and simulations of internal detonations",
+      "url": "https://doi.org/10.1007/s00193-024-01161-w",
+      "source_kind": "paper",
+      "license": "CC-BY-4.0",
+      "can_redistribute": true,
+      "verification_status": "verified",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/kristoffersen.html",
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "size_bytes": 3038
+        },
+        {
+          "path": "references/experiments/mendeley-zv7y78twd9-v2/raw/Kristoffersen et al - 2024 SW - Semi-confined blast loading.pdf",
+          "sha256": "3acaacff8ae4b44b44e6a38689c69d5ab5da3c99ff21123036a6df83e4e7935b",
+          "size_bytes": 4323788
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "kristoffersen",
+          "url": "https://link.springer.com/article/10.1007/s00193-024-01161-w",
+          "accessed_at": "2026-10-21T13:22:21.455735+00:00",
+          "http_status": 200,
+          "final_url": "https://link.springer.com/article/10.1007/s00193-024-01161-w",
+          "path": "sources/downloaded/kristoffersen.html",
+          "size_bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": true
+        }
+      ],
+      "available_form": "numeric_table_and_figures",
+      "task_ids": [
+        "A03"
+      ],
+      "authors_year": "Kristoffersen & Hauge (dataset, 2024); Kristoffersen et al. (article, 2024)",
+      "doi": "10.1007/s00193-024-01161-w",
+      "version": "2024",
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [
+        "Di200mm/series1/20g-repeatability"
+      ],
+      "units": {
+        "raw": "s, Bar",
+        "processed": "s, Pa recorded pressure"
+      },
+      "sensor_coordinates": "references/experiments/mendeley-zv7y78twd9-v2/mapping.yaml (candidate)",
+      "pressure_definition": null,
+      "sampling_hz": 500000,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "raw columns Pi02,Pi03,Pi04; Bar -> Pa; no baseline/time fitting",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "gavart",
+      "title": "A two-scale approach to widen a predictive blast propagation model around a hemicylindrical obstacle",
+      "url": "https://doi.org/10.1007/s00193-023-01135-4",
+      "source_kind": "paper",
+      "license": "CC-BY-4.0 (publisher page; PDF not archived)",
+      "can_redistribute": null,
+      "verification_status": "page_verified_fulltext_archive_pending",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/gavart.html",
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "size_bytes": 3038
+        },
+        {
+          "path": "sources/downloaded/gavart-pdf-20261022.html",
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "size_bytes": 3038
+        },
+        {
+          "path": "sources/downloaded/round3-gavart-figure14.png",
+          "sha256": "04a1027fc88f23470282f806a938471f120ba1f308171ab366bb9c38de97ff8b",
+          "size_bytes": 117547
+        },
+        {
+          "path": "sources/downloaded/round3-gavart-fulltext.txt",
+          "sha256": "7c2a71ae2d2679d6a0a5b8e1c1e704e785d84170875705d7e2fd7968447a1ee1",
+          "size_bytes": 36526
+        },
+        {
+          "path": "sources/downloaded/round3-gavart.pdf",
+          "sha256": "32b79beef4caafc1a98bb44974e5b363d9daf47a8f00e439961a8d22d89a4fb9",
+          "size_bytes": 3188638
+        },
+        {
+          "path": "sources/downloaded/round3-gavart.receipt.json",
+          "sha256": "c883c1323133a68618ac4cdfa5189f70ae014e0e46fd5abe27adb9e067e7f3d2",
+          "size_bytes": 205
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/calibration.json",
+          "sha256": "6555888184acef415fe4217c7f4425c673a60b85a85daa5912b73c725fb14db8",
+          "size_bytes": 1028
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_overlay.png",
+          "sha256": "7ecfa8d4c7727ce31b3c1ba8daaa367422c278ea8e0d73191610ee22f7a58063",
+          "size_bytes": 80875
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_quality.json",
+          "sha256": "5d29ad5af0d1d55e461951454d624174d36c0424c318675404d4a060b9368bd2",
+          "size_bytes": 2175
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitized_scalars.csv",
+          "sha256": "8416e809ecc2b3a43b9c275b17cf560360ad89db1efc61e290e61fb6b544db62",
+          "size_bytes": 756
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitized_scalars.png",
+          "sha256": "ecce2140d225434de5896b12b8f8f6da5c44e2bf9fca2be4cb98b098d9562ebd",
+          "size_bytes": 42425
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/extraction_provenance.json",
+          "sha256": "6d09450b8db26d554d66b40ef2b1b122c7b6a3e3dfeacbd8fcef079b86ca8dfb",
+          "size_bytes": 892
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/source_figure.png",
+          "sha256": "e6d2bab45d9b8dd6f12db9347b181c02618d3741e287492f8e1817e4cda24a8e",
+          "size_bytes": 80340
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/source_metadata.json",
+          "sha256": "e42f62d1ff194fe16e29271ee84d1a6c3cccba3300336f0d8958e378b20cb791",
+          "size_bytes": 761
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/vector_markers.json",
+          "sha256": "1e22c28c3ec771e117193b8be706263224b07454106e23062117483cb21e3e0d",
+          "size_bytes": 13539
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart-page3-source-and-sensors.png",
+          "sha256": "39ad23355cb159cd5a2c6a2e16dd234f9b12ba7452ccd89096798c09c0c5c306",
+          "size_bytes": 564253
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart-page4-charge-description.png",
+          "sha256": "ba914d667841b9c0c8bd8e8a2dfaf524a96cfb3d5815b56b8cf3f426aeb4023b",
+          "size_bytes": 835862
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart-page5-scale-table.png",
+          "sha256": "5f9929aeb236a696190bf2101c336c228a75a9aabfd0d655bfbd6dab9878eb2a",
+          "size_bytes": 556393
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart-page8.png",
+          "sha256": "e529d4325a36ee85ef888c134cd3e75fb1213225c03f5c21be8b39a9bd2e2c70",
+          "size_bytes": 466233
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart-page9.png",
+          "sha256": "773f2aea17703a24de673dccf3435750c754b977c9b69770bb4c691f982c18af",
+          "size_bytes": 339620
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "gavart",
+          "url": "https://link.springer.com/article/10.1007/s00193-023-01135-4",
+          "accessed_at": "2026-10-21T13:22:21.588357+00:00",
+          "http_status": 200,
+          "final_url": "https://link.springer.com/article/10.1007/s00193-023-01135-4",
+          "path": "sources/downloaded/gavart.html",
+          "size_bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": true
+        },
+        {
+          "source_id": "gavart-pdf-20261022",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00193-023-01135-4.pdf",
+          "accessed_at": "2026-10-22T03:50:37.932258+00:00",
+          "http_status": 200,
+          "final_url": "https://link.springer.com/content/pdf/10.1007/s00193-023-01135-4.pdf",
+          "path": "sources/downloaded/gavart-pdf-20261022.html",
+          "size_bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": true,
+          "content_verified_as_pdf": false
+        }
+      ],
+      "available_form": "figure_only",
+      "task_ids": [
+        "A02"
+      ],
+      "authors_year": "R. Gavart, S. Trélat, M.-O. Sturtzer, N. Chaumeix, 2023",
+      "doi": "10.1007/s00193-023-01135-4",
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task",
+        "Publisher full text opened via web tool; local HTTP download returned client challenge, not full text. No raw experimental waveform acquired."
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "additional_access_attempt": {
+        "date": "2026-10-22",
+        "url": "https://theses.univ-orleans.fr/public/2023ORLE1104_va.pdf",
+        "result": "Institution maintenance/error response; not a locally obtained thesis PDF"
+      },
+      "round3_continuation": {
+        "date": "2026-10-22",
+        "primary_pdf_verified": true,
+        "primary_pdf": {
+          "path": "sources/downloaded/round3-gavart.pdf",
+          "sha256": "32b79beef4caafc1a98bb44974e5b363d9daf47a8f00e439961a8d22d89a4fb9",
+          "size_bytes": 3188638
+        },
+        "R3_extraction_assets": [
+          {
+            "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/extraction_provenance.json",
+            "sha256": "6d09450b8db26d554d66b40ef2b1b122c7b6a3e3dfeacbd8fcef079b86ca8dfb",
+            "size_bytes": 892
+          }
+        ],
+        "status": "extracted_data_scientific_and_human_review_pending",
+        "formal_experimental_comparison_approved": false,
+        "redistribution": "New figures retained in private review assets; public redistribution requires source-specific license review."
+      },
+      "round3_access_attempts": [
+        {
+          "file": "round3-gavart-figure14.png",
+          "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00193-023-01135-4/MediaObjects/193_2023_1135_Fig14_HTML.png",
+          "status": 200,
+          "content_type": "image/png",
+          "bytes": 117547,
+          "sha256": "04a1027fc88f23470282f806a938471f120ba1f308171ab366bb9c38de97ff8b"
+        }
+      ]
+    },
+    {
+      "source_id": "gajewski",
+      "title": "Experimental study of blast loading behind a building corner",
+      "url": "https://doi.org/10.1007/s00193-020-00936-1",
+      "source_kind": "paper",
+      "license": "CC-BY-4.0 (publisher page; PDF not archived)",
+      "can_redistribute": null,
+      "verification_status": "publisher_table_transcribed_source_dimensions_unresolved",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/gajewski.html",
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "size_bytes": 3038
+        },
+        {
+          "path": "sources/downloaded/gajewski-pdf-20261022.html",
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "size_bytes": 3038
+        },
+        {
+          "path": "references/experiments/gajewski-2020/published_table2.csv",
+          "sha256": "7cdd4f443e5cb03db42621d5ac1f20fc0c00fdec545d2d0bed8fc0f0c15b3b2f",
+          "size_bytes": 1391
+        },
+        {
+          "path": "sources/downloaded/round3-gajewski-figure3.png",
+          "sha256": "8dc62d5c9cb18b259c48e028faaa8a79510576ea58f88eb728c92cde1c0836f1",
+          "size_bytes": 212795
+        },
+        {
+          "path": "sources/downloaded/round3-gajewski-fulltext.txt",
+          "sha256": "d6066d4d0e8d41827c72fc9588480812561b2c47e30d4d2c3dfc6a0aa3a00be9",
+          "size_bytes": 39331
+        },
+        {
+          "path": "sources/downloaded/round3-gajewski.pdf",
+          "sha256": "3d98a7ec06d4b15d05d388e0562a20f6d6e695d623d74ab8d80ecc59f80923b3",
+          "size_bytes": 3174939
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/calibration.json",
+          "sha256": "ae9ce6b5e53c4610ca67bcd12c65392cc912429cca9a5dbefc3e52bdb4860183",
+          "size_bytes": 1252
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_overlay.png",
+          "sha256": "ad62365b46daf0aebcb008e0e88ad3c0c6bf10384d215f2b429c613a8feedeed",
+          "size_bytes": 110078
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_quality.json",
+          "sha256": "cc6c8a7129abbd84b27e80a38b00b663d728fc35848ce8a339df91f4cef7538e",
+          "size_bytes": 3124
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+          "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7",
+          "size_bytes": 23098
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.png",
+          "sha256": "682a19eb425507521036ff6f94556894fe50d5f05f47a25974cc56b45f6cdc2a",
+          "size_bytes": 77219
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/extraction_provenance.json",
+          "sha256": "2b5fd651eda804d30f2a6dc3f54f4af2d216417a62053878c8cb68a59b561bad",
+          "size_bytes": 1092
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/pixel_points.csv",
+          "sha256": "fdf990b9b97719413e72ab3b81902e82f120512f21a41b70a844188ad856f08f",
+          "size_bytes": 3015
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_figure.png",
+          "sha256": "eff466bcd7142f6f327722ff0550e880fb49165d09d5243cdcc01df9a526e76e",
+          "size_bytes": 543468
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_metadata.json",
+          "sha256": "aed1858a4099c77c45b6d72027130c3bb21d530608bb48a8bf35f366da3c7991",
+          "size_bytes": 819
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_panel.png",
+          "sha256": "f55887ec841a66cb1ffefa24008421c1377de0e396aec8534631eab6985c8d06",
+          "size_bytes": 109172
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski-figure2-native.jpeg",
+          "sha256": "611487ded224950e75d91bc43021ffaa426204aec08d96cff61675ac897bb17d",
+          "size_bytes": 276782
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski-figure3-native.png",
+          "sha256": "eff466bcd7142f6f327722ff0550e880fb49165d09d5243cdcc01df9a526e76e",
+          "size_bytes": 543468
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski-page3-source-dimensions.png",
+          "sha256": "083d8608efadfcc15a1e00e7766fa53d9b033c1af3ad7ad918ab4fd9b6bd1a61",
+          "size_bytes": 438200
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski-page5.png",
+          "sha256": "d4c44ab313db443f95ae6a13f710906cd023a1909e3291a6d0a0b098637c0298",
+          "size_bytes": 1269225
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski-page6.png",
+          "sha256": "aeb58b5405d8d9b49461c3210a63397b8fcb91231846c8da8252669b7b3b99f5",
+          "size_bytes": 375800
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "gajewski",
+          "url": "https://link.springer.com/article/10.1007/s00193-020-00936-1",
+          "accessed_at": "2026-10-21T13:22:22.361566+00:00",
+          "http_status": 200,
+          "final_url": "https://link.springer.com/article/10.1007/s00193-020-00936-1",
+          "path": "sources/downloaded/gajewski.html",
+          "size_bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": true
+        },
+        {
+          "source_id": "gajewski-pdf-20261022",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00193-020-00936-1.pdf",
+          "accessed_at": "2026-10-22T03:50:37.930257+00:00",
+          "http_status": 200,
+          "final_url": "https://link.springer.com/content/pdf/10.1007/s00193-020-00936-1.pdf",
+          "path": "sources/downloaded/gajewski-pdf-20261022.html",
+          "size_bytes": 3038,
+          "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": true,
+          "content_verified_as_pdf": false
+        }
+      ],
+      "available_form": "published_table_transcribed",
+      "task_ids": [
+        "A04"
+      ],
+      "authors_year": "T. Gajewski, P. W. Sielicki, 2020",
+      "doi": "10.1007/s00193-020-00936-1",
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [
+        "day1-200g-B1-trials1-3"
+      ],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "manual published table transcription; not raw waves",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task",
+        "Publisher full text opened via web tool; local HTTP download returned client challenge, not full text. No raw experimental waveform acquired."
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "round3_continuation": {
+        "date": "2026-10-22",
+        "primary_pdf_verified": true,
+        "primary_pdf": {
+          "path": "sources/downloaded/round3-gajewski.pdf",
+          "sha256": "3d98a7ec06d4b15d05d388e0562a20f6d6e695d623d74ab8d80ecc59f80923b3",
+          "size_bytes": 3174939
+        },
+        "R3_extraction_assets": [
+          {
+            "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/extraction_provenance.json",
+            "sha256": "2b5fd651eda804d30f2a6dc3f54f4af2d216417a62053878c8cb68a59b561bad",
+            "size_bytes": 1092
+          }
+        ],
+        "status": "extracted_data_scientific_and_human_review_pending",
+        "formal_experimental_comparison_approved": false,
+        "redistribution": "New figures retained in private review assets; public redistribution requires source-specific license review."
+      },
+      "round3_access_attempts": [
+        {
+          "file": "round3-gajewski.pdf",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00193-020-00936-1.pdf",
+          "status": 200,
+          "content_type": "application/pdf",
+          "bytes": 3174939,
+          "sha256": "3d98a7ec06d4b15d05d388e0562a20f6d6e695d623d74ab8d80ecc59f80923b3"
+        }
+      ]
+    },
+    {
+      "source_id": "fouchier",
+      "title": "Experimental investigation of blast wave propagation in an urban environment",
+      "url": "https://doi.org/10.1016/j.jlp.2017.06.021",
+      "source_kind": "paper",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "metadata_only",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/fouchier-crossref.json",
+          "sha256": "e03d3cfe0aa386f4980198239f84701d387e6454d200d644ba8ce63695347389",
+          "size_bytes": 6040
+        },
+        {
+          "path": "sources/downloaded/fouchier-conference-web-verification.json",
+          "sha256": "e9f6cb3f6d30dd6e27f4827e4630678b644180364e8d490eb2729f42c5d727d3",
+          "size_bytes": 1712
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "fouchier-crossref",
+          "url": "https://api.crossref.org/works/10.1016/j.jlp.2017.06.021",
+          "accessed_at": "2026-10-21T13:22:23.160573+00:00",
+          "http_status": 200,
+          "final_url": "https://api.crossref.org/works/10.1016/j.jlp.2017.06.021",
+          "path": "sources/downloaded/fouchier-crossref.json",
+          "size_bytes": 6040,
+          "sha256": "e03d3cfe0aa386f4980198239f84701d387e6454d200d644ba8ce63695347389",
+          "content_type": "application/json"
+        },
+        {
+          "source_id": "fouchier-correct",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0950423017303200",
+          "accessed_at": "2026-10-21T13:48:33.131591+00:00",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "fouchier-tamu-20261022",
+          "url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+          "accessed_at": "2026-10-22T04:01:18.915143+00:00",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ],
+      "available_form": "unverified",
+      "task_ids": [
+        "A06",
+        "B08-1",
+        "B08-2"
+      ],
+      "authors_year": "C. Fouchier, D. Laboureur, L. Youinou, E. Lapebie, J.M. Buchlin; 2017",
+      "doi": "10.1016/j.jlp.2017.06.021",
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "continuation_verification": {
+        "date": "2026-10-22",
+        "conference_primary_fulltext_web_verified": true,
+        "local_pdf_downloaded": false,
+        "download_status": 403,
+        "selected_candidate": "configuration4-PartB/RP83; journal-version equivalence and PETN mass remain unresolved"
+      },
+      "round3_access_attempts": [
+        {
+          "file": "round3-fouchier-conference.pdf",
+          "url": "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/content",
+          "status": 403,
+          "content_type": "text/html; charset=UTF-8",
+          "bytes": 5496,
+          "sha256": "066d3b7b6a67ab366f783f4f1ac6d12985cab72c067fc1e96dff740385dac996",
+          "stored_as": "round3-fouchier-conference.denied.html",
+          "actual_pdf": false
+        }
+      ],
+      "round3_limitations": [
+        "Access returned 403; this response is not a verified PDF."
+      ]
+    },
+    {
+      "source_id": "johansson",
+      "title": "Explosion at an intersection in an Urban Environment – Experiments and analyses",
+      "url": "https://research.chalmers.se/publication/203342",
+      "source_kind": "paper",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "primary_pdf_geometry_tables_verified_review_pending",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/johansson.html",
+          "sha256": "aee32a68e4aa8eeb1c6f7564ca335578880130b4feff7fc105d0487c84f2268a",
+          "size_bytes": 25563
+        },
+        {
+          "path": "sources/downloaded/johansson-pdf-20261022.pdf",
+          "sha256": "60e1d44c49cf2f18fc947d032f2c7e9c889229fc0902f5756d889c26734068c2",
+          "size_bytes": 354354
+        },
+        {
+          "path": "sources/downloaded/johansson-pdf-20261022.txt",
+          "sha256": "e954ed14ab28abff00e352ffe718de14859d1e71385da64e2baf3842053621e3",
+          "size_bytes": 48420
+        },
+        {
+          "path": "references/experiments/johansson-2007/location4_table2.csv",
+          "sha256": "f9cc9f3b9aa22340621524577eb00c1c421c2198835dd5bbd5aec2138de6659a",
+          "size_bytes": 419
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/calibration.json",
+          "sha256": "6d28434fd91c50ba41a692fdbc16e67097086f90969c4b0b312c3dfbbafe64d2",
+          "size_bytes": 2621
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_overlay.png",
+          "sha256": "e76aadf8698ba82fa1617226ac35100a438714981276f78811f314b9aab7a376",
+          "size_bytes": 83023
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_quality.json",
+          "sha256": "77422775b5b2f10eec4123e9ef2d31e6e392743ef780d3f483d7c0618f6a520a",
+          "size_bytes": 4159
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.csv",
+          "sha256": "4488ad1c851f1e63780109345907da9bee7d1fb06ff74105b0b9dfd8bbe2aa5d",
+          "size_bytes": 235742
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.png",
+          "sha256": "8f7ce0d49312e5615462edca038a801e48635c6eef60284043e305d4b20d9106",
+          "size_bytes": 85823
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/extraction_provenance.json",
+          "sha256": "ebae65d9208f3d70a1af1801db4fbacee9b6c3f313977f29149ea01af4bd6ac8",
+          "size_bytes": 1903
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/native_path.csv",
+          "sha256": "4dbe219b3673c6dab6afd11f141d9ccaff0a6a857a233d97aeb21aaea01b6108",
+          "size_bytes": 489228
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/pixel_points.csv",
+          "sha256": "a7d526ec69d3a3bafff59acb9808da2c655d504620950bf3f3217a3352a0096e",
+          "size_bytes": 172568
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/pressure_history_si.csv",
+          "sha256": "554e8da989e2271405354a5ee3ced96adefbf2df6ae6005a667e327d86ae19ad",
+          "size_bytes": 121059
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/reference_metadata.json",
+          "sha256": "588b69262496bb4d64a924a58bcc125344171e653c1867a3c845c8df016e4d31",
+          "size_bytes": 4801
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/source_metadata.json",
+          "sha256": "c79a0153c6ed672710311cc873230525fb024b6d34efd9e12840e56f3d77651c",
+          "size_bytes": 822
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/source_panel.png",
+          "sha256": "083b69faaa5d944674b6bb4de121ff751d337dc6f87d3d999b71aba0d016678b",
+          "size_bytes": 80364
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/vector_segments.json",
+          "sha256": "58e84c5d684103160a4758b6d87c116e88a67edb89e2b1ee879d924a7f353bad",
+          "size_bytes": 785932
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/calibration.json",
+          "sha256": "b644c37d8728cd1da47043cc65d796d21e076ccc6c2026010a35cd14cd5764da",
+          "size_bytes": 2187
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_overlay.png",
+          "sha256": "68d0269384b02572e4ae152257bdb0d784ca2be668e9026ecf046bbf6589db5b",
+          "size_bytes": 75607
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_quality.json",
+          "sha256": "86ad580c1645898f4586f2cc07eb357e65a3dec1cbbfb4603a43a3263411c244",
+          "size_bytes": 4175
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.csv",
+          "sha256": "6076efc4024d4d8aacaedc15f1f50b01ef1a157406e75be84631775a910a9b58",
+          "size_bytes": 237939
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.png",
+          "sha256": "a31d624badbedc0b6788d070774bf75ef95eca4a8cd29a69b7a4788eb7801bff",
+          "size_bytes": 87718
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/extraction_provenance.json",
+          "sha256": "807ce51a8e4395abf98233dfd930bae887343a40ab76ec2c913d7bf10513ede9",
+          "size_bytes": 1903
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/native_path.csv",
+          "sha256": "65a1972f078a5e60cf144644f68fd8c5f54775877f7e9a4d63f26195f384f7cd",
+          "size_bytes": 522376
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/pixel_points.csv",
+          "sha256": "d6cf62ddd8b84305eba4335e79a13e4536b75d2a14543b4c1dd63557c0746c33",
+          "size_bytes": 191568
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/pressure_history_si.csv",
+          "sha256": "d1595ef34c36d561c40636e9bf1cba4c327b465fda079b92ad09cc67cda12083",
+          "size_bytes": 122294
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/reference_metadata.json",
+          "sha256": "b541b85192cbfd3f992dff4ff22741164e7f3d0ff79ec63ef619df505b588c94",
+          "size_bytes": 4817
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/source_metadata.json",
+          "sha256": "52b2c3f4fd78cd5a71e908fd34133e01b7f5e6ce6090d05d6699e6b425a8faa6",
+          "size_bytes": 822
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/source_panel.png",
+          "sha256": "53361259cb334004c3c4174c2b58f97219720b693e6d99dc690203e84e3e8bf5",
+          "size_bytes": 73472
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/vector_segments.json",
+          "sha256": "e96a30f0a7bbc8bc0a9410e4822248dc141f7bb6b082ce9f681911f54a83a8ac",
+          "size_bytes": 783030
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/calibration.json",
+          "sha256": "a1997e8502c529cd30117b3bbcaed625e7656adad78c08a59148a2584411f63f",
+          "size_bytes": 2633
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_overlay.png",
+          "sha256": "acfddfbf5a41586c2d5583df21c17e7fea33881eaae6eb69582d800c8bb9a12c",
+          "size_bytes": 85095
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_quality.json",
+          "sha256": "8e25410a7aa05c9aa63887861f214ec6038656538c4bce7a7f9e5b505a886c39",
+          "size_bytes": 4163
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+          "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0",
+          "size_bytes": 230214
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.png",
+          "sha256": "fdd611cb7afc5082f4b08b5cf1429fe34c36a86b61713801e27d950212ff45b8",
+          "size_bytes": 84895
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/extraction_provenance.json",
+          "sha256": "222db533e22042dabab1362bf9f6018c314692306a4bf8391122346d9547345b",
+          "size_bytes": 1903
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/native_path.csv",
+          "sha256": "f19870e89264e55ed555b7afdf48df553142ad1b6ac12e562f45637bcc8e4efe",
+          "size_bytes": 431120
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/pixel_points.csv",
+          "sha256": "786422efa919410fe73d99dfbec9ce9e8718d928865823d7f4c2e0eae864d9df",
+          "size_bytes": 161107
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/pressure_history_si.csv",
+          "sha256": "7981b58632fa9cb0d9dc7153025739fd4239eabd5cab34deea5254cff63b36f8",
+          "size_bytes": 118343
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/reference_metadata.json",
+          "sha256": "21f0ae71925536d504c10675576076c46682b39933589e68bc8d62693859b5f7",
+          "size_bytes": 4805
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/source_metadata.json",
+          "sha256": "2cc92fad219fbbedf1bc655263c8f6288afef5ff2d7ad2ab11c06470d9587309",
+          "size_bytes": 822
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/source_panel.png",
+          "sha256": "1bbd4d4c8b1e6418638f3cad5b1fd3dd774d9ad3a5a249c39164a78e93573857",
+          "size_bytes": 82502
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/vector_segments.json",
+          "sha256": "102be0e8dbe89cee7004893aa5b8bbf044ddee3e4c362c64e4269c24d712b935",
+          "size_bytes": 791073
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/calibration.json",
+          "sha256": "d47d5a5e3a409faad659a52eac3e3c14a65e54d59200a3da1f1b078c2f386bcc",
+          "size_bytes": 2649
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_overlay.png",
+          "sha256": "0db7d637fd4fe07b9c8ec21d10d772599c9b029a4598d2e7d6bb39b4fd7cb3c0",
+          "size_bytes": 82525
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_quality.json",
+          "sha256": "ff1613fadc666b3d016acfbd5350fa68d68e9452fac8335dbb23da622bc33af2",
+          "size_bytes": 4188
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.csv",
+          "sha256": "16b4d59d2514c5a47286b8123ee5bd73fc6159f56bb455c461d7d863cb47e09b",
+          "size_bytes": 229322
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.png",
+          "sha256": "c7a605396f64fdbfd299a882320284cccf6ff4650ae9c12a96576600cbbba762",
+          "size_bytes": 87919
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/extraction_provenance.json",
+          "sha256": "9ddf030caae53433a8cfbec5ef13e91f5bf0db3a5a74475f01c38ca2e78a08f5",
+          "size_bytes": 1903
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/native_path.csv",
+          "sha256": "2f7664e6d4cf9124601552d1b2fe069b964eed62b4166981e53a897b76f44040",
+          "size_bytes": 377896
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/pixel_points.csv",
+          "sha256": "3f29e077f0ebb08400b726de73a2d8212f24e579f63d190da86fbafadca17a46",
+          "size_bytes": 142238
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/pressure_history_si.csv",
+          "sha256": "ad57432b3eaa021a42dafef98d7b134584a36804295a6576c38530cf88bd2add",
+          "size_bytes": 117895
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/reference_metadata.json",
+          "sha256": "045c5e3de93a55bcccda1119a2c511e553789ec4d4581c7d71f0b4bb9c40737e",
+          "size_bytes": 4831
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/source_metadata.json",
+          "sha256": "36fc995e72b04e2853b125b1dbf69a38c77c9f77474cd5c3c481921a107e99bb",
+          "size_bytes": 822
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/source_panel.png",
+          "sha256": "3a34ff3f044eb6b1e80b52614a1a502b5d3442cda31357239ab9604c2a86cd5a",
+          "size_bytes": 80170
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/vector_segments.json",
+          "sha256": "afbfd6effea8a10bc01edf3dd3e6dc7eb28159d334109cf20e7ddce08ad381bb",
+          "size_bytes": 786780
+        },
+        {
+          "path": "references/experiments/round3-digitization/extraction-johansson.stdout.txt",
+          "sha256": "ed01c2d2ea1b92126b671dc2a686613f351dc4e797f4f52ae5efbad2a7bb71c2",
+          "size_bytes": 945
+        },
+        {
+          "path": "references/experiments/round3-digitization/extract_johansson.py",
+          "sha256": "3ca9c5a57dcf66121cede1b398ee286bf021584963c2a887e8bfeb0fe00ccd40",
+          "size_bytes": 13621
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson-page8.png",
+          "sha256": "332b3302381c4ca4e3fe7ae206cfab6bdfbfffd943a322db947bdb065dadd1df",
+          "size_bytes": 355654
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_summary.json",
+          "sha256": "8acf210b16a0191af4214dc6ff1e63c05289d678f2770001dd3a9a9e432d3e37",
+          "size_bytes": 1121
+        },
+        {
+          "path": "references/experiments/round3-digitization/extraction-johansson.stderr.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "johansson",
+          "url": "https://research.chalmers.se/publication/203342",
+          "accessed_at": "2026-10-21T13:22:26.331711+00:00",
+          "http_status": 200,
+          "final_url": "https://research.chalmers.se/publication/203342",
+          "path": "sources/downloaded/johansson.html",
+          "size_bytes": 25563,
+          "sha256": "aee32a68e4aa8eeb1c6f7564ca335578880130b4feff7fc105d0487c84f2268a",
+          "content_type": "text/html; charset=utf-8",
+          "challenge_page": false
+        },
+        {
+          "source_id": "johansson-pdf-20261022",
+          "url": "https://www.msb.se/siteassets/dokument/amnesomraden/krisberedskap-och-civilt-forsvar/befolkningsskydd/skyddsrum/vetenskapliga-artiklar/explosion-at-an-intersection-in-an-urban-environment.pdf",
+          "accessed_at": "2026-10-22T03:50:37.932258+00:00",
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>"
+        }
+      ],
+      "available_form": "full_paper_and_published_table",
+      "task_ids": [
+        "A05"
+      ],
+      "authors_year": "Morgan Johansson, Ola Pramm Larsen, L. Laine, 2007",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": {
+        "boxes": 4,
+        "cube_side_m": 2.3,
+        "gap_m": 2.3,
+        "scale": "1:5"
+      },
+      "condition_ids": [
+        "0.4kg-location4-height0.2m"
+      ],
+      "units": null,
+      "sensor_coordinates": "assets/A05/geometry_and_sensors.json",
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "continuation_download": {
+        "date": "2026-10-22",
+        "method": "PowerShell Invoke-WebRequest using Windows trust store",
+        "url": "https://www.msb.se/siteassets/dokument/amnesomraden/krisberedskap-och-civilt-forsvar/befolkningsskydd/skyddsrum/vetenskapliga-artiklar/explosion-at-an-intersection-in-an-urban-environment.pdf",
+        "status": 200,
+        "pdf_magic_verified": true,
+        "size_bytes": 354354
+      },
+      "round3_continuation": {
+        "date": "2026-10-22",
+        "primary_pdf_verified": true,
+        "primary_pdf": {
+          "path": "sources/downloaded/johansson-pdf-20261022.pdf",
+          "sha256": "60e1d44c49cf2f18fc947d032f2c7e9c889229fc0902f5756d889c26734068c2",
+          "size_bytes": 354354
+        },
+        "R3_extraction_assets": [
+          {
+            "path": "references/experiments/round3-digitization/johansson_location1_BA3L/extraction_provenance.json",
+            "sha256": "ebae65d9208f3d70a1af1801db4fbacee9b6c3f313977f29149ea01af4bd6ac8",
+            "size_bytes": 1903
+          },
+          {
+            "path": "references/experiments/round3-digitization/johansson_location2_BA3L/extraction_provenance.json",
+            "sha256": "807ce51a8e4395abf98233dfd930bae887343a40ab76ec2c913d7bf10513ede9",
+            "size_bytes": 1903
+          },
+          {
+            "path": "references/experiments/round3-digitization/johansson_location3_BB3L/extraction_provenance.json",
+            "sha256": "222db533e22042dabab1362bf9f6018c314692306a4bf8391122346d9547345b",
+            "size_bytes": 1903
+          },
+          {
+            "path": "references/experiments/round3-digitization/johansson_location4_FF02/extraction_provenance.json",
+            "sha256": "9ddf030caae53433a8cfbec5ef13e91f5bf0db3a5a74475f01c38ca2e78a08f5",
+            "size_bytes": 1903
+          }
+        ],
+        "status": "extracted_data_scientific_and_human_review_pending",
+        "formal_experimental_comparison_approved": false,
+        "redistribution": "New figures retained in private review assets; public redistribution requires source-specific license review."
+      }
+    },
+    {
+      "source_id": "brittle",
+      "title": "Blast Propagation in a Geometrically Complex Urban Environment (candidate title; identity unresolved)",
+      "url": "https://core.ac.uk/download/pdf/155787692.pdf",
+      "source_kind": "thesis",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "unverified",
+      "access_verified": false,
+      "verified_at": null,
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/cityscape.html",
+          "sha256": "e8f4cb93f12a5fd732831e05fd4f263819f077dd7b36f29b3f97b0274dfe2b28",
+          "size_bytes": 115587
+        },
+        {
+          "path": "sources/downloaded/cranfield-landing-20261022.html",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "brittle",
+          "url": "https://core.ac.uk/download/pdf/155787692.pdf",
+          "accessed_at": "2026-10-21T13:22:26.331711+00:00",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "cityscape",
+          "url": "https://www.blastfoam.org/examples/cityscape-modeling/",
+          "accessed_at": "2026-10-21T13:36:37.332185+00:00",
+          "http_status": 200,
+          "final_url": "https://www.blastfoam.org/examples/cityscape-modeling/",
+          "path": "sources/downloaded/cityscape.html",
+          "size_bytes": 115587,
+          "sha256": "e8f4cb93f12a5fd732831e05fd4f263819f077dd7b36f29b3f97b0274dfe2b28",
+          "content_type": "text/html; charset=UTF-8",
+          "challenge_page": false
+        },
+        {
+          "source_id": "cranfield-cord-20261022",
+          "url": "https://api.figshare.com/v2/articles/8175026",
+          "accessed_at": "2026-10-22T03:50:37.933257+00:00",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "source_id": "cranfield-landing-20261022",
+          "url": "https://cranfield.figshare.com/articles/dataset/Data_for_Partial_Validation_of_CFD_Blast_Simulation_in_a_Cityscape_Environment_Featuring_Structural_Failure_/8175026",
+          "accessed_at": "2026-10-22T04:01:18.918150+00:00",
+          "http_status": 202,
+          "final_url": "https://cranfield.figshare.com/articles/dataset/Data_for_Partial_Validation_of_CFD_Blast_Simulation_in_a_Cityscape_Environment_Featuring_Structural_Failure_/8175026",
+          "path": "sources/downloaded/cranfield-landing-20261022.html",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "content_type": "text/html; charset=UTF-8",
+          "challenge_page": true,
+          "content_verified_as_pdf": false
+        },
+        {
+          "source_id": "cranfield-datacite-20261022",
+          "url": "https://api.datacite.org/dois/10.17862/cranfield.rd.8175026",
+          "accessed_at": "2026-10-22T07:01:39.333195+00:00",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ],
+      "available_form": "unavailable",
+      "task_ids": [
+        "A07"
+      ],
+      "authors_year": "M. A. Brittle, 2004 (identity unresolved)",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task",
+        "CORE403; conflicting secondhand masters/PhD claims remain unresolved. Do not assert exact thesis identity or real-road reconstruction."
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "reconass",
+      "title": "Simulation of the RECONASS 400kg TNT NEQ Explosive Test",
+      "url": "https://www.blastfoam.org/examples/reconass-explosive-test.md/",
+      "source_kind": "simulation_demonstration",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "page_verified_data_missing",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/reconass.html",
+          "sha256": "07886914c4a01627ca9990d8cfa529a5e66c37200169157ceeae91078d55797c",
+          "size_bytes": 117092
+        },
+        {
+          "path": "sources/downloaded/reconass-asi-20261022.pdf",
+          "sha256": "989b619b8e0680fe6f49fbd0df063fa9038ce7b42156dfb3f8097dd24b4856b8",
+          "size_bytes": 222799
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "reconass",
+          "url": "https://www.blastfoam.org/examples/reconass-explosive-test.md/",
+          "accessed_at": "2026-10-21T13:22:31.777990+00:00",
+          "http_status": 200,
+          "final_url": "https://www.blastfoam.org/examples/reconass-explosive-test.md/",
+          "path": "sources/downloaded/reconass.html",
+          "size_bytes": 117092,
+          "sha256": "07886914c4a01627ca9990d8cfa529a5e66c37200169157ceeae91078d55797c",
+          "content_type": "text/html; charset=UTF-8",
+          "challenge_page": false
+        },
+        {
+          "source_id": "reconass-asi-20261022",
+          "url": "https://www.appliedscienceint.com/wp-content/uploads/2019/02/Case-Study-RECONASS-INACHUS-Open-Air-Blast-Analysis.pdf",
+          "accessed_at": "2026-10-22T04:01:18.916147+00:00",
+          "http_status": 200,
+          "final_url": "https://www.appliedscienceint.com/wp-content/uploads/2019/02/Case-Study-RECONASS-INACHUS-Open-Air-Blast-Analysis.pdf",
+          "path": "sources/downloaded/reconass-asi-20261022.pdf",
+          "size_bytes": 222799,
+          "sha256": "989b619b8e0680fe6f49fbd0df063fa9038ce7b42156dfb3f8097dd24b4856b8",
+          "content_type": "application/pdf",
+          "challenge_page": false,
+          "content_verified_as_pdf": true
+        }
+      ],
+      "available_form": "description_only",
+      "task_ids": [
+        "A08"
+      ],
+      "authors_year": "Synthetik Applied Technologies, 2019",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "xiao",
+      "title": "Investigations of blast loads on a two-storeyed building with a gable roof: Full-scale experiments and numerical study",
+      "url": "https://doi.org/10.1016/j.jobe.2021.103111",
+      "source_kind": "paper",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "metadata_only",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/xiao-crossref.json",
+          "sha256": "0c0832bb6f85222a5e123307e3b85ba152660744ef0fcf099117cd579b4c1d78",
+          "size_bytes": 18956
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "xiao-crossref",
+          "url": "https://api.crossref.org/works/10.1016/j.jobe.2021.103111",
+          "accessed_at": "2026-10-21T13:22:26.330709+00:00",
+          "http_status": 200,
+          "final_url": "https://api.crossref.org/works/10.1016/j.jobe.2021.103111",
+          "path": "sources/downloaded/xiao-crossref.json",
+          "size_bytes": 18956,
+          "sha256": "0c0832bb6f85222a5e123307e3b85ba152660744ef0fcf099117cd579b4c1d78",
+          "content_type": "application/json"
+        }
+      ],
+      "available_form": "unverified",
+      "task_ids": [
+        "A09"
+      ],
+      "authors_year": "Weifang Xiao, Matthias Andrae, Michael Steyerer, Norbert Gebbeken; 2021",
+      "doi": "10.1016/j.jobe.2021.103111",
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "beyer",
+      "title": "Blast Loads Behind Vertical Walls",
+      "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADP005331.xhtml",
+      "source_kind": "report",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "primary_scan_setup_table_verified_scientific_review_pending",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/beyer-archive-metadata.json",
+          "sha256": "3985b5185e1aca10c15bb6c45d796c27354c36236a038555565bc9e45436eed1",
+          "size_bytes": 12905
+        },
+        {
+          "path": "sources/downloaded/beyer-1986-ADP005331.pdf",
+          "sha256": "50b056ffb6ba61ff402e1dc0ca41e58a0a9602568a479c34a27ca85fe842939a",
+          "size_bytes": 2279927
+        },
+        {
+          "path": "sources/downloaded/beyer-1986-ADP005331.txt",
+          "sha256": "e483125694888a9e2973696c82ab8c8d7673c9c0abf02298c443793bd09ddb03",
+          "size_bytes": 35409
+        },
+        {
+          "path": "references/experiments/beyer-1986/table5_test4_no_canopy.csv",
+          "sha256": "e34ce88e410cd5a47b0100090de95b7a8a43e18d1447c7c34f2459c550163a0b",
+          "size_bytes": 3755
+        },
+        {
+          "path": "references/experiments/beyer-1986/primary_source_verification.json",
+          "sha256": "97c1ae12264e54e30339691a664a9f21c81f0f4eb555b26ff200f932d968071c",
+          "size_bytes": 2158
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "beyer",
+          "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADP005331.xhtml",
+          "accessed_at": "2026-10-21T13:22:26.590361+00:00",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        }
+      ],
+      "available_form": "primary_component_paper_and_transcribed_table",
+      "task_ids": [
+        "B04-1",
+        "B04-2",
+        "B10-1",
+        "B10-2"
+      ],
+      "authors_year": "Mary E. Beyer,1986",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task",
+        "ADP005331 is the individual 31-page contribution; AD-A181274 is proceedings volume 1, pp.767–797. NTRL primary page read via web; automated download403."
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "primary_recovery": {
+        "url": "https://archive.org/download/DTIC_ADP005331/DTIC_ADP005331.pdf",
+        "component_accession": "ADP005331",
+        "compilation_accession": "ADA181274",
+        "printed_pages": "767-797",
+        "selected_condition": "Test4/8lbC4/no canopy",
+        "data_comparison_admitted": false
+      }
+    },
+    {
+      "source_id": "joachim",
+      "title": "Airblast Effects Research: Small-Scale Experiments and Calculations",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA367244.pdf",
+      "source_kind": "report",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "primary_scan_identity_geometry_pressure_types_verified_review_pending",
+      "access_verified": false,
+      "verified_at": null,
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/joachim-archive-metadata.json",
+          "sha256": "4cf32aa13106f4cc637c8c1279c5b05053514138bf5356c349b942744ed1dab2",
+          "size_bytes": 24948
+        },
+        {
+          "path": "sources/downloaded/joachim-1999-ADA367244.pdf",
+          "sha256": "970113fd358eafdde5383ee1bb24111f2aed536762c7e6108635ea8fd5286685",
+          "size_bytes": 3481205
+        },
+        {
+          "path": "sources/downloaded/joachim-1999-ADA367244.txt",
+          "sha256": "8dbb43adcc2dac8d83fa4b29e919239b8ebbf82ae55ed08bd3a04d2cd1a335f5",
+          "size_bytes": 95591
+        },
+        {
+          "path": "references/experiments/joachim-1999/tables3-5_0.11kg.csv",
+          "sha256": "c85129502a4f5698ffc51441d5bf1b2f8fd66970c43095432f1642833fc33f0a",
+          "size_bytes": 5737
+        },
+        {
+          "path": "references/experiments/joachim-1999/primary_source_verification.json",
+          "sha256": "d3108c8185156becea95046d2e9c42e60a6760a834dd401c1ffa1bd4e857a536",
+          "size_bytes": 3376
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "joachim",
+          "url": "https://apps.dtic.mil/sti/pdfs/ADA367244.pdf",
+          "accessed_at": "2026-10-21T13:22:27.148350+00:00",
+          "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ],
+      "available_form": "primary_report_and_transcribed_tables",
+      "task_ids": [
+        "B07-1",
+        "B07-2"
+      ],
+      "authors_year": "Charles E. Joachim, Gordon W. McMahon, Christo V. Lunderman, Sharon B. Garner,1999",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping.",
+      "report_number": "SL-99-5",
+      "primary_recovery": {
+        "url": "https://archive.org/download/DTIC_ADA367244/DTIC_ADA367244.pdf",
+        "collection": "DTIC/usgovernmentmirrors",
+        "source_is_original_report": true,
+        "data_comparison_admitted": false,
+        "notes": "Original DTIC403 attempts retained; total/static and long-window mismatch prevent current experiment scoring."
+      }
+    },
+    {
+      "source_id": "erdc",
+      "title": "ERDC Small-Scale High-Explosive Airblast Experiments",
+      "url": "https://www.blastfoam.org/examples/erdc-internal-blast-test/",
+      "source_kind": "simulation_demonstration",
+      "license": "unverified",
+      "can_redistribute": null,
+      "verification_status": "page_verified_data_missing",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/erdc.html",
+          "sha256": "627794507f36f89496651b94f853d533e08506bd79d662a80455c3cfaee23cc6",
+          "size_bytes": 117750
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "erdc",
+          "url": "https://www.blastfoam.org/examples/erdc-internal-blast-test/",
+          "accessed_at": "2026-10-21T13:36:32.719137+00:00",
+          "http_status": 200,
+          "final_url": "https://www.blastfoam.org/examples/erdc-internal-blast-test/",
+          "path": "sources/downloaded/erdc.html",
+          "size_bytes": 117750,
+          "sha256": "627794507f36f89496651b94f853d533e08506bd79d662a80455c3cfaee23cc6",
+          "content_type": "text/html; charset=UTF-8",
+          "challenge_page": false
+        }
+      ],
+      "available_form": "description_only",
+      "task_ids": [
+        "B07-1",
+        "B07-2"
+      ],
+      "authors_year": "Synthetik Applied Technologies, 2019",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Unverified redistribution permission: external reference only; archive metadata/access receipts, no implied data license.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "self-designed",
+      "title": "Benchmark-owned numerical scenarios, no experimental claim",
+      "url": "local:self-designed",
+      "source_kind": "design",
+      "license": "project-owned",
+      "can_redistribute": true,
+      "verification_status": "author_design_inputs_recorded_scientific_validation_pending",
+      "access_verified": false,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [],
+      "access_attempts": [],
+      "available_form": "versioned_case_inputs",
+      "task_ids": [
+        "A01",
+        "A10",
+        "B01-1",
+        "B01-2",
+        "B02-1",
+        "B02-2",
+        "B04-1",
+        "B04-2",
+        "B05-1",
+        "B05-2",
+        "B06-1",
+        "B06-2",
+        "B08-1",
+        "B08-2",
+        "B09-1",
+        "B09-2",
+        "B10-1",
+        "B10-2"
+      ],
+      "authors_year": "Benchmark construction, 2026; not yet validated",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task"
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "foam-agent",
+      "title": "Foam-Agent official repository (related split check only)",
+      "url": "https://github.com/csml-rpi/Foam-Agent",
+      "source_kind": "repository",
+      "license": "MIT",
+      "can_redistribute": null,
+      "verification_status": "readme_verified_commit_rate_limited",
+      "access_verified": true,
+      "verified_at": "2026-10-21",
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/foam-agent-readme.txt",
+          "sha256": "fb2d5a7dbc7f1eb5de5328eec5cb1ab3029e25b0876d3969feac6cb151cb06b7",
+          "size_bytes": 22415
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "foam-agent-readme",
+          "url": "https://raw.githubusercontent.com/csml-rpi/Foam-Agent/main/README.md",
+          "accessed_at": "2026-10-21T13:48:32.208297+00:00",
+          "http_status": 200,
+          "final_url": "https://raw.githubusercontent.com/csml-rpi/Foam-Agent/main/README.md",
+          "path": "sources/downloaded/foam-agent-readme.txt",
+          "size_bytes": 22415,
+          "sha256": "fb2d5a7dbc7f1eb5de5328eec5cb1ab3029e25b0876d3969feac6cb151cb06b7",
+          "content_type": "text/plain; charset=utf-8"
+        },
+        {
+          "source_id": "foam-agent-commit",
+          "url": "https://api.github.com/repos/csml-rpi/Foam-Agent/commits/main",
+          "accessed_at": "2026-10-21T13:48:21.973886+00:00",
+          "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+        }
+      ],
+      "available_form": "description_only",
+      "task_ids": [],
+      "authors_year": "Ling Yue et al., 2025 / current repository update",
+      "doi": null,
+      "version": null,
+      "source_commit": null,
+      "experiment_geometry": null,
+      "condition_ids": [],
+      "units": null,
+      "sensor_coordinates": null,
+      "pressure_definition": null,
+      "sampling_hz": null,
+      "time_zero_definition": null,
+      "window": null,
+      "extract_method": "not_extracted",
+      "limitations": [
+        "source availability does not establish a runnable case, condition match, validated Gold or ready task",
+        "README only examined for split policy; repository commit API returned rate limit403, no pinned commit claim."
+      ],
+      "license_notes": "Retain original attribution and applicable license; no downloaded scripts executed.",
+      "applicability": "Gold required for every task; experimental metrics require independently frozen conditions and mapping."
+    },
+    {
+      "source_id": "blastfoam-historical",
+      "title": "Historical official blastWall and expValidation inputs",
+      "url": "https://github.com/synthetik-technologies/blastfoam/tree/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation",
+      "source_kind": "repository",
+      "license": "GPL-3.0",
+      "can_redistribute": true,
+      "verification_status": "git_commit_and_bytes_verified_not_current_tutorials",
+      "available_form": "historical_case_inputs",
+      "source_commit": "e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb",
+      "task_ids": [
+        "B04-1",
+        "B04-2",
+        "B07-1",
+        "B07-2",
+        "B10-1",
+        "B10-2"
+      ],
+      "limitations": [
+        "Not present at locked solver6.2.0. Legacy EOS schemas require documented migration.",
+        "README citations are not independent verification of experimental scaling or pressure definitions."
+      ],
+      "retrieved_files": [
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/COPYING",
+          "sha256": "6684edea44cb1137939e38b5322cdcb71fb357d9f9259307a3b91bda8685d18f",
+          "size_bytes": 72585
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/provenance.json",
+          "sha256": "2b76c0ceecf545e88e9a6fded88c10e09440a7810ecf19f609ed8052a775c720",
+          "size_bytes": 6582
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/Allclean",
+          "sha256": "bbbb6961a9a47551140db48a176fc35406f55ebea76f9a1a3c82a50f3caef1ff",
+          "size_bytes": 253
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/Allrun",
+          "sha256": "d96554cf3b3c00cc756c75fba8409b176b8f717749f2ef84d73b36eea0e9e718",
+          "size_bytes": 357
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/README.md",
+          "sha256": "a856e361198625996c9312fb7a899dca0ace69df4348f8c50a35a43ce243f89f",
+          "size_bytes": 170
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/alpha.c4.orig",
+          "sha256": "1fd567b7649b90af744667c88bbdc1177fd45edf9eeefbe53c93c3afb81d6d90",
+          "size_bytes": 1138
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/e.orig",
+          "sha256": "96a002fb4b72900443f158a77c1b0e960d89214c3ebbadaf0e4eaae2f0e52bc9",
+          "size_bytes": 1132
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/p.orig",
+          "sha256": "ac1a549e8e67dc38cf87b9d9b4ca7c1ebde306d7b36b84db32fdecba2ce517b9",
+          "size_bytes": 1138
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/rho.air.orig",
+          "sha256": "4cc68b787d8ccffafbee72288ba8e45e3a0a352640103b3139445964f31aea9d",
+          "size_bytes": 1138
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/rho.c4.orig",
+          "sha256": "a9aaa4465161a772606950ba93a18c95db07fc2fab8d9c836046369ca8d144f0",
+          "size_bytes": 1137
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/0/U.orig",
+          "sha256": "67cdb49358b5055edc419e1423a16ecdc3b3ec76d63f6d150965cdb1ae797d9c",
+          "size_bytes": 1214
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/constant/dynamicMeshDict",
+          "sha256": "2ead4f86a202089dbc668936590c019e4ee884b9a4da00f3ca54dfad20606e68",
+          "size_bytes": 1730
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/constant/MieGruneisenEOSProperties",
+          "sha256": "a5b0419fd2b326bd80ac496e673e3896c7f1f24338155cfad3dd9bea608e2d12",
+          "size_bytes": 1603
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/blockMeshDict",
+          "sha256": "d5e36af967c1b8d8c175de77e1f5f895c756b64aceb07043d88135073a7e32fa",
+          "size_bytes": 1657
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/controlDict",
+          "sha256": "37292a55990579e6275ee16c4051e4474d8112d8d1f690ff2f3eca4b7007a923",
+          "size_bytes": 2292
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/decomposeParDict",
+          "sha256": "53367fcec7ea7ff61fbac2ede91f7d8be583a6f564141e07f2622b6ef9c9ab0d",
+          "size_bytes": 1400
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/fvSchemes",
+          "sha256": "1da426f8bd7e76f25ee964a9e77d9e3a0bb7f6481e01070cab9f83acec057d92",
+          "size_bytes": 1548
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/fvSolution",
+          "sha256": "0aa702e4981b19a116772bee7ccb03695d75d5dd5f92b7760e414a5bb9ea73d5",
+          "size_bytes": 1319
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/setFieldsDict",
+          "sha256": "adb53619e8cea104dfc1f9bcd44dd4273373004936b01ce221c00bec09e184ec",
+          "size_bytes": 1750
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/blastWall/system/topoSetDict",
+          "sha256": "77aa3973bd05c4cd6fce794e0e21d87f5cd762f139773a8e78022a188d83aaa8",
+          "size_bytes": 1079
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/Allclean",
+          "sha256": "bbbb6961a9a47551140db48a176fc35406f55ebea76f9a1a3c82a50f3caef1ff",
+          "size_bytes": 253
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/Allrun",
+          "sha256": "c6dd81daf84768c0c9210bd45bef6d8a03144b6478f5e1fe9f8dcb9922fac7b4",
+          "size_bytes": 428
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/README.md",
+          "sha256": "fbe11bdfb4d7dde29e2b0c2f4cfd2120bb96ac69ac1aba4ab8c8048bed0b8a5d",
+          "size_bytes": 319
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/alpha.c4.orig",
+          "sha256": "a2de989c7d0263472b784e369faa0d460f6b607fa0c2bc9521cabf9df905ee66",
+          "size_bytes": 1261
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/e.orig",
+          "sha256": "37c9a8b9630606e0d2b3fc0ee0af55598240d36224fa851e10250350f90749e7",
+          "size_bytes": 1184
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/p.orig",
+          "sha256": "85818dca128558f54995da6ae649e4ba9a1cfee5d86c2a65fd39cc19920701bd",
+          "size_bytes": 2164
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/rho.air.orig",
+          "sha256": "94c8b3d243684e29ab7f3bbcd80e0985c5fe5e85f060f38a06bf6e8fc3eb3337",
+          "size_bytes": 1190
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/rho.c4.orig",
+          "sha256": "19bee3d4fe783367c947fcdd1fe1af0b93caca68d9c2ce474f3b97915d7a6130",
+          "size_bytes": 1189
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/0/U.orig",
+          "sha256": "775a7ce34e1049084b8322706ff7c793b4eadbbbb3031cb912c2a4107f6e845e",
+          "size_bytes": 1265
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/constant/MieGruneisenEOSProperties",
+          "sha256": "33e05a3fdd529f05350b27e49627170985978a208fded4906cdad1997b1485aa",
+          "size_bytes": 1612
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/blockMeshDict",
+          "sha256": "ff4eeb08752c1261ea0c5eb5ff104cd40568d08a8e90f003fc2e589d29a1ec37",
+          "size_bytes": 2824
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/controlDict",
+          "sha256": "8c3a167aa764c02b30092b7c672db97ce2bb5a4a4951f71995c8bb571762e523",
+          "size_bytes": 2304
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/decomposeParDict",
+          "sha256": "5a7abba940cac60cc5c2f1c72f430e9c6095863e6cf331a40b65eb46dea1c9e4",
+          "size_bytes": 1359
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/fvSchemes",
+          "sha256": "024dc3769644b1b57d9d94003377669bc6c154def87fb5181b98eb36377e4e4d",
+          "size_bytes": 1482
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/fvSolution",
+          "sha256": "d5415c05e7c0e95487d6701278661f0c92dff9e3ae72bbc761c2b203a0654828",
+          "size_bytes": 978
+        },
+        {
+          "path": "parent_cases/historical/e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb/validation/expValidation/system/setFieldsDict",
+          "sha256": "2907afd00a8dfd2da61934698260a350885c6fa07b5d56ae43f015e87ea615fc",
+          "size_bytes": 1288
+        }
+      ],
+      "access_attempts": []
+    },
+    {
+      "source_id": "burrows-2021",
+      "title": "Partial Validation of CFD Blast Simulation in a Cityscape Environment Featuring Structural Failure",
+      "authors_year": "Stephanie Jeanne Burrows; Shaun Anthony Forth; Robert Philip Sheldon,2021",
+      "doi": "10.2495/CMEM-V9-N4-365-380",
+      "url": "https://www.iieta.org/node/14069",
+      "source_kind": "paper",
+      "license": "CC-BY-4.0 (publisher page declaration)",
+      "can_redistribute": true,
+      "verification_status": "related_primary_fulltext_verified_not_original_task_source",
+      "access_verified": true,
+      "verified_at": "2026-10-22",
+      "available_form": "primary_paper_figures_not_raw_data",
+      "task_ids": [
+        "A07"
+      ],
+      "retrieved_files": [
+        {
+          "path": "sources/downloaded/burrows-2021-cityscape.pdf",
+          "sha256": "3684fe19202361723a7157589b2c48bfa896aea4f9792082197ccd03cc8e5953",
+          "size_bytes": 2549738
+        },
+        {
+          "path": "sources/downloaded/burrows-2021-cityscape.txt",
+          "sha256": "2a0d9811541c0482e7bcbc4d84d8e0e0d7e4f92adb886320f2ad8ba3db38c137",
+          "size_bytes": 38813
+        },
+        {
+          "path": "sources/downloaded/burrows-2021-figure1.png",
+          "sha256": "1d7f1e7e85cde1428f0952ecc9c596bcbe2b1fd54088c22cd03507870deb8e73",
+          "size_bytes": 384992
+        },
+        {
+          "path": "sources/downloaded/burrows-publisher-20261022.html",
+          "sha256": "766430aa99362b9d0b2e7132b03072d6ee9c506131807675975bac6f82046f69",
+          "size_bytes": 44648
+        },
+        {
+          "path": "references/experiments/burrows-2021/primary_source_verification.json",
+          "sha256": "2cde74f53ab85440f1770734c40663757cd410e5b69e48cde906dd1cc3894d03",
+          "size_bytes": 2563
+        }
+      ],
+      "access_attempts": [
+        {
+          "source_id": "burrows-publisher-20261022",
+          "url": "https://www.iieta.org/node/14069",
+          "accessed_at": "2026-10-22T07:01:43.380629+00:00",
+          "http_status": 200,
+          "final_url": "https://www.iieta.org/node/14069",
+          "path": "sources/downloaded/burrows-publisher-20261022.html",
+          "size_bytes": 44648,
+          "sha256": "766430aa99362b9d0b2e7132b03072d6ee9c506131807675975bac6f82046f69",
+          "content_type": "text/html; charset=utf-8"
+        }
+      ],
+      "limitations": [
+        "Original Brittle identity/degree and geometry remain unconfirmed by an original record.",
+        "No coordinate digitalisation, pressure digitalisation, EOS, original data or matching blastFoam case is claimed.",
+        "A07 is unchanged and blocked; a different experiment cannot silently become its reference."
+      ],
+      "data_comparison_admitted": false,
+      "task_semantic_change_adopted": false
+    }
+  ]
+}

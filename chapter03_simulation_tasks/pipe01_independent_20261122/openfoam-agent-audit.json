@@ -1,0 +1,58 @@
+{
+  "task": "provided-baseline cavity modification",
+  "complete_delivery_pass": true,
+  "requests": 45,
+  "attempts": 1,
+  "jobs": 1,
+  "job_id": "9259535",
+  "cells": 100,
+  "timesteps": 20,
+  "final_time": 0.1,
+  "max_speed_m_s": 0.34792041915755695,
+  "mean_pressure_m2_s2": 0.01765638460704638,
+  "native_files_verified": 33,
+  "input_files_verified": 8,
+  "input_comparison": "newline normalized against submitted payload; native hashes exact",
+  "clean_postprocess_json_equal": true,
+  "archive_sha256": "4852b1c0809760ba6555bccb8f603f4fe3153069d0b5a82c0fa41ee657df1467",
+  "postprocess_sha256": "60353c9d4c1196d7025d059eba2a2946a3542d0e368ba6386e786d7a51b75602",
+  "independent_reference_flow_accuracy_assessed": false,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "task_conditions": {
+    "geometry_m": [
+      0.1,
+      0.1,
+      0.01
+    ],
+    "grid": [
+      10,
+      10,
+      1
+    ],
+    "lid_velocity_m_s": [
+      0.5,
+      0,
+      0
+    ],
+    "fixed_wall_zero_velocity": true,
+    "front_back_empty": true,
+    "initial_internal_velocity_zero": true,
+    "initial_pressure_zero": true,
+    "start_time": 0,
+    "delta_t": 0.005,
+    "end_time": 0.1,
+    "write_interval_steps": 10,
+    "ascii_output": true,
+    "unchanged_physics_pressure_reference_schemes_and_initialization": true
+  },
+  "readme_command_replay": {
+    "exit": 0,
+    "json_equal": true,
+    "byte_equal": true,
+    "newline_normalized_equal": true
+  },
+  "official_index_sha256": "2e17e49a3bf76cdc31415f55883e8d15cbab2d0ace621538485faf8e55dbf108",
+  "official_index_link": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/openfoam_cavity_agent50_20261122/index.json",
+  "tokens_reported": 904161
+}

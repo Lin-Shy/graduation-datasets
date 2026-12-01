@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-22",
+  "split_changed": true,
+  "split_change_evidence": "splits/construction_family_revision_20261022.json",
+  "reason": "Correct documented scenario/input errors while preserving IDs and explosion-physics coverage.",
+  "changes": [
+    {
+      "parent_id": "B01",
+      "basis": "上游freeField有地面与对称边界；改建无地面、无对称的三维全空间开边界场景。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B01-1",
+        "B01-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B02",
+      "basis": "作者设计真实刚性地面反射：分别改变离地高度与水平源位置，旧B02-2改半径原型不用于评分。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B02-1",
+        "B02-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B03",
+      "basis": "保留官方双装药及5e-4s结束时间；两变体分别改变RDX位置与TNT活化阈值；说明性TNT参数未冒称标定。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B03-1",
+        "B03-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B04",
+      "basis": "历史blastWall已恢复；当前小尺度墙为同物理覆盖作者数值候选，尚未认定Beyer实验复现。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B04-1",
+        "B04-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B05",
+      "basis": "L_Wall是内部L形建筑；另建外部单体建筑，改变建筑高度/源位置。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B05-1",
+        "B05-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B06",
+      "basis": "Workshop并不证明多建筑；另建三个建筑并分别改变间距/布局。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B06-1",
+        "B06-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B07",
+      "basis": "从官方历史expValidation恢复轴对称腔体/隧道并迁移字典；现已取得Joachim原报告并区分缩尺/静总压，当前数值测点与5ms窗口仍不匹配原表长时指标。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B07-1",
+        "B07-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B08",
+      "basis": "自建直街两排刚性建筑；改变街宽/建筑高度，不用T型或不同实验工况作为Gold。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B08-1",
+        "B08-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B09",
+      "basis": "自建有有限厚墙、开口及外传播域的房间；无实验误差声明。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B09-1",
+        "B09-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    },
+    {
+      "parent_id": "B10",
+      "basis": "自建双墙、改变间距/源位置，保留3ms窗口；二次反射的事件辨识仍待科学核验。",
+      "scientific_adoption": "pending",
+      "task_ids_preserved": [
+        "B10-1",
+        "B10-2"
+      ],
+      "private_reference_not_public_agent_input": true
+    }
+  ],
+  "advanced_revisions": [
+    {
+      "task": "A01/A10",
+      "change": "Independent 3D box-obstacle / connected two-chamber inputs; author numerical references, no claimed experiment."
+    },
+    {
+      "task": "A01/A10",
+      "change": "Conservative sphere volume fractions in a separate revision after actual source-volume audit; original runs retained, no fitted pressure threshold."
+    },
+    {
+      "task": "A03",
+      "change": "22g C4 numerical source includes explicit author assumption of approx2g cap equivalence; not independently measured mass. Trigger and pressure-baseline definitions remain unresolved."
+    }
+  ]
+}

@@ -1,0 +1,5188 @@
+COMPONENT  PART  NOTICE 
+
+
+This  paper  is  a COMPONENT  PART  of  the  following  COMPILATION  report: 
+
+TITLE:  mnuteJ3_of_the  Explosives  Safety  Seminar  (22nd)  Held  in  Anaheim. 
+
+California  on  26-28  August  1986,  Volume  1. 
+
+
+TO  ORDER  THE  COMPLETE  COMPILATION  REPORT/  USE  AD-A181  27k 
+
+The  COMPONENT  PART  is  provided  here  to  allow  users  access  to  individually 
+AUTHORED  SECTIONS  OF  PROCEEDING/  ANNALS,  SYMPOSIA,  ETC.  HOWEVER,  THE  COMPONENT 
+SHOULD  BE  CONSIDERED  WITHIN  THE  CONTEXT  OF  THE  OVERALL  COLLATION  REPORT  AND 
+NOT  AS  A STAND-ALONE  TECHNICAL  REPORT. 
+
+The  following  COMPONENT  PART  numbers  comprise  the  COMPILATION  report: 
+
+
+AD#:  POOF  T02  thru  POOF  Tli9 
+
+AD# 
+
+AD#: 
+
+AD# 
+
+AD#:  . 
+
+AD# 
+
+Accession  Fo 
+
+~NTIS  GRAJcI 
+OTIC  TAB 
+Unannounced 
+Ju3tlficatlo 
+
+r 
+
+* 
+
+□ 
+
+n 
+
+Distribution/ 
+
+Availability  Codes 
+
+Dlst 
+
+id 
+
+Avail 
+
+Spec 
+
+snd/or 
+
+Lai 
+
+Otic  Form  ^ 
+
+unLtm  85^ 
+
+
+■ • 
+
+tor  paUte  nlmam  and  mdm  In 
+
+
+OPI:  DTIC-TID 
+
+
+AD-P005  331 
+
+
+BLAST  LOADS  BEHIND  VERTICAL  WALLS 
+Prepared  for  the 
+
+Twenty-Second  DoD  Explosives  Safety  Seminar 
+Anaheim,  California 
+26-28  August  1986 
+
+
+by 
+
+Mary  E.  Beyer 
+
+
+Naval 
+Por  t 
+
+
+Civil  Engineering  Laboratory 
+Hueneme,  California  93043 
+
+
+767 
+
+
+BLAST  LOADS  BEHIND  VERTICAL  WALLS 
+by  Mary  E Beyer 
+
+Naval  Civil  Engineering  Laboratory 
+Port  Hueneme,  California  93043 
+
+
+N 
+
+
+PURPOSE 
+
+
+T his  paper  presents  preliminary 
+vertical  cantilever  blast  deflector  wails 
+
+
+design  criteria 
+intended  to  reduce 
+
+
+f o r 
+t he 
+
+
+blast  environment  from  explosions  detonated  immediately  behind 
+the  walls  The  design  criteria  relates  the  peak  blast 
+overpressure,  total  blast  impulse,  and  effective  duration  of  the 
+overpressure  in  a format  that  facilitates  the  design  of  blast 
+deflector  walls  and  the  prediction  of  the  blast  environment 
+behind  the  wal l s The  preliminary  criteria  presented  in  this 
+paper  were  deriVea  from  high  explosive  tests  completed  in  1985 
+(Reference  1 and  2).  Additional  tests  are  scheduled  for 
+September  1986  (Reference  3),  and  final  design  criteria  will 
+then  be  developed. 
+
+
+2.0  PROBLEM 
+
+Vehicle  bombs  are  a maior  terrorist  threat  to  the  security 
+and  safety  of  inhabited  facilities.  One  possible  plan  to  reduce 
+the  danger  of  the  vehicle  bombs  is  to  construct  a vertical 
+cantilever  wall  at  a safe  distance  from  the  nearest  people  and 
+property.  The  wall  is  designed  to  stop  the  vehicle  and  to 
+prevent  breaching  of  the  wall  from  detonation  of  the  bomb.  The 
+wall  serves  to  detonate  the  vehicle  bomb  a safe  distance  away 
+from  the  inhabited  facilities. 
+
+The  procedure  for  designing  the  wall  to  survive  the  vehicle 
+impact  and  bomb  explosion  is  undefined  Some  criteria  exist, 
+but  the  reliability  of  the  design  process  decreases  with 
+increasing  vehicle  strike  velocity  and  bomb  size,  and  decreasing 
+distance  between  the  wall  and  point  of  detonation  The  barrier 
+could  be  a solid  reinforced  concrete  wall,  a composite  wall  of 
+sand  between  two  reinforced  concrete  walls  connected  by  shear 
+diaphragms,  or  a solid  reinforced  concrete  wall  backed  by  a 
+massive  earth  berm  (retaining  rail}. 
+
+One  problem  in  the  design  of  a vehicle  bomb  barrier  is 
+determining  where  to  site  the  wall  relative  to  the  buildings  to 
+be  protected.  Criteria  exist  for  predicting  the  damage  to 
+buildings,  given  the  blast  environment  at  the  building. 
+However,  no  criteria  exist  for  predicting  the  blast  environment 
+behind  a vertical  wall.  Based  on  l he  present  technology,  the 
+
+
+768 
+
+
+(\Jhi  tVUWt/U  Ufe  CM  WIKM  til  lA  KRV  RU«w«MltCB 
+
+
+site  1 oca  t 
+
+i on 
+
+must 
+
+neglect  any  benef 
+
+1 t s 
+
+f r om 
+
+t h e 
+
+wall  on 
+
+reducing  the  b 
+
+last 
+
+environment.  Theoret 
+
+i c a 1 1 
+
+y . 
+
+t he 
+
+wa  l 1 
+
+serves 
+
+as  a blast 
+
+de  f 
+
+lector  shield  which  reduces  the 
+
+b 
+
+last 
+
+e n v 
+
+i r o nme  n t 
+
+behind  the 
+
+wa  l 
+
+1.  The  effectiveness  of 
+
+the  wa  1 
+
+1 t n 
+
+suppress i ng 
+
+the  blast 
+
+e n v 
+
+i ronment  depends  on  the 
+
+wa  l 1 
+
+height  , 
+
+and  the 
+
+explosive 
+
+size 
+
+and 
+
+location  as  illustrated  in 
+
+F 
+
+i gu  r e 1 . 
+
+The  b 
+
+last 
+
+e n v 
+
+i r onme  n t behind  the 
+
+wa  1 
+
+1 
+
+may 
+
+be 
+
+further 
+
+suppressed 
+
+by 
+
+1 oc a t 
+
+ing  a canopy  near  the 
+
+t op 
+
+o f 
+
+t h e 
+
+wa  1 1 
+
+on  the 
+
+loaded  side  of 
+
+t h e 
+
+wall,  as  s h own  i n F 
+
+i g u r e 
+
+2 . 
+
+This 
+
+concept 
+
+a s s ume  s that 
+
+t he 
+
+canopy  would  focus 
+
+shock 
+
+waves 
+
+i n 
+
+a safe 
+
+direction  The  canopy  could  shatter,  and  be  blown  away  by  the 
+force  of  the  explosion,  but  it  wouJd  probably  remain  in  place 
+long  enough  to  mitigate  the  shock  waves  spilling  over  the  wall 
+The  effectiveness  of  the  canopy  depends  on  its  mass,  surface 
+area,  and  location. 
+
+
+Blast  pressures  measured  in  h i gh-exp I os i ve  tests  of 
+cubicles  by  NCEL  (Reference  4)  demonstrate  that  reductions  in 
+the  blast  environment  behind  walls  do  occur.  However,  these 
+tests  did  not  simulate  the  condition  of  a bomb  located  adjacent 
+to  a long  vertical  wall  designed  to  prevent  shock  waves  from 
+clearing  around  the  ends  of  the  wall. 
+
+
+Design  criteria  for  the  bl 
+
+a s t 
+
+e n v i 
+
+r onme  n t ( 
+
+including 
+
+peak 
+
+blast  overpressure,  total  blast 
+
+impulse. 
+
+and 
+
+effect  i v e 
+
+d u 
+
+rat  ion 
+
+of  the  overpressure),  behind  a wall 
+
+wo  u 1 
+
+d all 
+
+o w s 
+
+i t e p 
+
+1 a n n e r s to 
+
+account  for  any  benefit  from 
+
+t he 
+
+wa  i i 
+
+on 
+
+t he 
+
+safe 
+
+d i 
+
+stance 
+
+required  from  a vehicle  bomb  barri 
+
+e r to 
+
+an  i 
+
+nhab 
+
+i t e d 
+
+b u i 
+
+1 d i n g . 
+
+The  design  blast  loads  must 
+
+be 
+
+r e 1 
+
+a t e d 
+
+t 0 
+
+t he 
+
+c r 
+
+i t i ca  l 
+
+parameters  associated  with  the 
+
+cha  r ac  t 
+
+e r i s t 
+
+1 c s 
+
+o f 
+
+t h e 
+
+wall, 
+
+bomb,  and  the  point  of  interest 
+
+behind  the  wa 
+
+l 1 . 
+
+a s i 
+
+1 1 u s t r a t e d 
+
+by  the  curves  in  Figures  1 and  2. 
+
+
+3.0  TESTS 
+3 . 1 Ob  i e c t i v e 
+
+
+T h e object 
+
+i ve 
+
+o t 
+
+this  test  program 
+
+was  to 
+
+obtain 
+
+bias 
+
+t 
+
+overpressure  data  f 
+
+r om 
+
+high-explosive 
+
+test 
+
+s , using 
+
+a sma  l 1 
+
+seal 
+
+e 
+
+wall,  to  emp i r 
+
+i ca  l 
+
+i y 
+
+derive  criter 
+
+i a for  the 
+
+design 
+
+bias 
+
+t 
+
+loading  at  any 
+
+po  1 
+
+n t 
+
+behind  a verti 
+
+c a 1 
+
+blast  de  f 
+
+lector 
+
+wa  1 1 
+
+The  criteria  will  express  the  peak  blast  overpressure,  B (psi), 
+blast  impulse,  i (psi-msec),  and  effective  load  duration,  T 
+(msec),  as  functions  of  the  net  explosive  weight,  W (lb  TNT 
+equivalent),  wall  height,  H (feet),  wall  length,  l (feet), 
+distance  to  point  of  interest  behind  wall,  R (feet),  elevation 
+of  point  of  interest  behind  wall,  h (feet),  c ha r ge - t o-wa l I 
+distance,  r (feet),  eieva.t  ion  of  charge  above  ground,  z (feet), 
+canopy  width,  L*  (feet),  canopy  elevation  above  ground  H‘ 
+canopy  ' “ 
+
+
+(feet),  and 
+
+
+mass,  w (Ib/ft  ) 
+
+
+The  measured  blast  environment  behind  the  wall  will  be 
+compared  with  existing  relationships  for  a surface  burst  without 
+a wall.  The  benefits  of  a vertical  wall  and  a vertical  wall 
+plus  canopy  in  reducing  the  blast  environment  will  be  assessed. 
+
+
+Test  Setm 
+
+
+The  wall  tests  were  performed  at  the  Terminal  Effects 
+Research  and  Analysis  Group  (TERA)  of  the  New  Mexico  Institute 
+of  Mining  and  Technology  in  Socorro.  New  Mexico.  The  test 
+schedule  is  shown  in  Table  1. 
+
+
+The  test  structure  was  a vertical  cantilever  wall,  2.25 
+feet  high  and  28.67  feet  long.  The  wall  was  constructed  of 
+steel  armor  plate  as  shown  in  Figure  3.  This  test  structure  is 
+a one-sixth  geometric  scale  model  of  a 1 3 . 5- f oo t - h i gh  by 
+1 1 2 - f oo t - I on g cantilever  wall. 
+
+The  canopies  used  for  tests  2,  3,  5,  6,  and  7 were 
+six-guage  or  twelve-guage  steel  sheet  metal.  Three  canopy 
+designs  were  used  in  the  testing  (width  = 1.0  feet  and  density  = 
+4.38  psf;  width  = 1.0  feet  and  density  = 8.13  psf;  and  width  - 
+1.5  feet  and  density  = 8.13  psf).  The  length  of  each  canopy  was 
+ten  feet.  The  canopy  mass  was  chosen  to  represent  the 
+equivalent  of  a 4-inch-thick  reinforced  concrete  slab.  The 
+canopie*  were  attached  to  the  wall  by  a series  of  tack  welds. 
+The  tack  welding  provided  the  support  for  the  canopy  to  keep  it 
+perpendicular  to  the  wall,  but  did  not  prevent  the  canopy  from 
+being  blown  off  the  wall  when  the  explosive  charge  was 
+detonated.  For  tests  9 and  10,  the  canopies  were  supported  by 
+several  rebar  tack  welded  perpendicular  to  the  wall;  the 
+canopies  used  in  tests  9 and  10  were  not  attached  to  the  wall  by 
+any  welds. 
+
+The  test  program  involved  three  charge  weights  (W  = 1.0, 
+8.C,  and  15.0  pounds  C4  explosive).  The  explosives  usea  in  the 
+tests  were  spherical  composition  C4  charges.  Each  explosive 
+charge  was  placed  in  a lightweight  cheesecloth  pouch  and 
+suspended  by  string  from  a rebar  welded  perpendicular  to  the 
+wall.  The  distance  from  the  center  of  the  charge  to  the  wall 
+and  to  the  ground  was  one  foot.  Conversion  of  charge  weight 
+from  composition  C4  to  TNT  was  made  using  an  equivalency  value 
+of  1.129  (1.129  pounds  of  TNT  is  equal  to  1.0  pounds  cf  C4, 
+Reference  5).  According  to  modeling  laws,  detonating  a 
+1.0-pound  test  charge  adjacent  to  the  scale  model  wall  is 
+equivalent  to  detonating  a 244-pound  charge  adjacent  to  the 
+prototype  wall,  and  detonating  a 15. 0-pound  test  charge  (maximum 
+test  charge)  adjacent  to  the  scale  model  wall  is  equivalent  to 
+detonating  a 3,660-pound  bomb  adjacent  to  the  prototype  wall. 
+
+
+770 
+
+
+Rjcrutiy*  xM&JAUfxxxiaurB 
+
+
+r 
+
+
+3 . 3 Testing  Procedure 
+
+Pressure  transducers  were  located  along  two  horizontal  gage 
+lines  emanating  from  the  charge  as  shown  in  Figure  4.  One  gage 
+
+line  was  set  up  normal  to  the  wall,  and  the  other  was  45  degrees 
+
+to  the  wall.  Each  gage  line  had  transducers  located  at  both  the 
+ground  surface  (h  = 0),  and  at  the  elevation  of  the  wall  (h  = H 
+= 2.25  feet).  The  elevated  gages  farthest  from  the  wall  were 
+
+the  ground  surface.  The  transducers  normal  to 
+
+located  at  R =■  2.25,  4.5,  6.75,  9.0,  13.5,  and 
+
+the  wall.  This  corresponds  to  1H,  2H,  3H,  4H, 
+
+th  the  distance  from  the  transducers  to  the  wall 
+
+
+4.5  feet  above 
+the  wall  were 
+18.0  feet  from 
+6H , and  8H , w i 
+
+
+given  in  multiples  of  the  wall  height.  The  gages  at  45  degrees 
+to  the  wall  were  located  at  R = 4.5,  9.0,  and  18.0  feet  from  the 
+wall.  This  corresponds  to  2H,  4H,  and  8H,  with  the  distance 
+from  the  transducers  to  the  wall  given  in  multiples  of  the  wall 
+height.  This  arrangement  required  eighteen  transducers  in  each 
+test.  Based  on  the  one-sixth  scale  nude  I , the  measurement 
+points  correspond  to  full-scale  13.5  ± R ± 108  feet  and  0 <_  h ± 
+13.5  feet  (h  = 27  feet  for  the  two  elevated  gages  farthest  from 
+the  wall). 
+
+
+Gage  mounts  for  the  elevated  gages  were  stainless  steel 
+disk  baffles  supported  by  steel  gage  stands  oriented  in  the 
+direction  of  the  charge.  The  surface  gages  were 
+with  the  ground. 
+
+
+installed  flush 
+
+
+Analog  pressure  data  was  electronically 
+magnetic  tape  using  two  tape  recorders. 
+
+
+recorded 
+
+
+o n 
+
+
+3 . 4 Test  Results 
+
+The  analog  data  obtained  from  each  test  was  digitized,  and 
+computer  plots  of  the  p r e s s u r e - t i me  history  at  each  pressure 
+transducer  were  prepared  The  plots  showed  the  peak  blast 
+overpressure  and  the  total  impulse  measured  at  each  gage.  The 
+peak  pressure,  total  impulse,  and  gage  locations  for  each  test 
+are  summarized  in  Tables  2 through  11. 
+
+
+In  order  to  compa  r e 
+environment  produced  from 
+tor  the  peak  pressure  and 
+detonation  of  1.0, 
+deflector  wall. 
+
+
+the  test  results  with  the  blast 
+an  explosion  without  a wall,  values 
+total  impulse  were  required  for  the 
+
+blast 
+
+
+8.0,  and  15.0  pound  charges  with  no 
+These  values  were  obtained  using 
+
+
+t he 
+
+
+h em i s p h e 
+
+r i c a 
+
+1 surface  burst 
+
+graphs 
+
+s n 
+
+the  r 
+
+e v i s ed  NAVFAC 
+
+P-397 
+
+Vo  1 ume  1 
+
+1 (Reference  6). 
+
+The  cal 
+
+1 c u 1 
+
+a t e d 
+
+values  of 
+
+t h e 
+
+peak 
+
+pressure 
+
+and 
+
+total  impulse 
+
+r e s u l t i 
+
+i n g 
+
+f r om 
+
+the  d e t o n a t 
+
+i o n 
+
+o f a 
+
+charge  w 
+
+i t ho 
+
+u t a wall  are  g 
+
+C 
+
+C 
+
+> 
+
+Tab 
+
+1 e 12. 
+
+The 
+
+bar 
+
+ricade  was  not 
+
+dama  g e d 
+
+i n 
+
+any  of 
+
+the  ten  t e 
+
+st  s 
+
+The 
+
+canopies 
+
+we  r 
+
+e a l l c omp l e t e l 
+
+y b 1 own 
+
+away  f r om 
+
+the  wall. 
+
+771 
+
+
+.uuMauMi  uuuu  sn  zz  »>  f .wu.’ 
+
+
+Peak  pressure  and  scaled  impulse  were  plotted  against 
+scaled  ground  distance  for  each  charge  weight,  showing  results 
+for  each  test  with  and  without  canopies,  and  the  calculated 
+values  for  surface  pressure  with  no  wall.  These  plots  are  given 
+in  Figures  5 through  10.  Separate  plots  were  made  for  the 
+results  from  the  elevated  gages  and  the  surface  gages,  and  for 
+the  45  degree  gage  line  and  the  90  degree  gage  line. 
+
+In  general,  there  was  a reduction  in  peak  pressure  and 
+impulse  behind  the  wall  when  the  test  results  are  compared  to 
+the  calculated  values  for  the  blast  environment  produced  from  an 
+explosion  without  a wall. 
+
+
+3.5  Additions 
+
+1 Test 
+
+i nq 
+
+From  the 
+
+results  of 
+
+the  tests  in 
+
+October 
+
+1985,  i 
+
+t wa  s 
+
+determined  that  add 
+
+i t i ona  1 
+
+testing  would 
+
+be  required 
+
+before 
+
+blast  load  cri 
+
+t e r i a 
+
+could 
+
+be  deve l oped  . 
+
+Values 
+
+for  the 
+
+peak 
+
+pressure  and  total 
+
+i mp  u 1 s e 
+
+resulting  from 
+
+the  detonation 
+
+o f a 
+
+charge  without 
+
+a wa 
+
+ll  were 
+
+calculated  us 
+
+i ng  the 
+
+hemispher ical 
+
+surface  burst  graphs  in  the  revised  NAVFAC  P-397.  Additional 
+tests  are  planned  to  provide  data  to  compare  with  these  values 
+from  P-397.  Also,  blast  overpressure  data  from  tests  using  the 
+small-scale  wall  are  planned  for  validation  of  previous  results. 
+The  test  schedule  for  these  tests  is  given  in  Table  13. 
+
+
+4.0  PRELIMINARY  DESIGN  CRITERIA 
+
+Presented  in  Figures  11  through  15  are  preliminary  design 
+criteria  for  the  blast  environment  behind  vehicle  bomb  barriers. 
+The  criteria  are  considered  to  be  preliminary  and  will  require 
+further  test  validation. 
+
+
+Use  of  the  criteria  requires  interpolation  between  values 
+corresponding  to  the  curves  in  Figures  11  through  15.  Linear 
+interpolation  on  a log-log  scale  is  recommended  for  obtaining  an 
+intermediate  value  of  any  parameter,  using  either  mathematical 
+relationships  or  log-log  graph  paper. 
+
+
+in  F i g u ^ 3 11,  the 
+
+impulse.  ,/Wi/3  a,e  P|ot 
+disj^gce,  R/W  , for  sever 
+H/W  Each  curve  is  for 
+
+tor  tests  with  no  canopy. 
+
+
+blast  overpressure,  B,  and 
+ted  as  a function  of  the 
+al  values  of  the  scaled  wall 
+the  results  from  the  surface 
+
+
+scaled 
+scaled 
+height  , 
+gages  , 
+
+
+l n 
+
+impulse, 
+distance 
+w/W1  J 
+
+
+Figu^s  12,  the  blast  overpressure, 
+i / W |/3  *re  plotted  as  a function 
+R/W  , for  several  values  of  the  sea 
+Each  curve  is  for  the  results  from  the 
+
+
+B , and  scaled 
+of  the  sea  I <*d 
+ed  canopy  mass, 
+surface  gages, 
+
+
+772 
+
+
+fiBnunULXJIIuntltftJtRJB  jlm  u ***•*<««* 
+
+
+for  t$sis  with  the  scaled  wall  height,  H/W 
+f t / I b ' /3 
+
+
+1 / 3 
+
+
+equal  to  0.88 
+
+
+impulse, 
+d i s | ^gce 
+
+
+w/W 
+for 
+f t / I b 
+
+
+'«U^3 
+
+i /W 
+
+R/WW3 
+
+
+13,  the  blast  overpressure,  B.  and  scaled 
+are  plotted  as  a function  of  the  scaled 
+for  several  values  of  the  scaled  canopy  mass, 
+
+
+Each  curve 
+t^|s  with  the 
+
+
+is  for  the  results  from 
+scaled  wall  height,  H/W 
+
+
+) !r 
+
+
+surface  gages, 
+equal  to  1.08 
+
+
+I n 
+
+impulse, 
+d'sjfgce 
+
+
+w/W 
+for 
+f t / I b 
+
+
+F.qu^ 
+
+,/W1/3 
+R/W 
+
+Each  curve 
+tfyjs  with  the 
+
+
+14,  the  blast  overpressure,  B,  and  scaled 
+are  plotted  as  a function  of  the  scaled 
+for  several  values  of  the  scaled  canopy  mass, 
+
+
+is  for  the  results  from 
+scaled  wall  height,  H/W 
+
+
+surface  gages, 
+equal  to  216 
+
+
+i mp  u 
+
+d'M?g 
+
+H/W 
+
+
+I n 
+se  , 
+ce 
+
+
+F,gu 
+I /W 
+, R/W 
+Each 
+
+
+.1  / 3 
+
+
+1 5 . 
+
+the  blast 
+
+o v e 
+
+r p r 
+
+e s s u r e , 
+
+B , and 
+
+scaled 
+
+a r e 
+
+plotted 
+
+as  a 
+
+f 
+
+u n c t 
+
+i o n 
+
+of  the 
+
+scaled 
+
+f o r 
+
+several  v a 
+
+lues 
+
+o f 
+
+t h e 
+
+seal 
+
+led  wall 
+
+height . 
+
+v e i 
+
+s for  the  r 
+
+e s u 1 t 
+
+s f 
+
+r om 
+
+t he 
+
+elevated 
+
+gages , 
+
+for  tests  with  no  canopy. 
+
+
+5.0  FUTURE  WORK 
+
+
+Additional  explosive  tests  are  planned  for 
+These  tests  are  considered  important  to  validate 
+the  previous  test  ser.es,  and  tc  provide 
+overpressure  with  no  blast  deflector  wall, 
+will  be  combined  with  previous  results  to  empir 
+design  criteria  for  the  blast  environment  behind  a 
+barrier. 
+
+
+September  1986. 
+
+the  results  of 
+data  for  blast 
+The  test  results 
+caily  derive 
+vehicle  bomb 
+
+
+6.0  REFERENCES 
+
+
+1 . 
+
+Naval  Ci 
+
+V 
+
+i 1 Engineering 
+
+Laboratory. 
+
+T e c h n i 
+
+ca  1 
+
+Memo  r 
+
+a n d urn 
+
+TM 
+
+5 1-35-  1 4 ; 
+
+Test  plan  for 
+
+de  v e 1 o pme n t 
+
+of  c r i 
+
+t e r 
+
+i a for 
+
+de  s 
+
+i g n 
+
+blast  loads 
+
+behind  a blast 
+
+deflector  wa 
+
+M,  by 
+
+M . 
+
+Beyer 
+
+and 
+
+W. 
+
+Keenan.  Por 
+
+t 
+
+Hueneme , Calif 
+
+. , Oct  1985. 
+
+2 . 
+
+Naval  Ci 
+
+V 
+
+i 1 Engineering 
+
+Laboratory. 
+
+T e c h n i 
+
+ca  1 
+
+Memo  r 
+
+a n d um 
+
+TM 
+
+5 1 -86-08  : 
+
+T s t Data  Report:  Devel 
+
+o pme  n t 
+
+o f 
+
+c r t t e 
+
+r i a 
+
+for 
+
+design  blast 
+
+loads  behind  a 
+
+blast  deflector  wa 
+
+1 l . 
+
+by  M . 
+
+Beyer  , 
+
+Por 
+
+t Hueneme 
+
+( 
+
+Calif.,  Jan  1986. 
+
+3 . 
+
+Naval  Ci 
+
+V 
+
+i l Engineering 
+
+Laboratory  . 
+
+T e c h n i 
+
+ca  l 
+
+Memo  r 
+
+and  um 
+
+TM 
+
+5 1-86-  1 1 : 
+
+Test  plan  for 
+
+a d d i t i o n a 1 
+
+testing 
+
+f 0 
+
+r devel opmen  t 
+
+o f 
+
+criteria 
+
+tor  design  blast  loads  behind  a 
+
+b l 
+
+as  t deflector 
+
+wa  l 
+
+1 . by  M . 
+
+Beyer,  Port  Hueneme,  Calif., 
+
+Jun  1986. 
+
+773 
+
+
+« 
+
+
+xmiujtrjuuLt ia  ixfljtA*  rut  ft*  i maner  a ■xiiaun  •.'s.  *"*■  j 
+
+
+i 
+
+
+4 Civil  Engineering  Laboratory.  Technical  Report  R-828; 
+Blast  environment  from  fully  and  partially  vented  explosions  in 
+cubicles,  by  W.  A.  Keenan  and  J.  E.  Tancreto.  Port  Hueneme, 
+Calif.,  Nov  1976. 
+
+5 US  Department  of  Energy.  DOE / T I C- 1 1 2 6 8 : A manual  for  the 
+prediction  of  blast  and  fragment  loadings  on  structures,  by  W. 
+Baker,  J.  Kuiesz,  P.  West i ne , P.  Cox,  and  J.  Wilbeck.  Nov  1980, 
+Append ix  A , Table  6 . 
+
+6 Naval  Facilities  Engineering  Command.  NAVFAC  P-397, 
+
+Army  TM  5-1300  and  Air  Force  AFM  88-22,  Special  Publication 
+ARLCD-SP-84001:  Structures  to  resist  the  effects  of  accidental 
+explosions.  Washington,  D.  C.,  Jun  1969,  Volume  2. 
+
+
+7.0  LIST  OF  SYMBOLS 
+
+
+z = 
+
+L ’ = 
+
+H ' *- 
+
+
+w 
+
+Z 
+
+
+Peak  Blast  Overpressure,  (psi) 
+
+Blast  Impulse,  (psi-msec) 
+
+Effective  Load  Duration,  (msec) 
+
+Net  Explosive  Weight,  (lbs  TNT  equivalent) 
+
+Net  Explosive  Weight,  (lbs  Composition  C4  explosive) 
+
+Wall  Height,  (feet) 
+
+Wall  Length,  (feet) 
+
+Distance  to  Point  of  Interest  Behind  Wall,  (feet) 
+Elevation  of  Point  of  Interest  Behind  Wall,  (feet) 
+Charge-to-wall  Distance,  (feet) 
+
+Elevation  of  Charge  Above  Ground,  (feet) 
+
+Canopy  Width,  (feet) 
+
+Canopy  Elevation  Above  Ground,  (feet) 
+
+2 
+
+Canopy  Mass.  (Ib/ft  ) 
+
+1 / 3 
+
+Scaled  Distance  to  Point  of  Interest  Behind  Wall.  R/W 
+(feet/lb'/3) 
+
+
+Figure  1.  Blasi  deflector  wall  and  blast  environment  behind  wall. 
+
+
+in  M niMillll  imi  rrttf  r fl  M-« MM an  mi  AM*  mJt tfl *J\ mAmJI  mJl *AMl% Mil Mil m* MM.MM mjim -A  Ml 
+
+
+TABLE  1 . TEST  SCHEDULE  (Completed  in  1985) 
+
+
+# 
+
+TEST 
+
+NO 
+
+
+I# 
+
+
+9 
+
+10 
+
+[ 
+
+f 
+
+
+WC4  H/WW3  w w/WW3  L’  r 
+
+(lbs)  (psf  ) (ft)  (ft) 
+
+
+1.0  2.16 
+
+1.0  2.16 
+
+1.0  2.16 
+
+8.0  1.08 
+
+8.0  1.08 
+
+80  1.08 
+
+8.0  1.08 
+
+15.0  0.88 
+
+15.0  0.88 
+
+15.0  0.88 
+
+
+0 
+
+4.38  4.21 
+
+8.13  7.81 
+
+0 
+
+4.38  2.1  0 
+
+8.13  3.90 
+
+8.13  3.90 
+
+0 
+
+4.38  1.71 
+
+8.13  3.17 
+
+
+1.0  1.0 
+
+1.0  1.0 
+
+1.0  1.0 
+
+1.0  1.0 
+
+1.0  1.0 
+
+1.0  1.0 
+
+1.5  1.0 
+
+10  1.0 
+
+1.0  1.0 
+
+1.0  1.0 
+
+
+(ft) 
+
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+1 . 0 
+
+
+777 
+
+
+TABLE 
+
+2 . 
+
+TEST  1 
+
+RESUL 
+
+T 5 
+
+Cha 
+
+r g e 
+
+We  i 
+
+gh  t = 
+
+1.02  1 
+
+b s 
+
+No 
+
+Canopy 
+
+Gage 
+
+Range 
+
+Elevation 
+
+Peak 
+
+Side-on 
+
+Total 
+
+impulse 
+
+No 
+
+R 
+
+h 
+
+Ov  e r p 
+
+r e s s u r e 
+
+( p S 1 
+
+-msec ) 
+
+(ft) 
+
+(ft) 
+
+( p S 1 ) 
+
+F 1 - 
+
+1 
+
+2 
+
+.25 
+
+0 
+
+1 5 
+
+. 72 
+
+1 3 
+
+. 0 
+
+F 1 - 
+
+2 
+
+2 
+
+.25 
+
+2 
+
+.25 
+
+1 5 
+
+. 08 
+
+9 
+
+. 0 
+
+F 2 - 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+8 
+
+. 32 
+
+9 
+
+. 0 
+
+F2- 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+.25 
+
+6 
+
+.28 
+
+8 
+
+. 0 
+
+F3- 
+
+1 
+
+6 
+
+. 75 
+
+0 
+
+7 
+
+.08 
+
+8 
+
+. 0 
+
+F3- 
+
+2 
+
+6 
+
+. 75 
+
+2 
+
+.25 
+
+3 
+
+. 23 
+
+6 
+
+. 0 
+
+F4- 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+6 
+
+. 42 
+
+6 
+
+. 0 
+
+F4- 
+
+2 
+
+9 
+
+. 00 
+
+2 
+
+.25 
+
+3 
+
+.80 
+
+6 
+
+. 0 
+
+F6- 
+
+1 
+
+1 3 
+
+. 50 
+
+0 
+
+3 
+
+. 52 
+
+6 
+
+. 0 
+
+F6- 
+
+2 
+
+1 3 
+
+. 50 
+
+2 
+
+.25 
+
+1 
+
+.87 
+
+5 
+
+. 0 
+
+F8- 
+
+1 
+
+18 
+
+. 00 
+
+0 
+
+3 
+
+. 60 
+
+5 
+
+. 0 
+
+F8- 
+
+2 
+
+1 8 
+
+. 00 
+
+4 
+
+. 50 
+
+2 
+
+. 3 1 
+
+4 
+
+. 0 
+
+S2- 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+1 3 
+
+.29 
+
+9 
+
+. 0 
+
+S2- 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+. 25 
+
+9 
+
+. 46 
+
+7 
+
+. 0 
+
+S 4 - 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+7 
+
+.63 
+
+6 
+
+. 0 
+
+S 4 - 
+
+2 
+
+9 
+
+. 00 
+
+2 
+
+.25 
+
+3 
+
+. 06 
+
+5 
+
+. 0 
+
+S8- 
+
+1 
+
+1 8 
+
+. 00 
+
+0 
+
+2 
+
+.87 
+
+4 
+
+. 0 
+
+S8- 
+
+2 
+
+1 8 
+
+. 00 
+
+2 
+
+.25 
+
+1 
+
+.53 
+
+4 
+
+. 0 
+
+TABLE 
+
+3 . 
+
+TEST  2 
+
+RESULTS 
+
+Cha 
+
+r ge 
+
+We  i 
+
+gh  t = 
+
+1.02  1 
+
+b s 
+
+Canopy  Weight 
+
+= 45.5  lbs 
+
+Canopy 
+
+Size  = 
+
+12  1/8 
+
+" x 10' 
+
+3 / 4 " x 0 . 
+
+10  8” 
+
+Gage 
+
+Range 
+
+Elevation 
+
+Peak 
+
+Si  de-on 
+
+Total 
+
+impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p S 1 
+
+-msec ) 
+
+( 
+
+f t ) 
+
+(ft) 
+
+( p 5 1 ) 
+
+F 1 - 
+
+1 
+
+2 
+
+.25 
+
+0 
+
+6 
+
+. 4 4 
+
+1 0 
+
+. 0 
+
+F 1 - 
+
+2 
+
+2 
+
+.25 
+
+2 
+
+.25 
+
+6 
+
+. 77 
+
+7 
+
+. 0 
+
+F2- 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+3 
+
+.89 
+
+7 
+
+. 0 
+
+F 2 - 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+. 25 
+
+2 
+
+.87 
+
+5 
+
+. 0 
+
+F3- 
+
+1 
+
+6 
+
+. 75 
+
+0 
+
+3 
+
+. 66 
+
+6 
+
+. 0 
+
+F3- 
+
+2 
+
+6 
+
+. 75 
+
+2 
+
+.25 
+
+2 
+
+.55 
+
+5 
+
+. 0 
+
+F 4 - 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+3 
+
+.66 
+
+5 
+
+. 0 
+
+F 4 - 
+
+2 
+
+9 
+
+.00 
+
+2 
+
+.25 
+
+2 
+
+. 49 
+
+5 
+
+. 0 
+
+F6- 
+
+1 
+
+13 
+
+. 50 
+
+0 
+
+2 
+
+.56 
+
+5 
+
+. 0 
+
+*6- 
+
+2 
+
+1 3 
+
+. 50 
+
+2 
+
+.25 
+
+1 
+
+. 72 
+
+5 
+
+. 0 
+
+F8- 
+
+1 
+
+1 8 
+
+.00 
+
+0 
+
+2 
+
+.52 
+
+4 
+
+. 0 
+
+F8- 
+
+2 
+
+1 8 
+
+. 00 
+
+4 
+
+. 50 
+
+2 
+
+. 39 
+
+4 
+
+. 0 
+
+S2- 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+4 
+
+. 95 
+
+7 
+
+. 0 
+
+S2  - 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+.25 
+
+4 
+
+.28 
+
+6 
+
+. 0 
+
+S 4 - 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+5 
+
+.68 
+
+6 
+
+. 0 
+
+S4  - 
+
+2 
+
+9 
+
+. 00 
+
+2 
+
+.25 
+
+2 
+
+. 5 1 
+
+5 
+
+. 0 
+
+S8- 
+
+1 
+
+1 8 
+
+. 00 
+
+• 
+
+0 
+
+2 
+
+. 96 
+
+4 
+
+. 0 
+
+S8- 
+
+2 
+
+1 8 
+
+00 
+
+2 
+
+.25 
+
+1 
+
+.34 
+
+3 
+
+. 0 
+
+780 
+
+
+wka  mk  nann  rurmt  x*i  mm*  x/un  nn  umi  *j\  x.^  u as  as  mr as  x_*wai  ^ ws  vs  v.s  xs  ».s  x sv  fwjfATk  svxvic ,< 
+
+
+$ 
+
+
+TABLE 
+
+4.  TEST  3 
+
+RESULTS 
+
+Charge 
+
+Weight  = 
+
+1.02  lbs 
+
+Canopy  Weight 
+
+= 78  5 tbs 
+
+Canopy 
+
+Size  = 
+
+11  7 / 8 " x 10’ 
+
+3 / 4 " x 0.196" 
+
+Gage 
+
+Range 
+
+E 1 e va  t ion 
+
+Peak  Side-on 
+
+Total  impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p s i -ms  eel 
+
+(ft) 
+
+(ft) 
+
+( p s i ) 
+
+F 1 - 1 
+
+2.25 
+
+0 
+
+8.40 
+
+11.0 
+
+F 1-2 
+
+2.25 
+
+2.25 
+
+5.28 
+
+9 . 0 
+
+F 2 - 1 
+
+4 . 50 
+
+0 
+
+3 .84 
+
+7 0 
+
+F 2 - 2 
+
+4 . 50 
+
+2.25 
+
+3.20 
+
+6 . 0 
+
+F 3 - 1 
+
+6.75 
+
+0 
+
+3.35 
+
+7 . 0 
+
+F3-2 
+
+6.75 
+
+2.25 
+
+2.81 
+
+6 . 0 
+
+F 4 - 1 
+
+9 . 00 
+
+0 
+
+3.40 
+
+6 . 0 
+
+F 4 - 2 
+
+9 . 00 
+
+2.25 
+
+2.73 
+
+5 . 0 
+
+F 6 - 1 
+
+13.50 
+
+0 
+
+3 . 05 
+
+5 . 0 
+
+F 6 - 2 
+
+13.50 
+
+2.25 
+
+1.34 
+
+5 . 0 
+
+F 8 - 1 
+
+18.00 
+
+0 
+
+1 . 66 
+
+4 0 
+
+F 8 - 2 
+
+18.00 
+
+4 . 50 
+
+1.42 
+
+4 . 0 
+
+S 2 - 1 
+
+4 . 50 
+
+0 
+
+4.91 
+
+7 0 
+
+S2-2 
+
+4.50 
+
+2.25 
+
+4.67 
+
+7 . 0 
+
+S 4 - 1 
+
+9 .00 
+
+0 
+
+5 .57 
+
+6 . 0 
+
+S 4 - 2 
+
+9 .00 
+
+2.25 
+
+2.21 
+
+4 0 
+
+S 8 - 1 
+
+18.00 
+
+0 
+
+2 . 96 
+
+4 . 0 
+
+S 8 - 2 
+
+18.00 
+
+2.25 
+
+1 . 26 
+
+4 . 0 
+
+TABLE 
+
+5 . 
+
+TEST 
+
+4 RESULTS 
+
+Charge 
+
+We  i 
+
+gh  t = 
+
+8.0  lbs 
+
+No 
+
+Canopy 
+
+Gage 
+
+Range 
+
+E 1 e 
+
+v a t i on 
+
+Peak 
+
+Si de-on 
+
+Total 
+
+impulse 
+
+No 
+
+R 
+
+h 
+
+Ov  e r p 
+
+r e s s u r e 
+
+( p S 1 
+
+-msec) 
+
+(ft) 
+
+(ft) 
+
+( p S 1 ) 
+
+F 1 
+
+- 1 
+
+2 
+
+.25 
+
+0 
+
+29 
+
+. 84 
+
+36 
+
+. 0 
+
+F 1 
+
+-2 
+
+2 
+
+.25 
+
+2 
+
+. 25 
+
+29 
+
+.57 
+
+22 
+
+. 0 
+
+F 2 
+
+- 1 
+
+4 
+
+. 50 
+
+0 
+
+36 
+
+. 00 
+
+29 
+
+0 
+
+F 2 
+
+-2 
+
+4 
+
+. 50 
+
+2 
+
+. 25 
+
+2 1 
+
+. 83 
+
+23 
+
+0 
+
+F 3 
+
+- 1 
+
+6 
+
+. 7 5 
+
+0 
+
+26 
+
+. 85 
+
+32 
+
+. 0 
+
+F 3 
+
+-2 
+
+6 
+
+. 7 5 
+
+2 
+
+. 25 
+
+1 3 
+
+. 98 
+
+28 
+
+0 
+
+F 4 
+
+- 1 
+
+9 
+
+. 00 
+
+0 
+
+1 6 
+
+. 3 1 
+
+25 
+
+. 0 
+
+F 4 
+
+-2 
+
+9 
+
+. 00 
+
+2 
+
+. 25 
+
+7 
+
+. 05 
+
+20 
+
+. 0 
+
+F 6 
+
+- 1 
+
+1 3 
+
+. 50 
+
+0 
+
+9 
+
+. 70 
+
+20 
+
+. 0 
+
+F 6 
+
+-2 
+
+1 3 
+
+. 50 
+
+2 
+
+. 25 
+
+6 
+
+. 79 
+
+20 
+
+. 0 
+
+F 8 
+
+- 1 
+
+1 8 
+
+. 00 
+
+0 
+
+7 
+
+. 45 
+
+1 8 
+
+. 0 
+
+F 8 
+
+-2 
+
+1 8 
+
+. 00 
+
+4 
+
+. 50 
+
+5 
+
+. 68 
+
+1 8 
+
+. 0 
+
+S 2 
+
+- 1 
+
+4 
+
+. 50 
+
+0 
+
+28 
+
+. 39 
+
+3 7 
+
+0 
+
+S 2 
+
+-2 
+
+4 
+
+. 50 
+
+2 
+
+. 25 
+
+no 
+
+data 
+
+no 
+
+data 
+
+S 4 
+
+- 1 
+
+9 
+
+. 00 
+
+0 
+
+24 
+
+. 40 
+
+25 
+
+. 0 
+
+S 4 
+
+-2 
+
+9 
+
+. 00 
+
+2 
+
+. 25 
+
+24 
+
+59 
+
+25 
+
+. 0 
+
+S 8 
+
+- 1 
+
+1 8 
+
+. 00 
+
+0 
+
+7 
+
+. 80 
+
+1 4 
+
+0 
+
+S 8 
+
+-2 
+
+1 8 
+
+. 00 
+
+2 
+
+. 25 
+
+5 
+
+. 57 
+
+1 6 
+
+. 0 
+
+781 
+
+
+*vkh%ui  - - 1 i r mi  n re  ■>  ■ —Mi 1 nf  i r>r  t i n r l ht  ~ mji  KA  Mil  mi  Mil  la  ma  rnraJi  m i m tr**Vlf\ 
+
+
+TABLE 
+
+6.  TEST 
+
+5 RESULTS 
+
+Charge 
+
+Weight  = 
+
+8.0  lbs 
+
+Canopy  Weight 
+
+= 46.5  lbs 
+
+Canopy 
+
+Size  = 
+
+12”  x 10’  1 / 2 " 
+
+x 0.105" 
+
+Gage 
+
+Range 
+
+E 1 e va  t ion 
+
+Peak  Side-on 
+
+Total  impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p s i -ms  e c ) 
+
+(ft) 
+
+(ft) 
+
+( p s i ) 
+
+F 1-  1 
+
+2 . 25 
+
+0 
+
+19.74 
+
+30 . 0 
+
+FI-2 
+
+2 .25 
+
+2 .25 
+
+20.91 
+
+25.0 
+
+F2-  1 
+
+4 . 50 
+
+0 
+
+22  . 26 
+
+3 1.0 
+
+F2-2 
+
+4 . 50 
+
+2.25 
+
+11.94 
+
+24.0 
+
+F3-  1 
+
+6.75 
+
+0 
+
+17.32 
+
+29 . 0 
+
+F3-2 
+
+6 75 
+
+2.25 
+
+9.71 
+
+29 . 0 
+
+F 4 - 1 
+
+9 . 00 
+
+0 
+
+13.94 
+
+2 1.0 
+
+F 4 - 2 
+
+9 . 00 
+
+2 . 25 
+
+5.45 
+
+14.0 
+
+F 6 - 1 
+
+13.50 
+
+0 
+
+9.33 
+
+17.0 
+
+F 6-2 
+
+13  50 
+
+2.25 
+
+5 .85 
+
+15.0 
+
+F 8-  1 
+
+18.00 
+
+0 
+
+5 .97 
+
+15.0 
+
+F8-2 
+
+18.00 
+
+4 . 50 
+
+4 . 86 
+
+13.0 
+
+S2-  1 
+
+4 . 50 
+
+0 
+
+18.64 
+
+27.0 
+
+S2-2 
+
+4 . 50 
+
+2 .25 
+
+19.45 
+
+25 . 0 
+
+S 4 - 1 
+
+9 . 00 
+
+0 
+
+18.79 
+
+18.0 
+
+S4-2 
+
+9 . 00 
+
+2 .25 
+
+27.41 
+
+2 1.0 
+
+S8-  1 
+
+18.00 
+
+0 
+
+6 . 92 
+
+10.0 
+
+S8-2 
+
+18.00 
+
+2.25 
+
+3 . 90 
+
+10.0 
+
+TABLE 
+
+7 - TEST 
+
+6 RESULTS 
+
+Charge 
+
+Weight 
+
+= 8.0  lbs 
+
+Canopy 
+
+Weight  - 
+
+79.5  lbs 
+
+Canopy 
+
+Size 
+
+= 12"  x 
+
+10'  3 / 4 " 
+
+x 0.189" 
+
+Gage 
+
+Range 
+
+E 1 e va  t ion 
+
+Peak  S 
+
+i de-on 
+
+Total 
+
+impu 1 se 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p S 1 
+
+-msec ) 
+
+(ft) 
+
+(ft) 
+
+( p s 
+
+i ) 
+
+F 1-  1 
+
+2 . 
+
+25 
+
+0 
+
+1 3 . 
+
+78 
+
+16 
+
+. 0 
+
+FI-2 
+
+2 . 
+
+25 
+
+2 
+
+.25 
+
+18  . 
+
+1 7 
+
+2 1 
+
+. 0 
+
+F 2-  1 
+
+4 . 
+
+50 
+
+0 
+
+1 5 . 
+
+45 
+
+34 
+
+. 0 
+
+1-2-2 
+
+4 . 
+
+50 
+
+2 
+
+.25 
+
+8 . 
+
+02 
+
+26 
+
+. 0 
+
+F 3 - 1 
+
+6 . 
+
+75 
+
+0 
+
+1 5 . 
+
+6 7 
+
+32 
+
+. 0 
+
+F 3 - 2 
+
+6 . 
+
+75 
+
+2 
+
+.25 
+
+10. 
+
+57 
+
+29 
+
+. 0 
+
+F 4 - 1 
+
+9 . 
+
+00 
+
+0 
+
+1 4 . 
+
+1 0 
+
+22 
+
+. 0 
+
+F 4 - 2 
+
+9 . 
+
+00 
+
+2 
+
+.25 
+
+7 . 
+
+12 
+
+1 5 
+
+. 0 
+
+F 6-  1 
+
+1 3 . 
+
+50 
+
+0 
+
+8 . 
+
+4 1 
+
+1 7 
+
+. 0 
+
+F6-2 
+
+13  . 
+
+50 
+
+2 
+
+.25 
+
+5. 
+
+9 1 
+
+16 
+
+. 0 
+
+F 8-  1 
+
+18  . 
+
+00 
+
+0 
+
+6 . 
+
+52 
+
+1 5 
+
+. 0 
+
+F8-2 
+
+1 8 . 
+
+00 
+
+4 
+
+. 50 
+
+6 . 
+
+75 
+
+1 5 
+
+. 0 
+
+S 2 — 1 
+
+4 . 
+
+50 
+
+0 
+
+1 5 . 
+
+96 
+
+29 
+
+. 0 
+
+S2-2 
+
+4 . 
+
+50 
+
+2 
+
+.25 
+
+1 7 . 
+
+93 
+
+27 
+
+. 0 
+
+S 4 - 1 
+
+9 . 
+
+00 
+
+0 
+
+1 6 . 
+
+30 
+
+18 
+
+. 0 
+
+S4-2 
+
+9 . 
+
+00 
+
+2 
+
+.25 
+
+23  . 
+
+94 
+
+22 
+
+. 0 
+
+S 8 - 1 
+
+1 8 . 
+
+00 
+
+0 
+
+6 . 
+
+56 
+
+1 1 
+
+. 0 
+
+S8-2 
+
+1 8 . 
+
+00 
+
+2 
+
+.25 
+
+3 . 
+
+90 
+
+1 1 
+
+. 0 
+
+782 
+
+
+ft*  nvi*  - *a  *r*k  cw  uta  k a MJra 
+
+
+TABLE 
+
+8 . 
+
+TEST 
+
+7 RESULTS 
+
+Cha 
+
+rge 
+
+We  i 
+
+gh  t = 
+
+8.0  lbs 
+
+Canopy  Weight 
+
+= 119.0  lbs 
+
+Canopy 
+
+Size  = 
+
+18"  x 
+
+10'  3 / 4 " 
+
+x 0.189" 
+
+Gag 
+
+e 
+
+Range 
+
+E 1 e v a t ion 
+
+Peak 
+
+Side-on 
+
+Total 
+
+impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p S 1 
+
+-ms  e c ) 
+
+(ft) 
+
+(ft) 
+
+( ps  1 ) 
+
+F 1- 
+
+1 
+
+2 
+
+.25 
+
+0 
+
+1 2 
+
+. 93 
+
+26 
+
+. 0 
+
+F 1 - 
+
+2 
+
+2 
+
+.25 
+
+2 
+
+.25 
+
+1 2 
+
+. 6 1 
+
+25 
+
+. 0 
+
+F 2- 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+1 0 
+
+. 60 
+
+27 
+
+. 0 
+
+F 2 - 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+.25 
+
+6 
+
+. 98 
+
+23 
+
+. 0 
+
+F3- 
+
+1 
+
+6 
+
+. 75 
+
+0 
+
+9 
+
+. 64 
+
+26 
+
+. 0 
+
+F3- 
+
+2 
+
+6 
+
+. 75 
+
+2 
+
+.25 
+
+8 
+
+. 1 3 
+
+25 
+
+. 0 
+
+F 4 - 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+8 
+
+.38 
+
+1 9 
+
+. 0 
+
+F 4 - 
+
+2 
+
+9 
+
+.00 
+
+2 
+
+.25 
+
+5 
+
+. 1 3 
+
+1 3 
+
+. 0 
+
+F 6- 
+
+1 
+
+1 3 
+
+. 50 
+
+0 
+
+7 
+
+. 57 
+
+1 5 
+
+. 0 
+
+F 6- 
+
+2 
+
+13 
+
+. 50 
+
+2 
+
+.25 
+
+4 
+
+. 88 
+
+1 4 
+
+. 0 
+
+F8- 
+
+1 
+
+1 8 
+
+. 00 
+
+0 
+
+7 
+
+. 56 
+
+1 3 
+
+. 0 
+
+F8- 
+
+2 
+
+18 
+
+. 00 
+
+4 
+
+. 50 
+
+5 
+
+.07 
+
+1 3 
+
+. 0 
+
+S2- 
+
+1 
+
+4 
+
+. 50 
+
+0 
+
+1 3 
+
+. 99 
+
+25 
+
+. 0 
+
+S2- 
+
+2 
+
+4 
+
+. 50 
+
+2 
+
+. 25 
+
+1 0 
+
+. 80 
+
+24 
+
+. 0 
+
+S 4 - 
+
+1 
+
+9 
+
+. 00 
+
+0 
+
+1 3 
+
+.23 
+
+1 5 
+
+. 0 
+
+S 4 - 
+
+2 
+
+9 
+
+. 00 
+
+2 
+
+.25 
+
+1 6 
+
+.18 
+
+1 8 
+
+. 0 
+
+S 8- 
+
+1 
+
+1 8 
+
+. 00 
+
+0 
+
+5 
+
+. 62 
+
+1 0 
+
+. 0 
+
+S8- 
+
+2 
+
+1 8 
+
+00 
+
+2 
+
+.25 
+
+3 
+
+. 86 
+
+10 
+
+. 0 
+
+TABLE 
+
+9.  TEST  8 
+
+Cha  rge 
+
+Weight  = 15.0 
+
+1 b s 
+
+No  Canopy 
+
+Gage 
+
+Range  E 
+
+1 e va  t ion 
+
+Peak  Si de-on 
+
+Total  impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( ps i -msec ) 
+
+(ft) 
+
+(ft) 
+
+( ps  1 ) 
+
+F 1 - 1 
+
+2.25 
+
+0 
+
+39.34 
+
+35.0 
+
+F 1-2 
+
+2 . 25 
+
+2 . 25 
+
+no  data 
+
+no  data 
+
+F 2-  1 
+
+4 . 50 
+
+0 
+
+39.30 
+
+33 . 0 
+
+F2-2 
+
+4 . 50 
+
+2 . 25 
+
+20 . 94 
+
+50 . 0 
+
+F 3 - 1 
+
+6.75 
+
+0 
+
+3 1.11 
+
+29.0 
+
+F 3 -2 
+
+6.75 
+
+2 . 25 
+
+no  data 
+
+no  data 
+
+F 4-  1 
+
+9 . 00 
+
+0 
+
+23 . 08 
+
+30.0 
+
+F 4 - 2 
+
+9 . 00 
+
+2 . 25 
+
+8 .38 
+
+27  . 0 
+
+F 6-  1 
+
+13.50 
+
+0 
+
+14.20 
+
+25.0 
+
+F6-2 
+
+13.50 
+
+2 . 25 
+
+7.80 
+
+23.0 
+
+F8  - 1 
+
+18.00 
+
+0 
+
+9.14 
+
+22 . 0 
+
+F 8-2 
+
+18.00 
+
+4 . 50 
+
+6 . 00 
+
+2 1.0 
+
+S2-  1 
+
+4 . 50 
+
+0 
+
+4 1.65 
+
+39.0 
+
+S2-2 
+
+4 . 50 
+
+2 . 25 
+
+no  data 
+
+no  data 
+
+S 4 - 1 
+
+9 . 00 
+
+0 
+
+3 1.16 
+
+32.0 
+
+S 4 - 2 
+
+9 . 00 
+
+2 . 25 
+
+36.33 
+
+37.0 
+
+S 8-  1 
+
+18.00 
+
+0 
+
+11.45 
+
+19.0 
+
+S8-2 
+
+18.00 
+
+2.25 
+
+7.41 
+
+17.0 
+
+783 
+
+
+TABLE 
+
+10.  TEST 
+
+9 RESULTS 
+
+Char  ge 
+
+Weight  = 
+
+15.0  lbs 
+
+Canopy  Weight 
+
+= 45.5  lbs 
+
+Canopy 
+
+Size  = 
+
+12"  x 10’  1 / 4 " 
+
+x 0.105" 
+
+Gage 
+
+Range 
+
+Elevation 
+
+Peak  S i de-on 
+
+Total  impulse 
+
+No  . 
+
+R 
+
+h 
+
+Overpressure 
+
+( p s i - m s e c ) 
+
+(ft) 
+
+(ft) 
+
+( p S 1 ) 
+
+FI-1 
+
+2 .25 
+
+0 
+
+33.14 
+
+32 . 0 
+
+FI-2 
+
+2 .25 
+
+2.25 
+
+37.15 
+
+75.0 
+
+F2-  1 
+
+4 . 50 
+
+0 
+
+26.48 
+
+18.0 
+
+F2-2 
+
+4 . 50 
+
+2.25 
+
+4 7.63 
+
+88 . 0 
+
+F 3-  1 
+
+6.75 
+
+0 
+
+23.76 
+
+18.0 
+
+F 3 - 2 
+
+6.75 
+
+2.25 
+
+no  data 
+
+no  data 
+
+F 4 - 1 
+
+9 . 00 
+
+0 
+
+13.  16' 
+
+25.0 
+
+F4-2 
+
+9 . 00 
+
+2.25 
+
+4.91 
+
+19.0 
+
+F6-  1 
+
+13.50 
+
+0 
+
+7 . 53 
+
+2 1.0 
+
+F6-2 
+
+13.50 
+
+2.25 
+
+5.16 
+
+20 . 0 
+
+F8-  1 
+
+18.00 
+
+0 
+
+5 . 89 
+
+2 1.0 
+
+F8-  2 
+
+18.00 
+
+4 . 50 
+
+4.87 
+
+19.0 
+
+S 2 — 1 
+
+4 . 50 
+
+0 
+
+36.50 
+
+36 . 0 
+
+S2-2 
+
+4 . 50 
+
+2.25 
+
+53  . 30 
+
+80 . 0 
+
+S 4 - 1 
+
+9 . 00 
+
+0 
+
+26.18 
+
+24.0 
+
+S4-2 
+
+9 . 00 
+
+2.25 
+
+32.07 
+
+28.0 
+
+S8-  1 
+
+18.00 
+
+0 
+
+11.63 
+
+16.0 
+
+S8-2 
+
+18.00 
+
+2.25 
+
+6.23 
+
+14.0 
+
+TABLE 
+
+11  . TEST.. 
+
+10 
+
+Charge 
+
+Weight  = 
+
+15.0  lbs 
+
+Canopy  Weight 
+
+- 79.5  lbs 
+
+Canopy 
+
+Size  = 
+
+12"  x 10’  3/4" 
+
+x 0.189" 
+
+Gage 
+
+Range 
+
+Elevation 
+
+Peak  Side-on 
+
+Total  impulse 
+
+No. 
+
+R 
+
+h 
+
+Overpressure 
+
+( p s i -ms  e c ) 
+
+(ft) 
+
+(ft) 
+
+( p S 1 ) 
+
+F 1-  1 
+
+2.25 
+
+0 
+
+13.71 
+
+27.0 
+
+FI-2 
+
+2 .25 
+
+2.25 
+
+27.74 
+
+3 1.0 
+
+F2-  1 
+
+4 . 50 
+
+0 
+
+24.67 
+
+40.0 
+
+F2-2 
+
+4 . 50 
+
+2.25 
+
+38.14 
+
+52 . 0 
+
+F 3 - 1 
+
+6.75 
+
+0 
+
+22  4 4 
+
+38 . 0 
+
+F3-2 
+
+6 .75 
+
+2.25 
+
+no  data 
+
+no  data 
+
+F 4 - 1 
+
+9 . 00 
+
+0 
+
+11.95 
+
+26 . 0 
+
+F 4 - 2 
+
+9 . 00 
+
+2.25 
+
+5.21 
+
+19.0 
+
+F 6 - 1 
+
+13.50 
+
+0 
+
+8.05 
+
+23.0 
+
+F 6 - 2 
+
+13.50 
+
+2.25 
+
+5.36 
+
+2 1.0 
+
+F 8-  1 
+
+18.00 
+
+0 
+
+8 . 00 
+
+22.0 
+
+F 8-2 
+
+18.00 
+
+4 . 50 
+
+6 .86 
+
+19.0 
+
+S 2 — 1 
+
+4 . 50 
+
+0 
+
+3 5 52 
+
+37.0 
+
+S2-2 
+
+4 . 50 
+
+2.25 
+
+36.93 
+
+29.0 
+
+S 4 - 1 
+
+9 00 
+
+0 
+
+22.26 
+
+23  0 
+
+S 4 - 2 
+
+9 .00 
+
+2.25 
+
+34.21 
+
+3 1.0 
+
+S8-  1 
+
+18.00 
+
+C 
+
+11.06 
+
+16.0 
+
+S8-2 
+
+18.00 
+
+2.25 
+
+6.26 
+
+15.0 
+
+784 
+
+
+* 
+
+
+TABLE  12.  CALCULATED  SURFACE  PRESSURE  (NO  WALL)  FROM  P-397 
+
+
+W 
+
+
+1.13  lb  H/W1  ' 
+
+
+2.16 
+
+
+R 
+
+B 
+
+i 
+
+Z 
+
+(ft) 
+
+( p s i ) 
+
+(psi-msec) 
+
+C f t / 1 b 1 7 3 
+
+3.71 
+
+33.3 
+
+22 
+
+3 . 56 
+
+5 . 96 
+
+30.1 
+
+1 3 
+
+5 .72 
+
+8.21 
+
+15.1 
+
+1 0 
+
+7 .88 
+
+10.46 
+
+9 . 3 
+
+8 
+
+10.04 
+
+14.96 
+
+5 . 0 
+
+6 
+
+14.36 
+
+19.46 
+
+3 . 3 
+
+4 
+
+18.68 
+
+W = 9.031b 
+
+H/WW3  = 1.08 
+
+R 
+
+B 
+
+I 
+
+Z 
+
+(ft) 
+
+( p S 1 ) 
+
+( p s i -msec ) 
+
+( f t / l h 1 ' 3 
+
+3.71 
+
+388  . 2 
+
+42 
+
+1 . 78 
+
+5 . 96 
+
+149.0 
+
+53 
+
+2 .86 
+
+8.21 
+
+77.0 
+
+39 
+
+3.94 
+
+10.46 
+
+4 1.5 
+
+30 
+
+5 . 02 
+
+14.96 
+
+18.2 
+
+22 
+
+7.18 
+
+19.46 
+
+10.7 
+
+1 7 
+
+9.34 
+
+W = 
+
+16.94  lb 
+
+1 / 3 
+
+H/W  = 0.88 
+
+R 
+
+B 
+
+i 
+
+Z 
+
+(ft) 
+
+( p S 1 ) 
+
+( p s i -ms  e c ) 
+
+( f t / 1 b 1 /3 
+
+3.71 
+
+562 . 0 
+
+46 
+
+1.44 
+
+5 96 
+
+231.0 
+
+60 
+
+2 .32 
+
+8.21 
+
+119.0 
+
+6 1 
+
+3.19 
+
+10.46 
+
+7 1.5 
+
+46 
+
+4.07 
+
+14.96 
+
+28  . 8 
+
+32 
+
+5 . 82 
+
+19.46 
+
+1 6 ,»4 
+
+26 
+
+7 .57 
+
+785 
+
+
+V’-ATjy  VV\iVA  -.V~- wV -JV  'A'UJ' J»'W^>V>wVvIVr^V  iftJUWlftT  fl«WU iMAlAftA  MJUT1 
+
+
+R/W (ft/lb v ) ...  R/W  (ft/lb 
+
+Figure  5.  Test  Results,  Scaled  Wall  Height  = 2.2  ft/lb  1 , 90  degree  gage  line. 
+
+
+.01 
+
+(!*^)  a 
+
+
+u 
+
+.01 
+
+
+(!«<i)  a 
+
+
+Figure  6.  Test  Results 
+
+
+mmmma 
+
+mmmiw 
+
+mmm  n 
+
+
+irrriH 
+if  vim  Kn 
+
+
+M‘U 
+
+
+■■■l 
+
+
+(^q|/0MUj-!«d)  ^M/[ 
+
+
+iiiiiil 
+mr« 
+
+
+illllltfirf  i"i 
+lUttttfl 
+
+
+IlMtEfl 
+
+
+\ J 
+
+
+41 
+
+(«<*)  a 
+
+
+irtri* 
+
+■Ifflffl 
+
+\mm§ 
+
+i mm 
+
+^m\ 
+
+
+K 
+
+
+( ffl/DOTlU-l.d)  M/! 
+
+
+pmrf 
+
+Elfit 
+
+mu 
+
+
+a 
+
+
+'i 
+
+
+4‘ 
+
+(!«<0  g 
+
+
+tUtttAU!UAlLM 
+
+
+R/W  ' (ft/lb  ) R/W  (ft/lb 
+
+Figure  8.  Tests  Results,  Scaled  Wall  Height  = 1.1  ft/lb^^,.  4f  degree  gage  line. 
+
+
+ft/lb  ' , 90  degree  gage  line. 
+
+
+45  degree  gage  line. 
+
+
+TABLE  13.  TEST  SCHEDULE  C SEPTEMBER  1986  PLANNED  COMPLETION  DATED 
+
+
+TEST  # 
+
+WC4  UbsD 
+
+Scaled  Wall 
+He  i gl  (ft) 
+
+r 
+
+( f t D 
+
+z 
+
+(ft) 
+
+1 
+
+1 . 0 
+
+2.16 
+
+1 . 0 
+
+1 . 0 
+
+2 
+
+1 . 0 
+
+2.16 
+
+2 . 0 
+
+1 . 0 
+
+3 
+
+8 . 0 
+
+1.08 
+
+1 . 0 
+
+1 . 0 
+
+4 
+
+8 . 0 
+
+1 .08 
+
+2.0 
+
+1 . 0 
+
+5 
+
+15.0 
+
+0 .88 
+
+1 . 0 
+
+1 . 0 
+
+6 
+
+15.0 
+
+0 . 88 
+
+2 . 0 
+
+1 . 0 
+
+7 
+
+45.6 
+
+0.63 
+
+2 . 5 
+
+1.23 
+
+8 
+
+45.6 
+
+0 . 63 
+
+2 . 5 
+
+1 .23 
+
+9 
+
+1 . 0 
+
+0 . 0 
+
+* 
+
+1 . 0 
+
+1 0 
+
+1 . 0 
+
+0 . 0 
+
+X 
+
+1 . 0 
+
+1 1 
+
+8 . 0 
+
+0 . 0 
+
+X 
+
+1 . 0 
+
+12 
+
+8 . 0 
+
+0 . 0 
+
+X 
+
+1 . 0 
+
+1 3 
+
+15.0 
+
+0 . 0 
+
+X 
+
+1 . 0 
+
+1 4 
+
+15.0 
+
+0 . 0 
+
+X 
+
+1 . 0 
+
+* For  the 
+relative 
+
+tests  with  no  wal 
+to  the  pressure 
+
+1 , the  charge  will  be 
+transducers. 
+
+pos  i t toned 
+
+792 
+
+
+Preliminary  design  curves.  Surface  gages,  no  canopy. 
+
+
+Figure  13.  Preliminary  design  curves.  Surface  gages,  wall  with  tanopies. 
+
+
+rfi  .01  J>r 
+
+
+A 
+
+
+ac 
+
+
+(t/<*l/9MUJ-!«d)crtM/! 
+
+
+■o- 
+
+
+rfi  .01  jt  r 
+
+
+"5 
+
+
+£ 
+
+
+* 
+
+
+(i«<0  a 
+
+
+796 
+
+
+Figure  14.  Preliminary  design  curves.  Surface  gages,  wall  with  canopies, 
+
+
+Figure  15.  Preliminary  design  curves.  Elevated  gages,  no  canopy. 
+
+

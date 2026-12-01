@@ -1,0 +1,462 @@
+{
+  "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+  "files": [
+    {
+      "path": "parent_cases/snapshots/building3D/0/alpha.c4.orig",
+      "git_blob_sha1": "9a33f329b1393b8237f4c8c3949df195be779829",
+      "expected_git_blob_sha1": "9a33f329b1393b8237f4c8c3949df195be779829",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/0/p.orig",
+      "git_blob_sha1": "766bb76e540d002e58f4133fb0536f7444c6e7b9",
+      "expected_git_blob_sha1": "766bb76e540d002e58f4133fb0536f7444c6e7b9",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/0/rho.air.orig",
+      "git_blob_sha1": "b1ba718666e23cffe972f7807c41d2b6b72608aa",
+      "expected_git_blob_sha1": "b1ba718666e23cffe972f7807c41d2b6b72608aa",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/0/rho.c4.orig",
+      "git_blob_sha1": "3c1b6cb8ffbbfc57252babdb012efbca663cb503",
+      "expected_git_blob_sha1": "3c1b6cb8ffbbfc57252babdb012efbca663cb503",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/0/T.orig",
+      "git_blob_sha1": "8fded343d45299f7588c46854b223140a6825607",
+      "expected_git_blob_sha1": "8fded343d45299f7588c46854b223140a6825607",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/0/U.orig",
+      "git_blob_sha1": "a3fe198f1479a5955b01bc39b39c1e4bd7f600aa",
+      "expected_git_blob_sha1": "a3fe198f1479a5955b01bc39b39c1e4bd7f600aa",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/Allclean",
+      "git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "expected_git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/Allrun",
+      "git_blob_sha1": "299772c17036507753044066a7feec5a8bf60a3b",
+      "expected_git_blob_sha1": "299772c17036507753044066a7feec5a8bf60a3b",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/constant/dynamicMeshDict",
+      "git_blob_sha1": "23e41713989ffd4ea9b6b675f5b7e7b459f2b71f",
+      "expected_git_blob_sha1": "23e41713989ffd4ea9b6b675f5b7e7b459f2b71f",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/constant/phaseProperties",
+      "git_blob_sha1": "915bdcb795bcb8c3d7d143e5983d87172c183b12",
+      "expected_git_blob_sha1": "915bdcb795bcb8c3d7d143e5983d87172c183b12",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/constant/triSurface/L_Wall.stl",
+      "git_blob_sha1": "8006ba137f0e4ce256739741304b332c0e06ef62",
+      "expected_git_blob_sha1": "8006ba137f0e4ce256739741304b332c0e06ef62",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/README.md",
+      "git_blob_sha1": "18da5845c9cda544977606c9838a9ad1ef87ca89",
+      "expected_git_blob_sha1": "18da5845c9cda544977606c9838a9ad1ef87ca89",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/blockMeshDict",
+      "git_blob_sha1": "4ed4c40e4539da729c182b6015f81ffa14605865",
+      "expected_git_blob_sha1": "4ed4c40e4539da729c182b6015f81ffa14605865",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/controlDict",
+      "git_blob_sha1": "30f5fa87782cff95701da9e72467d175a9fdcdae",
+      "expected_git_blob_sha1": "30f5fa87782cff95701da9e72467d175a9fdcdae",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/decomposeParDict",
+      "git_blob_sha1": "e8fcd2acc78ac4b07d0204e4a44ef9f487062883",
+      "expected_git_blob_sha1": "e8fcd2acc78ac4b07d0204e4a44ef9f487062883",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/fvSchemes",
+      "git_blob_sha1": "a4346bdf0661c6a03268b6d4236c5b1130a58771",
+      "expected_git_blob_sha1": "a4346bdf0661c6a03268b6d4236c5b1130a58771",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/fvSolution",
+      "git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "expected_git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/setFieldsDict",
+      "git_blob_sha1": "a2e75a68b839e5b2024fe26642aa97351dc05a93",
+      "expected_git_blob_sha1": "a2e75a68b839e5b2024fe26642aa97351dc05a93",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/snappyHexMeshDict",
+      "git_blob_sha1": "a241beb2e91e503a7899ecf7efbae0346530eb0d",
+      "expected_git_blob_sha1": "a241beb2e91e503a7899ecf7efbae0346530eb0d",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3D/system/surfaceFeaturesDict",
+      "git_blob_sha1": "fd31502dc7ab2d7366a9e1d527d19bad2e2d7021",
+      "expected_git_blob_sha1": "fd31502dc7ab2d7366a9e1d527d19bad2e2d7021",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/alpha.c4.orig",
+      "git_blob_sha1": "e3e257b234fdd6367fc4f5fd2ac8612f96b491a8",
+      "expected_git_blob_sha1": "e3e257b234fdd6367fc4f5fd2ac8612f96b491a8",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/p.orig",
+      "git_blob_sha1": "801106b9a806d84f43cd206fa9027255ec543aef",
+      "expected_git_blob_sha1": "801106b9a806d84f43cd206fa9027255ec543aef",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/rho.air.orig",
+      "git_blob_sha1": "7703e054248c76f19322ee0034770e9d666067d5",
+      "expected_git_blob_sha1": "7703e054248c76f19322ee0034770e9d666067d5",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/rho.c4.orig",
+      "git_blob_sha1": "3051ed563c8d0eb64fc6fb56984abf9428560d0d",
+      "expected_git_blob_sha1": "3051ed563c8d0eb64fc6fb56984abf9428560d0d",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/T.orig",
+      "git_blob_sha1": "88c78d721371afcf929c04ab58d1d6f1842a933f",
+      "expected_git_blob_sha1": "88c78d721371afcf929c04ab58d1d6f1842a933f",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/0/U.orig",
+      "git_blob_sha1": "931381e6f343cc11ecd2f61b36b2b6d07c90ef9f",
+      "expected_git_blob_sha1": "931381e6f343cc11ecd2f61b36b2b6d07c90ef9f",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/Allclean",
+      "git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "expected_git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/Allrun",
+      "git_blob_sha1": "114766e62ef025b32989a5ad0f6c499e1b339fa3",
+      "expected_git_blob_sha1": "114766e62ef025b32989a5ad0f6c499e1b339fa3",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/constant/dynamicMeshDict",
+      "git_blob_sha1": "9868734f7a137835100aa21b1528893698f42ca6",
+      "expected_git_blob_sha1": "9868734f7a137835100aa21b1528893698f42ca6",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/constant/phaseProperties",
+      "git_blob_sha1": "f61fd744760f2ab8a1a0ed363911d422706c85c7",
+      "expected_git_blob_sha1": "f61fd744760f2ab8a1a0ed363911d422706c85c7",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/constant/triSurface/L_Wall.stl",
+      "git_blob_sha1": "8006ba137f0e4ce256739741304b332c0e06ef62",
+      "expected_git_blob_sha1": "8006ba137f0e4ce256739741304b332c0e06ef62",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/README.md",
+      "git_blob_sha1": "64d0a3fede43ae0596d98328a55eda10189cf102",
+      "expected_git_blob_sha1": "64d0a3fede43ae0596d98328a55eda10189cf102",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/blockMeshDict",
+      "git_blob_sha1": "005450c6c4ff4726230a8fde91077443611f26b7",
+      "expected_git_blob_sha1": "005450c6c4ff4726230a8fde91077443611f26b7",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/controlDict",
+      "git_blob_sha1": "c557f6d927e1c5614a40bc6ad20d4050781f1d8b",
+      "expected_git_blob_sha1": "c557f6d927e1c5614a40bc6ad20d4050781f1d8b",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/decomposeParDict",
+      "git_blob_sha1": "e8fcd2acc78ac4b07d0204e4a44ef9f487062883",
+      "expected_git_blob_sha1": "e8fcd2acc78ac4b07d0204e4a44ef9f487062883",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/fvSchemes",
+      "git_blob_sha1": "6f3f5fb5f4b7dd83d4d25f6294a14296f1e223c7",
+      "expected_git_blob_sha1": "6f3f5fb5f4b7dd83d4d25f6294a14296f1e223c7",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/fvSolution",
+      "git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "expected_git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/setFieldsDict",
+      "git_blob_sha1": "2abc70c724c7399eb0821dfe56910ea0a2d1fc88",
+      "expected_git_blob_sha1": "2abc70c724c7399eb0821dfe56910ea0a2d1fc88",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/snappyHexMeshDict",
+      "git_blob_sha1": "c31382f62d7e454fe7aaaa4b90798fa78acc26ed",
+      "expected_git_blob_sha1": "c31382f62d7e454fe7aaaa4b90798fa78acc26ed",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/building3DWorkshop/system/surfaceFeaturesDict",
+      "git_blob_sha1": "fd31502dc7ab2d7366a9e1d527d19bad2e2d7021",
+      "expected_git_blob_sha1": "fd31502dc7ab2d7366a9e1d527d19bad2e2d7021",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/alpha.c4.orig",
+      "git_blob_sha1": "40c6737d5b5158d36112f035620e6df224e8634c",
+      "expected_git_blob_sha1": "40c6737d5b5158d36112f035620e6df224e8634c",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/p.orig",
+      "git_blob_sha1": "58aade3dada3e29f5592f107efff5cc97160708e",
+      "expected_git_blob_sha1": "58aade3dada3e29f5592f107efff5cc97160708e",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/rho.air.orig",
+      "git_blob_sha1": "1d5111c00a33d3482442f6c5aa5d06b8c299dbd5",
+      "expected_git_blob_sha1": "1d5111c00a33d3482442f6c5aa5d06b8c299dbd5",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/rho.c4.orig",
+      "git_blob_sha1": "ed16c05e595a04bbddb4124e5861942eb564c4a2",
+      "expected_git_blob_sha1": "ed16c05e595a04bbddb4124e5861942eb564c4a2",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/T.orig",
+      "git_blob_sha1": "52e3c1bcf2196f52ecc9df4fc44bf157ac3c8a6a",
+      "expected_git_blob_sha1": "52e3c1bcf2196f52ecc9df4fc44bf157ac3c8a6a",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/0/U.orig",
+      "git_blob_sha1": "bf07496e42bd008b0e2d2d5941413cc2336deff9",
+      "expected_git_blob_sha1": "bf07496e42bd008b0e2d2d5941413cc2336deff9",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/Allclean",
+      "git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "expected_git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/Allrun",
+      "git_blob_sha1": "973b659f9d344fd2cccc718558a5637780e203b1",
+      "expected_git_blob_sha1": "973b659f9d344fd2cccc718558a5637780e203b1",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/constant/dynamicMeshDict",
+      "git_blob_sha1": "55bd9e5ba4ff8a6679ce8cce80c34eadf496fb7e",
+      "expected_git_blob_sha1": "55bd9e5ba4ff8a6679ce8cce80c34eadf496fb7e",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/constant/phaseProperties",
+      "git_blob_sha1": "e2d35cac00cafd9c5c3eacaeee8cd8ab1f682ee3",
+      "expected_git_blob_sha1": "e2d35cac00cafd9c5c3eacaeee8cd8ab1f682ee3",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/README.md",
+      "git_blob_sha1": "c5b2a52d8eea82feda15e79af619db001defa7be",
+      "expected_git_blob_sha1": "c5b2a52d8eea82feda15e79af619db001defa7be",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/blockMeshDict",
+      "git_blob_sha1": "eb80d77ddd29fbd5aee01f8034aa0ab2505cfef2",
+      "expected_git_blob_sha1": "eb80d77ddd29fbd5aee01f8034aa0ab2505cfef2",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/controlDict",
+      "git_blob_sha1": "c06997d49972b53c1c77831c1a2b98f6dc4cdc1b",
+      "expected_git_blob_sha1": "c06997d49972b53c1c77831c1a2b98f6dc4cdc1b",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/decomposeParDict",
+      "git_blob_sha1": "1b516591c8fb9eca7699510457ef255ebb91a4bd",
+      "expected_git_blob_sha1": "1b516591c8fb9eca7699510457ef255ebb91a4bd",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/fvSchemes",
+      "git_blob_sha1": "3e1b200aa5a16716696c76e7b6e2f7862460ec00",
+      "expected_git_blob_sha1": "3e1b200aa5a16716696c76e7b6e2f7862460ec00",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/fvSolution",
+      "git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "expected_git_blob_sha1": "29001a33b8eed980158228f00c33d244ccf23e69",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/freeField/system/setFieldsDict",
+      "git_blob_sha1": "30ec0b32da8d130b0a298e81cfae8ee41e6190e0",
+      "expected_git_blob_sha1": "30ec0b32da8d130b0a298e81cfae8ee41e6190e0",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.gas.orig",
+      "git_blob_sha1": "f3aaff8c28ecedebc59df7dfbe68f70a19d46b7c",
+      "expected_git_blob_sha1": "f3aaff8c28ecedebc59df7dfbe68f70a19d46b7c",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.RDX.orig",
+      "git_blob_sha1": "bc61985b9284aeb12c3413408bf45a259a13e4c6",
+      "expected_git_blob_sha1": "bc61985b9284aeb12c3413408bf45a259a13e4c6",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.tnt.orig",
+      "git_blob_sha1": "33ddd36c255e4f795fab4580bd4dd74db369bd72",
+      "expected_git_blob_sha1": "33ddd36c255e4f795fab4580bd4dd74db369bd72",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/p.orig",
+      "git_blob_sha1": "1215fd231b177eee9e9a22c48975bce5ef36975f",
+      "expected_git_blob_sha1": "1215fd231b177eee9e9a22c48975bce5ef36975f",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.gas.orig",
+      "git_blob_sha1": "b5f16eacdfd40545c449f9aaa9e629c34274362c",
+      "expected_git_blob_sha1": "b5f16eacdfd40545c449f9aaa9e629c34274362c",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.RDX.orig",
+      "git_blob_sha1": "0d4a56c43c30be3f86556834d886082151e1f264",
+      "expected_git_blob_sha1": "0d4a56c43c30be3f86556834d886082151e1f264",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.tnt.orig",
+      "git_blob_sha1": "67bde55e447157708c05ad169915e6fb964c63a4",
+      "expected_git_blob_sha1": "67bde55e447157708c05ad169915e6fb964c63a4",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/T.orig",
+      "git_blob_sha1": "ab9025b7a9a638e3d15e52060dd2e694d4994881",
+      "expected_git_blob_sha1": "ab9025b7a9a638e3d15e52060dd2e694d4994881",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/0/U.orig",
+      "git_blob_sha1": "2dd89ba2ed9757dd5fc5ecdb91c4e074d94cfad3",
+      "expected_git_blob_sha1": "2dd89ba2ed9757dd5fc5ecdb91c4e074d94cfad3",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/Allclean",
+      "git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "expected_git_blob_sha1": "a25fd5e1c4ebf83bd5a8b6afb5eab93ed8f7bceb",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/Allrun",
+      "git_blob_sha1": "513ac27d6b3b1d899dfcc6f8a77f49afbad3ca9f",
+      "expected_git_blob_sha1": "513ac27d6b3b1d899dfcc6f8a77f49afbad3ca9f",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/constant/dynamicMeshDict",
+      "git_blob_sha1": "bdc645c99c82cbb4f2a21e1e388740302d2238e8",
+      "expected_git_blob_sha1": "bdc645c99c82cbb4f2a21e1e388740302d2238e8",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/constant/phaseProperties",
+      "git_blob_sha1": "b113ccd0dbec2e003875db45ccb005879f56d126",
+      "expected_git_blob_sha1": "b113ccd0dbec2e003875db45ccb005879f56d126",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/README.md",
+      "git_blob_sha1": "917db4d0d40e9fbe8352b25b39abe2d7f3370a93",
+      "expected_git_blob_sha1": "917db4d0d40e9fbe8352b25b39abe2d7f3370a93",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/system/blockMeshDict",
+      "git_blob_sha1": "c57674df232967834d8d2dbae28d16ba2ae63b39",
+      "expected_git_blob_sha1": "c57674df232967834d8d2dbae28d16ba2ae63b39",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/system/controlDict",
+      "git_blob_sha1": "b76f0d7f7d29b8243c2bb0e95535f34f97646e89",
+      "expected_git_blob_sha1": "b76f0d7f7d29b8243c2bb0e95535f34f97646e89",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/system/fvSchemes",
+      "git_blob_sha1": "a9810d25c513aaa1acc27e07b9c14ca9fa4fc31e",
+      "expected_git_blob_sha1": "a9810d25c513aaa1acc27e07b9c14ca9fa4fc31e",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/system/fvSolution",
+      "git_blob_sha1": "bad1c39ea6a45b2c5913a32ecce793a649162dd0",
+      "expected_git_blob_sha1": "bad1c39ea6a45b2c5913a32ecce793a649162dd0",
+      "matches": true
+    },
+    {
+      "path": "parent_cases/snapshots/twoChargeDetonation/system/setFieldsDict",
+      "git_blob_sha1": "bda78e8ae291800f43ddb4d08f1a7e63834c9e82",
+      "expected_git_blob_sha1": "bda78e8ae291800f43ddb4d08f1a7e63834c9e82",
+      "matches": true
+    }
+  ],
+  "all_match": true
+}

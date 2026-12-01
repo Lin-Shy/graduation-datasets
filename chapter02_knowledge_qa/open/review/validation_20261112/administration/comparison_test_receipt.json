@@ -1,0 +1,11 @@
+{
+  "synthetic_test_only": true,
+  "real_human_labels_written": false,
+  "stored_judge_metrics_verified": true,
+  "identified_pairs": {
+    "gpt_sol": 60,
+    "deepseek_flash": 60,
+    "dual_mean": 60
+  },
+  "reviewer_packet_hashes_unchanged": true
+}

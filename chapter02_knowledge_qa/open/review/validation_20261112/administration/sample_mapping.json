@@ -1,0 +1,1746 @@
+{
+  "seed": "chapter2-post-calibration-validation-60-20261112-v1",
+  "basis": "Random within model/capability, cover all 50 non-calibration question IDs; task selection committed before reading answers/scores; no replacements",
+  "samples": [
+    {
+      "sample_id": "V-80744e455b83",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E21-01",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "anchor_only",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "cb2ddbfb87395acd11327a212585bcb05ecc4671e5873f1940d5e359f921ef75"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/cb2ddbfb87395acd11327a212585bcb05ecc4671e5873f1940d5e359f921ef75/answer.json",
+      "generation_sha256": "4af51e4873385ccd1dbdb679a928b9696c38b54a812336393165d339bc2a90bb",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/cb2ddbfb87395acd11327a212585bcb05ecc4671e5873f1940d5e359f921ef75/gpt_sol.json",
+          "sha256": "a0a3a0865d9e8e29959bb67520c691c9178c3e497c7c8556c502706fb00176e4"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/cb2ddbfb87395acd11327a212585bcb05ecc4671e5873f1940d5e359f921ef75/deepseek_flash.json",
+          "sha256": "90f52a1d7395acdfac89649ae6f29ed6a3e4357e0fc33760e1d3a51367d61776"
+        }
+      },
+      "packet_sha256": "1a0ce2d8cdf11bf41576dc0deaaa235f96e65e2a8b46149651b0d8f8898338e7"
+    },
+    {
+      "sample_id": "V-9ac94791f197",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E24-05",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "graph",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "35373065618d1a7c802421e0da9b2b180941c3a591b95c29be4ab2fda707d1fd"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/35373065618d1a7c802421e0da9b2b180941c3a591b95c29be4ab2fda707d1fd/answer.json",
+      "generation_sha256": "d884ab92fa71682185b154b0a9243dd7196e0553570c1c9e7c379dc246c02351",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/35373065618d1a7c802421e0da9b2b180941c3a591b95c29be4ab2fda707d1fd/gpt_sol.json",
+          "sha256": "f0b40fe6eb0605aea166afab987ff70c2b1774d208c454df590c5769898b7491"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/35373065618d1a7c802421e0da9b2b180941c3a591b95c29be4ab2fda707d1fd/deepseek_flash.json",
+          "sha256": "b44afc7a3b42e76d9f096b750f2e7ab693e019215adcda747acbdad3b052c4cc"
+        }
+      },
+      "packet_sha256": "0aff3f6d09c1bd10a4d5f4436b8b35efdbd589588a031dc52c7126e0ea5f2859"
+    },
+    {
+      "sample_id": "V-dd9367dee0e8",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P10-01",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_bge_m3",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "7bce2c0fc10f41a192e5c868a7ff9b2b5b0061dfdbfbae688765d94005c94d3d"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/L/7bce2c0fc10f41a192e5c868a7ff9b2b5b0061dfdbfbae688765d94005c94d3d/answer.json",
+      "generation_sha256": "e0d5a2b7380c5b59c497094a57584e912afb12dfa789704b41371f5c08a89bb0",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/L/7bce2c0fc10f41a192e5c868a7ff9b2b5b0061dfdbfbae688765d94005c94d3d/gpt_sol.json",
+          "sha256": "457ba3783a7ae92709482216ea6db77f8c2ce37249e192b5988e6f8d45310e8a"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/L/7bce2c0fc10f41a192e5c868a7ff9b2b5b0061dfdbfbae688765d94005c94d3d/deepseek_flash.json",
+          "sha256": "984926d2adf8907933621f14a231c94e0c19941d92737a3aa068cf0f7c585d87"
+        }
+      },
+      "packet_sha256": "6cbed34abc35ac282f8a19b8d6f2093a0288ebffa743eba8f349dbddf28f63f7"
+    },
+    {
+      "sample_id": "V-efb46b9fb84f",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E32-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b/answer.json",
+      "generation_sha256": "b002dc993467df22aa403ca04cfd04279aaac1c75d8abab8997de075d728c44e",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b/gpt_sol.json",
+          "sha256": "a545adb3565111770acb1082c2f58758f023529b2d7c2d27674f3fa7a34809f2"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/421d01e9bca9ba7a3d83f5fe6cfbe7152f02502c5002b60c4e8f734ffb15c86b/deepseek_flash.json",
+          "sha256": "08f8d41598996fd452a4a32147939bcc38e09ccca72277355bb20e69c0af34a9"
+        }
+      },
+      "packet_sha256": "a22d075fcaa654643ecdb3e067acfad11f7038cd9f125d751dc4f0b988a6d91e"
+    },
+    {
+      "sample_id": "V-02b5e491c02f",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E15-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "direct",
+        "mode": "direct",
+        "budget": null,
+        "task_id": "595f043d0e1908e6c85e1c14d527d150314bcdfb4ed1ad157c3f75569eb4366c"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/595f043d0e1908e6c85e1c14d527d150314bcdfb4ed1ad157c3f75569eb4366c/answer.json",
+      "generation_sha256": "5390efc1095e288b60c10ea02d8971aba3bc472faaf6906c29fe11665dff1590",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/595f043d0e1908e6c85e1c14d527d150314bcdfb4ed1ad157c3f75569eb4366c/gpt_sol.json",
+          "sha256": "3a70559adad5828a3f619e31f1b38edc55989d9461fce0fa3a405f1a5656cf8f"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/595f043d0e1908e6c85e1c14d527d150314bcdfb4ed1ad157c3f75569eb4366c/deepseek_flash.json",
+          "sha256": "1cbeb2d1e905721595db8d0b92c176c3452e938a513d86cf96d2682606686f84"
+        }
+      },
+      "packet_sha256": "f1b7301885be1841a798350401ec7b83dc3cea84ac43ce9c6702cc2e65958585"
+    },
+    {
+      "sample_id": "V-3df9f76b5a99",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E40-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_parent",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "cb513baf9b23dfe362e3fb430c02604ac7296be1be1391b788aaa79a84736524"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/L/cb513baf9b23dfe362e3fb430c02604ac7296be1be1391b788aaa79a84736524/answer.json",
+      "generation_sha256": "407d1cf34783a2bb5d236df97cb26fddb93e16e16f37f645b68fb7bcfdc95ada",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/L/cb513baf9b23dfe362e3fb430c02604ac7296be1be1391b788aaa79a84736524/gpt_sol.json",
+          "sha256": "78a1b571e2ba2b1a2da0052aba49b874efe337c94278968784d3e6438d92700c"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/L/cb513baf9b23dfe362e3fb430c02604ac7296be1be1391b788aaa79a84736524/deepseek_flash.json",
+          "sha256": "443c644156050b8b69aadf2cbf6eb843992531363138396a440523e24c5530c3"
+        }
+      },
+      "packet_sha256": "382208390dad3422b8ba2bc85e61232b698d6f304f5201f0783116d1daeb7c58"
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N57-03",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "graph",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/L/001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a/answer.json",
+      "generation_sha256": "831a57b956cb9a2164a414a2284de62adecfec8f9a27783e08ad61b4db738d39",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/L/001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a/gpt_sol.json",
+          "sha256": "10d20537473a0a2c27af25c8d78f79a3b25cc44f3cc6d2b87a01ea097188d193"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/L/001907e8f33eabfc1279f5c7ae70df9d118e0f80e644cf73b8094a737ca1e50a/deepseek_flash.json",
+          "sha256": "4a11ec8a51330f1ef747a88475ba19d1e5a46c34aca653389c080c1928c31ad1"
+        }
+      },
+      "packet_sha256": "97a03dc816c5903c38555239c79edf12895565bb0034dc6a0d46a76eeddf3e2b"
+    },
+    {
+      "sample_id": "V-28ef349ce7fb",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P04-05",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "basic",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "be106050aa27fda64f024acc88ec4f9dafc80f6feccee66043eec32d006fec4f"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/agentic/L/be106050aa27fda64f024acc88ec4f9dafc80f6feccee66043eec32d006fec4f/answer.json",
+      "generation_sha256": "36e97ac1f11b09c0c37f6685249997c967eda066bbf9dd3e1943658a824b9855",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/agentic/L/be106050aa27fda64f024acc88ec4f9dafc80f6feccee66043eec32d006fec4f/gpt_sol.json",
+          "sha256": "7e62a700d7d5ff1813dd5e72d9ff873ab6912aac8751a8b9ac5fac2bf833feee"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/agentic/L/be106050aa27fda64f024acc88ec4f9dafc80f6feccee66043eec32d006fec4f/deepseek_flash.json",
+          "sha256": "9693cfaa5c6f6a2b37f4094bd8e8064c6d96cce9341908e015ede9978fe1bd05"
+        }
+      },
+      "packet_sha256": "361d5013bde502dc259e21b0aff4037e6d6f49525bd0916d04ddd05b82251031"
+    },
+    {
+      "sample_id": "V-26917a3cbb30",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E18-05",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "graph",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "d0b30cefbe3e65bf87392d617cd964a1aa7d0901507d3231422a0837b88ea9e4"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/d0b30cefbe3e65bf87392d617cd964a1aa7d0901507d3231422a0837b88ea9e4/answer.json",
+      "generation_sha256": "64abb8dcf50238d2a979127bc36c994ccece2da194b0308100d9a4aeaad0e561",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/d0b30cefbe3e65bf87392d617cd964a1aa7d0901507d3231422a0837b88ea9e4/gpt_sol.json",
+          "sha256": "7ef68c6cfc236a1a3fb39a025e3f6d7c789a1cd5955bdd1aa7e80c936b405bbd"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/L/d0b30cefbe3e65bf87392d617cd964a1aa7d0901507d3231422a0837b88ea9e4/deepseek_flash.json",
+          "sha256": "fdfd797c9ceac2e2b86676704bc33c2ec826d90d7b99430d70423a08e02e4f02"
+        }
+      },
+      "packet_sha256": "9e54e2530357c2c39280320caeaf29f5b1fa40d2d5b4f7ce9dac079f4e113d5c"
+    },
+    {
+      "sample_id": "V-47657aa88850",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E43-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_parent",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "348086bcec5789e75a99571ee2bf099411b1fe8d7fa14206134253c9ebf649d5"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/M/348086bcec5789e75a99571ee2bf099411b1fe8d7fa14206134253c9ebf649d5/answer.json",
+      "generation_sha256": "d5de967b7fd5b0d235fefea84b5090fa76ab83734dfb25c188cf035e94aac241",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/M/348086bcec5789e75a99571ee2bf099411b1fe8d7fa14206134253c9ebf649d5/gpt_sol.json",
+          "sha256": "ba92016716ed9c979169f198f9c2a0af7c289370129a5bef17a69bd46408daa5"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/M/348086bcec5789e75a99571ee2bf099411b1fe8d7fa14206134253c9ebf649d5/deepseek_flash.json",
+          "sha256": "b143aa341ec5acdaf514848131d5d05085c20182c6d04977d32defe47da36366"
+        }
+      },
+      "packet_sha256": "11d1907c33a33ecc536fa2b980fa31be775305ed319d5faccabf976276acf69d"
+    },
+    {
+      "sample_id": "V-96d93e392fdb",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E50-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "anchor_only",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "9a3944431fe69c53b50f099890fd20c9372da9b04e39cebb2a24e99270bb9a41"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/anchor_only/single_pass/M/9a3944431fe69c53b50f099890fd20c9372da9b04e39cebb2a24e99270bb9a41/answer.json",
+      "generation_sha256": "eca366a7e83bd81ea669a3c38ba1803a13eb2ca9eae702f180d946b9204447b7",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/anchor_only/single_pass/M/9a3944431fe69c53b50f099890fd20c9372da9b04e39cebb2a24e99270bb9a41/gpt_sol.json",
+          "sha256": "724f7d8486d1c14fa70140b417d8007516b0026100e05f2abc7667d4cacf6609"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/anchor_only/single_pass/M/9a3944431fe69c53b50f099890fd20c9372da9b04e39cebb2a24e99270bb9a41/deepseek_flash.json",
+          "sha256": "41fb28458b99f19262b1f524275a992c652030f63a0810c3bc226f08be63e0d8"
+        }
+      },
+      "packet_sha256": "216de4d125436a274a431bb10748f16c3fff500a9e5ee8f9cac0ce3d6b6a818f"
+    },
+    {
+      "sample_id": "V-17dcccd51c67",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P01-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "cbdd8e3c4ee36df30c34ec7295c9b6e46e9b2281862276d3556f9d13466f6b0b"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/cbdd8e3c4ee36df30c34ec7295c9b6e46e9b2281862276d3556f9d13466f6b0b/answer.json",
+      "generation_sha256": "ffcd1500acfd6630b2e7cfbcd398158ced3a27cf1e60dcab94dfedcba1ab3b40",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/cbdd8e3c4ee36df30c34ec7295c9b6e46e9b2281862276d3556f9d13466f6b0b/gpt_sol.json",
+          "sha256": "08d5f01c90c9150109b566f7895428ffbbf149cbfa36f742a96af23a3d668acb"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/cbdd8e3c4ee36df30c34ec7295c9b6e46e9b2281862276d3556f9d13466f6b0b/deepseek_flash.json",
+          "sha256": "b6f4a7918f036ba04bc09d5685d0b935a293eed37076f30750ef14c4a01783a8"
+        }
+      },
+      "packet_sha256": "22ecada54504439858cf5ebfce8f41ecb70f5cf6dc45b4381a2f2594045c8f10"
+    },
+    {
+      "sample_id": "V-7993ebf19e92",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E21-03",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "no_traversal",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "aeb71e64dee76b38be3ba29e4e3b20fb710b17797326ecf61cd71d9bdbcfb7fb"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_traversal/single_pass/M/aeb71e64dee76b38be3ba29e4e3b20fb710b17797326ecf61cd71d9bdbcfb7fb/answer.json",
+      "generation_sha256": "a0942d97585148110d1966a29025cb0d2c1c4cb53fbd071ca2c04980653b4f6e",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_traversal/single_pass/M/aeb71e64dee76b38be3ba29e4e3b20fb710b17797326ecf61cd71d9bdbcfb7fb/gpt_sol.json",
+          "sha256": "eb4bdf12ffc7a067fd6124d522e92961f65c07621ffc37094bb80eb631efffc0"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_traversal/single_pass/M/aeb71e64dee76b38be3ba29e4e3b20fb710b17797326ecf61cd71d9bdbcfb7fb/deepseek_flash.json",
+          "sha256": "410496ffbc950874f62aabf36eede6bc9f8f8a1ada4a5c6008a37ca1b5449113"
+        }
+      },
+      "packet_sha256": "2079f49c5d08e722743567984e97db614f1e247bd51a1ae9e1cbae848b80ba4d"
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P03-01",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "no_cross",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "eb732d7f52ee41853d97074807b0d1586260c8d31ded51be70464bf023d6fcac"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/eb732d7f52ee41853d97074807b0d1586260c8d31ded51be70464bf023d6fcac/answer.json",
+      "generation_sha256": "cdd5d1300f0a1169cd9d8bfc4d1e56b5e9d7215225d343beaa94b90ae78d2c1b",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/eb732d7f52ee41853d97074807b0d1586260c8d31ded51be70464bf023d6fcac/gpt_sol.json",
+          "sha256": "3f8cf302ae0252210da64a8d63558af3aeb5bbf5778acd9101e514a1190224ba"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/eb732d7f52ee41853d97074807b0d1586260c8d31ded51be70464bf023d6fcac/deepseek_flash.json",
+          "sha256": "c461f05e5466e1b4b11d45ee53a3f8995652a9bad38745d9feb6695c524f3a09"
+        }
+      },
+      "packet_sha256": "6226bbbfe2118eb2a5a87308959ac2c45dd749012abc591ab5c3201c4afef010"
+    },
+    {
+      "sample_id": "V-83457f9b454f",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E31-01",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "e5",
+        "mode": "single_pass",
+        "budget": "S",
+        "task_id": "4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/S/4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3/answer.json",
+      "generation_sha256": "aa16f809d31ef32e621b1c3830fa359642f24ab7c9cdaa7e9e52f7ca8a8cb594",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/S/4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3/gpt_sol.json",
+          "sha256": "0c2ce4e2b30dcf80f6124511a2af36269b55875f27e48ef42ab3bbeae18c1e13"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/S/4fb944985bb17039c3085cbd2d7ec47a009725ee1ff52c1df416f51a72ae1bd3/deepseek_flash.json",
+          "sha256": "1b0fd75b502ef71f9c8ea7aab44c32e3684b57621c0638afd0fd0bace64bed37"
+        }
+      },
+      "packet_sha256": "926f837ed5e9f2edd17e7cee29e39d3b8f89d2bf8a813ed7fbce00a244e27515"
+    },
+    {
+      "sample_id": "V-c954b2511d69",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N62-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "graph",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "1c99fc538d410e04dcc35ceee90146452b56bba3fa8817350b4b24698f420e78"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/M/1c99fc538d410e04dcc35ceee90146452b56bba3fa8817350b4b24698f420e78/answer.json",
+      "generation_sha256": "4fc7aa7922759f4c51612097ec7af55ea897c5a998ca03e41776398f2ecf8091",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/M/1c99fc538d410e04dcc35ceee90146452b56bba3fa8817350b4b24698f420e78/gpt_sol.json",
+          "sha256": "7c479c9eb3375f3732fc053bfcffa1fb45123f448a10d27a1dd651fdd46e7edd"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/M/1c99fc538d410e04dcc35ceee90146452b56bba3fa8817350b4b24698f420e78/deepseek_flash.json",
+          "sha256": "87953e64dd53d0b834f801f642e7dcf22474c6c809cbd060068ae027a6b0006a"
+        }
+      },
+      "packet_sha256": "85c2cb6474d0d7a86e0267fdbf782d34ab481efe9dd0e83d93bb4a261ace15d4"
+    },
+    {
+      "sample_id": "V-8b8c4eb172d4",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E53-06",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "329cb2dc503009c1153b1f2572fd314ab7f0eb504b6959cb3255ac41d2ce98ae"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/M/329cb2dc503009c1153b1f2572fd314ab7f0eb504b6959cb3255ac41d2ce98ae/answer.json",
+      "generation_sha256": "968247b664935b6e16698a7e445f78b311fe657593e9e80ecc899d0ef0035460",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/M/329cb2dc503009c1153b1f2572fd314ab7f0eb504b6959cb3255ac41d2ce98ae/gpt_sol.json",
+          "sha256": "da4a00a62128963fc83bab74ca2be02571717ac81f91589f79fa7275bea28251"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/M/329cb2dc503009c1153b1f2572fd314ab7f0eb504b6959cb3255ac41d2ce98ae/deepseek_flash.json",
+          "sha256": "f5a42646fa92fc2c1cc5de68ba60a74217f3e1774d201316ff54260ea0cddc57"
+        }
+      },
+      "packet_sha256": "9a986f7ca4203d40d8c16e73649ced59b27bd4c301cc88bcde770db14d702564"
+    },
+    {
+      "sample_id": "V-bb8c3c78d477",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E41-06",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_parent",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "a52e3e557337e1709227bb08580f7e07735ff44dbbc48857324e792c29df203d"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/agentic/M/a52e3e557337e1709227bb08580f7e07735ff44dbbc48857324e792c29df203d/answer.json",
+      "generation_sha256": "f4358103c2b9fb276b51a13fac3c3a87dc15027c02797556f31f57785d09ef10",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/agentic/M/a52e3e557337e1709227bb08580f7e07735ff44dbbc48857324e792c29df203d/gpt_sol.json",
+          "sha256": "50ecd280628cf7cb9bdd9b28ba6e22be1351c74c4437e6d4a2b65e6a20f466d9"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/agentic/M/a52e3e557337e1709227bb08580f7e07735ff44dbbc48857324e792c29df203d/deepseek_flash.json",
+          "sha256": "85fbeffbc11a71943e0147b11f432deeba449e30cef26982f7f054e183bdb36e"
+        }
+      },
+      "packet_sha256": "0d0aa739e42466a5e22786bbfb8a40ab64c867b9cec5a5110470bb6ca6623ccf"
+    },
+    {
+      "sample_id": "V-a6d57a7b29e7",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N69-02",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bge_m3",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "7838599c4459253b39bbd38b5d11f7b651a4f842eca359e1bd76310360ae12de"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bge_m3/agentic/L/7838599c4459253b39bbd38b5d11f7b651a4f842eca359e1bd76310360ae12de/answer.json",
+      "generation_sha256": "b23cad30983390801cbd6c94b7d097a42a08f0967df3755e6f592d3f493a944c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bge_m3/agentic/L/7838599c4459253b39bbd38b5d11f7b651a4f842eca359e1bd76310360ae12de/gpt_sol.json",
+          "sha256": "a1614fea5502762beeff56971f5cc62fe226ed19a4e7727c18948c6bfd0bb7d0"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bge_m3/agentic/L/7838599c4459253b39bbd38b5d11f7b651a4f842eca359e1bd76310360ae12de/deepseek_flash.json",
+          "sha256": "e18b821a7685fd564da453eafd1790afb835f9ab87e129cf4451926bbe6ddcf4"
+        }
+      },
+      "packet_sha256": "a31b2e42a0a3e5550eb1c2dbb1b6b6a94946128b8488fd78bf8deaf7c8073476"
+    },
+    {
+      "sample_id": "V-3e79a6881ef9",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E22-03",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bge_m3",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "76000aba4911986e21248f1cbee2d1acb95b5f30fd01990270be78fd8995d43f"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bge_m3/agentic/L/76000aba4911986e21248f1cbee2d1acb95b5f30fd01990270be78fd8995d43f/answer.json",
+      "generation_sha256": "2a838120c7e4892f311780692c8d87c90120343fd5f2545bd9caaee5079cf21d",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bge_m3/agentic/L/76000aba4911986e21248f1cbee2d1acb95b5f30fd01990270be78fd8995d43f/gpt_sol.json",
+          "sha256": "9c5b3df93bc66a01992de13f117babfc08aa45a6b680719743346f7f0c52d75c"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bge_m3/agentic/L/76000aba4911986e21248f1cbee2d1acb95b5f30fd01990270be78fd8995d43f/deepseek_flash.json",
+          "sha256": "fd401bd6761d220b3556938bc5c84ed118c017642c1e1247914214b7729a9439"
+        }
+      },
+      "packet_sha256": "067808e7fbdcb0152287bc872e3d4a4ff9fb5c203dca58b4a7f82c8c1fa66302"
+    },
+    {
+      "sample_id": "V-8f09fe232458",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E41-06",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_parent",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "95dc327c6ac6f3c0e336cc19abaa639a06b285a4eb53bd191beee9801ca29a2d"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/M/95dc327c6ac6f3c0e336cc19abaa639a06b285a4eb53bd191beee9801ca29a2d/answer.json",
+      "generation_sha256": "9485133c9167766f60c93006ebf39ddb4d1ac203a7060983eeecde2b6ed75c82",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/M/95dc327c6ac6f3c0e336cc19abaa639a06b285a4eb53bd191beee9801ca29a2d/gpt_sol.json",
+          "sha256": "6826f166fef3f9f61183d2b9daafaaf0d04c58ff202ed7e5451bb5499724af68"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/M/95dc327c6ac6f3c0e336cc19abaa639a06b285a4eb53bd191beee9801ca29a2d/deepseek_flash.json",
+          "sha256": "dec83df078ce397b7dac288682b6b54c9e220affc67a1fd7b8d565bc6fa003e4"
+        }
+      },
+      "packet_sha256": "bbacdaad2835eabb2a230fd9e2650a9bc787eb017c7b9f9f1568860ddeafad1f"
+    },
+    {
+      "sample_id": "V-6a4e034c6941",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E35-01",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "731f85a2a4384b502086913e51522a67dfbdd7e443a3cbad13281064e9ec0fa3"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/731f85a2a4384b502086913e51522a67dfbdd7e443a3cbad13281064e9ec0fa3/answer.json",
+      "generation_sha256": "6fe6f08c7cc2cd6de8ff7d2ab858af02891407e230ec682a8c395f7c61e81e04",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/731f85a2a4384b502086913e51522a67dfbdd7e443a3cbad13281064e9ec0fa3/gpt_sol.json",
+          "sha256": "3c3cc611f06ec019fe8246d0db2d60397e94b1a2064891456491fa3759ede01b"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/731f85a2a4384b502086913e51522a67dfbdd7e443a3cbad13281064e9ec0fa3/deepseek_flash.json",
+          "sha256": "da38aea6a8ea8728a090e44cb6b6cf59a74ecb0101df067db627f7a1be4ed376"
+        }
+      },
+      "packet_sha256": "76154aa40789e01d3e0509280c1aa9b28abb289b2b9b9181fec49c4624be1ae2"
+    },
+    {
+      "sample_id": "V-edc2ad023dfa",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E33-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "basic",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "d24b8025d96b9f589d0a01bfbb363070eda7a7aca4cbb7d0c8dbaa83f57ceda1"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/basic/single_pass/M/d24b8025d96b9f589d0a01bfbb363070eda7a7aca4cbb7d0c8dbaa83f57ceda1/answer.json",
+      "generation_sha256": "edfc05ddaf882325081856877e3b6ff156b74611d13d122bd35a573afeb08c92",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/basic/single_pass/M/d24b8025d96b9f589d0a01bfbb363070eda7a7aca4cbb7d0c8dbaa83f57ceda1/gpt_sol.json",
+          "sha256": "0f97b9afa4c34d18fedfe6d54b7d5fe4561d98cd9662e825268e2928a013c23a"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/basic/single_pass/M/d24b8025d96b9f589d0a01bfbb363070eda7a7aca4cbb7d0c8dbaa83f57ceda1/deepseek_flash.json",
+          "sha256": "ee36c69fcd8be964e2f9075a4b1a7d8cf3d567c539e943e74998c77f69e20c32"
+        }
+      },
+      "packet_sha256": "e2fee8e06cfe21ab98ea05cc46624a16a747b93688ebefbf48ac5666d35213df"
+    },
+    {
+      "sample_id": "V-061754947ab4",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E13-04",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "9258b14bf0ddbe8cdc7da816024eac695cf07c7f63519c3f652284206950da51"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/9258b14bf0ddbe8cdc7da816024eac695cf07c7f63519c3f652284206950da51/answer.json",
+      "generation_sha256": "5c3be81a8b3d7fd2c9c6f41126eda4393b7a153dbef74d626754f95f447ca128",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/9258b14bf0ddbe8cdc7da816024eac695cf07c7f63519c3f652284206950da51/gpt_sol.json",
+          "sha256": "e6f8569add0335cdc0910bd9126645995c98d1defea22acdbbba77a42bf8597d"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/9258b14bf0ddbe8cdc7da816024eac695cf07c7f63519c3f652284206950da51/deepseek_flash.json",
+          "sha256": "da2568cfe93eed84821d5700534df0d9dcd41597aac4692d632ffe4261653e94"
+        }
+      },
+      "packet_sha256": "d1eca43f2e178d1297dc15e6f79fba7308c345b65b69fe772fd3c06c295282b9"
+    },
+    {
+      "sample_id": "V-9b0a7d4d7458",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P02-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_e5",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "ebf42825992ccc7bb2b0131e5492a3e9e7197993487fb7188fc8078fcba12c13"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/agentic/S/ebf42825992ccc7bb2b0131e5492a3e9e7197993487fb7188fc8078fcba12c13/answer.json",
+      "generation_sha256": "c858eec10198cc32d3e37d698101e568b603d64e65fb20b73642638b204a187b",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/agentic/S/ebf42825992ccc7bb2b0131e5492a3e9e7197993487fb7188fc8078fcba12c13/gpt_sol.json",
+          "sha256": "246f026535e2ec006fa45482c604568a3dd40ef9d0cbc6165038a3e343f1b473"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/agentic/S/ebf42825992ccc7bb2b0131e5492a3e9e7197993487fb7188fc8078fcba12c13/deepseek_flash.json",
+          "sha256": "7163105262e719ed80c6b19aa6022c326e473b32b3abef576e0100423f436f3e"
+        }
+      },
+      "packet_sha256": "7d5a57d6be2f56740e5f2a813cdef841ff1c69e4d8b1cd1e15f67bd662b9c343"
+    },
+    {
+      "sample_id": "V-c89c6122aeaa",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E19-06",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "basic",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "24b16768e0b6dbaaa4b77d6b5b76b698d33de4db7119f85956783d8177b09e80"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/single_pass/M/24b16768e0b6dbaaa4b77d6b5b76b698d33de4db7119f85956783d8177b09e80/answer.json",
+      "generation_sha256": "222a9db45e6605c1aa8cbdcf17fb107357b0a3110a6c59d66c9bd79111e15cc9",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/single_pass/M/24b16768e0b6dbaaa4b77d6b5b76b698d33de4db7119f85956783d8177b09e80/gpt_sol.json",
+          "sha256": "c489a79573bf27f75ccfe2fdb86d3b32b8a914aba737feb2fa66c8662e53c0d4"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/single_pass/M/24b16768e0b6dbaaa4b77d6b5b76b698d33de4db7119f85956783d8177b09e80/deepseek_flash.json",
+          "sha256": "da03905235ae5ec76c9dfa3e3e083127c6fd72abba4e9ef287c832f2c590c0c0"
+        }
+      },
+      "packet_sha256": "ab1788aa8d4f1b9c4536ee7cc3df2fc274a8c9459aa570ab343879e908b53d6c"
+    },
+    {
+      "sample_id": "V-92a6ee50b759",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P10-05",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_parent",
+        "mode": "single_pass",
+        "budget": "S",
+        "task_id": "fb6e0fb6da02175b1ec233fcb65ce1329c8dfd7a64251fd435fa41553d043335"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/S/fb6e0fb6da02175b1ec233fcb65ce1329c8dfd7a64251fd435fa41553d043335/answer.json",
+      "generation_sha256": "e513a29e100ca7be71827c957fb1d60c632e423f6d38ee7a5c176f3d4d2b079e",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/S/fb6e0fb6da02175b1ec233fcb65ce1329c8dfd7a64251fd435fa41553d043335/gpt_sol.json",
+          "sha256": "c414350fc669166468d83f7cbf7be2fee012d12b24109bf854a9e1452f298de6"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/single_pass/S/fb6e0fb6da02175b1ec233fcb65ce1329c8dfd7a64251fd435fa41553d043335/deepseek_flash.json",
+          "sha256": "94e1d61a14dc2c8639816f98b09c06d56760acb520282500c2a614b561b53361"
+        }
+      },
+      "packet_sha256": "22709207d10b6439a6dd68fea84b4cd64675791ef7b83e2cf1465b2f81dff968"
+    },
+    {
+      "sample_id": "V-7573584e5b45",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P12-04",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_e5",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "3e40dc4ca1262b0ab44079384b1378fc4dd6774cb2f8d0579c0c50c1e28d81f6"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/single_pass/M/3e40dc4ca1262b0ab44079384b1378fc4dd6774cb2f8d0579c0c50c1e28d81f6/answer.json",
+      "generation_sha256": "6dd63cb278a94be997e134e8cf6dd0fc15e418e131d42941becadce6cd4f5722",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/single_pass/M/3e40dc4ca1262b0ab44079384b1378fc4dd6774cb2f8d0579c0c50c1e28d81f6/gpt_sol.json",
+          "sha256": "97925d713799e2a95d523571ff8040d40324b3c15b157c514af379d072a50948"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_e5/single_pass/M/3e40dc4ca1262b0ab44079384b1378fc4dd6774cb2f8d0579c0c50c1e28d81f6/deepseek_flash.json",
+          "sha256": "dc9cb5b45debf3235aa8b953e8f22f8412d466a58527b1a7582a8f69c003112f"
+        }
+      },
+      "packet_sha256": "cbd8502d3a43e71312f1d9dbd49d1976721a640aad2bfbcdac8d4b7915192f84"
+    },
+    {
+      "sample_id": "V-6429cc2c075c",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N57-03",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bge_m3",
+        "mode": "single_pass",
+        "budget": "S",
+        "task_id": "57c2b9d712056a8443f133b1573076e87bc77269b4b9a4a032984184ec8d12f3"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/single_pass/S/57c2b9d712056a8443f133b1573076e87bc77269b4b9a4a032984184ec8d12f3/answer.json",
+      "generation_sha256": "9ac1df45370e676a8a8a16b30e3757adebf72c3526ad24ddd0c9313e4c245f7c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/single_pass/S/57c2b9d712056a8443f133b1573076e87bc77269b4b9a4a032984184ec8d12f3/gpt_sol.json",
+          "sha256": "655e586858122648e85446bc38978069c2625859936eb62ab26079b13099c567"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/single_pass/S/57c2b9d712056a8443f133b1573076e87bc77269b4b9a4a032984184ec8d12f3/deepseek_flash.json",
+          "sha256": "51fe7ed30bb92416521d568ceadab9a61007d5be9c65f48bb58aad37f6aed56f"
+        }
+      },
+      "packet_sha256": "f88aeaed073b261202eab7a5555a84afba33d336ba34eb7efcc99b36d18f87cf"
+    },
+    {
+      "sample_id": "V-6069217e3083",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E49-05",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "e5",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "c09591f9f1475ddad01017e93f558e269d871870cc80bda1917ff8ee90e147d9"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/e5/single_pass/L/c09591f9f1475ddad01017e93f558e269d871870cc80bda1917ff8ee90e147d9/answer.json",
+      "generation_sha256": "6dbf76d87f1cc6806fd4b342a25932e9c7b55c4c5b9776c76ee378ea479ac924",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/e5/single_pass/L/c09591f9f1475ddad01017e93f558e269d871870cc80bda1917ff8ee90e147d9/gpt_sol.json",
+          "sha256": "ac7f0f8742dbdf063b936b5a455ef2869865e9c58de532248b60b80039793e63"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/e5/single_pass/L/c09591f9f1475ddad01017e93f558e269d871870cc80bda1917ff8ee90e147d9/deepseek_flash.json",
+          "sha256": "8a39743acdc7bc9c0d78a96d584d16331ca2d8518038f8516ee3b37ebf1ceb39"
+        }
+      },
+      "packet_sha256": "e10625753f4e6735cb23248ebafe05039e3494ce4d36afae5ae048cc5080fd5f"
+    },
+    {
+      "sample_id": "V-86e4982a1a2c",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E52-01",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_parent",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "c3c97402c591f17be134e5e620a5269c13ee8847f51915862a7d177d1fc44300"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/M/c3c97402c591f17be134e5e620a5269c13ee8847f51915862a7d177d1fc44300/answer.json",
+      "generation_sha256": "e29e02577ca1078c1c179bbd0df52522c500ed2bed3bd1a90440eec4eb808ab7",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/M/c3c97402c591f17be134e5e620a5269c13ee8847f51915862a7d177d1fc44300/gpt_sol.json",
+          "sha256": "24ed587cdcd472cf58953138f68e66736274110e981ee23aaf6c7e0debda5663"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_parent/single_pass/M/c3c97402c591f17be134e5e620a5269c13ee8847f51915862a7d177d1fc44300/deepseek_flash.json",
+          "sha256": "2c03dbb3d743fdc9f151781f0c5e0a8ef8071ff48d2cbbabdd8e0eff8b2eb077"
+        }
+      },
+      "packet_sha256": "96f7ddb5ca8cb107b10a3a61c3f877b6476691cbe47eda1f04c3520f960a5b26"
+    },
+    {
+      "sample_id": "V-8ff6b00843fe",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P02-02",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_bge_m3",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "e2a9787aca459cc285dfe5a16b7a76e288502f1a408e69411b2ca70ba8ec21b0"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/e2a9787aca459cc285dfe5a16b7a76e288502f1a408e69411b2ca70ba8ec21b0/answer.json",
+      "generation_sha256": "7e42e8543c08a6ad436f88717a33217cb6069e28aec5104fdb7d166872eca9fc",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/e2a9787aca459cc285dfe5a16b7a76e288502f1a408e69411b2ca70ba8ec21b0/gpt_sol.json",
+          "sha256": "9c980264f47ba1385a9a5e9fbb631d096ac0620b59960aaded9f733314d5f6ae"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/e2a9787aca459cc285dfe5a16b7a76e288502f1a408e69411b2ca70ba8ec21b0/deepseek_flash.json",
+          "sha256": "2e2833548384c84711ce0d98a07b25764a2324a064be6fc7443a4115aca54f27"
+        }
+      },
+      "packet_sha256": "c34f957d00d5c3d6510fd4932dbb701ee77e24a60d14c8e233d1956b25d0892d"
+    },
+    {
+      "sample_id": "V-eb20057e1422",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E43-02",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "e5",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "c01387d11b2d86361cbe97b1707947d4ab3be288e54fc63eef5aed7e4b926d35"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/S/c01387d11b2d86361cbe97b1707947d4ab3be288e54fc63eef5aed7e4b926d35/answer.json",
+      "generation_sha256": "f4bb84149ad30d90af81a62ab6906868b72f37db3760bc84df00598c598c3fdc",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/S/c01387d11b2d86361cbe97b1707947d4ab3be288e54fc63eef5aed7e4b926d35/gpt_sol.json",
+          "sha256": "f99f6b014b33996d1e1d48792ddc9948f28d9ac0daa7f00d0e2845739063a89d"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/S/c01387d11b2d86361cbe97b1707947d4ab3be288e54fc63eef5aed7e4b926d35/deepseek_flash.json",
+          "sha256": "d941f1c37558d03154ee89f85617a7eac164b1d0a5a10b13a573ee98a11bc001"
+        }
+      },
+      "packet_sha256": "4208302c1e05180584e75d9ff91bdc21002179dc988e2fd534cbe42d1e5b362e"
+    },
+    {
+      "sample_id": "V-58889f0ea051",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N64-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bge_m3",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "19bc2883d909f3c0b71f3e47bb276ae7622b5b2c9cf11f21799ee618ff154f6c"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/agentic/L/19bc2883d909f3c0b71f3e47bb276ae7622b5b2c9cf11f21799ee618ff154f6c/answer.json",
+      "generation_sha256": "e523dc322f8b3695d7b64efd79dd0617235cba07e96c2a6d96d1caa1f9d27e7a",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/agentic/L/19bc2883d909f3c0b71f3e47bb276ae7622b5b2c9cf11f21799ee618ff154f6c/gpt_sol.json",
+          "sha256": "dfab6455a27d0797a8051e6678d2fc4c9a5f8fe787475a37ef43bbe05fd0e0f7"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bge_m3/agentic/L/19bc2883d909f3c0b71f3e47bb276ae7622b5b2c9cf11f21799ee618ff154f6c/deepseek_flash.json",
+          "sha256": "b0058aaa2b31d6caf93d797946a4530650509ee50375af78c9f2bd8895f0a62d"
+        }
+      },
+      "packet_sha256": "3c9e2c3a4b77b326a2d3622d636fe3b12d5080111c2cbf2954a636d928e0ed34"
+    },
+    {
+      "sample_id": "V-4d0fa38209f2",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N67-03",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "basic",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "3de04325ecd3a543b8e791d79d6748ac2b13a776b55d616988c546badd306ed8"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/3de04325ecd3a543b8e791d79d6748ac2b13a776b55d616988c546badd306ed8/answer.json",
+      "generation_sha256": "4cf82ccd5e1cf9868d446feb29a11b6f4225c4515378047dbec469616fdf9652",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/3de04325ecd3a543b8e791d79d6748ac2b13a776b55d616988c546badd306ed8/gpt_sol.json",
+          "sha256": "126f549944fcf9a0f3a82370b3ac41c93a7c1c1f42c09323b228adf7d5e584c5"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/3de04325ecd3a543b8e791d79d6748ac2b13a776b55d616988c546badd306ed8/deepseek_flash.json",
+          "sha256": "4ba1102490423381c39c5e6f7c7d506afacfda9dc72a65e04facea74740369a7"
+        }
+      },
+      "packet_sha256": "c2f9b1076f92fdb410f3b04ed2560fca85349b504f1bd99185f0ef0ad77dd565"
+    },
+    {
+      "sample_id": "V-2b6edb960e59",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P10-05",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_bge_m3",
+        "mode": "single_pass",
+        "budget": "S",
+        "task_id": "a576e49c3cec71b86150aa5dd40eb7714cbbad9478d98b7aea9c5a5755159248"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/S/a576e49c3cec71b86150aa5dd40eb7714cbbad9478d98b7aea9c5a5755159248/answer.json",
+      "generation_sha256": "bf7945078e3318a8e2a1dec2d4d13cf68fb232c3950712a5f69ba7f3ddfb4bf8",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/S/a576e49c3cec71b86150aa5dd40eb7714cbbad9478d98b7aea9c5a5755159248/gpt_sol.json",
+          "sha256": "848f2a92c9166bcd1ecfa3842e49d6474200456bab8703fb38787df822a35e2d"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/S/a576e49c3cec71b86150aa5dd40eb7714cbbad9478d98b7aea9c5a5755159248/deepseek_flash.json",
+          "sha256": "34348677a220dd271d44b2a4d48f649412a2aaa9d5d7132136d2a3c9c36a7aa6"
+        }
+      },
+      "packet_sha256": "d94516126dfb6b8e1f7444aee61d64fdde4050257f04ca3548f0be3a368d5380"
+    },
+    {
+      "sample_id": "V-ae408049d3ae",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E28-05",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "e5",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "317db3350c1304e6fad37d600c5e3a3b58300259378f3201c9830ea3d29230a2"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/L/317db3350c1304e6fad37d600c5e3a3b58300259378f3201c9830ea3d29230a2/answer.json",
+      "generation_sha256": "936238ac0bd8a5625242ee29a540817d3deab03926b38aa9441fb6c94b73deca",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/L/317db3350c1304e6fad37d600c5e3a3b58300259378f3201c9830ea3d29230a2/gpt_sol.json",
+          "sha256": "1939eb3299820751e9f3a72eebd8753e6f49f1d240f0f1458e651ae9c54bd487"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/single_pass/L/317db3350c1304e6fad37d600c5e3a3b58300259378f3201c9830ea3d29230a2/deepseek_flash.json",
+          "sha256": "5bb152e0f6152981f069d22db5afd56e24a90e81371ff2dc724dc21aeaff70d7"
+        }
+      },
+      "packet_sha256": "2825ffc6a96cd28994c4c457bea1817ea7b1e3c8384754cf6f6048a02d2b4df0"
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P12-01",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "anchor_only",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "9aefaa457cfe969c7f82408c6e37a1af38e732b39f51940df8b223593b698703"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/9aefaa457cfe969c7f82408c6e37a1af38e732b39f51940df8b223593b698703/answer.json",
+      "generation_sha256": "e515714014b9b548ea86c8f6f78c22d6f2d05d1fc95737cbd58b479051fdc46c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/9aefaa457cfe969c7f82408c6e37a1af38e732b39f51940df8b223593b698703/gpt_sol.json",
+          "sha256": "18daa5b331aaa803d56ea8ffaeb8f7ea93bc8380ef6b2aeea85b8581cd983bfa"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/anchor_only/agentic/M/9aefaa457cfe969c7f82408c6e37a1af38e732b39f51940df8b223593b698703/deepseek_flash.json",
+          "sha256": "923900d69b06d50510f8dbd3b7424b96ce38a2f34c0e2478948ec937b8811816"
+        }
+      },
+      "packet_sha256": "2990ed576c98a672f6191d4c34c9a3e4af6120cfc8ee57e3b78db520de58e38b"
+    },
+    {
+      "sample_id": "V-c671dbb97726",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E45-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "no_cross",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "9fe57139c5d420aaac671ebf934a53bf42e438c1baf4fc436c6ad711d33ae2a1"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/9fe57139c5d420aaac671ebf934a53bf42e438c1baf4fc436c6ad711d33ae2a1/answer.json",
+      "generation_sha256": "e99f300166ad04f5a8f1bdbdbf89a69ae42657cf81eec2d7d69ea2ded7901f52",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/9fe57139c5d420aaac671ebf934a53bf42e438c1baf4fc436c6ad711d33ae2a1/gpt_sol.json",
+          "sha256": "caa5ec9097c128ba8c3bcb4079d793b5e348056a463ab5f6cc39bb61a2b1ec37"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/no_cross/single_pass/M/9fe57139c5d420aaac671ebf934a53bf42e438c1baf4fc436c6ad711d33ae2a1/deepseek_flash.json",
+          "sha256": "43e5db36791c71e3fad57d39d7bd28541b25590b70b2713bd4dd4225913be95b"
+        }
+      },
+      "packet_sha256": "cf3932b379c9806993efaa92e9cd4f863b54dae05f2644be33b2e067c403e06a"
+    },
+    {
+      "sample_id": "V-13863a263daa",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E44-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_parent",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "532f4c921dd7058261bb89fc2e23d55c4e359a9d74c271f7f42f8f0b30040f7d"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/L/532f4c921dd7058261bb89fc2e23d55c4e359a9d74c271f7f42f8f0b30040f7d/answer.json",
+      "generation_sha256": "c7b84acae9f5a6e86f1978e5e51def8f06ad6c47bd604a69c017b17c3218462f",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/L/532f4c921dd7058261bb89fc2e23d55c4e359a9d74c271f7f42f8f0b30040f7d/gpt_sol.json",
+          "sha256": "c9ec8dbb60ba368c3ef2d49f735dcae6ab61f85bb8e7f9f190fc522cc71c5b95"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_parent/agentic/L/532f4c921dd7058261bb89fc2e23d55c4e359a9d74c271f7f42f8f0b30040f7d/deepseek_flash.json",
+          "sha256": "d8bcc68f6a9ebfd2d4dd75a8584951d871304a75d713d6ed718b29b87d0d4207"
+        }
+      },
+      "packet_sha256": "1406123b98d65661e5f2718ba3c357a27d123ed62acd28d3a031f7b23c68ebc3"
+    },
+    {
+      "sample_id": "V-f14ab0a880da",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E13-04",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "no_aliases",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "8fe29023edc168bab45aa82f914f1e11ba630414a5e10f596bdc54452b395412"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/no_aliases/single_pass/M/8fe29023edc168bab45aa82f914f1e11ba630414a5e10f596bdc54452b395412/answer.json",
+      "generation_sha256": "ecec705799430af18c9bbf666975905fadf7cb83f3f110471b1add7164652886",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/no_aliases/single_pass/M/8fe29023edc168bab45aa82f914f1e11ba630414a5e10f596bdc54452b395412/gpt_sol.json",
+          "sha256": "1c0bef7d675e5275df4d2a7d337102c083bff1aeb95856ff7686aaab0c14d67d"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/no_aliases/single_pass/M/8fe29023edc168bab45aa82f914f1e11ba630414a5e10f596bdc54452b395412/deepseek_flash.json",
+          "sha256": "a52b121c1906edcc79f315cd3586550263cf20dc37f31efbf5a4476465e956b5"
+        }
+      },
+      "packet_sha256": "3f6bcd51da69a360ebb2d2472257b18353cf88b9caa537fdb71a45d73bd56a1e"
+    },
+    {
+      "sample_id": "V-e40f1f6c647f",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E50-03",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "graph",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "dcfcac47a8c89af584d283ce3e734db3e05a7a3b778cd76b3aa0d535cd3f3123"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/M/dcfcac47a8c89af584d283ce3e734db3e05a7a3b778cd76b3aa0d535cd3f3123/answer.json",
+      "generation_sha256": "10541fad0af3d012c9283901943333ce3033f46d086d8424ed5b32e407c34c9c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/M/dcfcac47a8c89af584d283ce3e734db3e05a7a3b778cd76b3aa0d535cd3f3123/gpt_sol.json",
+          "sha256": "009300abdff879c28088b04c8852795000aad3bbceecc6fca2a784af69eb6590"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/M/dcfcac47a8c89af584d283ce3e734db3e05a7a3b778cd76b3aa0d535cd3f3123/deepseek_flash.json",
+          "sha256": "b50bae1dbbd809f32bc3e78e5f4188a80c4f7d09b8a9933a5ccf47477d100bab"
+        }
+      },
+      "packet_sha256": "8ccd88ecc11465b6c4948b993bb816a0b9ee5e3e57e2cdb432523e7c91b51eaf"
+    },
+    {
+      "sample_id": "V-75c41a65546d",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E32-02",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "6f66d346748aae93320e74e818abb5fe9fb7e07bc937c61a604c6a4df30a6660"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/6f66d346748aae93320e74e818abb5fe9fb7e07bc937c61a604c6a4df30a6660/answer.json",
+      "generation_sha256": "434da4bbc7a143f949375b06deb5e3000405ec95b6e07aee5918aae436ed078c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/6f66d346748aae93320e74e818abb5fe9fb7e07bc937c61a604c6a4df30a6660/gpt_sol.json",
+          "sha256": "53419d984d26ec4e9eb0e824c7aac01a1c93907057e0345075cabff1a43f1706"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/6f66d346748aae93320e74e818abb5fe9fb7e07bc937c61a604c6a4df30a6660/deepseek_flash.json",
+          "sha256": "dee2d68bd6761430e34d47601855218c6dde4d7dafebb741792d90a4eab89058"
+        }
+      },
+      "packet_sha256": "b464afd0c7908c13defb4fe9681c211d8ed9fe3244493482b3c20bd1d93abc29"
+    },
+    {
+      "sample_id": "V-e465c1a1352b",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E36-01",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "8d148c85df5ada598fd902e5b25a76930471fe1ef8f873f794723b4867b57426"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/S/8d148c85df5ada598fd902e5b25a76930471fe1ef8f873f794723b4867b57426/answer.json",
+      "generation_sha256": "4140468d06b024ce8a61524e9951fcdb26ebb06e0acc638d7de569d8491da415",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/S/8d148c85df5ada598fd902e5b25a76930471fe1ef8f873f794723b4867b57426/gpt_sol.json",
+          "sha256": "4232bd81709343681874050435f3787a1a605a0f40e7d32bba96beba501415d2"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/S/8d148c85df5ada598fd902e5b25a76930471fe1ef8f873f794723b4867b57426/deepseek_flash.json",
+          "sha256": "e65fc0730abea6b02e198eef549f0e9ecfbd4bb144acf9dcd985cff132cfed9d"
+        }
+      },
+      "packet_sha256": "ccb75eec1f7ca3f4c1507ff43825831d21780540c70a294fd2b08e107eef59a9"
+    },
+    {
+      "sample_id": "V-ffdd35fbd174",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E23-05",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "06bd7a56a5acc6ed0229393856fcba4ec1faa21351895766e35faf791f961c06"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/M/06bd7a56a5acc6ed0229393856fcba4ec1faa21351895766e35faf791f961c06/answer.json",
+      "generation_sha256": "e6005f594c3899cabbb72b1373fa73e7b49494c0cacf1f0a38ed8ce1ac27b0f3",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/M/06bd7a56a5acc6ed0229393856fcba4ec1faa21351895766e35faf791f961c06/gpt_sol.json",
+          "sha256": "ddb97f326fa3d6797ad18f3ba22a63274f56cff97ec092d175f992bd65d8d6c6"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/M/06bd7a56a5acc6ed0229393856fcba4ec1faa21351895766e35faf791f961c06/deepseek_flash.json",
+          "sha256": "ffcf083756109cbe07b9fe8ad63c9dc2c02f545076e77f513a3a01ee5830ccd9"
+        }
+      },
+      "packet_sha256": "3537bacda5ae81c48cc6eb8e8388db2e8d15f11fda1714f7380114ce884c8ce4"
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P03-01",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "640d61c2a4d2e11d0fa5cd0ab1c543ce4ab1a6ac12af146e6d85f2d7a1218203"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/640d61c2a4d2e11d0fa5cd0ab1c543ce4ab1a6ac12af146e6d85f2d7a1218203/answer.json",
+      "generation_sha256": "e2be1f8a67057695207e0ada428628ea8967ec60e91520710ef9e2440e5eef56",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/640d61c2a4d2e11d0fa5cd0ab1c543ce4ab1a6ac12af146e6d85f2d7a1218203/gpt_sol.json",
+          "sha256": "521f06c1c5ddd127974bad698cafccbd2be8212b48402f884bd8897ce1e399fc"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/L/640d61c2a4d2e11d0fa5cd0ab1c543ce4ab1a6ac12af146e6d85f2d7a1218203/deepseek_flash.json",
+          "sha256": "b30b74c3f8b179c05dc76e91601df48a9a40e4e851eb6a764efea979bf807f03"
+        }
+      },
+      "packet_sha256": "b05fe16d022609595fbe27988bde32f924296a46507d30d1eeee9cc24db0eac2"
+    },
+    {
+      "sample_id": "V-c6d52d68c1cb",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E46-01",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_parent",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/agentic/M/455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73/answer.json",
+      "generation_sha256": "ece80806f0bd3c6984b72d2105416e57d7e7cf694f3891b30877932da18638ba",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/agentic/M/455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73/gpt_sol.json",
+          "sha256": "8184e185c8f754493721b0bb6e664fa8697905309cd885c0e1c72c7e5fb71ce6"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_parent/agentic/M/455a913175f9dfefae8890f09296f29ab7d6ab1ba5c586dfea7ad0df88906c73/deepseek_flash.json",
+          "sha256": "6067461be5c7d5c2301b10cfa8103e478298ee652eeb7d822ae6dcc4ac0baa3f"
+        }
+      },
+      "packet_sha256": "0e31de9e9f7510b7db3810bbf1731fc4e23aae6f008c4666c02573b9440db0fd"
+    },
+    {
+      "sample_id": "V-e80703700ce0",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E50-02",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "basic",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "d1d26e2e6058ab46ffffbc632e7a6deaad74246406c17cdcebcc3ba0ba77a6da"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/d1d26e2e6058ab46ffffbc632e7a6deaad74246406c17cdcebcc3ba0ba77a6da/answer.json",
+      "generation_sha256": "3c5906c593086c6205be06566ea8aeded33880da86d9adfda5a61e4a1302dea7",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/d1d26e2e6058ab46ffffbc632e7a6deaad74246406c17cdcebcc3ba0ba77a6da/gpt_sol.json",
+          "sha256": "9cf9b3273d5b80d2dbc2e8a47de97ed30a36e65fc7651fabeb91c3fe2903c2f5"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/basic/single_pass/L/d1d26e2e6058ab46ffffbc632e7a6deaad74246406c17cdcebcc3ba0ba77a6da/deepseek_flash.json",
+          "sha256": "e85f98b82d3c50798d643131ce285fe3264b7d8be477ca2ef8033219ab831faa"
+        }
+      },
+      "packet_sha256": "4a0877523a0f1d9e44b35fcc0d2cf690a0a97ba98cd1ff7d61f3cba3660e8111"
+    },
+    {
+      "sample_id": "V-484234400f69",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P01-01",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "e5",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "3494764e17f5101e7d335be1f443f0a41002ff9762f21e1e2e3f69df8ab5662a"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/agentic/L/3494764e17f5101e7d335be1f443f0a41002ff9762f21e1e2e3f69df8ab5662a/answer.json",
+      "generation_sha256": "736418f6953f57888a9f4e57c5b3a2db768c7a629cedc3e8c16c54722438edaa",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/agentic/L/3494764e17f5101e7d335be1f443f0a41002ff9762f21e1e2e3f69df8ab5662a/gpt_sol.json",
+          "sha256": "cdf64d6d5f95c17e5fa049a41da2d23668271a49de33e392907f2ba12f0731a2"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/e5/agentic/L/3494764e17f5101e7d335be1f443f0a41002ff9762f21e1e2e3f69df8ab5662a/deepseek_flash.json",
+          "sha256": "9972c1ff035d6bcb8b274989f8c5e4c46ec15157cb74f46e8a66de2241bd3022"
+        }
+      },
+      "packet_sha256": "e14d9f9ed0da4f8deb4545035dd88d07f031f646916dd97898b3454d79cd1d01"
+    },
+    {
+      "sample_id": "V-3a1a2f3a03ae",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P12-03",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "S",
+        "task_id": "72a0a671f6089a0ce26e39b4b4d0c0dda267c2702cf47a167a629d78c739d7c9"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/S/72a0a671f6089a0ce26e39b4b4d0c0dda267c2702cf47a167a629d78c739d7c9/answer.json",
+      "generation_sha256": "98a20001a4d346d492c0f13849f208f76db1d6542abb02e5af33e4ee96a9341b",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/S/72a0a671f6089a0ce26e39b4b4d0c0dda267c2702cf47a167a629d78c739d7c9/gpt_sol.json",
+          "sha256": "c073cd3ef826bc66bf160587d8079d17fa01a6fb5b374b1e2e94f0900346b3db"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/agentic/S/72a0a671f6089a0ce26e39b4b4d0c0dda267c2702cf47a167a629d78c739d7c9/deepseek_flash.json",
+          "sha256": "f9a9fb40f5d28ab0cb1c93e031bbcdfad55e263ad4c8b9a4952c3103a70118de"
+        }
+      },
+      "packet_sha256": "360e3b6654e54248330af906de7c0c6df47d8839c0fe5eada711f440fe8777c0"
+    },
+    {
+      "sample_id": "V-3883dbd71b42",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E45-04",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "a386a0329ce78e7f3a706ceeceb294ee51a2a1cadf8d2bed01fdf4c49a9aaf31"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/a386a0329ce78e7f3a706ceeceb294ee51a2a1cadf8d2bed01fdf4c49a9aaf31/answer.json",
+      "generation_sha256": "04858794103644cc016711afb749265ad7a189f82a940ee1460abb11d869058c",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/a386a0329ce78e7f3a706ceeceb294ee51a2a1cadf8d2bed01fdf4c49a9aaf31/gpt_sol.json",
+          "sha256": "479081d3a0549898df87f3aa5362c2cf9e59b0a278cdc8f417488b7422f53ba2"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25_bge_m3/agentic/M/a386a0329ce78e7f3a706ceeceb294ee51a2a1cadf8d2bed01fdf4c49a9aaf31/deepseek_flash.json",
+          "sha256": "99b3121c9a3e7061552e8546a9a1e68a3af7b2a1bf4138a760f2e0db469263a0"
+        }
+      },
+      "packet_sha256": "6435a0a3a77bd8fe0e9c5d443b5abf799f7871d9d831ea74e1a25786f5f78ed9"
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P11-05",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "bm25_bge_m3",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "9072763037faa342f4ab428e32ad36b166974d86865559beb1704ac84a4a6e08"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/single_pass/M/9072763037faa342f4ab428e32ad36b166974d86865559beb1704ac84a4a6e08/answer.json",
+      "generation_sha256": "044f8f8397a91bd3eb97b96e7455f4650fc9701480f64c92e3b79da5d8133879",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/single_pass/M/9072763037faa342f4ab428e32ad36b166974d86865559beb1704ac84a4a6e08/gpt_sol.json",
+          "sha256": "2e949b67d324f829e44c4a026cf1d98c82f249622ba1b91072182253c01bf62f"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25_bge_m3/single_pass/M/9072763037faa342f4ab428e32ad36b166974d86865559beb1704ac84a4a6e08/deepseek_flash.json",
+          "sha256": "3574c564f21de9ee308ce463904a145e91d6e518e2950fdc93286d8180745928"
+        }
+      },
+      "packet_sha256": "94426f539d7d118c7022cad55a4034245df4a96b0040055422f9470f85145d62"
+    },
+    {
+      "sample_id": "V-f71d43c7d75a",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E30-01",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_e5",
+        "mode": "single_pass",
+        "budget": "S",
+        "task_id": "97206d0959e900a942568d6a596938514208c59aa86b143eb8ae23a404607cac"
+      },
+      "capability": "S0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_e5/single_pass/S/97206d0959e900a942568d6a596938514208c59aa86b143eb8ae23a404607cac/answer.json",
+      "generation_sha256": "ccde2089bd17cba5873d92e2fdf60b9cc857e79e11be82e6f1f6a7ef57a777f2",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_e5/single_pass/S/97206d0959e900a942568d6a596938514208c59aa86b143eb8ae23a404607cac/gpt_sol.json",
+          "sha256": "864e62d251848b9b5f06168d48890c11dfd722e2bc23fb09324cbe055466ad2f"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_e5/single_pass/S/97206d0959e900a942568d6a596938514208c59aa86b143eb8ae23a404607cac/deepseek_flash.json",
+          "sha256": "168532c8be124ee849ee95e5725496b2896660d3663122a8fcaa31bf15797d4d"
+        }
+      },
+      "packet_sha256": "87a3af379f81afe73e1f63d04017af2a120fe95dc1c2ea95a7e1464a2241ed54"
+    },
+    {
+      "sample_id": "V-a8c2cbcf3f1d",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P01-03",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "e5",
+        "mode": "single_pass",
+        "budget": "L",
+        "task_id": "4c6bf6a81ff4151ae37a1989bcde081b4b37f7bcbedd1e7606be7156343f98b5"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/single_pass/L/4c6bf6a81ff4151ae37a1989bcde081b4b37f7bcbedd1e7606be7156343f98b5/answer.json",
+      "generation_sha256": "b9078e3ee1278290f187ee3e9721dfcab4772691e96abf61feef6d98769e4a6b",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/single_pass/L/4c6bf6a81ff4151ae37a1989bcde081b4b37f7bcbedd1e7606be7156343f98b5/gpt_sol.json",
+          "sha256": "55da93656da96ebbabd3c3f79d41b8662fb5d218ea9aa98f125689db5366d250"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/single_pass/L/4c6bf6a81ff4151ae37a1989bcde081b4b37f7bcbedd1e7606be7156343f98b5/deepseek_flash.json",
+          "sha256": "c94db10bddf7f5011383e8eab787bf9dd42257b1ceef80cce1e127fb7c6aeddb"
+        }
+      },
+      "packet_sha256": "9c5d0ec50164a4d48150cb701896925abfec299f206bbcca64b3a94065c71485"
+    },
+    {
+      "sample_id": "V-c5b801d7cd6f",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N62-03",
+        "repeat": 1,
+        "model": "qwen3-14b",
+        "method": "no_cross",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "93e649732177f8b83dafb1b92ba3699519de1a247036497272e7661a60b8810a"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_cross/agentic/M/93e649732177f8b83dafb1b92ba3699519de1a247036497272e7661a60b8810a/answer.json",
+      "generation_sha256": "223bbed0d6d9a4d1705e34580b2fd7dec12016369ddb2c4145fbd90fef0129ce",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_cross/agentic/M/93e649732177f8b83dafb1b92ba3699519de1a247036497272e7661a60b8810a/gpt_sol.json",
+          "sha256": "12ca791cf710c8bf1f8e008c20044bc72636923679db70f86dc565c2a2739068"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/no_cross/agentic/M/93e649732177f8b83dafb1b92ba3699519de1a247036497272e7661a60b8810a/deepseek_flash.json",
+          "sha256": "0203fb1d153c0156a2bf20512484b697c8c7a72a8ffebb935f7147510e36cf0d"
+        }
+      },
+      "packet_sha256": "0951b152d66282c9fefa8c47c9a6bc6bb08c101148362888765eeff93f975596"
+    },
+    {
+      "sample_id": "V-0a6766242eb2",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N63-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "basic",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "eaf7bac980bda96266666350c9ea22bf821784ad1e703917e9f13e33fd177f56"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/agentic/M/eaf7bac980bda96266666350c9ea22bf821784ad1e703917e9f13e33fd177f56/answer.json",
+      "generation_sha256": "f2a5cc2b59ccec1c1b7fe76f6efcbb518530ead496f6305d0621a9d71d41fa34",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/agentic/M/eaf7bac980bda96266666350c9ea22bf821784ad1e703917e9f13e33fd177f56/gpt_sol.json",
+          "sha256": "cf86032d44f932a9f92a2a4b351210978b6e9c8b5395ae46af45769feec56f79"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/basic/agentic/M/eaf7bac980bda96266666350c9ea22bf821784ad1e703917e9f13e33fd177f56/deepseek_flash.json",
+          "sha256": "e91fb261d6050510b0f28a57515baf2251f0233fe21384be171ed3d0fbffdbff"
+        }
+      },
+      "packet_sha256": "76e92033f06f4eac77d0ab667dba3122fc53ea20b483299eb432afe86c319d58"
+    },
+    {
+      "sample_id": "V-2d12b725face",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "N58-03",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "e5",
+        "mode": "agentic",
+        "budget": "L",
+        "task_id": "c351c0d2e9a092865c3c1cce9d28a66f6293a0736d8970fc5bbb49ccd64bde86"
+      },
+      "capability": "M0",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/L/c351c0d2e9a092865c3c1cce9d28a66f6293a0736d8970fc5bbb49ccd64bde86/answer.json",
+      "generation_sha256": "3b4ed53eeb9e9f9398d735821f3f20e4716f8cbc26ae6da4dd321750a748ba0d",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/L/c351c0d2e9a092865c3c1cce9d28a66f6293a0736d8970fc5bbb49ccd64bde86/gpt_sol.json",
+          "sha256": "041c5e5ce18b9211aceb1a18580723a1cf33122b0775d0748120cb42659484b4"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/e5/agentic/L/c351c0d2e9a092865c3c1cce9d28a66f6293a0736d8970fc5bbb49ccd64bde86/deepseek_flash.json",
+          "sha256": "3f8c1e5a88fab71c78fdd912c40aec6311b5485d5c06538b56165dd5f136ce26"
+        }
+      },
+      "packet_sha256": "fb26907f5e4b915e3038faef9765b1ff667f32f8a35bedfb30c76bdeadf9118d"
+    },
+    {
+      "sample_id": "V-1f58f4e66a71",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "P08-02",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_bge_m3",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "5248e2add3296bd5e1eb0f2cd22840cc8685fd90b219bf21a973f8cf5201a1c0"
+      },
+      "capability": "M1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/5248e2add3296bd5e1eb0f2cd22840cc8685fd90b219bf21a973f8cf5201a1c0/answer.json",
+      "generation_sha256": "2b2e121339abdf8ac4f261f9eab022832d80ecbded1f603a00e0bea9d815b409",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/5248e2add3296bd5e1eb0f2cd22840cc8685fd90b219bf21a973f8cf5201a1c0/gpt_sol.json",
+          "sha256": "58da62fbef5c22d7946dec8451e909e5c16ae4e7f7996bfeff535d488549187f"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/single_pass/M/5248e2add3296bd5e1eb0f2cd22840cc8685fd90b219bf21a973f8cf5201a1c0/deepseek_flash.json",
+          "sha256": "93bf99932db5577d8b80f903ab409be00bf8ad1da728640c7c432fe9c17f4d8b"
+        }
+      },
+      "packet_sha256": "41dcaa76f2a422b82241209ffeac43d139388d97fea7e6768ba89f0dd34fc576"
+    },
+    {
+      "sample_id": "V-5174063e4900",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E41-05",
+        "repeat": 1,
+        "model": "llama3.1-8b",
+        "method": "bm25_bge_m3",
+        "mode": "agentic",
+        "budget": "M",
+        "task_id": "2e68373834d4fe4c2719e47f3abe6b2ef7d07924f2f9b480d9068c157f007945"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/agentic/M/2e68373834d4fe4c2719e47f3abe6b2ef7d07924f2f9b480d9068c157f007945/answer.json",
+      "generation_sha256": "ebfd23998e9070a670e8002c3296716c70ce72304c8b9518afaae4f3ec1fc858",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/agentic/M/2e68373834d4fe4c2719e47f3abe6b2ef7d07924f2f9b480d9068c157f007945/gpt_sol.json",
+          "sha256": "d3fd4b7b1debd50ab03ea898bc2f4164150957afbe592f08dba2f9e71c2d4acd"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25_bge_m3/agentic/M/2e68373834d4fe4c2719e47f3abe6b2ef7d07924f2f9b480d9068c157f007945/deepseek_flash.json",
+          "sha256": "9524d9a285b67b9d33adeafb14fd59551fc012ce808276cf55a7a24fcf1e2491"
+        }
+      },
+      "packet_sha256": "758ed25c4b690a1a77121ac71d0e6a06fdd044e47bc663a7ee0e6e5451cd1d6a"
+    },
+    {
+      "sample_id": "V-404c3d5aacb3",
+      "task": {
+        "dataset_sha256": "d683a5b65a536797fc468a85d6aa7420625ba9e01c2b99e35aaf8450d87c48f6",
+        "part": "open",
+        "id": "E33-02",
+        "repeat": 1,
+        "model": "qwen3-8b",
+        "method": "anchor_only",
+        "mode": "single_pass",
+        "budget": "M",
+        "task_id": "e0eb65c2de0083c7eac5f99b572f7b2ffd8cc1d22d52e0c678c848a7737da7bf"
+      },
+      "capability": "S1",
+      "generation_status": "answered",
+      "generation_source": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/anchor_only/single_pass/M/e0eb65c2de0083c7eac5f99b572f7b2ffd8cc1d22d52e0c678c848a7737da7bf/answer.json",
+      "generation_sha256": "858acf0908efdcde92e1f4a083814079cad2d82e44f82f67844948595d48905f",
+      "judge_sources": {
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/anchor_only/single_pass/M/e0eb65c2de0083c7eac5f99b572f7b2ffd8cc1d22d52e0c678c848a7737da7bf/gpt_sol.json",
+          "sha256": "0b94f53396b12eaf7bea0e6165bfbacd84069c64de2c03e269504d7d6d66aae1"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/anchor_only/single_pass/M/e0eb65c2de0083c7eac5f99b572f7b2ffd8cc1d22d52e0c678c848a7737da7bf/deepseek_flash.json",
+          "sha256": "7de8fd5616ddac8ac70e49625e7c5bc07d58e482192928adf8e4bb64dd47924d"
+        }
+      },
+      "packet_sha256": "7a81841c7ab0db4a696771da0117e8f3bfa75bbb5e7d9ee0693221d5db3b1195"
+    }
+  ]
+}

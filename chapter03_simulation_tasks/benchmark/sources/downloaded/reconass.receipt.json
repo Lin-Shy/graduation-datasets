@@ -1,0 +1,11 @@
+{
+  "source_id": "reconass",
+  "url": "https://www.blastfoam.org/examples/reconass-explosive-test.md/",
+  "accessed_at": "2026-10-21T13:22:31.777990+00:00",
+  "http_status": 200,
+  "final_url": "https://www.blastfoam.org/examples/reconass-explosive-test.md/",
+  "path": "sources/downloaded/reconass.html",
+  "size_bytes": 117092,
+  "sha256": "07886914c4a01627ca9990d8cfa529a5e66c37200169157ceeae91078d55797c",
+  "content_type": "text/html; charset=UTF-8"
+}

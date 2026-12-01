@@ -1,0 +1,42 @@
+{
+  "task": "CAVITY-MOD-05",
+  "complete_delivery": {
+    "general": {
+      "passed": 0,
+      "denominator": 1
+    },
+    "professional": {
+      "passed": 1,
+      "denominator": 1
+    }
+  },
+  "seals": {
+    "general": {
+      "exit": 1,
+      "requests": 40,
+      "tokens_reported": 732963,
+      "unknown_usage": 1,
+      "archive_sha256": "48ead9e6bd0297abcced19c3434c792d2cdffdfb0f51809932fc67d1a55d4430",
+      "money": null
+    },
+    "professional": {
+      "exit": 0,
+      "requests": 32,
+      "tokens_reported": 624366,
+      "unknown_usage": 0,
+      "archive_sha256": "cfc82ffccf85523188b5b2134815355c5485d7e52b6ffda83e1437571f2c3b4e",
+      "money": null
+    }
+  },
+  "total_requests": 72,
+  "reported_tokens": 1357329,
+  "unknown_usage_requests": 1,
+  "true_total_tokens_unknown": true,
+  "unused_requests_not_transferred": 28,
+  "node_jobs": 2,
+  "node_elapsed_seconds": 17,
+  "causal_limit": "general RemoteDisconnected interruption; fixed order and whole-system treatment; not net system/client benefit",
+  "index_binding_pending": true,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0
+}

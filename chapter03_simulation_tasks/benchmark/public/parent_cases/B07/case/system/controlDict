@@ -1,0 +1,19 @@
+FoamFile { version 2.0; format ascii; class dictionary; object controlDict; }
+
+application blastFoam;
+startFrom startTime; startTime 0; stopAt endTime; endTime 0.005;
+deltaT 1e-8; adjustTimeStep yes; maxCo 0.5; maxDeltaT 1e-6;
+writeControl adjustableRunTime; writeInterval 0.001;
+writeFormat binary; writePrecision 12; writeCompression off;
+timeFormat general; timePrecision 14; runTimeModifiable false;
+functions
+{
+    probes
+    {
+        type probes;
+        libs ("libsampling.so");
+        writeControl timeStep; writeInterval 1;
+        fields (p); probeLocations ((0.001 0.106 0) (0.45 0.253 0) (1.35 0.253 0) (1.99 0.181 0) (2.61 0.181 0) (3.3 0.001 0) (4.3 0.001 0) (5.3 0.181 0) (5.61 0.181 0));
+        fixedLocations true; interpolationScheme cellPoint;
+    }
+}

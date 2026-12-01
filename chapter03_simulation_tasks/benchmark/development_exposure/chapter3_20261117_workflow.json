@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "actor": "researcher-authored deterministic offline prototype; no tested-agent execution",
+  "scenes": [
+    "S10",
+    "S11"
+  ],
+  "additional_historical_development_case": "B01-2, not an admitted-scene or unseen-test claim",
+  "purpose": "configuration drafts, existing-collection replay and legitimate analysis-request sequence; four software workflows, two implementation revisions",
+  "exposure": [
+    "native p time series",
+    "archived staging controlDict for S10/S11",
+    "returned B01-2 controlDict and public request/conditions/deliverables"
+  ],
+  "reference_scores_used_in_calculation": false,
+  "new_simulation": false,
+  "record": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/workflow_validation.json"
+}

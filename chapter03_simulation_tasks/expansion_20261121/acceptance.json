@@ -1,0 +1,170 @@
+[
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X01",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": true
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X02",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": true
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X03",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": true
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X04",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": true
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X05",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X06",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X07",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X08",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X09",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X10",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X11",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X12",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X13",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X14",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X15",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X16",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X17",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X18",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X19",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X20",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X21",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X22",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X23",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  },
+  {
+    "correct_accepted": true,
+    "dispatch": true,
+    "id": "C3X24",
+    "incorrect_rejected": 3,
+    "receipt_omission_rejected": false
+  }
+]

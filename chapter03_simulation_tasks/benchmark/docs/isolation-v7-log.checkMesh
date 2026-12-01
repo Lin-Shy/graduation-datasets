@@ -1,0 +1,78 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  9
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 9-89839ae3b8cd
+Exec   : checkMesh
+Date   : Oct 22 2026
+Time   : 05:33:29
+Host   : "liuliang6Rm80Xos9qrQ"
+PID    : 149
+I/O    : uncollated
+Case   : /work/case
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Time = 0
+
+Mesh stats
+    points:           4569
+    faces:            11664
+    internal faces:   9840
+    cells:            3584
+    faces per cell:   6
+    boundary patches: 1
+    point zones:      0
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     3584
+    prisms:        0
+    wedges:        0
+    pyramids:      0
+    tet wedges:    0
+    tetrahedra:    0
+    polyhedra:     0
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+    Patch               Faces    Points   Surface topology                  
+    walls               1824     1826     ok (closed singly connected)      
+
+Checking geometry...
+    Overall domain bounding box (-0.4 -0.3 0) (1.2 0.3 0.6)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (-6.65738176088e-19 -3.99442905653e-18 -7.60843629814e-19) OK.
+    Max cell openness = 8.67361737988e-17 OK.
+    Max aspect ratio = 1 OK.
+    Minimum face area = 0.0025. Maximum face area = 0.0025.  Face area magnitudes OK.
+    Min volume = 0.000125. Max volume = 0.000125.  Total volume = 0.448.  Cell volumes OK.
+    Mesh non-orthogonality Max: 0 average: 0
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 1.7763568394e-14 OK.
+    Coupled point location match (average 0) OK.
+
+Mesh OK.
+
+End
+

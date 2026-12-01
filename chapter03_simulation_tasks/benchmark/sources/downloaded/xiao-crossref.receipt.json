@@ -1,0 +1,11 @@
+{
+  "source_id": "xiao-crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.jobe.2021.103111",
+  "accessed_at": "2026-10-21T13:22:26.330709+00:00",
+  "http_status": 200,
+  "final_url": "https://api.crossref.org/works/10.1016/j.jobe.2021.103111",
+  "path": "sources/downloaded/xiao-crossref.json",
+  "size_bytes": 18956,
+  "sha256": "0c0832bb6f85222a5e123307e3b85ba152660744ef0fcf099117cd579b4c1d78",
+  "content_type": "application/json"
+}

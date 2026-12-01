@@ -1,0 +1,133 @@
+{
+  "planned": 30,
+  "registered": 30,
+  "ready": 0,
+  "source_verified_status": 0,
+  "status_counts": {
+    "blocked": 30
+  },
+  "gold_reference_validated": 0,
+  "raw_experiment_downloaded_tasks": [
+    "A03"
+  ],
+  "coverage_ready": 0.0,
+  "gold_coverage": 0.0,
+  "experimental_comparison_coverage": 0,
+  "official_release": false,
+  "split_audit": {
+    "passed": true,
+    "counts": {
+      "tasks": 30,
+      "advanced": 10,
+      "basic": 20,
+      "dev": 6,
+      "test": 24
+    },
+    "errors": [],
+    "leakage": [],
+    "mapping_sha256": "190c46946f6746350672b575e3ba0bf804ec97fa6f8fb2916af3e4010d75307d",
+    "claim": "held-out tasks, source-group-aware split"
+  },
+  "source_audit": {
+    "passed": true,
+    "errors": [],
+    "unverified_sources": [
+      "brittle",
+      "joachim"
+    ],
+    "registered": 16
+  },
+  "readiness_diagnostics": {
+    "A01": [
+      "task_not_ready:blocked"
+    ],
+    "A02": [
+      "task_not_ready:blocked"
+    ],
+    "A03": [
+      "task_not_ready:blocked"
+    ],
+    "A04": [
+      "task_not_ready:blocked"
+    ],
+    "A05": [
+      "task_not_ready:blocked"
+    ],
+    "A06": [
+      "task_not_ready:blocked"
+    ],
+    "A07": [
+      "task_not_ready:blocked"
+    ],
+    "A08": [
+      "task_not_ready:blocked"
+    ],
+    "A09": [
+      "task_not_ready:blocked"
+    ],
+    "A10": [
+      "task_not_ready:blocked"
+    ],
+    "B01-1": [
+      "task_not_ready:blocked"
+    ],
+    "B01-2": [
+      "task_not_ready:blocked"
+    ],
+    "B02-1": [
+      "task_not_ready:blocked"
+    ],
+    "B02-2": [
+      "task_not_ready:blocked"
+    ],
+    "B03-1": [
+      "task_not_ready:blocked"
+    ],
+    "B03-2": [
+      "task_not_ready:blocked"
+    ],
+    "B04-1": [
+      "task_not_ready:blocked"
+    ],
+    "B04-2": [
+      "task_not_ready:blocked"
+    ],
+    "B05-1": [
+      "task_not_ready:blocked"
+    ],
+    "B05-2": [
+      "task_not_ready:blocked"
+    ],
+    "B06-1": [
+      "task_not_ready:blocked"
+    ],
+    "B06-2": [
+      "task_not_ready:blocked"
+    ],
+    "B07-1": [
+      "task_not_ready:blocked"
+    ],
+    "B07-2": [
+      "task_not_ready:blocked"
+    ],
+    "B08-1": [
+      "task_not_ready:blocked"
+    ],
+    "B08-2": [
+      "task_not_ready:blocked"
+    ],
+    "B09-1": [
+      "task_not_ready:blocked"
+    ],
+    "B09-2": [
+      "task_not_ready:blocked"
+    ],
+    "B10-1": [
+      "task_not_ready:blocked"
+    ],
+    "B10-2": [
+      "task_not_ready:blocked"
+    ]
+  },
+  "results": "no agent evaluations; no success rates calculated"
+}

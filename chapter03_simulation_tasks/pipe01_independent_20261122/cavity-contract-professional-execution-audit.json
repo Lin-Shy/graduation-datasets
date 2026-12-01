@@ -1,0 +1,25 @@
+{
+  "trace_sha256": "16524eb408d5d2cf81e0778c3f062a7ecd3edcdfa9ad2824d619e29e11730eb4",
+  "tool_calls_reviewed": 49,
+  "shell_calls": 14,
+  "parent_directory_listing_steps": [
+    5
+  ],
+  "parent_or_other_arm_file_content_reads_observed": 0,
+  "contract_client_and_TASK_read": true,
+  "registered_text_delivery_copy_step": 20,
+  "collect_calls": [
+    {
+      "step": 13,
+      "pending": true,
+      "collected": false
+    },
+    {
+      "step": 14,
+      "pending": false,
+      "collected": true
+    }
+  ],
+  "local_solver_invocations_observed": 0,
+  "scope": "visible tool calls and returns; not OS-wide confinement"
+}

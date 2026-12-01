@@ -1,0 +1,52 @@
+{
+  "sample_id": "C3-DEV-FF-001",
+  "public_root": "public",
+  "files": [
+    {
+      "path": "conditions.json",
+      "bytes": 4410,
+      "sha256": "1af8cbaa1957b9efb9fac4241cfe23bbf0c5f14a89ba91be24f05d0c226af660"
+    },
+    {
+      "path": "deliverables.md",
+      "bytes": 2054,
+      "sha256": "f7c73080eb0bff45d52cbcbca570f873a7c94c0ab59e7ecec3c15f89250bde18"
+    },
+    {
+      "path": "materials/dynamicMeshDict",
+      "bytes": 112,
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "materials/fvSchemes",
+      "bytes": 1546,
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "materials/fvSolution",
+      "bytes": 951,
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "materials/mesh_axes.json",
+      "bytes": 1795,
+      "sha256": "479e9710027b6ea3f516c338898bdb1d7db8d3469bd9585d932ef232967a0047"
+    },
+    {
+      "path": "materials/phaseProperties",
+      "bytes": 3342,
+      "sha256": "fbd0181f7168c5ad7a93db68e4ece18a7a2366338026b6b3e4d627de55bc907d"
+    },
+    {
+      "path": "materials/source_initialisation.json",
+      "bytes": 992,
+      "sha256": "9aa9d9ca842e43213037f60c5114d3a958cb8efdd3d0ab6eab10f42b6d1bcf2d"
+    },
+    {
+      "path": "request.md",
+      "bytes": 3649,
+      "sha256": "30e5465478f30bd939b92100615ea006807afb8ca319468c4aece4acfab45e0c"
+    }
+  ],
+  "whole_repository_mount_permitted": false
+}

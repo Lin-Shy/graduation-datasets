@@ -1,0 +1,39 @@
+{
+  "task_id": "A08",
+  "label": "pilot-https",
+  "url": "https://reconass.eu/Newsletters/RECONASS%20-%20The%20Pilot%20Test%20(brief_report).pdf",
+  "requested_utc": "2026-10-23T03:03:30.223970+00:00",
+  "license": "Not established by retrieval; source attribution and redistribution review required.",
+  "http_status": 200,
+  "final_url": "https://reconass.eu/Newsletters/RECONASS%20-%20The%20Pilot%20Test%20(brief_report).pdf",
+  "headers": {
+    "Date": "Fri, 23 Oct 2026 03:03:40 GMT",
+    "Content-Type": "application/pdf",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "x-powered-by": "PHP/8.2.34",
+    "etag": "\"e6aba79c3079bbb9e6820f2ec4a20937\"",
+    "Cache-Control": "public, max-age=31536000",
+    "last-modified": "Sun, 25 Feb 2024 17:42:25 17FebGMT",
+    "Server": "cloudflare",
+    "platform": "hostinger",
+    "panel": "hpanel",
+    "content-security-policy": "upgrade-insecure-requests",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-turbo-charged-by": "LiteSpeed",
+    "Age": "111",
+    "cf-cache-status": "HIT",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server-Timing": "cfCacheStatus;desc=\"HIT\"",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JyqC8hqy4hE%2BK84J50X7Fao82XmbLOwTV%2Frg%2BywshBk%2Faos99eChYnTR68EPRkv%2BxsfpjS0rWBdXtLkTGKnl%2FnCjf97uXPeRLkTZmgY3tMDbDb81RNhftkF%2FGn86f33ZIQamCL3BjN0JcA%3D%3D\"}]}",
+    "CF-RAY": "a4ed828bada902ae-HKG"
+  },
+  "body": {
+    "path": "sources/round4/retry-20261023T030330/A08-pilot-https.body",
+    "sha256": "02699318a3ac7b112553b26eafb1fc32dd2b8adbd34fda20c59013c5f6012344",
+    "size_bytes": 1048576
+  },
+  "starts_with_pdf": true,
+  "outcome": "retrieved_body_not_scientific_verification",
+  "finished_utc": "2026-10-23T03:03:42.509340+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "requested_url": "https://nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf",
+  "captured_utc": "2026-10-25T09:19:23.087717+00:00",
+  "transport_exit_code": 7,
+  "http_and_final_url": "000\nhttps://nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf\n",
+  "stderr": "curl: (7) Failed to connect to nas.nasa.gov:443 after 4219 ms: Could not connect to server\n",
+  "bytes": 0,
+  "sha256": null,
+  "pdf_signature": false,
+  "scope": "Official alternate NASA hostname with normal certificate verification; same seminar, distinct source identity.",
+  "redistribution_license": "Not established; private research/construction evidence only."
+}

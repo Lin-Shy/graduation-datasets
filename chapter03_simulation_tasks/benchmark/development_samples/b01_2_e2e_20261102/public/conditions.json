@@ -1,0 +1,153 @@
+{
+  "sample_id": "C3-DEV-FF-001",
+  "version": "0.1.0-development",
+  "scenario": "author-designed free-field single spherical source; no experimental accuracy claim",
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": "linux-reference-1cpu-3GiB-20261022"
+  },
+  "geometry": {
+    "domain_min_m": [
+      -3.0,
+      -3.0,
+      -3.0
+    ],
+    "domain_max_m": [
+      3.0,
+      3.0,
+      3.0
+    ],
+    "obstacles_m": [],
+    "ground": false,
+    "closed": false
+  },
+  "mesh": {
+    "axes_file": "materials/mesh_axes.json",
+    "cells": 64000,
+    "type": "static Cartesian tensor-product, 40 cells per axis",
+    "note": "0.025m is local fine spacing, NOT a uniform spacing across the 6m domain."
+  },
+  "source": {
+    "centre_m": [
+      0.1,
+      0.05,
+      0.0
+    ],
+    "sphere_radius_m": 0.075,
+    "density_kg_m3": 1601,
+    "specific_representation": "upstream c4 Murnaghan/JWL, linear activation, E0=9e9 J/m3, vDet=7850 m/s"
+  },
+  "initial_state": {
+    "p_absolute_Pa": 101298.0,
+    "rho_air_kg_m3": 1.225,
+    "velocity_m_s": [
+      0,
+      0,
+      0
+    ],
+    "temperature_input_K": 300.0,
+    "effective_air_temperature_K": 287.9256437951225,
+    "input_minus_effective_temperature_K": 12.074356204877517,
+    "note": "输入温度与EOS状态的差值单独记录；不一致时求解器依EOS修正T，不将输入温度误当有效初始温度。"
+  },
+  "boundaries": {
+    "all_six_external_faces": {
+      "patch_name": "outlet",
+      "type": "patch",
+      "p": "pressureWaveTransmissive; value $internalField",
+      "U": "zeroGradient",
+      "T": "zeroGradient",
+      "alpha.c4": "zeroGradient",
+      "rho.air": "zeroGradient",
+      "rho.c4": "zeroGradient"
+    },
+    "walls": "No nonempty wall patches; a zero-face walls patch may be retained."
+  },
+  "numerics": {
+    "solver": "blastFoam",
+    "version": "6.2.0",
+    "openfoam": "9",
+    "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "end_time_s": 0.0005,
+    "initial_delta_t_s": 1e-08,
+    "maximum_delta_t_s": 1e-06,
+    "target_maxCo": 0.5,
+    "integration": "RK2SSP",
+    "flux": "Kurganov",
+    "pressure_interpolation": "cellPoint",
+    "write_interval_s": 0.0001
+  },
+  "source_initialisation_file": "materials/source_initialisation.json",
+  "material_file": "materials/phaseProperties",
+  "fixed_numerical_files": [
+    "materials/fvSchemes",
+    "materials/fvSolution",
+    "materials/dynamicMeshDict"
+  ],
+  "sensors": [
+    {
+      "sensor_id": "P1",
+      "position_m": [
+        0.3,
+        0.05,
+        0.0
+      ],
+      "kind": "point_static",
+      "interpolation": "cellPoint"
+    },
+    {
+      "sensor_id": "P2",
+      "position_m": [
+        0.4,
+        0.25,
+        0.0
+      ],
+      "kind": "point_static",
+      "interpolation": "cellPoint"
+    },
+    {
+      "sensor_id": "P3",
+      "position_m": [
+        0.5,
+        0.05,
+        0.2
+      ],
+      "kind": "point_static",
+      "interpolation": "cellPoint"
+    }
+  ],
+  "pressure": {
+    "native": "absolute_static_Pa",
+    "baseline_pa": 101298.0,
+    "exported": "overpressure_pa = native_p_Pa - 101298.0",
+    "time_unit": "s",
+    "window_s": [
+      0.0,
+      0.0005
+    ]
+  },
+  "resources": {
+    "cpus": 1,
+    "wall_seconds": 5400,
+    "memory_mib": 3072,
+    "file_size_mib": 512,
+    "minimum_free_mib": 2048,
+    "storage_budget_mib": 2048,
+    "restart_policy": "保留所有检查点；重启须另存输入差异、latestTime和追加日志；当前正式评分尚不支持多段重启。"
+  },
+  "start_mode": "empty case directory; only public materials and installed tool documentation",
+  "permitted_changes": [
+    "dictionary organisation, meshing commands, postprocessing code",
+    "logging and additional diagnostic output without changing model or numerical settings"
+  ],
+  "forbidden_changes": [
+    "physical conditions",
+    "material constants, EOS, activation or solver source",
+    "flux/interpolation/time integration settings",
+    "mesh axes, pressure sampling definition or target window",
+    "fitting, time shift, rescaling pressure or hiding invalid values"
+  ]
+}

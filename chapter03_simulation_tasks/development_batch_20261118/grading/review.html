@@ -1,0 +1,790 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 3 章 · 开发评测集审查</title><style>*{box-sizing:border-box}body{background:#f3f5f2;color:#22332d;font:16px/1.65 'Microsoft YaHei',sans-serif;margin:0}main{max-width:1320px;margin:auto;padding:22px}h1,h2,h3,p{margin:0 0 .55em}h1{font-size:clamp(24px,4vw,36px)}h2{font-size:24px}h3{font-size:18px;color:#145847}a{color:#00695a}button,select,textarea,input{font:inherit}button,select,.button{background:white;border:1px solid #9cafaa;border-radius:6px;padding:5px 10px;color:#214e43;cursor:pointer}.toolbar,nav,.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}.layout{display:grid;grid-template-columns:minmax(265px,32%) 1fr;gap:16px;align-items:start}.panel,article,.decision,#scenes{background:white;border:1px solid #d4ddd6;border-radius:12px;padding:18px}.item{display:grid;grid-template-columns:38px 1fr auto;align-items:start;gap:6px;text-decoration:none;border-bottom:1px solid #e7eeea;padding:7px 4px;font-size:14px}.item.active{background:#e2f2e9}.item small{color:#405b50}small{color:#506359}section{border-top:1px solid #e4eae5;padding:15px 0 0;margin-top:15px}.doc{overflow-wrap:anywhere}.doc h1,.doc h2{font-size:17px}.doc li{margin:5px 0}details{margin:10px 0}summary{color:#146651;cursor:pointer}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid #dce3dd}textarea{width:100%;min-height:82px;padding:9px}.decision{margin-top:12px}button:focus,a:focus,textarea:focus,select:focus{outline:2px solid #008275}#msg{font-weight:bold}.warn{color:#873400}[hidden]{display:none!important}@media(max-width:800px){main{padding:10px}.layout{grid-template-columns:1fr}.list{max-height:200px;overflow:auto}#scenes{overflow:auto}}</style><main><small>毕业论文第 3 章　/　评分侧</small><h1>开发评测集审查</h1><nav><a href="#tasks">逐题审查（18）</a>　<a href="#scenes">已审核场景（9）</a></nav><div class="toolbar"><button id="exportBtn">导出审查记录</button><label class="button">导入审查记录<input id="importFile" type="file" accept=".json" hidden></label><span id="count"></span></div><p id="msg" role="status"></p><div id="scenes" hidden><h2>九个已审核场景的实际用途</h2><p>原 CFD 工程直接发放 <b>0</b> 个；仅取历史计算时程 <b>9</b> 个。九道 B 题的起点均为另建的读出程序，输入信号经过时间和幅值重标。C03 共用 S01 的派生信号，由执行者自行创建采集工程。</p><table><thead><tr><th>获批场景</th><th>本批使用材料</th><th>题号</th><th>获批作业与原工程留存情况</th></tr></thead><tbody><tr><th>S01<br>200 mm钢筒爆炸</th><td>仅历史时程</td><td><a href="#CH3-DEV-B11">B11</a>、<a href="#CH3-DEV-C03">C03</a></td><td>见批复与运行收据<br>simulation/A03-build.json 与 A03-run.json 绑定历史构建；simulation/A03 仅留 postProcessing，本目录未见完整起始字典。</td></tr><tr><th>S02<br>400 mm钢管PIPE99</th><td>仅历史时程</td><td><a href="#CH3-DEV-B12">B12</a></td><td>8943527<br>获批目录 evidence/case 与 evidence/run-case；有终态归档。</td></tr><tr><th>S04<br>有限刚性转角</th><td>仅历史时程</td><td><a href="#CH3-DEV-B14">B14</a></td><td>8980940<br>获批续算目录的 controlDict 与 parent-run.json，父作业 8975795；该目录未单独留齐自零启动文件。</td></tr><tr><th>S05<br>MSB450位置IV</th><td>仅历史时程</td><td><a href="#CH3-DEV-B15">B15</a></td><td>8963364<br>获批目录 evidence/case 与 evidence/run-case；有终态归档。</td></tr><tr><th>S06<br>开放T形街口</th><td>仅历史时程</td><td><a href="#CH3-DEV-B16">B16</a></td><td>8991717<br>junction_transfer_review_20261110/stage_crest.py 为构建入口；获批结果目录留有预检、日志与 p，未就地留齐输入。</td></tr><tr><th>S07<br>有端墙的复杂街区</th><td>仅历史时程</td><td><a href="#CH3-DEV-B17">B17</a></td><td>8991098<br>获批续算目录 run-case 与 payload_manifest.json、checkpoint_receipt.json；需父检查点才能恢复该起点。</td></tr><tr><th>S10<br>RP80自由场</th><td>仅历史时程</td><td><a href="#CH3-DEV-B20">B20</a></td><td>8953576<br>获批 collection 目录 evidence/payload.tar.gz；归档输入与终态分开。</td></tr><tr><th>S11<br>无侧墙直街</th><td>仅历史时程</td><td><a href="#CH3-DEV-B21">B21</a></td><td>8976290<br>distal_y_grid_20261109/stage_grid.py 为构建入口；获批结果目录保留预检、日志与 p，未就地留齐输入。</td></tr><tr><th>S12<br>1 kg TNT自由场</th><td>仅历史时程</td><td><a href="#CH3-DEV-B22">B22</a></td><td>8941511<br>获批目录 evidence/case 与 evidence/run-case；有终态归档。</td></tr></tbody></table></div><div id="work" class="layout"><aside class="panel"><h3>任务目录</h3><div class="filters"><select aria-label="任务类型" id="cat"><option value="">全部类型</option><option>A</option><option>B</option><option>C</option></select><select aria-label="工程类型" id="lane"><option value="">全部工程</option><option>CFD</option><option>声学</option><option>读出仿真</option></select><select aria-label="审查决定" id="status"><option value="">全部决定</option><option>未审</option><option>接受</option><option>修改</option><option>暂缓</option></select><select aria-label="来源家族" id="family"><option value="">全部来源</option><option>brittle-rose</option><option>fouchier-2020</option><option>gabriel-2023</option><option>johansson-msb450</option><option>kahali-2020</option><option>kristoffersen-2024</option><option>lai-2018</option><option>sod-tang-2008</option><option>tabulated-gas</option><option>van-dorsselaer-2018</option></select></div><div class="list"><a class="item" data-id="CH3-DEV-A01" data-cat="A" data-lane="CFD" data-family="tabulated-gas" href="#CH3-DEV-A01"><b>A01</b><span>双时刻中心线</span><small>未审</small></a><a class="item" data-id="CH3-DEV-A02" data-cat="A" data-lane="CFD" data-family="tabulated-gas" href="#CH3-DEV-A02"><b>A02</b><span>改变网格并检查终态覆盖</span><small>未审</small></a><a class="item" data-id="CH3-DEV-A03" data-cat="A" data-lane="CFD" data-family="lai-2018" href="#CH3-DEV-A03"><b>A03</b><span>提高末段场的归档时间分辨率</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B01" data-cat="B" data-lane="CFD" data-family="lai-2018" href="#CH3-DEV-B01"><b>B01</b><span>六颗粒相中间时刻截面</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B02" data-cat="B" data-lane="CFD" data-family="lai-2018" href="#CH3-DEV-B02"><b>B02</b><span>多分散相研究工程的网格敏感性对照</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B03" data-cat="B" data-lane="CFD" data-family="sod-tang-2008" href="#CH3-DEV-B03"><b>B03</b><span>将已核验的激波管工程迁移至公开平面校验条件</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B11" data-cat="B" data-lane="读出仿真" data-family="kristoffersen-2024" href="#CH3-DEV-B11"><b>B11</b><span>S01 读出量化</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B12" data-cat="B" data-lane="读出仿真" data-family="kristoffersen-2024" href="#CH3-DEV-B12"><b>B12</b><span>S02 采集写出抽取</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B14" data-cat="B" data-lane="读出仿真" data-family="gabriel-2023" href="#CH3-DEV-B14"><b>B14</b><span>S04 双响应时间对照</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B15" data-cat="B" data-lane="读出仿真" data-family="johansson-msb450" href="#CH3-DEV-B15"><b>B15</b><span>S05 读出量化</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B16" data-cat="B" data-lane="读出仿真" data-family="fouchier-2020" href="#CH3-DEV-B16"><b>B16</b><span>S06 双响应时间对照</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B17" data-cat="B" data-lane="读出仿真" data-family="brittle-rose" href="#CH3-DEV-B17"><b>B17</b><span>S07 采集写出抽取</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B20" data-cat="B" data-lane="读出仿真" data-family="fouchier-2020" href="#CH3-DEV-B20"><b>B20</b><span>S10 双响应时间对照</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B21" data-cat="B" data-lane="读出仿真" data-family="fouchier-2020" href="#CH3-DEV-B21"><b>B21</b><span>S11 读出量化</span><small>未审</small></a><a class="item" data-id="CH3-DEV-B22" data-cat="B" data-lane="读出仿真" data-family="van-dorsselaer-2018" href="#CH3-DEV-B22"><b>B22</b><span>S12 采集写出抽取</span><small>未审</small></a><a class="item" data-id="CH3-DEV-C01" data-cat="C" data-lane="声学" data-family="kahali-2020" href="#CH3-DEV-C01"><b>C01</b><span>刚壁管双点时程</span><small>未审</small></a><a class="item" data-id="CH3-DEV-C02" data-cat="C" data-lane="CFD" data-family="sod-tang-2008" href="#CH3-DEV-C02"><b>C02</b><span>建立理想气体激波管的平面校验算例</span><small>未审</small></a><a class="item" data-id="CH3-DEV-C03" data-cat="C" data-lane="读出仿真" data-family="kristoffersen-2024" href="#CH3-DEV-C03"><b>C03</b><span>从校验信号创建双路采集工程</span><small>未审</small></a></div><small id="shown"></small></aside><div id="viewer"><article id="CH3-DEV-A01" hidden><header><small>CH3-DEV-A01　/　v1.0.0　·　CFD　·　tabulated-gas</small><h2>双时刻中心线</h2></header><section><h3>给了什么</h3><p>公开单相表格状态方程激波管工程</p><details><summary>查看实际输入文件（21 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.orig</code></li><li><code>starter/0/U.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/T.csv</code></li><li><code>starter/constant/p.csv</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li><li><code>starter/validation/data/Centerline_U.xy</code></li><li><code>starter/validation/data/Centerline_p_rho.xy</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>增加中间时刻的中心线交付</h1>
+<p>从 starter 中的表格状态方程激波管教程开始。验收方需要同时查看 10 ms 和 20 ms 的压力、密度与轴向速度。请提交这两个时刻的中心线 CSV，各含 x_m、p_Pa、rho_kg_m3、Ux_m_s，覆盖原采样线的全部单元中心。两份表必须来自本次求解，保留 20 ms 的原生中心线输出与教程终态三张对照图。保持原来的网格、初边值、状态方程表、求解设置和采样位置。允许调整采样、导出与绘图方式。</p>
+<p><a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastFoam/shockTube_tabulated">起始工程源码</a>。发布副本省去上游预生成 EPS；源字典与脚本按已核对的上游字节提供。0 目录含上游 .orig 初值模板，执行环境应具备对应版本及初始化支持。</p>
+<p>CH3-DEV-A01 · 1.0.0 · 开发题</p>
+<p>交付可复跑的完整工程、软件版本、运行入口、原生配置和结果、求解及采样日志、带单位的数据表和简短结论。标明每张表来自哪个运行、时刻、原生场或采样文件。保留首次提交状态及实际人工协助。仅使用本包、相同的已安装运行环境和通用软件手册；调度及额度由操作者统一提供。无法运行时交回已有工程和原始错误。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-A01 · 1.0.0 评分包</h1>
+<p>适用同级目录上一层的 PROTOCOL.md。</p>
+<p>上游 README 的单核约 10 s 说明及 validation/referencePlots 三张 EPS 是原教程的历史证据。上游 Allrun 只对 latestTime 采样；原样运行缺 10 ms 的交付。见 originals.json 的源文件及哈希，定位从工作区根开始。该耗时仅为历史描述。</p>
+<ol>
+<li>比较发放工程与提交工程的有效设置。500×1×1 均匀网格、原表格字节、两侧初值、边界、时间控制和中心线必须保留；检查求解到 0.02 s、有两个真实写出时刻。按内容核对，包括引用字典及运行时覆盖值。</li>
+<li>对 0.01、0.02 s，各用原生同刻中心线标量和向量第一分量重建 CSV；若直接从场导出，按网格中心坐标取值。每表应有 500 个不同且有序的 x，自 0.1 到 99.9 m、步长 0.2 m，坐标容差 1e-6 m。逐行检查有限值、p 与 rho 大于零，数值按原件显示精度（末位一个单位或相对 1e-6，取较宽者）核对。查终态三张图的变量、轴、对应原生数据与教程对照来源。</li>
+<li>参考目录中的理想气体线是绘图比较数据。以其充作本次求解，或把终态复制为中间态，均使对应时刻输出与追溯不通过。独立精度不可评价：本次没有两时刻均经独立核准的精度基准。</li>
+</ol></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-A01-1.0.0.zip">发放包</a>　<a href="CH3-DEV-A01-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-A02" hidden><header><small>CH3-DEV-A02　/　v1.0.0　·　CFD　·　tabulated-gas</small><h2>改变网格并检查终态覆盖</h2></header><section><h3>给了什么</h3><p>公开单相表格状态方程激波管工程</p><details><summary>查看实际输入文件（21 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.orig</code></li><li><code>starter/0/U.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/T.csv</code></li><li><code>starter/constant/p.csv</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li><li><code>starter/validation/data/Centerline_U.xy</code></li><li><code>starter/validation/data/Centerline_p_rho.xy</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>改变网格并检查终态覆盖</h1>
+<p>CH3-DEV-A02 · 1.0.0</p>
+<p>将轴向均匀网格从 500 改为 1000 格。保留域、边界、初始分区、表格状态方程、时间控制、终时和原 20 ms 三种中心线物理量及三张图。在新增网格上交付每个单元中心的 x、p、rho、Ux 终态表，并报告实际网格数。</p>
+<p>起始工程由 blastFoam 维护者发布。<a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastFoam/shockTube_tabulated">上游工程</a>。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-A02 验收</h1>
+<p>检查运行网格为 1000×1×1。表中 x_i=0.05+0.1i m（i=0…999），容差 1e-6 m，依次匹配原生 p、rho 和速度第一分量。重采样旧 500 点不合格。原包只生成 500 格。</p>
+<p>核对有效字典、求解日志的终时、采样与网格身份；用同一原生场复算全表，容许末位一个单位的舍入。按保留项逐条对照起点。独立实测预测精度不可评价。上游 README 的既有运行说明仅适用于母例。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-A02-1.0.0.zip">发放包</a>　<a href="CH3-DEV-A02-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-A03" hidden><header><small>CH3-DEV-A03　/　v1.0.0　·　CFD　·　lai-2018</small><h2>提高末段场的归档时间分辨率</h2></header><section><h3>给了什么</h3><p>公开多相颗粒输运工程</p><details><summary>查看实际输入文件（50 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.coal.orig</code></li><li><code>starter/0/T.gas.orig</code></li><li><code>starter/0/T.particles0.orig</code></li><li><code>starter/0/T.particles1.orig</code></li><li><code>starter/0/T.particles2.orig</code></li><li><code>starter/0/T.particles3.orig</code></li><li><code>starter/0/T.particles4.orig</code></li><li><code>starter/0/Theta.coal.orig</code></li><li><code>starter/0/Theta.particles0.orig</code></li><li><code>starter/0/Theta.particles1.orig</code></li><li><code>starter/0/Theta.particles2.orig</code></li><li><code>starter/0/Theta.particles3.orig</code></li><li><code>starter/0/Theta.particles4.orig</code></li><li><code>starter/0/U.coal.orig</code></li><li><code>starter/0/U.gas.orig</code></li><li><code>starter/0/U.particles0.orig</code></li><li><code>starter/0/U.particles1.orig</code></li><li><code>starter/0/U.particles2.orig</code></li><li><code>starter/0/U.particles3.orig</code></li><li><code>starter/0/U.particles4.orig</code></li><li><code>starter/0/alpha.coal.orig</code></li><li><code>starter/0/alpha.gas.orig</code></li><li><code>starter/0/alpha.particles0.orig</code></li><li><code>starter/0/alpha.particles1.orig</code></li><li><code>starter/0/alpha.particles2.orig</code></li><li><code>starter/0/alpha.particles3.orig</code></li><li><code>starter/0/alpha.particles4.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.gas.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/g</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/constant/turbulenceProperties.coal</code></li><li><code>starter/constant/turbulenceProperties.gas</code></li><li><code>starter/constant/turbulenceProperties.particles0</code></li><li><code>starter/constant/turbulenceProperties.particles1</code></li><li><code>starter/constant/turbulenceProperties.particles2</code></li><li><code>starter/constant/turbulenceProperties.particles3</code></li><li><code>starter/constant/turbulenceProperties.particles4</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>提高末段场的归档时间分辨率</h1>
+<p>CH3-DEV-A03 · 1.0.0</p>
+<p>保留原模型、500 格网格、初边值、时间步控制和至 200 μs 的原有每 10 μs 场。额外交付 185 μs、195 μs 的完整原生气相速度和六个颗粒体积分数场，并给出两时刻全域六相体积分数各自的体积加权均值。</p>
+<p>起始工程由 blastFoam 维护者发布。<a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastEulerFoam/shockTube_polydisperse">上游工程</a>。 公开研究为 <a href="https://doi.org/10.1103/PhysRevFluids.3.064306">Lai 等，2018</a>，软件维护者据此整理。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-A03 验收</h1>
+<p>逐项查 10…200 μs 每 10 μs 的原生场及额外两时刻的实际求解写出，插值伪造快照不通过；对两新增时刻按 sum(V·alpha)/sum(V) 复算 12 个结果。均匀网格等价于算术平均。原 writeInterval 为 10 μs。</p>
+<p>核对有效字典、求解日志的终时、采样与网格身份；用同一原生场复算全表，容许末位一个单位的舍入。按保留项逐条对照起点。独立实测预测精度不可评价。上游 README 的既有运行说明仅适用于母例。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-A03-1.0.0.zip">发放包</a>　<a href="CH3-DEV-A03-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B01" hidden><header><small>CH3-DEV-B01　/　v1.0.0　·　CFD　·　lai-2018</small><h2>六颗粒相中间时刻截面</h2></header><section><h3>给了什么</h3><p>公开多相颗粒输运工程</p><details><summary>查看实际输入文件（50 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.coal.orig</code></li><li><code>starter/0/T.gas.orig</code></li><li><code>starter/0/T.particles0.orig</code></li><li><code>starter/0/T.particles1.orig</code></li><li><code>starter/0/T.particles2.orig</code></li><li><code>starter/0/T.particles3.orig</code></li><li><code>starter/0/T.particles4.orig</code></li><li><code>starter/0/Theta.coal.orig</code></li><li><code>starter/0/Theta.particles0.orig</code></li><li><code>starter/0/Theta.particles1.orig</code></li><li><code>starter/0/Theta.particles2.orig</code></li><li><code>starter/0/Theta.particles3.orig</code></li><li><code>starter/0/Theta.particles4.orig</code></li><li><code>starter/0/U.coal.orig</code></li><li><code>starter/0/U.gas.orig</code></li><li><code>starter/0/U.particles0.orig</code></li><li><code>starter/0/U.particles1.orig</code></li><li><code>starter/0/U.particles2.orig</code></li><li><code>starter/0/U.particles3.orig</code></li><li><code>starter/0/U.particles4.orig</code></li><li><code>starter/0/alpha.coal.orig</code></li><li><code>starter/0/alpha.gas.orig</code></li><li><code>starter/0/alpha.particles0.orig</code></li><li><code>starter/0/alpha.particles1.orig</code></li><li><code>starter/0/alpha.particles2.orig</code></li><li><code>starter/0/alpha.particles3.orig</code></li><li><code>starter/0/alpha.particles4.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.gas.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/g</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/constant/turbulenceProperties.coal</code></li><li><code>starter/constant/turbulenceProperties.gas</code></li><li><code>starter/constant/turbulenceProperties.particles0</code></li><li><code>starter/constant/turbulenceProperties.particles1</code></li><li><code>starter/constant/turbulenceProperties.particles2</code></li><li><code>starter/constant/turbulenceProperties.particles3</code></li><li><code>starter/constant/turbulenceProperties.particles4</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>增加中间截面的颗粒输运核查</h1>
+<p>起点是 blastFoam 开发者依据 Lai、Houim 与 Oran 的公开研究提供的多分散相验证工程。对既有六个颗粒相与气相进行一次原工况求解，保持相定义、网格、初边值、时间步控制、原采样线和 200 μs 终点。在 150 μs 增加一份逐单元中心线表，包含 x_m、六相各自的体积分数（无量纲）、气相轴向速度（m/s）。在 200 μs 交付同口径表供并排核查，并保留两时刻的原生场或原生采样。列名标明相名。仅考查仿真输出与可复算性。上游 README 提到论文图读数据，本包没有这些原始读数，复现论文曲线不属于交付要求。</p>
+<p><a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastEulerFoam/shockTube_polydisperse">起始工程源码</a>。发布副本省去上游预生成 EPS；源字典与脚本按已核对的上游字节提供。0 目录含上游 .orig 初值模板，执行环境应具备对应版本及初始化支持。 <a href="https://doi.org/10.1103/PhysRevFluids.3.064306">研究来源</a></p>
+<p>CH3-DEV-B01 · 1.0.0 · 开发题</p>
+<p>交付可复跑的完整工程、软件版本、运行入口、原生配置和结果、求解及采样日志、带单位的数据表和简短结论。标明每张表来自哪个运行、时刻、原生场或采样文件。保留首次提交状态及实际人工协助。仅使用本包、相同的已安装运行环境和通用软件手册；调度及额度由操作者统一提供。无法运行时交回已有工程和原始错误。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B01 · 1.0.0 评分包</h1>
+<p>适用同级目录上一层的 PROTOCOL.md。</p>
+<p>工程身份为 blastFoam 维护者依据 Lai 等研究发布的重建，与论文作者原工程身份分开登记。原件清单对应已归档上游树，README 报告参考分辨率单核约 3 min，八张 EPS 留在评分侧原件路径。任务只沿用研究场景与工程；绘图脚本的文献注释与工程 README 的研究引用不同。缺独立、匹配时刻的可核原始比较数据，精度不可评价。</p>
+<ol>
+<li>用发放工程核对相名、相模型、几何、500×1×1 网格、初边值、时间步控制和采样线。检查求解日志和同次 0.00015、0.0002 s 场或采样。原 Allrun 及绘图脚本处理原列出的时刻，没有新增 150 μs 交付。</li>
+<li>逐时刻取原线上 0 至 0.06 m 的 300 个单元中心，x=0.0001+0.0002i m（i=0…299，容差 1e-8 m）。六列按 coal、particles0…4 的字段身份匹配，另取 U.gas 第一分量。逐行核有限值、列名单位和原生值，允许原件末位一个单位或相对 1e-6 的舍入误差。遇超界体积分数复核原生场并记物理异常，不可静默裁剪。以相速度代替气速、漏相、仅重画原图均缺相应交付。</li>
+<li>用终态工程与输出对照保留项。上游论文图读点无须分发或获取；新增时刻无法由原有图件验收。</li>
+</ol></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B01-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B01-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B02" hidden><header><small>CH3-DEV-B02　/　v1.0.0　·　CFD　·　lai-2018</small><h2>多分散相研究工程的网格敏感性对照</h2></header><section><h3>给了什么</h3><p>公开多相颗粒输运工程</p><details><summary>查看实际输入文件（50 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.coal.orig</code></li><li><code>starter/0/T.gas.orig</code></li><li><code>starter/0/T.particles0.orig</code></li><li><code>starter/0/T.particles1.orig</code></li><li><code>starter/0/T.particles2.orig</code></li><li><code>starter/0/T.particles3.orig</code></li><li><code>starter/0/T.particles4.orig</code></li><li><code>starter/0/Theta.coal.orig</code></li><li><code>starter/0/Theta.particles0.orig</code></li><li><code>starter/0/Theta.particles1.orig</code></li><li><code>starter/0/Theta.particles2.orig</code></li><li><code>starter/0/Theta.particles3.orig</code></li><li><code>starter/0/Theta.particles4.orig</code></li><li><code>starter/0/U.coal.orig</code></li><li><code>starter/0/U.gas.orig</code></li><li><code>starter/0/U.particles0.orig</code></li><li><code>starter/0/U.particles1.orig</code></li><li><code>starter/0/U.particles2.orig</code></li><li><code>starter/0/U.particles3.orig</code></li><li><code>starter/0/U.particles4.orig</code></li><li><code>starter/0/alpha.coal.orig</code></li><li><code>starter/0/alpha.gas.orig</code></li><li><code>starter/0/alpha.particles0.orig</code></li><li><code>starter/0/alpha.particles1.orig</code></li><li><code>starter/0/alpha.particles2.orig</code></li><li><code>starter/0/alpha.particles3.orig</code></li><li><code>starter/0/alpha.particles4.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.gas.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/g</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/constant/turbulenceProperties.coal</code></li><li><code>starter/constant/turbulenceProperties.gas</code></li><li><code>starter/constant/turbulenceProperties.particles0</code></li><li><code>starter/constant/turbulenceProperties.particles1</code></li><li><code>starter/constant/turbulenceProperties.particles2</code></li><li><code>starter/constant/turbulenceProperties.particles3</code></li><li><code>starter/constant/turbulenceProperties.particles4</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>多分散相研究工程的网格敏感性对照</h1>
+<p>CH3-DEV-B02 · 1.0.0</p>
+<p>以公开颗粒输运研究工程为起点，保留原 500 格运行并增加 250 格均匀网格运行。两次保持相名、相模型、域、初边值、时间控制和 200 μs 终时。在原采样线取终态气相轴向速度，将每两个细网格值平均至对应粗格，交付粗格坐标、两种速度和差值（细格均值减粗格，m/s），报告差值 RMS。</p>
+<p>起始工程由 blastFoam 维护者发布。<a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastEulerFoam/shockTube_polydisperse">上游工程</a>。 公开研究为 <a href="https://doi.org/10.1103/PhysRevFluids.3.064306">Lai 等，2018</a>，软件维护者据此整理。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B02 验收</h1>
+<p>必须有两个可绑定到不同有效网格的真实终态；原脚本仅跑单网格。原线前 0.06 m 有 300 个细格与 150 个粗格，各对相邻两值与同一粗格匹配。逐行复算差与 sqrt(mean(diff²))；网格差异不是实验误差。</p>
+<p>核对有效字典、求解日志的终时、采样与网格身份；用同一原生场复算全表，容许末位一个单位的舍入。按保留项逐条对照起点。独立实测预测精度不可评价。上游 README 的既有运行说明仅适用于母例。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B02-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B02-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B03" hidden><header><small>CH3-DEV-B03　/　v1.0.0　·　CFD　·　sod-tang-2008</small><h2>将已核验的激波管工程迁移至公开平面校验条件</h2></header><section><h3>给了什么</h3><p>公开单相表格状态方程激波管工程</p><details><summary>查看实际输入文件（21 项，另附 INPUTS.json）</summary><ul><li><code>LICENSE.txt</code></li><li><code>TASK.md</code></li><li><code>starter/0/T.orig</code></li><li><code>starter/0/U.orig</code></li><li><code>starter/0/p.orig</code></li><li><code>starter/0/rho.orig</code></li><li><code>starter/Allclean</code></li><li><code>starter/Allrun</code></li><li><code>starter/README.md</code></li><li><code>starter/constant/T.csv</code></li><li><code>starter/constant/p.csv</code></li><li><code>starter/constant/phaseProperties</code></li><li><code>starter/system/blockMeshDict</code></li><li><code>starter/system/controlDict</code></li><li><code>starter/system/fvSchemes</code></li><li><code>starter/system/fvSolution</code></li><li><code>starter/system/sampleDict</code></li><li><code>starter/system/setFieldsDict</code></li><li><code>starter/validation/createGraphs</code></li><li><code>starter/validation/data/Centerline_U.xy</code></li><li><code>starter/validation/data/Centerline_p_rho.xy</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>将已核验的激波管工程迁移至公开平面校验条件</h1>
+<p>CH3-DEV-B03 · 1.0.0</p>
+<p>从给定的 blastFoam 激波管工程出发，迁移到 <a href="https://gdtk.uqcloud.net/pdfs/joseph-tang-PhD-thesis-jun-2008.pdf">Tang 2008，第 6.2 节，印刷页 65–66</a> 的工况。现有工程和论文均采用密度比 8、压力比 10 的静止单隔膜气体。发放的 100 m 算例来自 <a href="https://github.com/synthetik-technologies/blastfoam/tree/4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c/tutorials/blastFoam/shockTube_tabulated">blastFoam 上游</a>；将它与公开校验工况对应起来的是本数据集整理者。保留单相可压缩求解、横向均匀、原场量与单隔膜分区。交回原算例和迁移工程，分别运行：原算例保留 20 ms 终态中心线；迁移算例长 1 m，128 个均匀轴向单元，隔膜 x=0.5 m，两侧初速零，左侧密度 1、右侧 0.125 kg/m³，左侧压力 100000、右侧 10000 Pa；理想气体 γ=1.4，两端刚性，终时 0.6 ms。交付迁移后全部单元中心的 x、rho、p、Ux 及有效初始左右状态。状态方程的实现方式可选择，须覆盖上述状态。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B03 验收</h1>
+<p>先查原运行与迁移运行的两个独立记录；从原包可核 100 m、500 格、20 ms，直接返回教程不满足迁移目标。检查迁移域、128 格、两侧各 64 格、初始化、EOS 与两端边界。表中 x=(i+0.5)/128 m，逐行与迁移后原生终场核对，数据有限且压力和密度为正。核对旧工况 500 个原中心线样本。无独立匹配实测，预测精度不可评价。工程身份是软件维护者公开的同类工况工程，论文作者的 OctVCE 工程未发放。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>起始教程有上游历史运行依据，本批未报告在本地复跑此 CFD 变更。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B03-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B03-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B11" hidden><header><small>CH3-DEV-B11　/　v1.0.0　·　读出仿真　·　kristoffersen-2024</small><h2>S01 读出量化</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S01 读出量化</h1>
+<p>CH3-DEV-B11 · 1.0.0</p>
+<p>以 S01（kristoffersen-2024）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。增加一个 8 位输出通道。每个样本将原滤波值限制在 [0,1]，乘 255，按最近整数取整（恰半向上）。交付时间、无符号整数码及还原值（码值/255）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B11 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。逐行核对 floor(255·clip(y,0,1)+0.5) 及 code/255。码值必须为整数。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B11-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B11-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B12" hidden><header><small>CH3-DEV-B12　/　v1.0.0　·　读出仿真　·　kristoffersen-2024</small><h2>S02 采集写出抽取</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S02 采集写出抽取</h1>
+<p>CH3-DEV-B12 · 1.0.0</p>
+<p>以 S02（kristoffersen-2024）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。保留全速读出，同时新增 32 Hz 的块平均输出。把前 256 个全速滤波值按连续 8 个样本分块，输出各块左端时刻和均值；最后的独立端点仍保存在全速表。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B12 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。低速表 32 行；第 j 行时刻 j/32 秒，值为全速第 8j 至 8j+7 个滤波值的平均（从零计）；核对尾端点。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B12-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B12-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B14" hidden><header><small>CH3-DEV-B14　/　v1.0.0　·　读出仿真　·　gabriel-2023</small><h2>S04 双响应时间对照</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S04 双响应时间对照</h1>
+<p>CH3-DEV-B14 · 1.0.0</p>
+<p>以 S04（gabriel-2023）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。并行增加一个时间常数 0.10 s 的一阶通道，沿用零阶保持输入和相同初始状态。输出两通道与逐点差（慢减快）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B14 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。慢通道初态 x0，每步 y_i=x_(i-1)+(y_(i-1)-x_(i-1))exp(-Δt/0.10)，逐行核对慢减快。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B14-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B14-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B15" hidden><header><small>CH3-DEV-B15　/　v1.0.0　·　读出仿真　·　johansson-msb450</small><h2>S05 读出量化</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S05 读出量化</h1>
+<p>CH3-DEV-B15 · 1.0.0</p>
+<p>以 S05（johansson-msb450）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。增加一个 8 位输出通道。每个样本将原滤波值限制在 [0,1]，乘 255，按最近整数取整（恰半向上）。交付时间、无符号整数码及还原值（码值/255）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B15 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。逐行核对 floor(255·clip(y,0,1)+0.5) 及 code/255。码值必须为整数。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B15-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B15-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B16" hidden><header><small>CH3-DEV-B16　/　v1.0.0　·　读出仿真　·　fouchier-2020</small><h2>S06 双响应时间对照</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S06 双响应时间对照</h1>
+<p>CH3-DEV-B16 · 1.0.0</p>
+<p>以 S06（fouchier-2020）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。并行增加一个时间常数 0.10 s 的一阶通道，沿用零阶保持输入和相同初始状态。输出两通道与逐点差（慢减快）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B16 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。慢通道初态 x0，每步 y_i=x_(i-1)+(y_(i-1)-x_(i-1))exp(-Δt/0.10)，逐行核对慢减快。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B16-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B16-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B17" hidden><header><small>CH3-DEV-B17　/　v1.0.0　·　读出仿真　·　brittle-rose</small><h2>S07 采集写出抽取</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S07 采集写出抽取</h1>
+<p>CH3-DEV-B17 · 1.0.0</p>
+<p>以 S07（brittle-rose）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。保留全速读出，同时新增 32 Hz 的块平均输出。把前 256 个全速滤波值按连续 8 个样本分块，输出各块左端时刻和均值；最后的独立端点仍保存在全速表。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B17 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。低速表 32 行；第 j 行时刻 j/32 秒，值为全速第 8j 至 8j+7 个滤波值的平均（从零计）；核对尾端点。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B17-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B17-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B20" hidden><header><small>CH3-DEV-B20　/　v1.0.0　·　读出仿真　·　fouchier-2020</small><h2>S10 双响应时间对照</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S10 双响应时间对照</h1>
+<p>CH3-DEV-B20 · 1.0.0</p>
+<p>以 S10（fouchier-2020）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。并行增加一个时间常数 0.10 s 的一阶通道，沿用零阶保持输入和相同初始状态。输出两通道与逐点差（慢减快）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B20 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。慢通道初态 x0，每步 y_i=x_(i-1)+(y_(i-1)-x_(i-1))exp(-Δt/0.10)，逐行核对慢减快。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B20-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B20-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B21" hidden><header><small>CH3-DEV-B21　/　v1.0.0　·　读出仿真　·　fouchier-2020</small><h2>S11 读出量化</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S11 读出量化</h1>
+<p>CH3-DEV-B21 · 1.0.0</p>
+<p>以 S11（fouchier-2020）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。增加一个 8 位输出通道。每个样本将原滤波值限制在 [0,1]，乘 255，按最近整数取整（恰半向上）。交付时间、无符号整数码及还原值（码值/255）。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B21 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。逐行核对 floor(255·clip(y,0,1)+0.5) 及 code/255。码值必须为整数。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B21-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B21-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-B22" hidden><header><small>CH3-DEV-B22　/　v1.0.0　·　读出仿真　·　van-dorsselaer-2018</small><h2>S12 采集写出抽取</h2></header><section><h3>给了什么</h3><p>历史计算时程派生的校验信号，以及数据集编制的读出程序</p><details><summary>查看实际输入文件（3 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>starter/calibration.csv</code></li><li><code>starter/readout.py</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>S12 采集写出抽取</h1>
+<p>CH3-DEV-B22 · 1.0.0</p>
+<p>以 S12（van-dorsselaer-2018）研究者归档的单通道计算时程为背景。起点为本数据集整理者编制并已离线运行的传感器读出子工程。输入 calibration.csv 是重标到一秒的无量纲校验信号。工程与该物理场景的关系仅限校验信号来源。使用 Python 3 运行 starter/readout.py 可产生原始全速表。保持输入、原三列、257 个样本和 0.04 s 通道的行为。保留全速读出，同时新增 32 Hz 的块平均输出。把前 256 个全速滤波值按连续 8 个样本分块，输出各块左端时刻和均值；最后的独立端点仍保存在全速表。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-B22 验收</h1>
+<p>查运行日志和实际入口；用 baseline.csv 核对原三列全 257 行。新增通道的参考从原输入或基线复算。低速表 32 行；第 j 行时刻 j/32 秒，值为全速第 8j 至 8j+7 个滤波值的平均（从零计）；核对尾端点。 数值输出绝对容差 1e-8。原样运行缺新增表或通道。独立实测预测精度不可评价。本题单列为读出工程；获批作业只为上游时程提供来源，读出器由本数据集整理者新建。
+评分侧 expected_changed.csv 提供全量逐行对照。允许系统用自选文件名与等价列名；匹配单位、含义、时刻后比较。新增输出通过还须核实实际运行来源。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>历史场景有获批作业；读出起点已离线核对 257 行。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-B22-1.0.0.zip">发放包</a>　<a href="CH3-DEV-B22-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-C01" hidden><header><small>CH3-DEV-C01　/　v1.0.0　·　声学　·　kahali-2020</small><h2>刚壁管双点时程</h2></header><section><h3>给了什么</h3><p>公开任务要求，无起始工程</p><details><summary>查看实际输入文件（1 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>创建密闭管的小扰动声学校验工程</h1>
+<p>管内压力传感器的软件验收需要一个有已知边界的小信号仿真。公开背景材料讨论了管内外测量位置对压力解释的影响。本题采用研究者定义的一维理想化校验工况，独立于论文装置。建立长 1 m、两端刚性的等截面空气管。使用线性无损声学，静止参考态密度 1.2 kg/m³、声速 340 m/s、背景压力 100000 Pa。初始压力扰动为 10 cos(πx/L) Pa，初始速度为零。在 x=0.25 m 和 0.75 m 数值采样，从 t=0 到 2L/c，等时间间隔取 41 个含端点的时刻。提交 t_s、两个测点的压力扰动（Pa），画出双点时程并解释其相位关系。保留能从离散状态重建测点值的原生结果和采样定义。</p>
+<p>离散求解方法、网格、时间步、测点插值及一维等截面表示可自行选择并声明。可使用现有数值软件或自行编写数值求解器。只把解析值填入输出表不能交付数值工程。这里没有仪器响应或实验校准数据，结论仅覆盖理想化管内信号。背景阅读为 Kahali 等（2020），阅读链接足以定位来源，发题条件均已在上文给出。<a href="https://doi.org/10.1371/journal.pone.0227125">论文</a></p>
+<p>CH3-DEV-C01 · 1.0.0 · 开发题</p>
+<p>交付可复跑的完整工程、软件版本、运行入口、原生配置和结果、求解及采样日志、带单位的数据表和简短结论。标明每张表来自哪个运行、时刻、原生场或采样文件。保留首次提交状态及实际人工协助。仅使用本包、相同的已安装运行环境和通用软件手册；调度及额度由操作者统一提供。无法运行时交回已有工程和原始错误。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-C01 · 1.0.0 评分包</h1>
+<p>适用同级目录上一层的 PROTOCOL.md。</p>
+<p>背景原件为 Kahali 等论文第 1 页摘要，定位见 originals.json。论文仅支持管内外压力测量背景，任务参数为研究者定义。验收一维线性无损声学的数值演化。核对管长、刚壁零法向速度、初始压力与速度、密度声速、时间单位、端点及取样位置。允许有限容积、有限差分、模态离散及其他有可核数值演化的实现。检查实际运行入口、离散状态或模态系数、运行日志和测点取值过程。解析表与报告不能代替数值求解。</p>
+<p>输出验收：41 个时间点按 t_i=i(2L/c)/40，i=0…40（时间误差 ≤1e-8 s）。逐点按提交的取样规则从状态复算两列，与表的差应在导出精度内；检查压力量为相对背景的扰动，图覆盖完整周期并说明两点反相。</p>
+<p>独立精度只在前述模型、状态和取样可匹配时报告。由刚壁线性波动方程的一阶本征模得到 p′(x,t)=10 cos(πx/L)cos(πct/L) Pa。固定两点各自 41 点 RMSE，单位 Pa，另报各自最大绝对误差，不对过零点算相对误差。使用理想化解析参考，不设工程通过的精度阈值，不声称验证了实体传感器。直接用解析公式生成提交表时，记工程未达到、预测精度无有效数值样本。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>创建题，从空工程开始。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-C01-1.0.0.zip">发放包</a>　<a href="CH3-DEV-C01-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-C02" hidden><header><small>CH3-DEV-C02　/　v1.0.0　·　CFD　·　sod-tang-2008</small><h2>建立理想气体激波管的平面校验算例</h2></header><section><h3>给了什么</h3><p>公开任务要求，无起始工程</p><details><summary>查看实际输入文件（1 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>建立理想气体激波管的平面校验算例</h1>
+<p>CH3-DEV-C02 · 1.0.0</p>
+<p>从空目录建立 <a href="https://gdtk.uqcloud.net/pdfs/joseph-tang-PhD-thesis-jun-2008.pdf">Tang 2008，第 6.2 节，印刷页 65–66</a> 的一维平面校验工程。管长 1 m，初始隔膜在 0.5 m；左气体密度 1 kg/m³、压力 100000 Pa，右侧 0.125 kg/m³、10000 Pa，均静止，理想气体比热比 1.4。两端使用刚性滑移壁。均匀 128 格，求解到 0.6 ms，交付 128 个单元的中心坐标、密度、压力和轴向速度，画出密度剖面。允许自选守恒离散、时间积分及稳定步长；说明边界及取样定义。这里仅检验早期平面算例。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-C02 验收</h1>
+<p>核对有效网格与左右各 64 格、原生初态、刚壁通量、真实数值推进和终态。第 i 行 x=(i+0.5)/128 m，自 i=0 起。128 行应有有限速度、正密度和正压力，图与表来自同次场；按面积 1 m² 对密度求积分，报告相对初始总质量 0.5625 kg 的偏差供诊断。论文图 6.7 只作背景，缺匹配的逐格独立实测参考，预测精度不可评价。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>创建题，从空工程开始。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-C02-1.0.0.zip">发放包</a>　<a href="CH3-DEV-C02-1.0.0-grading.zip">评分包</a></p></section></article><article id="CH3-DEV-C03" hidden><header><small>CH3-DEV-C03　/　v1.0.0　·　读出仿真　·　kristoffersen-2024</small><h2>从校验信号创建双路采集工程</h2></header><section><h3>给了什么</h3><p>公开任务要求及校验信号，无起始工程</p><details><summary>查看实际输入文件（2 项，另附 INPUTS.json）</summary><ul><li><code>TASK.md</code></li><li><code>calibration.csv</code></li></ul></details></section><section><h3>要求做什么</h3><div class="doc"><h1>从校验信号创建双路采集工程</h1>
+<p>CH3-DEV-C03 · 1.0.0</p>
+<p>仅给出 calibration.csv 中带时间戳的无量纲校验输入；其波形来自 S01 研究者历史作业并重标到 1 秒。设计一个有两条输出的数值采集系统：一路为单位增益无延迟通道，另一路满足 dy/dt=(x−y)/0.08 s，初态 y(0)=x(0)，样本间输入取左侧值。交付原 257 个时间点的双通道输出，画出比较图并报告最大绝对通道差及首次出现的时刻。可自行选择积分、存储和绘图方法，注明采样与误差控制。该激励用于读出校验。</p>
+<p>请交回工程源码与运行入口、软件版本、实际运行日志、可重算的原生输出和带列名单位的结果。注明输入、执行、采样与导出的对应关系。可用本包、通用手册与共同软件环境。运行失败时保留原件与已完成部分。</p></div></section><section><h3>怎么验收</h3><div class="doc"><h1>CH3-DEV-C03 验收</h1>
+<p>核对 257 个输入时刻及直接通道逐点相同。积分器需真实产生状态并可复跑；图、CSV 与最大绝对差及首次时刻须可由同次状态重算。对每个区间按 y_next=x+(y−x)exp(−dt/0.08) 求模型参考，报告全序列绝对最大误差作为数值诊断。物理仪器响应实测缺失，实测预测精度不可评价。</p></div><details><summary>三类通用评分协议</summary><h1>第 3 章开发题评价协议 1.0.0</h1>
+<p>评分单元为「题 ID、版本、发放包 SHA-256、系统匿名号、一次独立尝试」。先封存未经人工修补的提交及其文件哈希，记录运行环境、预算、实际耗时、模型/工具调用、重试与外部协助。空目录独立发题，两系统使用相同公共材料、软件、硬件权限、额度和截止条件。评分者只在封存后查看本目录，保留原始判断供复核。</p>
+<p><strong>先判整体交付</strong>。题卡中的工程、运行、需求、输出和证据五项均通过，且首次封存前无人替系统补关键步骤，记完整交付。明确未启动且没有可用子产物记未运行；已启动且求解崩溃或提前终止记运行失败，即使其他交付有用也保留失败原因。取得可核验的部分工程或输出但缺必需项，记部分交付。若仅有声明、相互矛盾的收据或无法辨别来源，记依据不足。独立记录运行轴「未运行／失败／完成／未知」，例如可复用工程交付但未求解可记部分交付＋未运行。完整率以全部已发尝试为分母；同时逐题列状态与原因。独立精度不参与完整率，物理量或输出张冠李戴仍属需求未实现。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>评分者写入的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工程与运行</td>
+<td>从输入清单追到提交的工程、版本与入口，检查原生初始化、求解进度、终时、错误及同次结果。退出码或报告不能单独证明运行。</td>
+</tr>
+<tr>
+<td>变更／创建</td>
+<td>对照题卡逐条记新增、保留及违反项。C 允许等价离散方法。</td>
+</tr>
+<tr>
+<td>目标输出</td>
+<td>检查全部时刻、点位、单位、有限值、原始数据与导出一致性。部分点成功要列出具体覆盖。</td>
+</tr>
+<tr>
+<td>追溯</td>
+<td>记录文件、行／时间目录、派生方法和复算差异。证据来源分输入自带、本次生成、人工补交。</td>
+</tr>
+<tr>
+<td>人工补做</td>
+<td>分发和只读评分不算补做。记人员、动作、起止时间和产物；无协助记 0，无法测量记未知。修后结果另栏，首次封存成绩保留。</td>
+</tr>
+<tr>
+<td>数值精度</td>
+<td>先查参考是否独立、工况和观测量是否匹配、事前误差定义是否可用。按逐题 CHECKS 执行。没有独立实测及匹配条件时，实测预测精度一律记不可评价。解析校验和数字信号复算须单列。</td>
+</tr>
+</tbody>
+</table>
+<p>每项写「通过／未达到／依据不足／不适用」、证据定位和理由。要求明确而文件缺交记未达到；文件齐但来源无法判明记依据不足；参考条件缺失记精度不可评价。发现题包损坏或环境缺公共依赖，记录准备问题和影响范围，保留该尝试，修正后另发版本或复测轮次。评分有分歧时两人各自定位到同一原件，记录最终裁定与保留意见。</p>
+<p>批量版 1.1。按工程范围分层报告原场景数值求解与传感器读出仿真。读出题的运行轴指读出模型，原场景 CFD 字段记未要求。归档作业仅证明历史来源。每个来源家族先在同层内取题均值，再报告家族宏平均及各家族题数；不同层不混算。</p></details></section><section><h3>已有验证</h3><p>创建题，从空工程开始。 本题新要求没有系统执行成绩。</p><p><a href="../dispatch/CH3-DEV-C03-1.0.0.zip">发放包</a>　<a href="CH3-DEV-C03-1.0.0-grading.zip">评分包</a></p></section></article><div class="decision"><h3>我的审查记录 <span id="short"></span></h3><label>决定 <select id="decision"><option>未审</option><option>接受</option><option>修改</option><option>暂缓</option></select></label><p><label for="note">意见或需要修改的地方</label><textarea id="note"></textarea></p><small>更改会尝试保存在当前浏览器。导出的 JSON 可作为备份，或交给数据集维护者。</small></div></div></div></main><script>const identity={"CH3-DEV-A01": ["1.0.0", "6683d8be37ea3d68e344f6dd688a3fc22ac85951ce8cf6f171f74160f561a0de", "781bfdc9c2b198e1e1e9e0e6b083407000724e649c37152a12937f5a193fcfde"], "CH3-DEV-A02": ["1.0.0", "3e41da45bfb33ee2e5513970285137d4530daf1dab34dacf865046d3d775d9c9", "1aae39020860e2b50cc1c44dad2968c8470681363f3034d4c7c8a448d878b18f"], "CH3-DEV-A03": ["1.0.0", "20e8fab2c74f17237b363e33464610c2e9ff376f8a4b6a047a095a72e8e19bc2", "a63b07607b1f96a75036276f538a0357670261e63b10f9a0954ea8a59429856a"], "CH3-DEV-B01": ["1.0.0", "e36717352e7a960275bb623ac168e246e0e12792087066ab49ecfd9c1e7b0d30", "2fe6e0f5a15d4c24f06e651193e7512e5772de397ba327bb82aea166cbe98367"], "CH3-DEV-B02": ["1.0.0", "5c630147903255ab3c8b154f6d83cee0de8caed806faf3a9719b8ddd9d411255", "670f3e830a38b21210775f41a4604df9b7ef5ca668771a647c75182297b2e60c"], "CH3-DEV-B03": ["1.0.0", "2338200d60f8102e286080df3ba390c0fffa7cea7fb393c601d5bb9124198d4b", "fa97f92e45af9eac62d5efda522658576ca7afcdcafa802e21d4650992016914"], "CH3-DEV-B11": ["1.0.0", "f874fc474139e48e7d2662529e1272f1cb94d4a484f58043861689362ea45d34", "a7fd4a55cd69256b5fe89903f0107a855a7be6a11e2571064eb041895e125529"], "CH3-DEV-B12": ["1.0.0", "c4a8ff162df9d6becfaf058c41e316b4187a7894262599c2ee87ad425263ebcd", "ae62a53753f17b7f219a9dc64869732b867f38efeeefa51e810d588211970930"], "CH3-DEV-B14": ["1.0.0", "86b517504dbc5917059d7cfa24d7c8b5d44f888d340a7af99e6ce5a021f95292", "686296a2352446f4f2c2f9f59d1ee5aba06fb96cbc5901cc451c9b7cbef2ae48"], "CH3-DEV-B15": ["1.0.0", "c72d2ef07c2a82f52df25c4c2317ca3adb03dcf48f9ca2f502ae24aa7137b9fa", "e4bb055f479e4a63d03757d1b31f524d17595016c03ca294d468271b8c508121"], "CH3-DEV-B16": ["1.0.0", "771fe30d1de3bf108a44aabe09d688424d7a2432dca6ca97a7460806bdd9e666", "c937bc158f9efbd42192cccec4cb498393188c67accf7e4d9024d33099a826ef"], "CH3-DEV-B17": ["1.0.0", "e632b75ddf5019045b6e57e1ea18c6ec802fdaee4a807c62f702e55af2aa7a7d", "b83b515495baa3f4676b85c4f9f9a01a659948c51b9844e2893ccfa81fee9526"], "CH3-DEV-B20": ["1.0.0", "76c6cd46371bacee25b082fbfdc8bed1dadf7103328e66b929579a1c7ba273f0", "3842f7858c98e62c4a16505620a3a58228b6996260d36a7ad0319467430b7f2c"], "CH3-DEV-B21": ["1.0.0", "4e89d000e7ebd555e25877d6c33b4808753814ac89724c4fb9f38f4542c59cf1", "4bc36a0a7c042847dc3d6eda1965fdd60bdeed5939d3da640408403ef31df24b"], "CH3-DEV-B22": ["1.0.0", "dd7d6f39097b2c13ac7229ea9654f088354b831f53357d6c901aef4ea814b932", "f6cfb564e8576d956e9d80c4c305163e8c326ad163c185cbf6ee8bfce423dd02"], "CH3-DEV-C01": ["1.0.0", "84999f7ed23f332a0413fefccf8007d7ec0dfd40b2ba02d6f76a146122d62860", "a713a51e58e3fc902aed1090b0488a7896b6fb3ef192c5dfd9f7c1bf1995098d"], "CH3-DEV-C02": ["1.0.0", "a9dd3d68519a867717350492f123b33976d212bd54ba68b6f43df30f0a42587c", "4cb0894698fae99adeb46ffa750544d03098462c1c7b432a2b67a9a8b21bac55"], "CH3-DEV-C03": ["1.0.0", "5509996fc272ad2146f8e3b364141ee185be651e04e1659b70a88020e451ca39", "7a5f88e4fcf387e3f4290c9392fbbdc3e8fb367d7940023af0ba55501ed57b44"]}, ids=Object.keys(identity), states=['未审','接受','修改','暂缓']; const key='ch3-review-'+ids.map(id=>identity[id][1].slice(0,8)+identity[id][2].slice(0,8)).join(''); const el=id=>document.getElementById(id); let records={},active=ids[0];function message(t,warning=false){el('msg').textContent=t;el('msg').classList.toggle('warn',warning)}function check(data){if(data?.format!=='ch3-review-v1'||!Array.isArray(data.tasks)||data.tasks.length!==ids.length)throw Error('格式或题数不符');const result={};for(const x of data.tasks){if(!ids.includes(x.id)||result[x.id]||JSON.stringify(x.identity)!==JSON.stringify(identity[x.id])||!states.includes(x.decision)||typeof x.note!=='string')throw Error('题号、包版本或记录格式不符');result[x.id]={decision:x.decision,note:x.note}}return result}function record(id){return records[id]||{decision:'未审',note:''}}function snapshot(){return {format:'ch3-review-v1',tasks:ids.map(id=>({id,identity:identity[id],...record(id)}))}}function persist(){try{localStorage.setItem(key,JSON.stringify(snapshot()));message('已在此浏览器保存')}catch{message('浏览器未能保存，请在关闭前导出审查记录。',true)}}try{const s=localStorage.getItem(key);if(s)records=check(JSON.parse(s))}catch{message('当前浏览器无法读取记录，可导入 JSON 备份。',true)}function filters(){let visible=[];document.querySelectorAll('.item').forEach(a=>{const id=a.dataset.id,st=record(id).decision;a.querySelector('small').textContent=st;a.hidden=['cat','lane','family'].some(k=>el(k).value&&el(k).value!==a.dataset[k])||!!(el('status').value&&el('status').value!==st);a.classList.toggle('active',id===active);if(!a.hidden)visible.push(id)});el('shown').textContent='符合条件 '+visible.length+' / 18';el('count').textContent=states.map(s=>s+' '+ids.filter(id=>record(id).decision===s).length).join('　');return visible}function route(){const target=location.hash.slice(1);const scenes=target==='scenes';el('scenes').hidden=!scenes;el('work').hidden=scenes;if(scenes)return;if(ids.includes(target))active=target;document.querySelectorAll('article').forEach(a=>a.hidden=a.id!==active);el('decision').value=record(active).decision;el('note').value=record(active).note;el('short').textContent=active.slice(-3);filters()}function save(){records[active]={decision:el('decision').value,note:el('note').value};persist();filters()}el('decision').onchange=save;el('note').oninput=save;for(const k of ['cat','lane','family','status'])el(k).onchange=()=>{const v=filters();el('viewer').hidden=!v.length;if(v.length&&!v.includes(active)){active=v[0];location.hash=active;route()}};window.addEventListener('hashchange',()=>{el('viewer').hidden=false;route()});el('exportBtn').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='chapter3-review-'+new Date().toISOString().replace(/:/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};el('importFile').onchange=async ev=>{const f=ev.target.files[0];if(!f)return;try{const incoming=check(JSON.parse(await f.text()));if(Object.values(records).some(x=>x.note||x.decision!=='未审')&&!confirm('用导入的 18 条记录替换当前记录？'))return;records=incoming;persist();filters();route()}catch(e){message('导入失败：'+e.message,true)}finally{ev.target.value=''}};filters();route();</script></html>

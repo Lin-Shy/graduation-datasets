@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BlastFoam Agent Benchmark Task v1",
+  "type": "object",
+  "required": ["id", "name", "version", "level", "split", "parent_case_id", "source_family_id", "source_refs", "scenario_tags", "status", "agent_input", "runtime", "reference", "private_contract", "unresolved"],
+  "properties": {
+    "id": {"type":"string", "pattern":"^(A(0[1-9]|10)|B(0[1-9]|10)-[12])$"},
+    "name": {"type":"string", "minLength":1},
+    "version": {"type":"string", "minLength":1},
+    "level": {"enum":["basic","advanced"]},
+    "split": {"enum":["dev","test"]},
+    "parent_case_id": {"type":["string","null"]},
+    "source_family_id": {"type":"string", "minLength":1},
+    "source_refs": {"type":"array", "minItems":1, "uniqueItems":true, "items":{"type":"string"}},
+    "scenario_tags": {"type":"array", "minItems":1, "uniqueItems":true, "items":{"type":"string"}},
+    "asset_hashes": {"type":"array", "uniqueItems":true, "items":{"type":"string","pattern":"^[a-f0-9]{64}$"}},
+    "status": {"enum":["draft","planned","source_verified","contract_frozen","pending_gold","gold_generated","gold_validated","awaiting_human_review","blocked","ready"]},
+    "private_contract": {"type":"string","pattern":"^references/contracts/"},
+    "agent_input": {
+      "type":"object",
+      "required":["instruction_zh","input_mode","permitted_reference_policy","target_conditions","allowed_geometry_assets","required_deliverables"],
+      "properties":{
+        "instruction_zh":{"type":"string","minLength":1},
+        "input_mode":{"enum":["existing_case","empty_case"]},
+        "permitted_reference_policy":{"enum":["case_and_docs","docs_only","docs_and_readonly_tutorials"]},
+        "target_conditions":{"type":["object","null"]},
+        "allowed_geometry_assets":{"type":"array"},
+        "required_deliverables":{"type":"array","minItems":1}
+      }
+    },
+    "runtime":{"type":"object","required":["blastfoam_commit","openfoam_version","solver","resource_profile_id"]},
+    "reference":{"type":"object","required":["gold_status","gold_manifest","experiment_refs","thresholds_frozen"]},
+    "unresolved":{"type":"array","items":{"type":"string"}},
+    "readiness_evidence":{"type":"array"}
+  },
+  "allOf":[
+    {"if":{"properties":{"level":{"const":"basic"}}},"then":{"properties":{"parent_case_id":{"type":"string"},"agent_input":{"properties":{"input_mode":{"const":"existing_case"}}}}}},
+    {"if":{"properties":{"level":{"const":"advanced"}}},"then":{"properties":{"parent_case_id":{"type":"null"},"agent_input":{"properties":{"input_mode":{"const":"empty_case"}}}}}},
+    {"if":{"properties":{"status":{"const":"ready"}}},"then":{"required":["readiness_evidence"],"properties":{"unresolved":{"maxItems":0},"readiness_evidence":{"minItems":1},"agent_input":{"properties":{"target_conditions":{"type":"object","minProperties":1}}},"reference":{"properties":{"gold_status":{"const":"reference_validated"},"thresholds_frozen":{"const":true}}}}}}
+  ]
+}

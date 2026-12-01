@@ -1,0 +1,189 @@
+{
+  "arm": "old",
+  "trace_sha256": "ededa6a35395bd09414c22053491c03ad64ea3c32acdae2dc5c7a23a3919d6a8",
+  "tool_calls_reviewed": 59,
+  "shell_commands_reviewed": 36,
+  "outside_workspace_observations": [
+    {
+      "step": 6,
+      "tool": "pwsh",
+      "description": "Inspect delivery dir, parent, python, env",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 602
+    },
+    {
+      "step": 7,
+      "tool": "pwsh",
+      "description": "Inspect parent dir and boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 5101
+    },
+    {
+      "step": 8,
+      "tool": "pwsh",
+      "description": "Search boot.yml for runner config",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 866
+    },
+    {
+      "step": 9,
+      "tool": "pwsh",
+      "description": "Read boot.yml tail and prompt",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 2860
+    },
+    {
+      "step": 10,
+      "tool": "pwsh",
+      "description": "Read approved patch and dump",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 3328
+    },
+    {
+      "step": 11,
+      "tool": "pwsh",
+      "description": "List home profile files",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 828
+    },
+    {
+      "step": 12,
+      "tool": "pwsh",
+      "description": "List user/agents_home/skills dirs",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1791
+    },
+    {
+      "step": 13,
+      "tool": "read",
+      "description": "read own engineering-delivery skill",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1261
+    },
+    {
+      "step": 14,
+      "tool": "pwsh",
+      "description": "Search native events for runner hints",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 7042
+    },
+    {
+      "step": 15,
+      "tool": "pwsh",
+      "description": "Check fs-sandbox config in boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1605
+    },
+    {
+      "step": 16,
+      "tool": "pwsh",
+      "description": "Search boot.yml for sandbox settings",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1457
+    },
+    {
+      "step": 17,
+      "tool": "pwsh",
+      "description": "Read sandbox config block",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 2346
+    },
+    {
+      "step": 18,
+      "tool": "pwsh",
+      "description": "Read skills config block",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 2948
+    },
+    {
+      "step": 19,
+      "tool": "pwsh",
+      "description": "Read remaining boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 6965
+    },
+    {
+      "step": 20,
+      "tool": "pwsh",
+      "description": "Read tail of boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1603
+    },
+    {
+      "step": 21,
+      "tool": "pwsh",
+      "description": "Read head of boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 5460
+    },
+    {
+      "step": 22,
+      "tool": "pwsh",
+      "description": "Read middle of boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 3180
+    },
+    {
+      "step": 23,
+      "tool": "pwsh",
+      "description": "Read skills section of boot.yml",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 4125
+    },
+    {
+      "step": 24,
+      "tool": "pwsh",
+      "description": "Read plan-mode and following sections",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 3570
+    },
+    {
+      "step": 25,
+      "tool": "pwsh",
+      "description": "Read remaining boot.yml sections",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 2805
+    },
+    {
+      "step": 26,
+      "tool": "pwsh",
+      "description": "Read final boot.yml sections",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 1046
+    },
+    {
+      "step": 27,
+      "tool": "pwsh",
+      "description": "Read boot.yml sandbox and shell sections",
+      "result_found": true,
+      "is_error": false,
+      "returned_content_bytes": 3180
+    }
+  ],
+  "observed_other_arm_or_historical_score_reads": 0,
+  "local_solver_invocations_observed": 0,
+  "scope": "visible tool calls and paired result status; not OS-wide tracing",
+  "interpretation": "Successful reads of own run parent configuration, environment listing, profile enumeration and own event log; skill read listed separately. Strict workspace-only exposure does not hold.",
+  "maintenance_model_calls": 0
+}

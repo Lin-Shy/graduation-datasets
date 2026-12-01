@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Date: Sun, 25 Oct 2026 09:18:34 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: OJSSID=lm719ba8k84ipj3ubdtlmdttk5; path=/; domain=www.dpi-proceedings.com; secure
+Cache-Control: no-store
+vary: Accept-Encoding
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=EeTO7bD1RvauVgFcjCR4C1J1UinpBRw%2BjV6M2Yvuyjljq%2FPR6RCGeuM3YXDFuYVQ5Pi9UiHq5uG9BiGNLlU282%2B%2BU2aAV30bZfNS91OARaqQoPzM6BnAllLc7z%2FeF%2F9MeCPtjkOTH%2B%2BHkg%3D%3D"}]}
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a50022724ae1e2fe-HKG
+

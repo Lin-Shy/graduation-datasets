@@ -1,0 +1,39 @@
+HTTP/1.1 302 Found
+Date: Sun, 25 Oct 2026 09:19:19 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+location: https://www.dpi-proceedings.com/index.php/ballistics30/login?source=%2Findex.php%2Fballistics30%2Farticle%2Fdownload%2F16921%2F16427&loginMessage=payment.loginRequired.forArticle
+Set-Cookie: OJSSID=95ordnnkgpdt8cd29l5r7r1di4; path=/; domain=www.dpi-proceedings.com; secure
+vary: Accept-Encoding
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LfklR79kRPMgxgTY0I3Fp43VL66uPHo0kxaAUAKpFNrvYzywE8HX9vZtgSbvfc%2BsGPuMCQ0HjLs1rAVf2%2BIF7MIBF%2FBulpY%2FtItlzL6xEv9BcIbWTKpULnvnci8Ixmtj2owfWMAT53r4hQ%3D%3D"}]}
+Server: cloudflare
+Cache-Control: no-cache, no-store, must-revalidate, max-age=0
+strict-transport-security: max-age=63072000; includeSubDomains
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a50023901b485c88-HKG
+
+HTTP/1.1 200 OK
+Date: Sun, 25 Oct 2026 09:19:20 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: OJSSID=8gg3d7ar8l7ir10o10ovoir6t6; path=/; domain=www.dpi-proceedings.com; secure
+Cache-Control: no-store
+vary: Accept-Encoding
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HxT9qltaI6wLFboIE6C%2BxJT98o34SgGewLhpmTUgL%2FQkQez9c9DQOoLWSBk11dzyq0ac%2BEsolOpdrtdjnTZewWtxP6vLvIFVVYV%2B69r%2ByOyrgB3af8jb7kMFXpgzX2aV%2BXVILvVVKa5p%2Bg%3D%3D"}]}
+Server: cloudflare
+strict-transport-security: max-age=63072000; includeSubDomains
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a50023960b915c88-HKG
+

@@ -1,0 +1,85 @@
+{
+  "data_tier": "R2",
+  "condition_id": "A05-published-shot10-location4-m46-0.4kg",
+  "sensor_id": "FF02",
+  "position_m": [
+    -2.3,
+    0,
+    0.0
+  ],
+  "sampling_kind": "wall_flush_static",
+  "normal": [
+    0,
+    0,
+    1
+  ],
+  "coordinate_system": "source-relative SI m",
+  "pressure_definition": "gauge_static",
+  "observations": [
+    {
+      "quantity": "peak_overpressure",
+      "value": 119000.0,
+      "unit": "Pa"
+    },
+    {
+      "quantity": "positive_impulse",
+      "value": 141.0,
+      "unit": "Pa s",
+      "definition": "integral_max_overpressure_zero_over_window",
+      "window_s": [
+        0,
+        0.05
+      ]
+    },
+    {
+      "quantity": "arrival_time",
+      "value": 0.0024300000000000003,
+      "unit": "s",
+      "definition": "published_ta_algorithm_not_yet_verified"
+    }
+  ],
+  "experimental_applicability": {
+    "condition_id": "A05-published-shot10-location4-m46-0.4kg",
+    "sensor_id": "FF02",
+    "physical_match": {
+      "status": "pending",
+      "definition": "No complete same-condition CFD model has been built. Physical m/46 source and author purePETN approximation remain distinct.",
+      "files": [
+        {
+          "path": "references/experiments/round5-johansson-msb450-shot10/source-and-applicability.json",
+          "sha256": "1feb9496804b0d191af052bab143ea3d658209c62dc34a3340cd4dd3a2c444b2"
+        }
+      ]
+    },
+    "sensor_mapping": {
+      "status": "pending",
+      "definition": "Source IDs match existing25-sensor transcription; complete same-condition numerical field/probe mapping remains unbuilt.",
+      "files": [
+        {
+          "path": "references/experiments/round5-johansson-msb450-shot10/source-and-applicability.json",
+          "sha256": "1feb9496804b0d191af052bab143ea3d658209c62dc34a3340cd4dd3a2c444b2"
+        }
+      ]
+    },
+    "pressure_basis": {
+      "status": "verified",
+      "definition": "Published positive overpressure, kPa converted exactly toPa; source TableB.2.",
+      "files": [
+        {
+          "path": "references/experiments/round5-johansson-msb450-shot10/source-and-applicability.json",
+          "sha256": "1feb9496804b0d191af052bab143ea3d658209c62dc34a3340cd4dd3a2c444b2"
+        }
+      ]
+    },
+    "time_basis": {
+      "status": "pending",
+      "definition": "Source50ms end is known; independent trigger and table arrival algorithm are not verified.",
+      "files": [
+        {
+          "path": "references/experiments/round5-johansson-msb450-shot10/source-and-applicability.json",
+          "sha256": "1feb9496804b0d191af052bab143ea3d658209c62dc34a3340cd4dd3a2c444b2"
+        }
+      ]
+    }
+  }
+}

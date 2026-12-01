@@ -1,0 +1,12 @@
+{
+  "requested_url": "https://www.mcf.se/siteassets/dokument/amnesomraden/krisberedskap-och-civilt-forsvar/befolkningsskydd/skyddsrum/bebyggelsens-motstandsformaga/explosion-i-gatukorsning.pdf",
+  "captured_utc": "2026-10-25T09:18:36.586135+00:00",
+  "transport_exit_code": 0,
+  "http_and_final_url": "200\nhttps://www.mcf.se/siteassets/dokument/amnesomraden/krisberedskap-och-civilt-forsvar/befolkningsskydd/skyddsrum/bebyggelsens-motstandsformaga/explosion-i-gatukorsning.pdf\n",
+  "stderr": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\n  0      0   0      0   0      0      0      0           00:01              0\n100 244.8k   0 244.8k   0      0  92435      0           00:02         241.3k\n100  5.16M   0  5.16M   0      0  1.40M      0           00:03         241.3k\n100  5.16M   0  5.16M   0      0  1.40M      0           00:03         241.3k\n100  5.16M   0  5.16M   0      0  1.40M      0           00:03         241.3k\n",
+  "bytes": 5419002,
+  "sha256": "0eec43f9465518750b552e930b1bbdb656b530aa89d3368343893f0736e5103d",
+  "pdf_signature": true,
+  "scope": "A05 same-project extended report, distinct2012 publication identity",
+  "redistribution_license": "Not established; private research/construction evidence only."
+}

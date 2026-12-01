@@ -1,0 +1,30 @@
+{
+  "task_id": "A06",
+  "label": "conference",
+  "url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+  "requested_utc": "2026-10-23T03:01:05.221790+00:00",
+  "license": "Not established by retrieval; source attribution and redistribution review required.",
+  "http_status": 403,
+  "final_url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+  "headers": {
+    "Date": "Fri, 23 Oct 2026 03:01:17 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+    "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+    "Referrer-Policy": "same-origin",
+    "X-Frame-Options": "SAMEORIGIN",
+    "set-cookie": "__cf_bm=6UMfyGoMF5ACjbkza8cEh9y6CxjQHGAt.vjlunAkeFk-1792724477.5762548-1.0.1.1-_sB6o2gkyyHNO66oaeqALCahj9yI58hICk3nTR86zUMfHBJkXtrre7to72yUMlQehWOLi.d.XMs7tYn2FjywzA8IjfL9PLQaHg82pZnwR0KgRIooi4fC7e8LPRyrT7t0; HttpOnly; SameSite=None; Secure; Path=/; Domain=library.tamu.edu; Expires=Fri, 23 Oct 2026 03:31:17 GMT",
+    "Server": "cloudflare",
+    "CF-RAY": "a4ed7f10db031085-HKG"
+  },
+  "body": {
+    "path": "sources/round4/20261023T030105220278Z/A06-conference.body",
+    "sha256": "9953dfb4f06580f7160511bf68a03b016786d7cee9d36a435a69228da81df922",
+    "size_bytes": 5514
+  },
+  "starts_with_pdf": false,
+  "outcome": "retrieved_body_not_scientific_verification",
+  "finished_utc": "2026-10-23T03:01:18.022769+00:00"
+}

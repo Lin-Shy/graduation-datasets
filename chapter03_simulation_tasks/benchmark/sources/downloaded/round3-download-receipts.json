@@ -1,0 +1,28 @@
+[
+  {
+    "file": "round3-gavart-figure14.png",
+    "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00193-023-01135-4/MediaObjects/193_2023_1135_Fig14_HTML.png",
+    "status": 200,
+    "content_type": "image/png",
+    "bytes": 117547,
+    "sha256": "04a1027fc88f23470282f806a938471f120ba1f308171ab366bb9c38de97ff8b"
+  },
+  {
+    "file": "round3-fouchier-conference.pdf",
+    "url": "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/content",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 5496,
+    "sha256": "066d3b7b6a67ab366f783f4f1ac6d12985cab72c067fc1e96dff740385dac996",
+    "stored_as": "round3-fouchier-conference.denied.html",
+    "actual_pdf": false
+  },
+  {
+    "file": "round3-gajewski.pdf",
+    "url": "https://link.springer.com/content/pdf/10.1007/s00193-020-00936-1.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 3174939,
+    "sha256": "3d98a7ec06d4b15d05d388e0562a20f6d6e695d623d74ab8d80ecc59f80923b3"
+  }
+]

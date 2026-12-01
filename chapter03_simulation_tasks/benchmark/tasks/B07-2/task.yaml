@@ -1,0 +1,297 @@
+{
+  "id": "B07-2",
+  "name": "ERDC 内部空气爆炸：改变内部通道或开口几何参数",
+  "version": "1.0.0-candidate",
+  "level": "basic",
+  "split": "dev",
+  "parent_case_id": "B07",
+  "source_family_id": "erdc",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "blastfoam",
+    "erdc",
+    "joachim"
+  ],
+  "scenario_tags": [
+    "internal_blast"
+  ],
+  "change_dimensions": [
+    "geometry",
+    "mesh",
+    "boundary",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot"
+  ],
+  "status": "blocked",
+  "source_verification": "design_and_input_provenance_verified_experiment_claim_separate",
+  "agent_input": {
+    "instruction_zh": "在提供的B07初始母案例上完成ERDC 内部空气爆炸：改变内部通道或开口几何参数。以target_conditions为本变体的固定物理、爆源、几何、网格和测点定义，修改并真实执行blastFoam至至少0.005s；不得用母案例或另一变体输出代替。输出原生压力时序、指定场及运行/建网日志。物理输入已版本化，完整验收阈值和科学复核未完成，当前不用于正式Agent评分。",
+    "input_mode": "existing_case",
+    "initial_case_manifest": "parent_cases/B07/reference.yaml",
+    "permitted_reference_policy": "case_and_docs",
+    "allowed_geometry_assets": [],
+    "target_conditions": {
+      "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+      "historical_commit": "e12c418f42d5bdbb8ed7d827f2c820a0a4448dcb",
+      "end_time_s": 0.005,
+      "probes_m": [
+        [
+          0.001,
+          0.106,
+          0
+        ],
+        [
+          0.45,
+          0.253,
+          0
+        ],
+        [
+          1.35,
+          0.253,
+          0
+        ],
+        [
+          1.99,
+          0.181,
+          0
+        ],
+        [
+          2.61,
+          0.181,
+          0
+        ],
+        [
+          3.3,
+          0.001,
+          0
+        ],
+        [
+          4.3,
+          0.001,
+          0
+        ],
+        [
+          5.3,
+          0.181,
+          0
+        ],
+        [
+          5.61,
+          0.181,
+          0
+        ]
+      ],
+      "baseline_pa": 100000.0,
+      "source": {
+        "centre_m": [
+          0.9,
+          0,
+          0
+        ],
+        "radius_m": 0.0255,
+        "initiation_speed_m_s": 9000
+      },
+      "migration": [
+        "historical MieGruneisenEOSProperties replaced by current phaseProperties schema",
+        "JWL A/B/R1/R2/omega/rho0/E0 retained; linear activation mapped to 9000 m/s",
+        "static 5 mm historical mesh; added current temperature field; no downloaded Allrun executed"
+      ],
+      "input_identity_sha256": "8d33268a3262b7a9e0489414db82df3c370e9a0a0dad1ee3683035df24778c99",
+      "condition_id": "B07-2-8d33268a3262b7a9",
+      "initial_build_limitations": [
+        "Historical README links Joachim; original report, experimental scale, sensor total/static definitions unverified.",
+        "These point probes are numerical observations and cannot be labelled validated ERDC measurement mappings."
+      ],
+      "source_update_20261022": {
+        "primary_report": "Joachim et al. SL-99-5/ADA367244,1999",
+        "small_scale_chamber_length_m": 1.8,
+        "chamber_inner_radius_m": 0.254,
+        "vent_length_m": 4.0,
+        "baseline_vent_inner_radius_m": 0.182,
+        "baseline_experimental_C4_kg": 0.11,
+        "reported_prototype_scale": 15.52,
+        "note": "Original report recovered after initial construction. Static numericalP6/P7 are not AB7/AB9total pressure; modified source/tunnel cases and5ms impulse window do not match published experimental tables."
+      },
+      "design_attribution": "显式版本化的官方/实验资料派生数值条件；不冒称原实验精确复刻",
+      "initial_state": {
+        "p_absolute_Pa": 100000.0,
+        "rho_air_kg_m3": 1.225,
+        "velocity_m_s": [
+          0,
+          0,
+          0
+        ],
+        "temperature_input_K": 284.2392565,
+        "effective_air_temperature_K": 284.23625717696547,
+        "input_minus_effective_temperature_K": 0.002999323034543977,
+        "note": "输入温度与EOS状态的差值单独记录；不一致时求解器依EOS修正T，不将输入温度误当有效初始温度。"
+      },
+      "numerics": {
+        "solver": "blastFoam",
+        "version": "6.2.0",
+        "openfoam": "9",
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "end_time_s": 0.005,
+        "initial_delta_t_s": 1e-08,
+        "maximum_delta_t_s": 1e-06,
+        "target_maxCo": 0.5,
+        "integration": "RK2SSP",
+        "flux": "Kurganov",
+        "pressure_interpolation": "cellPoint; patchProbes for A03",
+        "write_interval_s": 0.001
+      },
+      "resources": {
+        "cpus": 1,
+        "wall_seconds": 21600,
+        "memory_mib": 3072,
+        "file_size_mib": 512,
+        "minimum_free_mib": 2048,
+        "storage_budget_mib": 2048,
+        "restart_policy": "保留所有检查点；重启须另存输入差异、latestTime和追加日志；当前正式评分尚不支持多段重启。",
+        "budget_basis": "原2小时实测推进率不足；恢复队列每案例上限6小时，保持5ms物理目标，原预算及检查点不改。"
+      },
+      "boundary_assumptions": "axisymmetric wedge, rigid internal walls and one outlet",
+      "model_assumptions": [
+        "compressible inviscid flow; rigid walls where specified",
+        "constant-gamma1.4 calorically perfect air; no air dissociation or structural damage model",
+        "detonation representation and EOS constants are fixed numerical inputs, not proof of experimental accuracy"
+      ],
+      "material_specification": "/*--------------------------------*- C++ -*----------------------------------*\\\n| =========                 |                                                 |\n| \\\\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |\n|  \\\\    /   O peration     | Version:  2.3.0                                 |\n|   \\\\  /    A nd           | Web:      www.OpenFOAM.org                      |\n|    \\\\/     M anipulation  |                                                 |\n\\*---------------------------------------------------------------------------*/\nFoamFile\n{\n    version     2.0;\n    format      ascii;\n    class       dictionary;\n    location    \"constant\";\n    object      phaseProperties;\n}\n// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //\n\nphases (c4 air);\n\nradiationModel none;\n\nc4\n{\n    type detonating;\n    reactants\n    {\n        thermoType\n        {\n            transport   const;\n            thermo      eConst;\n            equationOfState Murnaghan;\n        }\n        equationOfState\n        {\n            Gamma           0.25;\n            pRef            100000;\n            rho0            1601;\n            K0              0.0;\n        }\n        specie\n        {\n            molWeight       55.0;\n        }\n        transport\n        {\n            mu              0;              // Viscosity\n            Pr              1;              // Prandtl number\n        }\n        thermodynamics\n        {\n            Cv              815;           // Heat capacity\n            Hf              0.0;\n        }\n    }\n    products\n    {\n        thermoType\n        {\n            transport   const;\n            thermo      eConst;\n            equationOfState JWL;\n        }\n        equationOfState\n        {\n            rho0      1601;\n            A         609.77e9;\n            B         12.95e9;\n            R1        4.50;\n            R2        1.4;\n            omega     0.25;\n        }\n        specie\n        {\n            molWeight       55.0;\n        }\n        transport\n        {\n            mu              0;              // Viscosity\n            Pr              1;              // Prandtl number\n        }\n        thermodynamics\n        {\n            Cv              1400;           // Heat capacity\n            Hf              0.0;\n        }\n    }\n\n    activationModel linear;\n    initiation\n    {\n        E0          9.0e9;\n        points ((0.9 0 0));\n        vDet       9000;\n    }\n\n    residualRho     1e-6;           // Minimum density of the phase\n    residualAlpha   1e-10;          // Minimum volume fraction used for division\n}\n\nair\n{\n    type basic;\n    thermoType\n    {\n        transport   const;\n        thermo      eConst;\n        equationOfState idealGas;\n    }\n    equationOfState\n    {\n        gamma           1.4;            // Heat capactiy ratio\n    }\n    specie\n    {\n        molWeight       28.97;\n    }\n    transport\n    {\n        mu              0;\n        Pr              1;\n    }\n    thermodynamics\n    {\n        type        eConst;\n        Cv          718;\n        Hf          0;\n    }\n\n    residualRho     1e-6;\n    residualAlpha   1e-10;\n}\n\n// ************************************************************************* //\n",
+      "mesh_dictionary_specification": "/*--------------------------------*- C++ -*----------------------------------*\\\n  | =========                 |                                                 |\n  | \\\\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |\n  |  \\\\    /   O peration     | Version:  2.3.0                                 |\n  |   \\\\  /    A nd           | Web:      www.OpenFOAM.org                      |\n  |    \\\\/     M anipulation  |                                                 |\n  \\*---------------------------------------------------------------------------*/\nFoamFile\n{\n  version     2.0;\n  format      ascii;\n  class       dictionary;\n  object      blockMeshDict;\n}\n// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //\n\nconvertToMeters 1; // feet to meters\n\ntheta   #calc \"5.0*Foam::constant::mathematical::pi/180.0\";\n\nx0      0;\nx1      1.8;\nx2      5.8;\n\ny0      0;\nY1      0.200;\nY2      0.254;\n\ny1      #calc \"$Y1*cos($theta)\";\ny2      #calc \"$Y2*cos($theta)\";\n\nz0p     0;\nz0n     0;\nz1p     #calc \"$Y1*sin($theta)\";\nz1n     #calc \"-$Y1*sin($theta)\";\nz2p     #calc \"$Y2*sin($theta)\";\nz2n     #calc \"-$Y2*sin($theta)\";\n\nvertices\n(\n    ($x0 $y0 $z0n)\n    ($x1 $y0 $z0n)\n    ($x2 $y0 $z0n)\n    ($x2 $y1 $z1n)\n    ($x1 $y1 $z1n)\n    ($x1 $y2 $z2n)\n    ($x0 $y2 $z2n)\n    ($x0 $y1 $z1n)\n\n    ($x0 $y0 $z0p)\n    ($x1 $y0 $z0p)\n    ($x2 $y0 $z0p)\n    ($x2 $y1 $z1p)\n    ($x1 $y1 $z1p)\n    ($x1 $y2 $z2p)\n    ($x0 $y2 $z2p)\n    ($x0 $y1 $z1p)\n);\n\ndx      0.005;\nnx01    #calc \"round(($x1 - $x0)/$dx)\";\nnx12    #calc \"round(($x2 - $x1)/$dx)\";\nny01    #calc \"round(($Y1 - $y0)/$dx)\";\nny12    #calc \"round(($Y2 - $Y1)/$dx)\";\nblocks\n(\n    hex (0 1 4 7 0 1 12 15) ($nx01 $ny01 1) simpleGrading (1 1 1)\n    hex (1 2 3 4 1 2 11 12) ($nx12 $ny01 1) simpleGrading (1 1 1)\n    hex (7 4 5 6 15 12 13 14) ($nx01 $ny12 1) simpleGrading (1 1 1)\n );\n\nedges\n(\n    arc 6 14 ($x0 $Y2 0)\n    arc 5 13 ($x1 $Y2 0)\n    arc 4 12 ($x1 $Y1 0)\n    arc 3 11 ($x2 $Y1 0)\n);\n\nboundary\n(\n    walls\n    {\n        type wall;\n        faces\n        (\n            (3 4 12 11)\n            (4 5 13 12)\n            (5 6 14 13)\n            (7 6 14 15)\n            (0 7 15 0)\n        );\n    }\n\n    outlet\n    {\n        type patch;\n        faces\n        (\n            (2 3 11 2)\n        );\n    }\n\n    front\n    {\n        type wedge;\n        faces\n        (\n            (0 1 12 15)\n            (1 2 11 12)\n            (15 12 13 14)\n        );\n    }\n    back\n    {\n        type wedge;\n        faces\n        (\n            (0 1 4 7)\n            (1 2 3 4)\n            (7 4 5 6)\n        );\n    }\n );\n\nmergePatchPairs\n(\n);\n\n// ************************************************************************* //\n",
+      "initial_source_regions_specification": "FoamFile { version 2.0; format ascii; class dictionary; object setFieldsDict; }\n\ndefaultFieldValues (volScalarFieldValue alpha.c4 0);\nregions (sphereToCell { centre (0.9 0 0); radius 0.0255;\nfieldValues (volScalarFieldValue alpha.c4 1); });\n",
+      "geometry_freeze_basis": "Explicit OpenFOAM dictionaries plus all immutable initial file hashes; physical/scaling interpretation remains separately reviewed."
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": "linux-reference-1cpu-3GiB-20261022"
+  },
+  "private_contract": "references/contracts/B07-2.yaml",
+  "reference": {
+    "gold_status": "gold_generated",
+    "gold_manifest": "references/gold/B07-2/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "published_tables_unmatched_modified_variants",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "原5ms、9个测点及递归重启血缘已经重新通过真实输入/哈希/窗口核验，新增于此前21题快照之后。仍缺物理/敏感性/实验压力定义证据，不能因完成就批准。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": {
+      "captured_utc": "2026-10-25T12:02:01.469545+00:00",
+      "last_observed_time_s": 0.005,
+      "target_time_s": 0.005,
+      "budget_wall_s": 14400,
+      "run_ended": true,
+      "solver_completed": true
+    },
+    "source_verified": true,
+    "contract_frozen": false,
+    "reference_input_built": true,
+    "reference_run_complete": true,
+    "gold_generated": true,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+      "已取得实际运行诊断：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete;probe:3:probe_window_incomplete;probe:4:probe_window_incomplete;probe:5:probe_window_incomplete;probe:6:probe_window_incomplete;probe:7:probe_window_incomplete;probe:8:probe_window_incomplete",
+      "已取得SL-99-5原报告并核对小尺度腔室/通道；三次0.11kg试验42行出版表已转录，total/static测点及报告15.52缩尺口径已区分"
+    ],
+    "evidence": [
+      {
+        "path": "references/construction/20261022-historical/B07-2-build.json",
+        "sha256": "64030fce3b359a12825903b061096ee0828f8d2b2e033adfbec3d983d3784b0e"
+      },
+      {
+        "path": "references/review/round4/B07-2-restart-lineage.json",
+        "sha256": "f04fcecc3cecbe99ddab30147713bd34b8856363e643d4e99a5c4d57b5e27d02"
+      },
+      {
+        "path": "references/runs/20261022-b07-round3-2/B07-2-audit.json",
+        "sha256": "a3f9095375938bc242635d2cf5142be0304cbaf0df18645c87eff790c7c9b4de"
+      },
+      {
+        "path": "references/experiments/joachim-1999/primary_source_verification.json",
+        "sha256": "d3108c8185156becea95046d2e9c42e60a6760a834dd401c1ffa1bd4e857a536"
+      }
+    ],
+    "blocked_reasons": [
+      "原5ms、9个测点及递归重启血缘已经重新通过真实输入/哈希/窗口核验，新增于此前21题快照之后。仍缺物理/敏感性/实验压力定义证据，不能因完成就批准。",
+      "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+      "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": null,
+    "numerical_review_status": "numerical_review_pending",
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+      "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/B07-2.json",
+        "sha256": "f767d72b1e6ab1e80f4b08dec26e662dca81cc70c55150df02a4886feed44d12"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "原5ms和全部9测点已完整生成并核验多次重启血缘；仍待楔形物理、敏感性和科学批准。"
+    },
+    "round4_blocked_reasons_retained": [
+      "原试验不匹配移动源/改通道变体；AB7/AB9总压不能评分当前P6/P7静压，5ms也不覆盖原表长时峰值/冲量；转录仍待独立复核",
+      "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+      "人工科学复核pending；不能由自动脚本批准",
+      "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/B07-2.json",
+        "sha256": "cc5f1f899481f5884d378ed1d7e8082e71ec8300f4a66bd17a053675577d2c3f"
+      },
+      "next_evidence": "原5ms、9个测点及递归重启血缘已经重新通过真实输入/哈希/窗口核验，新增于此前21题快照之后。仍缺物理/敏感性/实验压力定义证据，不能因完成就批准。",
+      "common_C4_transport_risk": true
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-11-22T09:46:56.726279+00:00",
+  "chapter3": {
+    "task": "CAVITY-MOD-05",
+    "precheck_pass": true,
+    "states": {
+      "general": {
+        "prepared_task_sha256": "fe9323feffae8a26feb6e18eb9f4f0b03892be5d7d91491e50bc9da0fb640347",
+        "request_files_observed": 0,
+        "sealed": false
+      },
+      "professional": {
+        "prepared_task_sha256": "fe9323feffae8a26feb6e18eb9f4f0b03892be5d7d91491e50bc9da0fb640347",
+        "request_files_observed": 0,
+        "sealed": false
+      }
+    },
+    "adoption": "Prepared public files verified; actual model exposure not yet evidenced at this check",
+    "final_grading_pending": true
+  },
+  "chapter4": {
+    "package": "improver_20261122",
+    "public_tasks": 8,
+    "qualification_cases": 16,
+    "adoption_verified": true,
+    "task_deliveries": 40,
+    "qualification_judgments": 80,
+    "sealed_result_files": 45,
+    "seal_sha256": "14dec1fff0cd983584259caf75c7c5edd4b54fc56b9fd2886e9ad419a494cc7f",
+    "new_acceptance_rule": "pending user decision; not implemented"
+  },
+  "coverage_assessment": {
+    "chapter3": "Exposed cavity family: useful for delivery-contract development, not unseen generalization. Historical public byte-identity disclosure gap explicitly addressed in both new TASKs.",
+    "chapter4": "Two exposed families and small independent physical-source panels limit inference. More repeated views do not expand independent coverage; altered acceptance rule requires separate decision.",
+    "new_package_needed_now": false,
+    "reason": "No concrete missing evaluation material blocks the authorized current work; preserve existing packages and boundaries"
+  },
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0
+}

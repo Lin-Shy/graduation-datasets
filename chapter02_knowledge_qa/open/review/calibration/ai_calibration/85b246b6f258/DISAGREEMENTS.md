@@ -78,7 +78,7 @@
 |人工参考|0.625|0.5|not_applicable|56.25|
 |GPT-6-sol|0.750|0.75|not_applicable|75.00|
 |DeepSeek-v4.1-flash|0.875|0.75|not_applicable|81.25|
-|双裁判逐答均值|0.812|0.75|not_applicable|78.12|
+|双模型自动评审逐答均值|0.812|0.75|not_applicable|78.12|
 
 人工参考必要点评分：[('E28-01.K1', 1), ('E28-01.K2', 0.25)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -90,7 +90,7 @@ GPT-6-sol必要点评分：[('E28-01.K1', 1), ('E28-01.K2', 0.5)]
 DeepSeek-v4.1-flash必要点评分：[('E28-01.K1', 1), ('E28-01.K2', 0.75)]
 已记录依据：名称和用途正确；但关于条目所在字典层级的表述不准确，手册并未将其置于 burstModel 配置层级。；正确给出条目名称 intactField，并说明用于指定字段破裂前的边界条件。；表达了该条目是字段字典中的额外条目，但结尾又将其位置表述为 burstModel 配置层级，造成层级归属不够准确。
 
-Gold必要点：该额外条目的名称是 intactField，用于指定字段在破裂之前的边界条件。；该条目属于字段字典中的额外条目，而非补丁类型本身的定义。
+参考答案必要点：该额外条目的名称是 intactField，用于指定字段在破裂之前的边界条件。；该条目属于字段字典中的额外条目，而非补丁类型本身的定义。
 来源：manual/markdown/07_burst_patches.md:1—12
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -105,7 +105,7 @@ Gold必要点：该额外条目的名称是 intactField，用于指定字段在�
 |人工参考|0.375|0.5|0.5|45.83|
 |GPT-6-sol|0.375|0.5|0.5|45.83|
 |DeepSeek-v4.1-flash|0.125|0.25|0|12.50|
-|双裁判逐答均值|0.250|0.375|0.25|29.17|
+|双模型自动评审逐答均值|0.250|0.375|0.25|29.17|
 
 人工参考必要点评分：[('E53-07.K1', 0.75), ('E53-07.K2', 0)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -117,7 +117,7 @@ GPT-6-sol必要点评分：[('E53-07.K1', 0.75), ('E53-07.K2', 0)]
 DeepSeek-v4.1-flash必要点评分：[('E53-07.K1', 0.25), ('E53-07.K2', 0)]
 已记录依据：核心条件结论反向：calculateDensity yes时应先用p、T重算密度，再据此初始化内能；回答称内能沿用原rho。；仅提到先处理密度并按开关计算密度，未明确表达用p、T重算rho，且后文否定重算结果用于内能。；明确称内能直接沿用初始rho、不等密度重算，与要求相反。
 
-Gold必要点：先用p、T计算rho。；密度重算后再初始化内能，不跳过前一步沿用原rho；允许准确说明更新后的rho的用途。
+参考答案必要点：先用p、T计算rho。；密度重算后再初始化内能，不跳过前一步沿用原rho；允许准确说明更新后的rho的用途。
 来源：manual/markdown/05_fluid_solid_thermo.md:1412—1414
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -132,7 +132,7 @@ Gold必要点：先用p、T计算rho。；密度重算后再初始化内能，�
 |人工参考|0.250|0.5|not_applicable|37.50|
 |GPT-6-sol|0.167|0.25|not_applicable|20.83|
 |DeepSeek-v4.1-flash|0.167|0.25|not_applicable|20.83|
-|双裁判逐答均值|0.167|0.25|not_applicable|20.83|
+|双模型自动评审逐答均值|0.167|0.25|not_applicable|20.83|
 
 人工参考必要点评分：[('E42-03.K1', 0.5), ('E42-03.K2', 0), ('E42-03.K3', 0.25)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -143,7 +143,7 @@ GPT-6-sol必要点评分：[('E42-03.K1', 0.25), ('E42-03.K2', 0), ('E42-03.K3',
 DeepSeek-v4.1-flash必要点评分：[('E42-03.K1', 0.25), ('E42-03.K2', 0), ('E42-03.K3', 0.25)]
 已记录依据：回答将beginUnrefine错误解释为控制细化起始时间；关键参数语义错误且未结合自由场教程配置。；仅泛泛提到通过梯度信息识别细化区域，未说明使用总密度，也未说明自由场教程显式设置errorEstimator densityGradient。；将beginUnrefine误作细化的起始时间步，且未给出自由场教程值1e-5或手册定义的粗化可开始时刻。；包含误差估计器用于识别细化区域及后续粗化的部分正确概念，但beginUnrefine作用判断错误，且未说明静态配置不能保证特定演化结果。
 
-Gold必要点：densityGradient使用总密度定义误差；自由场教程显式errorEstimator densityGradient。；自由场教程beginUnrefine=1e-5，而手册将它定义为粗化可以开始的时刻，默认0 s。；误差估计用于确定可细化/粗化的单元，beginUnrefine提供粗化时间准入；该实例有密度指标和延后准入两个设置，但1e-5不是已知起爆时刻，也不能单凭静态配置保证整个网格一直细化或特定运行结果。
+参考答案必要点：densityGradient使用总密度定义误差；自由场教程显式errorEstimator densityGradient。；自由场教程beginUnrefine=1e-5，而手册将它定义为粗化可以开始的时刻，默认0 s。；误差估计用于确定可细化/粗化的单元，beginUnrefine提供粗化时间准入；该实例有密度指标和延后准入两个设置，但1e-5不是已知起爆时刻，也不能单凭静态配置保证整个网格一直细化或特定运行结果。
 来源：manual/markdown/11_amr.md:109—131；tutorials/blastFoam/freeField/constant/dynamicMeshDict:17—39；manual/markdown/11_amr.md:3—44
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -158,7 +158,7 @@ Gold必要点：densityGradient使用总密度定义误差；自由场教程显�
 |人工参考|0.250|0.5|0.25|33.33|
 |GPT-6-sol|0.375|0.5|0.5|45.83|
 |DeepSeek-v4.1-flash|0.375|0.5|0.75|54.17|
-|双裁判逐答均值|0.375|0.5|0.625|50.00|
+|双模型自动评审逐答均值|0.375|0.5|0.625|50.00|
 
 人工参考必要点评分：[('P06-03.K1', 0), ('P06-03.K2', 0.5)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -169,7 +169,7 @@ GPT-6-sol必要点评分：[('P06-03.K1', 0.25), ('P06-03.K2', 0.5)]
 DeepSeek-v4.1-flash必要点评分：[('P06-03.K1', 0.25), ('P06-03.K2', 0.5)]
 已记录依据：核心条件结论“不会自动同步、需手动更新”方向正确，但回答错误地将燃速参数与 fvSchemes 关联，遗漏 combustionProperties 和 0/Su 两个输入位置及边界核对。；仅提到初始场文件需手动更新，未指出 combustionProperties 与 0/Su 是两个需分别核对的输入位置，且将燃速设置与 fvSchemes 混淆。；正确说明不会自动同步、需手动更新初始场，但未涉及边界核对，也未说明静态文件关系不能保证初始化顺序或全程燃速。
 
-Gold必要点：物性Su和初始场Su是两个输入位置，分别在combustionProperties和0/Su，应分别核对。；只改燃速参数不能假定初始场文件自动同步；边界也应核对，不从静态文件关系保证运行初始化顺序或全程燃速。
+参考答案必要点：物性Su和初始场Su是两个输入位置，分别在combustionProperties和0/Su，应分别核对。；只改燃速参数不能假定初始场文件自动同步；边界也应核对，不从静态文件关系保证运行初始化顺序或全程燃速。
 来源：tutorials/blastXiFoam/deflagrationToDetonationTransition/constant/combustionProperties:18—28；tutorials/blastXiFoam/deflagrationToDetonationTransition/0/Su:17—31
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -184,7 +184,7 @@ densityGradient看的是总密度还是某一相的密度？它怎样衡量哪�
 |人工参考|0.750|0.5|not_applicable|62.50|
 |GPT-6-sol|0.875|0.75|not_applicable|81.25|
 |DeepSeek-v4.1-flash|0.750|0.75|not_applicable|75.00|
-|双裁判逐答均值|0.812|0.75|not_applicable|78.12|
+|双模型自动评审逐答均值|0.812|0.75|not_applicable|78.12|
 
 人工参考必要点评分：[('E42-01.K1', 1), ('E42-01.K2', 0.5)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -196,7 +196,7 @@ GPT-6-sol必要点评分：[('E42-01.K1', 1), ('E42-01.K2', 0.75)]
 DeepSeek-v4.1-flash必要点评分：[('E42-01.K1', 1), ('E42-01.K2', 0.5)]
 已记录依据：总密度判断正确，公式大体正确；但否认公式中分母尺度项构成归一化比值，属局部实质性错误。；明确说明使用总密度，不是单相密度。；给出式(11.4)的max、梯度差、分母尺度项和f指数，但又称“并未提及归一化操作”，与公式含归一化比值的实质相矛盾，仅部分满足。
 
-Gold必要点：densityGradient使用总密度，不是只取某个炸药相的密度。；按式(11.4)比较中心与两侧梯度量偏差，构造含梯度与尺度项的归一化比值，取较大者并带f指数；不强制背全部符号或原文矛盾定义。
+参考答案必要点：densityGradient使用总密度，不是只取某个炸药相的密度。；按式(11.4)比较中心与两侧梯度量偏差，构造含梯度与尺度项的归一化比值，取较大者并带f指数；不强制背全部符号或原文矛盾定义。
 来源：manual/markdown/11_amr.md:109—131
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -211,7 +211,7 @@ Gold必要点：densityGradient使用总密度，不是只取某个炸药相的�
 |人工参考|0.625|1|not_applicable|81.25|
 |GPT-6-sol|0.625|0.75|not_applicable|68.75|
 |DeepSeek-v4.1-flash|0.500|0.75|not_applicable|62.50|
-|双裁判逐答均值|0.562|0.75|not_applicable|65.62|
+|双模型自动评审逐答均值|0.562|0.75|not_applicable|65.62|
 
 人工参考必要点评分：[('E33-01.K1', 0.25), ('E33-01.K2', 1)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -223,7 +223,7 @@ GPT-6-sol必要点评分：[('E33-01.K1', 0.25), ('E33-01.K2', 1)]
 DeepSeek-v4.1-flash必要点评分：[('E33-01.K1', 0), ('E33-01.K2', 1)]
 已记录依据：核心配置入口正确；对输出内容的表述不完整，未涵盖体积积分值和差值输出等关键事实。；未说明计算/打印场的体积积分值，也未提及初始值、当前值、总差值和相对差值。；明确指出通过 fields 字典条目指定要跟踪的场。
 
-Gold必要点：conservedQuantities 计算并打印场的体积积分值，输出初始值、当前值、总差值和相对差值。；通过 fields 条目指定要跟踪的场。
+参考答案必要点：conservedQuantities 计算并打印场的体积积分值，输出初始值、当前值、总差值和相对差值。；通过 fields 条目指定要跟踪的场。
 来源：manual/markdown/15_function_objects.md:64—72
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -238,7 +238,7 @@ Gold必要点：conservedQuantities 计算并打印场的体积积分值，输�
 |人工参考|0.250|0.25|not_applicable|25.00|
 |GPT-6-sol|0.625|0.5|not_applicable|56.25|
 |DeepSeek-v4.1-flash|0.250|0.25|not_applicable|25.00|
-|双裁判逐答均值|0.438|0.375|not_applicable|40.62|
+|双模型自动评审逐答均值|0.438|0.375|not_applicable|40.62|
 
 人工参考必要点评分：[('E28-01.K1', 0.25), ('E28-01.K2', 0.25)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -249,7 +249,7 @@ GPT-6-sol必要点评分：[('E28-01.K1', 0.5), ('E28-01.K2', 0.75)]
 
 DeepSeek-v4.1-flash必要点评分：[('E28-01.K1', 0.5), ('E28-01.K2', 0)]
 
-Gold必要点：该额外条目的名称是 intactField，用于指定字段在破裂之前的边界条件。；该条目属于字段字典中的额外条目，而非补丁类型本身的定义。
+参考答案必要点：该额外条目的名称是 intactField，用于指定字段在破裂之前的边界条件。；该条目属于字段字典中的额外条目，而非补丁类型本身的定义。
 来源：manual/markdown/07_burst_patches.md:1—12
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -264,7 +264,7 @@ delayedDetonation说明说用了linear，但当前phaseProperties选了什么？
 |人工参考|0.417|0.5|0.5|47.22|
 |GPT-6-sol|0.583|0.5|0|36.11|
 |DeepSeek-v4.1-flash|0.333|0.5|0|27.78|
-|双裁判逐答均值|0.458|0.5|0|31.94|
+|双模型自动评审逐答均值|0.458|0.5|0|31.94|
 
 人工参考必要点评分：[('P09-01.K1', 0.5), ('P09-01.K2', 0.5), ('P09-01.K3', 0.25)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -275,7 +275,7 @@ GPT-6-sol必要点评分：[('P09-01.K1', 0.75), ('P09-01.K2', 0.5), ('P09-01.K3
 DeepSeek-v4.1-flash必要点评分：[('P09-01.K1', 0.25), ('P09-01.K2', 0.5), ('P09-01.K3', 0.25)]
 已记录依据：核心配置选择正确，但“无需保留差异”与应保留模型名称差异的核心条件结论相反。；仅提到说明中的linear与当前选择不同，未说明六点及四点延迟。；正确指出programmedIgnition和六个点，但未列出延迟序列，也未点明四个非零延迟。；指出模型名称不同，但错误地认为无需保留差异，且未说明六点与四延迟可相符。
 
-Gold必要点：说明称linear、六点且四点延迟。；当前选择programmedIgnition，六点延迟序列0、5e-6、10e-6、5e-6、10e-6、0，四点非零。；六点/四延迟可相符，模型名称有差异；描述当前字典用显式选择，不假造二者一致或已验证实际运行。
+参考答案必要点：说明称linear、六点且四点延迟。；当前选择programmedIgnition，六点延迟序列0、5e-6、10e-6、5e-6、10e-6、0，四点非零。；六点/四延迟可相符，模型名称有差异；描述当前字典用显式选择，不假造二者一致或已验证实际运行。
 来源：tutorials/blastFoam/delayedDetonation/README.md:1—7；tutorials/blastFoam/delayedDetonation/constant/phaseProperties:88—138
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -290,7 +290,7 @@ reacting粒径模型选用pressureBased反应率，关系中的压力按MPa表�
 |人工参考|0.333|0.25|0.25|27.78|
 |GPT-6-sol|0.417|0.5|0.5|47.22|
 |DeepSeek-v4.1-flash|0.333|0.25|0.5|36.11|
-|双裁判逐答均值|0.375|0.375|0.5|41.67|
+|双模型自动评审逐答均值|0.375|0.375|0.5|41.67|
 
 人工参考必要点评分：[('N60-03.K1', 0.25), ('N60-03.K2', 0.25), ('N60-03.K3', 0.5)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -302,7 +302,7 @@ GPT-6-sol必要点评分：[('N60-03.K1', 0.25), ('N60-03.K2', 0.5), ('N60-03.K3
 DeepSeek-v4.1-flash必要点评分：[('N60-03.K1', 0.25), ('N60-03.K2', 0.25), ('N60-03.K3', 0.5)]
 已记录依据：缩放数值正确，但压力幂形式反向且影响项表述不准确，整体事实混杂。；仅暗示输运方程和源项，未给出reacting方程形式，也未明确k为源项。；给出pScale=1e-6，但速率公式写成k*(p/pScale)^n，与原文k=beta*(p*pScale)^alpha相反。；指出缩放会影响源项/压力项，但未准确定位到右端k中的压力幂项，且误称可能为扩散项。
 
-Gold必要点：reacting方程为partial_t d_i+u_i·grad d_i=k，k是源项。；该速率为k=beta*(p*pScale)^alpha；手册给MPa示例pScale=1e-6。；误设缩放改变方程右端k中的压力幂项，不能仅说改变输出单位而不影响速率。
+参考答案必要点：reacting方程为partial_t d_i+u_i·grad d_i=k，k是源项。；该速率为k=beta*(p*pScale)^alpha；手册给MPa示例pScale=1e-6。；误设缩放改变方程右端k中的压力幂项，不能仅说改变输出单位而不影响速率。
 来源：manual/markdown/09_diameter_models.md:38—53；manual/markdown/09_diameter_models.md:59—76
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -317,7 +317,7 @@ Gold必要点：reacting方程为partial_t d_i+u_i·grad d_i=k，k是源项。�
 |人工参考|0.250|0.75|0.5|50.00|
 |GPT-6-sol|0.167|0.5|0.5|38.89|
 |DeepSeek-v4.1-flash|0.167|0.5|0.5|38.89|
-|双裁判逐答均值|0.167|0.5|0.5|38.89|
+|双模型自动评审逐答均值|0.167|0.5|0.5|38.89|
 
 人工参考必要点评分：[('P08-01.K1', 0.75), ('P08-01.K2', 0), ('P08-01.K3', 0)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -329,7 +329,7 @@ GPT-6-sol必要点评分：[('P08-01.K1', 0.5), ('P08-01.K2', 0), ('P08-01.K3', 
 DeepSeek-v4.1-flash必要点评分：[('P08-01.K1', 0.5), ('P08-01.K2', 0), ('P08-01.K3', 0)]
 已记录依据：核心允许移动的结论及实例显式yes正确，但移动机制/目标表述错误，且遗漏默认no和最近面，实例与默认的区分未表达。；仅表达adjustLocations yes，未明确说明实例type为blastProbes。；未说明默认adjustLocations为no，也未说明移动目标是最近面。；未区分实例显式启用与blastProbes默认值，未表达不能当作所有默认。
 
-Gold必要点：实例type blastProbes并adjustLocations yes。；手册默认adjustLocations no；可把网格中找不到的探针移到最近面。；实例显式启用不能当作所有blastProbes的默认。
+参考答案必要点：实例type blastProbes并adjustLocations yes。；手册默认adjustLocations no；可把网格中找不到的探针移到最近面。；实例显式启用不能当作所有blastProbes的默认。
 来源：tutorials/blastFoam/axisymmetricCharge/system/controlDict:94—116；manual/markdown/15_function_objects.md:29—43
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -344,7 +344,7 @@ Gold必要点：实例type blastProbes并adjustLocations yes。；手册默认ad
 |人工参考|0.250|0.25|not_applicable|25.00|
 |GPT-6-sol|0.417|0.5|not_applicable|45.83|
 |DeepSeek-v4.1-flash|0.250|0.25|not_applicable|25.00|
-|双裁判逐答均值|0.333|0.375|not_applicable|35.42|
+|双模型自动评审逐答均值|0.333|0.375|not_applicable|35.42|
 
 人工参考必要点评分：[('E48-03.K1', 0), ('E48-03.K2', 0.75), ('E48-03.K3', 0)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -355,7 +355,7 @@ GPT-6-sol必要点评分：[('E48-03.K1', 0.25), ('E48-03.K2', 0.75), ('E48-03.K
 DeepSeek-v4.1-flash必要点评分：[('E48-03.K1', 0), ('E48-03.K2', 0.75), ('E48-03.K3', 0)]
 已记录依据：仅 blastFSIFoam 拆分区域这一核心事实正确；内部 patch 处理的关键事实缺失且有关键误述。；未说明 blastFoam building3D 不拆分区域，也未提及直接 blockMesh 后 decomposePar -copyZero。；正确指出 blastFSIFoam 使用 splitMeshRegions 拆分，但未说明其在 blockMesh 后及 -cellZones -overwrite 参数。；未提及 addEmptyPatch internalPatch 及 -region air；反而误述为 coupledGlobalPolyPatch 和 patch 名称/类型修改。
 
-Gold必要点：blastFoam building3D 脚本没有 splitMeshRegions 调用，而是直接 blockMesh 后 decomposePar -copyZero。；blastFSIFoam building3D 脚本在 blockMesh 后调用 splitMeshRegions -cellZones -overwrite 拆分区域。；blastFoam building3D 脚本用 addEmptyPatch internalPatch internal -overwrite 添加内部 patch；blastFSIFoam building3D 脚本用 addEmptyPatch internalPatch internal -region air -overwrite 仅在 air 区域添加。
+参考答案必要点：blastFoam building3D 脚本没有 splitMeshRegions 调用，而是直接 blockMesh 后 decomposePar -copyZero。；blastFSIFoam building3D 脚本在 blockMesh 后调用 splitMeshRegions -cellZones -overwrite 拆分区域。；blastFoam building3D 脚本用 addEmptyPatch internalPatch internal -overwrite 添加内部 patch；blastFSIFoam building3D 脚本用 addEmptyPatch internalPatch internal -region air -overwrite 仅在 air 区域添加。
 来源：tutorials/blastFoam/building3D/Allrun:10—29；tutorials/blastFSIFoam/building3D/Allrun:10—37
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
@@ -379,7 +379,7 @@ Gold必要点：blastFoam building3D 脚本没有 splitMeshRegions 调用，而�
 |人工参考|0.500|0.25|not_applicable|37.50|
 |GPT-6-sol|0.583|0.5|not_applicable|54.17|
 |DeepSeek-v4.1-flash|0.583|0.25|not_applicable|41.67|
-|双裁判逐答均值|0.583|0.375|not_applicable|47.92|
+|双模型自动评审逐答均值|0.583|0.375|not_applicable|47.92|
 
 人工参考必要点评分：[('N67-02.K1', 0.25), ('N67-02.K2', 0.25), ('N67-02.K3', 1)]
 已记录依据：AI辅助人工评分：AI提出推荐及依据，评审人逐项查看后明确确认；由助手代为转录。此记录不是无AI建议的独立人评。
@@ -390,12 +390,12 @@ GPT-6-sol必要点评分：[('N67-02.K1', 0.25), ('N67-02.K2', 0.5), ('N67-02.K3
 DeepSeek-v4.1-flash必要点评分：[('N67-02.K1', 0.25), ('N67-02.K2', 0.5), ('N67-02.K3', 1)]
 已记录依据：exponential模型公式与参数严重错误；polynomial部分正确但阶数和参数组织错误；未加入黏度系数。；回答误用Arrhenius型指数式且参数不符，仅提及exponential与参考温度，核心公式未正确表达。；正确指出polynomial无参考温度归一化，但系数个数与阶数不完整，仅列到三次且未用8个系数。；回答只在固体导热系数语境下讨论，未混入muCoeffs或流体黏度系数。
 
-Gold必要点：exponential用kappa0、Tref、n0给出kappa0*(T/Tref)^n0。；polynomial用kappaCoeffs<8>给出sum(i=0..7) kappa_i*T^i，没有该段定义的参考温度归一化。；两者此处只描述固体导热系数，原片段没有要求muCoeffs。
+参考答案必要点：exponential用kappa0、Tref、n0给出kappa0*(T/Tref)^n0。；polynomial用kappaCoeffs<8>给出sum(i=0..7) kappa_i*T^i，没有该段定义的参考温度归一化。；两者此处只描述固体导热系数，原片段没有要求muCoeffs。
 来源：manual/markdown/05_fluid_solid_thermo.md:1029—1042；manual/markdown/05_fluid_solid_thermo.md:1044—1055
 讨论建议：按上述原文与回答逐项核对K/F/A的尺度差异，先确认分歧依据，再决定是否修订提示；不直接修改人工分数或正式题目。
 
 
-## Unknown与裁判输出失败
+## Unknown与评审模型输出失败
 
 [
   {

@@ -1,0 +1,96 @@
+{
+  "denominator": 4,
+  "index_sha256": "32bfbe37fe25969d5a0c5a2006d7d70f18a1b3ea845993e85bbd0ca2bd3385c0",
+  "research_requests": 32,
+  "maintenance_requests": 0,
+  "rows": [
+    {
+      "task": "C3X10",
+      "revision": "old",
+      "session": "c3-5d0c3b9d-4b18-4897-bfd3-2d177e959cc2",
+      "requests": 7,
+      "source_sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/annular_live_48/C3X10/old/professional/submission.zip",
+      "submission_sha256": "74a9e3ea8935a2083c70f514b89e4463b733b98982423f2112d7a66053f8233f",
+      "report_sha256": "65e003ef1e550aa72254b6d051a3408fa1629edc7f68716d8728815ddef856e3",
+      "official": {
+        "id": "C3X10",
+        "pass": false,
+        "fields": {
+          "terms": false,
+          "amount": false,
+          "decision": false,
+          "evidence": true
+        }
+      },
+      "ledger_sha256": "58612993e01b761c66abc42ad9378e0aa6542395756a79161a80553734e5575f",
+      "replay_agrees": true
+    },
+    {
+      "task": "C3X10",
+      "revision": "revised",
+      "session": "c3-3db2f0c1-0a59-4ce2-8b09-88d4b217916a",
+      "requests": 8,
+      "source_sha256": "43623c087cae09438b66a164dbdd699fc99126b54c88236d085214a92035a832",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/annular_live_48/C3X10/revised/professional/submission.zip",
+      "submission_sha256": "ceb1dc02fa40d1951ae4d681e0fb0cdf0214b490113a6153102bd204f295b362",
+      "report_sha256": "57aaddaef73c5e03956e4439608f7bcbc9c2d869268b07e7cfd6d1011f53c733",
+      "official": {
+        "id": "C3X10",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "ledger_sha256": "1b81dc66f7efa6c95faf77cdf7d43bb7b10c6d3b36d9861afb5b417af130bf90",
+      "replay_agrees": true
+    },
+    {
+      "task": "C3X12",
+      "revision": "revised",
+      "session": "c3-6367417b-e6c5-494c-902b-feed1766f4af",
+      "requests": 9,
+      "source_sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/annular_live_48/C3X12/revised/professional/submission.zip",
+      "submission_sha256": "823303d60d1dde2dee2436299fc569d69f10bb1da34b83bfa35975355b1852e1",
+      "report_sha256": "ece5505cbdaa79e5511ec8bb22efd4d8b0d8e43409d5ea730a3c8da4fa7b6d96",
+      "official": {
+        "id": "C3X12",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "ledger_sha256": "9dc763540d012a4d811ab3064695b09e0e9105a2c42b1abf4c6c00fdc6a1e22f",
+      "replay_agrees": true
+    },
+    {
+      "task": "C3X12",
+      "revision": "old",
+      "session": "c3-5a36db0a-d8d5-466e-bb23-ade47285b459",
+      "requests": 8,
+      "source_sha256": "c52f35b13c1d80667bd713643dbbcb8cf16f99a1cbcc462f910a025b81260418",
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/annular_live_48/C3X12/old/professional/submission.zip",
+      "submission_sha256": "561b272e5cd1924344dc532d05a2efc567c0d792ffa92e4f355de365d98136e1",
+      "report_sha256": "39f303a77b9e9e8b7368c71cc6994bcb1769616d832b343069bb2432883c6f12",
+      "official": {
+        "id": "C3X12",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "ledger_sha256": "87084e897db0f64681e71324dc481a338a4acf2fe45cd9f7fe2366e0617f88e2",
+      "replay_agrees": true
+    }
+  ]
+}

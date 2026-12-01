@@ -1,0 +1,11 @@
+{
+  "source_id": "fouchier-crossref",
+  "url": "https://api.crossref.org/works/10.1016/j.jlp.2017.06.021",
+  "accessed_at": "2026-10-21T13:22:23.160573+00:00",
+  "http_status": 200,
+  "final_url": "https://api.crossref.org/works/10.1016/j.jlp.2017.06.021",
+  "path": "sources/downloaded/fouchier-crossref.json",
+  "size_bytes": 6040,
+  "sha256": "e03d3cfe0aa386f4980198239f84701d387e6454d200d644ba8ce63695347389",
+  "content_type": "application/json"
+}

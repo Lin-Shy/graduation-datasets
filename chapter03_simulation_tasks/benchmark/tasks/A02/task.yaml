@@ -1,0 +1,180 @@
+{
+  "id": "A02",
+  "name": "半圆柱障碍物冲击波反射与绕射",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "dev",
+  "parent_case_id": null,
+  "source_family_id": "gavart-hemicylinder",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "gavart"
+  ],
+  "scenario_tags": [
+    "curved_obstacle"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot"
+  ],
+  "status": "blocked",
+  "source_verification": "partially_verified",
+  "agent_input": {
+    "instruction_zh": "从空白 case 目录建立半圆柱障碍物冲击波反射与绕射的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [],
+    "target_conditions": {
+      "facility": "IRSN",
+      "charge_mass_kg": 0.0415,
+      "explosive": "Hexomax",
+      "hemicylinder_diameter_m": 0.4,
+      "length_m": 1.6,
+      "standoff_m": 0.27,
+      "geometry_reference": "Gavart2023 Figs1-4",
+      "source_height_m": null,
+      "EOS": null,
+      "sensor_table": null,
+      "selection_state": "fixed_candidate_not_complete_contract",
+      "source_shape": "hemispherical Hexomax charges formed manually in metallic mold",
+      "source_definition_evidence": {
+        "path": "references/experiments/round3-digitization/source_physical_audit.json",
+        "sha256": "6a21cf10876e57e12d85f79acfe8e1c5fb13483b242412ee76c4edc7abbae6c0"
+      }
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": null
+  },
+  "private_contract": "references/contracts/A02.yaml",
+  "reference": {
+    "gold_status": "pending_gold",
+    "gold_manifest": "references/gold/A02/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "R2_published_table_and_R3_extracted_figures_review_pending",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "原生surfaceCheck确认半圆柱闭合；五点相对曲面坐标/法向保留。仍缺同工况Hexomax EOS/密度、半球/支架高度、全局源坐标与Patm数值；不得假定1bar或把标量变成时程。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": null,
+    "source_verified": false,
+    "contract_frozen": false,
+    "reference_input_built": false,
+    "reference_run_complete": false,
+    "gold_generated": false,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "合法全文已确认IRSN半球形Hexomax手工金属模装药及底部起爆；能量当量不替代EOS，支架高度仍未知",
+      "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：gavart_IRSN027_figure16；不代表科学批准",
+      "第三轮已从合法原图提取1组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+    ],
+    "evidence": [
+      {
+        "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/visual_review_user_confirmation.json",
+        "sha256": "df88c60f8d5fc0c8f600053f700e6fb77cf21283ed8262403345e46ab932032b"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitized_scalars.csv",
+        "sha256": "8416e809ecc2b3a43b9c275b17cf560360ad89db1efc61e290e61fb6b544db62"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_quality.json",
+        "sha256": "5d29ad5af0d1d55e461951454d624174d36c0424c318675404d4a060b9368bd2"
+      }
+    ],
+    "blocked_reasons": [
+      "原生surfaceCheck确认半圆柱闭合；五点相对曲面坐标/法向保留。仍缺同工况Hexomax EOS/密度、半球/支架高度、全局源坐标与Patm数值；不得假定1bar或把标量变成时程。",
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": "digitization_review_required",
+    "numerical_review_status": null,
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A02.json",
+        "sha256": "fb580fa6b6434d45b700ac031d961de618bf891bad29504cbfc6e10d695f6723"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "保留原Figure16确认；已建半圆柱相对几何STL及K3/K4/K6/K7/K8角度/法向映射，原文已核验峰值超压/Patm定义。仍缺同工况Hexomax EOS/密度、源支架/中心高度、全局坐标与Patm实测值，不能填1bar或把标量变成时程。"
+    },
+    "round4_blocked_reasons_retained": [
+      "已固定候选为IRSN 41.5g Hexomax、障碍物距源0.27m、直径0.4m长1.6m；半球源形状已由原文确认，尚缺支架高度、Hexomax材料参数及可审核的传感器表转录。",
+      "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先",
+      "Fig16当前提取为IRSN0.27m的对数纵轴无量纲压力标量；不是压力时序，Patm尚不能换成猜测的1bar"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A02.json",
+        "sha256": "7abf5b673392ba9048173a33791ee2ea5ea33e6717df98e0d4440a5008a21117"
+      },
+      "next_evidence": "原生surfaceCheck确认半圆柱闭合；五点相对曲面坐标/法向保留。仍缺同工况Hexomax EOS/密度、半球/支架高度、全局源坐标与Patm数值；不得假定1bar或把标量变成时程。",
+      "common_C4_transport_risk": false
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "requested_url": "https://www.dpi-proceedings.com/index.php/ballistics30/article/download/16921/16427",
+  "captured_utc": "2026-10-25T09:19:20.368103+00:00",
+  "transport_exit_code": 0,
+  "http_and_final_url": "200\nhttps://www.dpi-proceedings.com/index.php/ballistics30/login?source=%2Findex.php%2Fballistics30%2Farticle%2Fdownload%2F16921%2F16427&loginMessage=payment.loginRequired.forArticle\n",
+  "stderr": "  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\n  0      0   0      0   0      0      0      0                              0\n  0      0   0      0   0      0      0      0           00:01              0\n  0      0   0      0   0      0      0      0           00:01              0\n\n  0      0   0      0   0      0      0      0           00:01              0\n100  13540   0  13540   0      0   8967      0           00:01              0\n100  13540   0  13540   0      0   8966      0           00:01              0\n100  13540   0  13540   0      0   8966      0           00:01              0\n",
+  "bytes": 13540,
+  "sha256": "42b2a0dabe05907bc296908763db7269827690f5cd17da9741256fc68d481e5d",
+  "pdf_signature": false,
+  "scope": "Publisher-declared PDF URL; if access is denied, retain denial and infer no coefficients.",
+  "redistribution_license": "Not established; private research/construction evidence only."
+}

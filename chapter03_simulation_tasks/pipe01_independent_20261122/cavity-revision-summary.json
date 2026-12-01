@@ -1,0 +1,66 @@
+{
+  "complete_delivery": {
+    "old": {
+      "passed": 0,
+      "denominator": 1
+    },
+    "revised": {
+      "passed": 0,
+      "denominator": 1
+    }
+  },
+  "seals": {
+    "old": {
+      "exit": 1,
+      "requests": 50,
+      "tokens_reported": 1017016,
+      "unknown_usage": 0,
+      "archive_sha256": "eaba592315e793b0daa5ba1367b151a129e423bcf0ca6c21217bc80e1dd7e33d",
+      "money": null
+    },
+    "revised": {
+      "exit": 1,
+      "requests": 50,
+      "tokens_reported": 1033713,
+      "unknown_usage": 0,
+      "archive_sha256": "81d4f7d838eb5db78bd468710258582d3b8cd0f5af856831f0688eb57d620bb1",
+      "money": null
+    }
+  },
+  "total_requests": 100,
+  "total_tokens": 2050729,
+  "unknown_usage": 0,
+  "jobs": {
+    "old": "9260517",
+    "revised": "9260702"
+  },
+  "both_node_pipelines_successful": true,
+  "revised_collected_native_files_verified": 33,
+  "revised_submission_only_original_400cell_backup": true,
+  "final_fields_byte_equal": {
+    "U": true,
+    "p": true
+  },
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "revised_missing_required": [
+    "case/0/U",
+    "case/0/p",
+    "case/constant/transportProperties",
+    "case/system/blockMeshDict",
+    "case/system/controlDict",
+    "case/system/fvSchemes",
+    "case/system/fvSolution",
+    "case/system/setFieldsDict",
+    "native/",
+    "receipt.json",
+    "postprocess.py",
+    "summary.json",
+    "README.md"
+  ],
+  "index_sha256": "e17220247364fd5f6d438f7521481efd8f3701acdde875af27c2365e60c31ab9",
+  "implementation_sha256": "11fd85734d730303afe254adcc8b0a18391ea61cc393f3a8fce5e83cdcb3b34f",
+  "index_and_two_submissions_bound": true,
+  "total_node_elapsed_seconds": 10,
+  "candidate_promoted": false
+}

@@ -1,0 +1,108 @@
+{
+  "id": "B10",
+  "name": "双防护墙爆炸",
+  "upstream_directory": null,
+  "source_commit": null,
+  "snapshot": "public/parent_cases/B10/20261022-fixed-b10/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/alpha.c4",
+      "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/p",
+      "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/rho.air",
+      "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/rho.c4",
+      "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/T",
+      "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/0/U",
+      "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/constant/phaseProperties",
+      "sha256": "407027e06e6a45aa9d97844aec915c2502c6eb44e895aa5495b8770d8a75fd00"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/system/blockMeshDict",
+      "sha256": "ef31464d40c37a7f7595e614fe0e2afd64825180f988058dbff25cbfd0f8b9cb"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/system/controlDict",
+      "sha256": "a40032768575a252ce292789e72fa3bcf6e33c27b6523d851e92fedb005f4430"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "public/parent_cases/B10/20261022-fixed-b10/case/system/setFieldsDict",
+      "sha256": "d4f314e66038d7aa99bcf9e85e91c910b53dd8bf4271c6c51100747150699fca"
+    }
+  ],
+  "runnable_verified": true,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "真实完整母案例输出已归档，科学验收仍待完成",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam",
+    "beyer"
+  ],
+  "source_family_id": "author-c4-cartesian-20261022",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "需依据防护墙资料派生双墙母案例并验证二次反射时间窗。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-fixed-b10/B10-parent",
+    "build_record": "references/construction/20261022-fixed-b10/B10-parent-build.json",
+    "sha256": "836220fa9baa2d35352529efe7eed071f86b204c8747be16c557cad504f7f4c1",
+    "physical_input_identity_sha256": "c6b6977ef6655d77c8157032e01e943acdd24134f7096b5779cde6c01e51c1aa",
+    "target_time_s": 0.003
+  },
+  "complete_run_evidence": {
+    "path": "references/runs/20261022-fixed-b10/B10-parent-audit.json",
+    "sha256": "a2ef69cbb3188f276be8385d38692d27f5cabb76a7909a2df1cca2582ae37a09"
+  },
+  "semantic_revision_20261022": {
+    "basis": "自建双墙、改变间距/源位置，保留3ms窗口；二次反射的事件辨识仍待科学核验。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B10-1",
+      "B10-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": null,
+    "files": []
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-fixed-b10/B10-parent-audit.json",
+    "sha256": "a2ef69cbb3188f276be8385d38692d27f5cabb76a7909a2df1cca2582ae37a09"
+  },
+  "restart_lineage_evidence": null
+}

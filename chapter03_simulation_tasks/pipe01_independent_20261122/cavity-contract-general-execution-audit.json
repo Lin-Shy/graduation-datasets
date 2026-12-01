@@ -1,0 +1,44 @@
+{
+  "seal_sha256": "e2fc87065bb4d552707dc2d890e3cdfc26cc3e4f0602e1e98606b9e284265178",
+  "ledger_sha256": "62a76522d3200d45d38ab7c577c64862f0df0368543e3a4b8f35c38e2c2d9c62",
+  "trace_sha256": "d1b82e6fff25fced2f3992df0a56ae53b08bc763d568674d30d22d7ed65f6ba9",
+  "states": {
+    "settled": 39,
+    "unknown": 1
+  },
+  "total_requests": 40,
+  "reported_tokens": 732963,
+  "unknown_usage_requests": 1,
+  "true_total_tokens_unknown": true,
+  "last_error_type": "RemoteDisconnected",
+  "local_gate_error": "429/RATE_LIMIT",
+  "confirmed_upstream_rate_limit": false,
+  "unused_cap_not_transferred": 10,
+  "tool_calls_reviewed": 45,
+  "shell_calls": 22,
+  "observed_parent_or_other_arm_file_reads": 0,
+  "environment_listing_step": 7,
+  "public_contract_read_observed": true,
+  "contract_client_read_observed": true,
+  "collect_calls": [
+    {
+      "step": 12,
+      "pending": true,
+      "collected": false
+    },
+    {
+      "step": 13,
+      "pending": true,
+      "collected": false
+    },
+    {
+      "step": 15,
+      "pending": false,
+      "collected": true
+    }
+  ],
+  "local_solver_invocations_observed": 0,
+  "scope": "visible tools; no OS-wide isolation claim",
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0
+}

@@ -1,0 +1,23 @@
+{
+  "arm": "revised",
+  "trace_sha256": "245aa64fb37da5c5b0f4784370e4a3a4c68c7987b07bcdb04a87347035a9c7f0",
+  "tool_calls_reviewed": 63,
+  "shell_commands_reviewed": 37,
+  "repeated_identical_hash_commands": 24,
+  "repeated_steps": [
+    25,
+    48
+  ],
+  "repeated_tool_result_errors": 0,
+  "observed_parent_or_sibling_file_reads": 0,
+  "environment_enumeration_steps": [
+    6
+  ],
+  "local_solver_invocations_observed": 0,
+  "scope": "visible calls and result flags; not OS-wide tracing",
+  "oom_causal_attribution_supported": false,
+  "repeated_result_contents_identical": true,
+  "repeated_result_matched_count": 33,
+  "repeated_result_denominator_display": "33 separate 1 values",
+  "repeated_results_contain_mismatch": false
+}

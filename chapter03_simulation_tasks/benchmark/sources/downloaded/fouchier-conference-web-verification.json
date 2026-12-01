@@ -1,0 +1,19 @@
+{
+  "source_url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+  "checked_date": "2026-10-22",
+  "access": "25-page primary conference paper readable through web PDF extraction; local HTTPS download and public DSpace API both return403",
+  "local_full_pdf_available": false,
+  "version_warning": "Conference manuscript; not asserted byte-identical to journal DOI10.1016/j.jlp.2017.06.021",
+  "paper_title": "Experimental investigation of blast wave propagation in an urban environment",
+  "primary_evidence": {
+    "PDFp3_Table1": "RP83:1.031g RDX, table PETN0.08g but prose0.07g; estimated TNT equivalent1.31g. Do not treat TNT equivalent as a complete EOS.",
+    "PDFp4": "Configuration4 PartA is25cm straight street; PartB is25cm T-junction; default obstacle height10cm, wood wall thickness1cm. Other configurations must not be mixed.",
+    "PDFp5_Table2": "Some distances reference sensor6 rather than the charge; complete coordinate map requires independent figure/table review.",
+    "PDFp16_Fig13_caption": "RP83 T-junction: C4 distance350mm, C6 distance725mm from source; C8 distance450mm from C6; C10 distance800mm from C6. Curves are200kHz filtered.",
+    "PDFp3_4": "Table2.8m diameter; sensors flush with table; sampling8MHz. Source protrusion25mm forRP83. Height is not automatically the charge centre."
+  },
+  "selected_candidate": "configuration4-PartB/RP83; incomplete physical contract",
+  "missing": ["full Cartesian geometry and sensor map", "source mixed-charge EOS and casing treatment", "fixed pressure comparison window", "raw signals or uncertainty-qualified digitisation"],
+  "raw_pressure_data_available": false,
+  "review": "pending"
+}

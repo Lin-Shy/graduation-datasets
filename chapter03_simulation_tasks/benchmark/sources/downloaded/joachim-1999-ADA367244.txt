@@ -1,0 +1,3436 @@
+Technical  Report  SL-99-5 
+August  1999 
+
+
+US  Army  Corps 
+of  Engineers 
+
+Waterways  Experiment 
+Station 
+
+
+Airblast  Effects  Research: 
+
+Small-Scale  Experiments  and  Calculations 
+
+by  Charles  E.  Joachim,  Gordon  W.  McMahon,  Christo  V.  Lunderman, 
+Sharon  B.  Garner 
+
+
+19990830  048 
+
+
+Approved  For  Public  Release;  Distribution  Is  Unlimited 
+
+
+D-riC  QUAUTY  mSPBCTBD  4 
+
+
+Prepared  for  Army  Materiel  Command 
+
+
+The  contents  of  this  report  are  not  to  be  used  for  advertising, 
+publication,  or  promotional  purposes.  Citation  of  trade  names 
+does  not  constitute  an  official  endorsement  or  approval  of  the  use 
+of  such  commercial  products. 
+
+The  findings  of  this  report  are  not  to  be  construed  as  an 
+official  Department  of  the  Army  position,  unless  so  desig¬ 
+nated  by  other  authorized  documents. 
+
+
+PRINTED  ON  RECYCLED  PAPER 
+
+
+US  Army  Corps 
+
+of  Engineers 
+
+Waterways  Experiment 
+Station 
+
+
+tCMXXMRTERS 
+BUILDING 
+
+
+FOR  INFORMATION  CONTACT: 
+
+PUBLIC  AFFAIRS  OFFICE 
+U.S.  ARMY  ENGINEER 
+WATERWAYS  EXPERIMENT  STATION 
+3909  HALLS  FERRY  ROAD 
+VICKSBURG,  MISSISSIPPI  39180-6199 
+PHONE:  (601)  634-2502 
+
+
+AREA  OF  RESERVATION  17  sq  km 
+
+
+Waterways  Experiment  Station  Cataloging-in-Publication  Data 
+
+Airblast  effects  research  :  small-scale  experiments  and  calculations  /  by  Charles  E.  Joachim  ...  [et  al.] ; 
+prepared  for  Army  Materiel  Command,  Special  Projects  Support  Activity. 
+
+99  p. ;  ill. ;  28  cm.  —  (Technical  report ;  SL-99-5) 
+
+Includes  bibliographic  references. 
+
+1 .  Blast  effect  —  Mathematical  models.  2.  Ammunition  —  Storage.  3.  Explosives  —  Storage.  I.  Joachim, 
+Charles  E.  II.  United  States.  Army.  Corps  of  Engineers.  III.  U.S.  Army  Engineer  Waterways  Experiment 
+Station.  IV.  Structures  Laboratory  (U.S.  Army  Engineer  Waterways  Experiment  Station)  V.  U.S.  Army 
+Materiel  Command  (1984-).  Special  Projects  Support  Activity.  Vi.  Series:  Technical  report  (U.S.  Army 
+Engineer  Waterways  Experiment  Station) ;  SL-99-5. 
+
+TA7  W34  no.SL-99-5 
+
+
+Contente 
+
+
+Prefece  . 
+
+1 —  Introduction .  1 
+
+Background  .  ^ 
+
+Objectives .  ^ 
+
+2 —  Procedures . 2 
+
+Model  Layout . 2 
+
+Instrumentation . . 2 
+
+Airblast  Predictions  . 4 
+
+Explosive  Charges  . 4 
+
+3 —  Computer  Model  . 9 
+
+Computer  Code . ^ 
+
+Computer  Model  Development  . ^ 
+
+4 —  Results  and  Discussion .  12 
+
+Airblast  Data .  12 
+
+Arrival  Time .  12 
+
+Measured  Peak  Pressure .  12 
+
+Peak  Impulse  .  14 
+
+Loading  Density  . . .  14 
+
+Calculated  Data  .  1^ 
+
+5 —  Conclusions  and  Recommendations  . 41 
+
+Conclusions  . 41 
+
+Recommendations . 41 
+
+References  . 43 
+
+Appendix  A:  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  1  .  A1 
+
+Appendix  B:  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2  .  B1 
+Appendix  C:  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3  .  Cl 
+Appendix  D:  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4  .  D1 
+
+Appendix  E;  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  5  .  El 
+
+
+Appendix  F:  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  6  .  FI 
+SF  298 
+
+List  of  Figures 
+
+
+Figure  1.  Layout  for  small-scale  blast  effects  experiments  .  . 6 
+
+Figure  2.  Schematic  showing  position  of  total  pressure  probe 
+
+mount  within  vent  pipe . 7 
+
+Figure  3 .  Predicted  peak  overpressure  versus  distance  from  the 
+
+rear  wall  of  the  chamber  . 8 
+
+Figure  4.  Visual  display  of  prototype  magazine  computational 
+
+model  for  airblast  effects  study .  11 
+
+Figure  5 .  Airblast  shock  front  arrival  time  versus  distance  from 
+
+the  center  of  the  explosive  charge  .  18 
+
+Figure  6.  Peak  airblast  pressure  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0.045 -kg  spherical  C-4  charge  ....  19 
+
+Figure  7.  Peak  airblast  pressure  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0. 1 1-kg  spherical  C-4  charge  . 20 
+
+Figure  8.  Peak  airblast  pressure  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0.28-kg  spherical  C-4  charge  . 21 
+
+Figure  9.  Peak  airblast  pressure  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  1.36-kg  C-4  charge . 22 
+
+Figure  10.  Peak  airblast  impulse  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0.045-kg  spherical  C-4  charge  ....  23 
+
+Figure  1 1 .  Peak  airblast  impulse  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0. 1 1-kg  spherical  C-4  charge  . 24 
+
+Figure  12.  Peak  airblast  impulse  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  0.28-kg  spherical  C-4  charge  . 25 
+
+Figure  13.  Peak  airblast  impulse  versus  distance  from  the  center 
+
+of  the  explosive  charge  for  a  1 .36-kg  C-4  charge . 26 
+
+Figure  14.  Peak  airblast  pressure  in  vent  pipe  versus  explosive 
+
+loading  density . 27 
+
+
+Figure  15.  Peak  airblast  impulse  in  vent  pipe  versus  loading 
+
+density . 28 
+
+Figure  16.  Computed  pressure  contour  plots  at  1,  2,  4,  26,  47  and  69  ms 
+
+after  detonation  for  CTH  calculation  of  full-scale  magazine . 29 
+
+Figure  17.  Comparison  of  measured  (1 : 15-scale)  and  calculated 
+
+(CTH  full-scale)  overpressure  waveforms  . 30 
+
+Figure  18.  Calculated  (CTH)  pressure  waveforms  on  the  center  line 
+
+of  the  exit  tunnel  at  37.2  m  . 30 
+
+Figure  19.  Comparison  of  measured  (l:15-scale)  and  calculated  (CTH  derived 
+full-scale)  total  pressure  waveforms  . 31 
+
+Figure  20.  Comparison  of  measured  (1 : 15-scale)  and  calculated  (CTH 
+
+and  CONWEP)  full-scale  overpressure  waveforms . 31 
+
+Figure  2 1 .  Airblast  impulse  waveforms  obtained  by  integrating  the  total 
+
+and  side-on  pressure  waveforms  presented  in  Figure  16 . 32 
+
+Figure  22.  Calculated  (CTH)  pressure  waveforms  on  the  center  line 
+
+of  the  exit  tunnel  at  52.8  m  . 32 
+
+Figure  23 .  Comparison  of  measured  (1 : 15-scale)  and  calculated  (CTH 
+
+derived  full-scale)  total  pressure  waveforms  . 33 
+
+Figure  24.  Comparison  of  measured  (1 : 15-scale)  and  calculated  (CTH 
+
+and  CONWEP)  full-scale  overpressure  waveforms . 33 
+
+Figure  25 .  Airblast  impulse  waveforms  obtained  by  integrating  the  total  and 
+
+side-on  pressure  waveforms  presented  in  Figure  21 . 34 
+
+Figure  26.  Comparison  of  peak  overpressures  along  the  surface  of  the 
+
+wall  (1:15  and  foil-scale)  and  center  line  (foll-scale)  . 34 
+
+List  of  Tables 
+
+Table  1.  Airblast  Effects  Experiments,  Gage  Locations . 4 
+
+Table  2.  Test  Parameters  of  Model  for  Blast  Effects  Experiments . 5 
+
+Table  3.  Small-Scale  Chamber/Timnel  Airblast  Experiments: 
+
+Experiment  1,  0.11-kg  Spherical  C-4  Charge  . 35 
+
+
+Table  4.  Small-Scale  Chamber/Tunnel  Airblast  Experiments: 
+
+
+Experiment  2,  0. 1 1 -kg  Spherical  C-4  Charge  . 36 
+
+Table  5.  Small-Scale  Chamber/Tunnel  Airblast  Experiments: 
+
+Experiment  3,  0.1 1-kg  Spherical  C-4  Charge  . 37 
+
+Table  6.  Small-Scale  Chamber/Tunnel  Airblast  Experiments: 
+
+Experiment  4,  0.28-kg  Spherical  C-4  Charge  . 38 
+
+Table  7.  Small-Scale  Chamber/Tunnel  Airblast  Experiments: 
+
+Experiments,  1.35-kg  Spherical  C-4  Charge  . 39 
+
+Table  8.  Small-Scale  Chamber/Tunnel  Airblast  Experiments: 
+
+Experiment  6, 0.045-kg  Spherical  C-4  Charge  . 40 
+
+
+VI 
+
+
+Preface 
+
+
+The  study  reported  herein  was  performed  by  staff  members  of  the 
+Geomechanics  and  Explosion  Effects  Division  (GEED),  Structures  Laboratory 
+(SL),  U.S.  Army  Engineer  Waterways  Experiment  Station  (WES),  Vicksburg, 
+MS,  a  complex  of  five  laboratories  of  the  Engineer  Research  and  Development 
+Center  (ERDC),  during  September  1997.  The  investigation  was  sponsored  by 
+Army  Materiel  Command  Special  Projects  Support  Activity,  Fort  Belvoir, 
+Virginia.  Technical  monitor  for  this  study  was  Mr.  Jeff  Huber. 
+
+The  Project  Manager  was  Mr.  G.  W.  McMahon.  Mr.  C.  E.  Joachim 
+conducted  the  study  and  is  the  primary  author  of  this  report,  with  contributions 
+from  Messrs.  McMahon,  C.  V.  Lunderman,  GEED,  and  Ms.  S.  B.  Gamer, 
+Structural  Mechanics  Division,  SL.  Others  actively  participating  in  this  study 
+were  Messrs.  Lunderman,  T.  G.  Ray,  GEED,  and  W.  D.  Townsend,  Directorate 
+of  Public  Works.  Instrumentation  support  was  provided  by  Messrs.  H.  L.  Blake 
+and  J.  Carter,  Instrumentation  Systems  Development  Division,  Information 
+Technology  Laboratory.  The  CTH  calculations  of  the  experiments  were 
+performed  by  Ms.  Gamer.  Ms.  Donna  Rowland,  GEED,  helped  in  preparation  of 
+this  report.  Mr.  A.  E.  Jackson,  Jr.,  was  Acting  Chief,  GEED.  Dr.  Bryant  Mather 
+was  Director,  SL. 
+
+Commander  of  ERDC  during  the  conduct  of  this  research  was  COL  Robin  R. 
+Cababa,  EN.  This  report  was  prepared  and  published  at  the  WES  complex  of 
+ERDC. 
+
+
+1  Introduction 
+
+
+Background 
+
+A  considerable  amount  of  research  has  been  performed  in  the  last  three  decades 
+to  develop  data  and  prediction  methods  for  airblast  from  accidental  explosions  in 
+underground  magazines.  The  airblast  measurements  recorded  in  most  experiments 
+related  to  this  work  were  almost  exclusively  overpressure  (side-on).  Few  attempts 
+were  tnaHf;  to  measure  dynamic  flow  properties  of  the  blast  wave  in  the  tunnel 
+system.  During  the  recently-completed  Joint  US/Republic  of  Korea  (ROK)  R&D 
+Program  for  New  Ammunition  Storage  Technologies,  an  attempt  was  made  to 
+record  total  pressure  waveforms  along  with  the  associated  overpressure  time- 
+histories.  The  blast  waves  in  these  experiments  entrained  large  quantities  of  fine 
+dust  that  clogged  the  small  vent  ports  of  the  total  pressure  gage  mounts,  resulting 
+in  total  pressure  waveforms  with  an  imdefined  component  associated  with  the 
+entrained  dust. 
+
+A  program  of  small-scale,  high-explosive  airblast  experiments  was  conducted 
+in  September  1997  at  the  U.S.  Army  Waterways  Experiment  Station  (WES)  Big 
+Black  Test  Site  near  Vicksburg,  MS,  to  evaluate  the  dynamic  flow  parameters 
+produced  by  detonations  in  underground  facilities.  The  program  consisted  of  six 
+explosive  experiments  using  sphericd  C-4  explosive  charges.  Total  pressures 
+were  measured  at  two  locations  within  the  vent  pipe  using  a  WES-designed, 
+miniature  total-pressure  gage  moimt.  The  experimental  program  was  coupled  with 
+hydrocode  calculations  that  allowed  a  comprehensive  analysis  of  the  dynamic 
+pressure  enviromnent  and  flow  conditions  in  the  model. 
+
+
+Objectives 
+
+The  overall  objectives  of  this  research  was  to  establish  quantitatively  the 
+dynamic  pressure  environment  and  flow  parameters  from  confined  detonations 
+in  a  simple  chamber/tunnel  system  over  a  range  of  loading  densities  from 
+0.4  to  5.0  kg/m^  and  to  establish  the  ability  of  the  first-principles  shock-physics 
+code  CTH  to  model  this  phenomena.  Specific  objectives  of  the  research  program 
+were  to  evaluate  the  effects  of  explosive  loading  density  (kilograms  of  explosive 
+per  cubic  meter  of  chamber  volume),  characterize  the  dynamic  flow  parameters  of 
+the  blast  wave,  and  perform  validation  calculations  using  CTH. 
+
+
+Chapter  1  Introduction 
+
+
+1 
+
+
+2  Procedures 
+
+
+Model  Layout 
+
+The  airblast  effects  research  program  used  the  steel  detonation  chamber 
+constructed  for  small-scale  magazine  tests  in  tire  US/ROK  Jl&D  Program 
+(Joachim,  1994).  The  model  consisted  of  a  detonation  chamber  connected  to  a 
+coaxial  vent  pipe  section.  The  detonation  chamber  is  cylindrical  with  an  inside 
+diameter  of  508  mm  (20  in.)  and  a  length  of  1.8  m  (5.9  ft),  with  152.4  mm  (6  in.) 
+thick  walls.  The  vent  pipe  consisted  of  four  one-meter  long  sections  of 364-mm 
+(14.3  in.)  inside  diameter  Schedule  80  steel  pipe.  The  chamber  was  sealed  with 
+a  76.2  mm  (3  in.)  steel  backplate.  The  backplate  and  all  vent  pipe  sections  were 
+secured  using  25.4-mm  (1  in.)  diameter,  Gr^e  8  steel  bolts. 
+
+The  model  is  shown  in  elevation  cross-section  in  Figure  1.  The  model 
+storage  chamber  has  a  cross-sectional  area  of 0.2027  m^  and  a  volume  of 
+0.3648  m^.  The  vent  pipe  cross-sectional  area  was  0. 1038  m^  and  the  volume 
+was  0.4 1 52  m^ .  The  total  volume  of  the  model  storage  magazine 
+was  0.7800  m^. 
+
+
+Instrumentation 
+
+Airblast  measurements  included:  (1)  chamber  pressure,  vent  pipe  pressures 
+(side-on  and  total),  and  free-field  pressure  (side-on  and  stagnation).  The  airblast 
+gage  locations  are  shown  in  Figure  1  and  listed  in  Table  1. 
+
+The  detonation  chamber  was  instrumented  for  side-on  pressure  at  three 
+locations;  one  on  the  rear  wall  and  two  at  the  side  wall.  Side-on  airblast  gages 
+were  installed  at  five  locations  along  the  vent  pipe  wall.  In  addition,  the  vent 
+pipe  was  instrumented  at  two  locations  for  total  pressure/flow  velocity 
+measurements.  Free-field  airblast  measurements  were  made  at  four  ranges  along 
+the  extended  centerline  of  the  tunnel.  The  internal  wall  gages  were  mounted 
+flush  with  the  inside  surface  of  the  chamber  and  vent  pipe  for  side-on  pressure 
+measurements.  The  free-field  gages  were  placed  in  surface  gage  mounts 
+
+
+2 
+
+
+Chapter  2  Procedures 
+
+
+such  that  the  gage  sensing  surfaces  were  flush  with  the  ground  surface.  Gage 
+locations  are  shown  in  Figure  1  and  tabulated  in  Table  1.  Experiment 
+parameters  (charge  mass  and  chamber  loading  density)  are  given  in  Table  2. 
+
+Two  WES-designed  probe  moimts  were  positioned  inside  the  vent  pipe.  Each 
+probe  mount  contained  two  pressure  transducers;  a  total  pressure  gage  at  the 
+front  of  the  probe  (oriented  face-on  to  the  shock  wave),  and  a  side-on  gage 
+located  in  a  small  chamber  70  mm  behind  the  total  pressure  gage.  The  probe 
+side-on  pressure  gage  sensor  measured  die  pressure  in  an  arched  chamber  with  a 
+volume  of  10,700  mm^  Pressure  entered  the  chamber  through  two  rows  of 
+1.6-mm-diameter  holes  drilled  at  10“  intervals.  A  schematic  showing  the 
+position  of  the  probe  mount  within  a  section  of  vent  pipe  is  shown  in  Figure  2. 
+
+The  gage  signals  were  amplified,  digitized  and  recorded  on  computer- 
+controlled  transient  data  recorders.  The  gage  signals  were  transmitted  to  the 
+recording  trailer  on  4-conductor,  shielded  cable  (approximately  300  m  long)  with 
+a  floating  ground.  Each  channel  was  electronically  calibrated  at  the  digitizer  by 
+the  equivalent  voltage  method.  A  zero-time  break  wire  wrapped  around  the 
+eiqplosive  charge  triggered  the  transient  data  recorders  and  provided  a  time 
+reference  for  each  event 
+
+
+Airblast  Predictions 
+
+Predicted  peak  airblast  values  are  plotted  versus  distance  in  Figure  3 .  The 
+predicted  peak  data  were  obtained  from  two  sources:  BLASTX  (Version  3.6) 
+calculations  (Britt,  et  al.,  1994),  and  1/20-scale  US/ROK  test  data.  The  data 
+from  the  US/ROK  (Phase  3  Series  I)  Test  24  are  plotted  in  Figure  3  for 
+comparison.  After  evaluating  the  predictions  shown  in  Figure  3,  the  decision 
+was  made  to  select  gages  and  set  ranges  to  accommodate  a  peak  value  twice  the 
+BLASTX-calculated  value. 
+
+Prediction  of  total  pressures  were  made  using  Figure  3.8  in  the  CONWEP 
+software  derived  from  Army  TM  5-855.  This  figure  is  a  plot  of  overpressure 
+(abscissa)  versus  dynamic  pressure  (ordinate  axis).  Entering  the  CONWEP 
+Figure  3.8  with  the  predicted  overpressure  at  the  gage  station,  the  corresponding 
+value  of  d5mamic  pressure  was  obtained.  The  total  pressure  prediction  was 
+simply  the  sum  of  the  overpressure  and  dynamic  pressure  values. 
+
+
+Explosive  Charges 
+
+Six  experiments  were  conducted  in  the  small-scale  model  using  spherical  C-4 
+charges.  The  masses  of  the  explosive  charges  used  for  these  experiments  were 
+0.045,  0.11  (three  experiments),  0.28  and  1.36  kg.  Charges  were  formed  in  a 
+hemispheric^  mold.  The  charge  diameters  were  38, 5 1, 69,  and  1 1 8-mm, 
+respectively.  A  Reynolds  Electric  Bridge  Wire  (EBW)  detonator  was  positioned 
+at  the  center  of  the  diametrical  plane  of  the  hemisphere  prior  to  putting  the  two 
+
+
+Chapter  2  Procedures 
+
+
+3 
+
+
+hemispherical  sections  together  to  form  the  spherical  charge.  The  charges  were 
+suspended  at  the  center  of  tiie  test  chamber  using  a  section  of  panty-hose  and 
+nylon  fish  line. 
+
+
+Table 
+
+Airbia 
+
+1 
+
+St  Effects  E> 
+
+tperiments.  Gage  Location  | 
+
+Gage 
+
+No. 
+
+Distance 
+from  Rear 
+
+Wall  of 
+
+Chamber 
+
+(m) 
+
+Distance  from 
+
+Axis  of 
+
+Chamber/Tunnel 
+
+(m) 
+
+Measurement  Location,  | 
+
+Type  of  Measurement  H 
+
+AB-1 
+
+0.00 
+
+0.107 
+
+Back  Wall  of  Chamber,  Chamber  Pressure  1 
+
+AB-2 
+
+0.45 
+
+0.254 
+
+Side  Wall  of  Chamber,  Chamber  Pressure  I 
+
+AB-3 
+
+1.35 
+
+0.254 
+
+Side  Wall  of  Vent  Pipe,  Chamber  Pressure 
+
+AB-4 
+
+1.99 
+
+0.182 
+
+Side  Wall  of  Vent  Pipe,  Side-on  Pressure 
+
+AB-5 
+
+2.61 
+
+0.182 
+
+Side  Wall  of  Vent  Pipe,  Side-on  Pressure 
+
+AB-6 
+
+3.37 
+
+0.019 
+
+Probe  Mount,  Side-on  Pressure 
+
+AB-7 
+
+3.30 
+
+0.000 
+
+End  of  Probe  Mount,  Total  Pressure 
+
+1  AB-8 
+
+4.37 
+
+0.019 
+
+Probe  Mount,  Side-on  Pressure 
+
+|aB-9 
+
+4.30 
+
+0.000 
+
+End  of  Probe  Mount,  Total  Pressure 
+
+1  AB-10 
+
+5.30 
+
+0.182 
+
+Side  Wall  of  Vent  Pipe,  Side-on  Pressure 
+
+AB-11 
+
+5.61 
+
+0.182 
+
+Side  Wall  of  Vent  Pipe,  Side-on  Pressure 
+
+AB-1 2 
+
+7.60 
+
+0.182 
+
+Free-Field,  Side-on  Pressure 
+
+1  AB-1 3 
+
+8.80 
+
+0.182 
+
+Free-Field,  Side-on  Pressure  I 
+
+I  AB-1 5 
+
+10.60 
+
+0.182 
+
+Free-Field,  Side-on  Pressure  | 
+
+1  AB-1 7 
+
+13.80 
+
+0.182 
+
+Free-Field,  Side-on  Pressure  II 
+
+4 
+
+
+Chapter  2  Procedunss 
+
+
+1  Table  2 
+
+|Test  Parameters  for  Model  Blast  Effects  Experirr 
+
+lents 
+
+Test  No. 
+
+C-4 
+
+Explosive  Mass 
+(kg) 
+
+Chamber  Loading 
+
+Density 
+
+(kg/m®) 
+
+Total 
+
+Loading  Density 
+(kg/m®) 
+
+1 
+
+0.110000 
+
+0.404 
+
+0.184 
+
+2 
+
+0.110000 
+
+0.404 
+
+0.184 
+
+3 
+
+0.110000 
+
+0.404 
+
+0.184 
+
+4 
+
+0.280000 
+
+1.028 
+
+0.468 
+
+5 
+
+1 .360000 
+
+4.995 
+
+2.273 
+
+1  6 
+
+0.045000 
+
+0.165 
+
+0.075 
+
+1  7’ 
+
+1049.000000 
+
+1.028 
+
+0.468 
+
+1  ’  CTH  comp 
+
+utational  mode!  for  prototype  underground  magazine. 
+
+Chapter^  Procedures 
+
+
+5 
+
+
+6 
+
+
+Chapter  2  Procedures 
+
+
+Figure  1 .  Layout  for  small-scale  blast  effects  experiments.  Full-scale  distances  are  given  in  parenthesis 
+
+
+Chapter  2  Procedures 
+
+
+7 
+
+
+Figure  2.  Schematic  showing  position  of  total  pressure  probe  mount  within  vent  pipe  and  the  relative  position 
+of  side-on  pressure  blast  screen  with  respect  to  the  total  pressure  gage 
+
+
+II  -  Scale  Magazine  Airblast  Experiments 
+
+Chamber  w/  4  m  Tunnel  -  0.364  m  ID  Pipe  (16  inch) 
+
+August  1997 
+
+
+8 
+
+
+Chapter  2  Procedures 
+
+
+Distance  from  Rear  of  Chamber,  m 
+
+
+3  Computer  Model 
+
+
+Computer  Code 
+
+The  computer  model  was  developed  using  CTH,  a  family  of  codes  developed 
+at  Sandia  National  Laboratories  for  modeling  problems  characterized  by  large 
+deformations  or  strong  shocks  (see  McGaun,  et  al.,  1990,  and  Hertel,  et  al, 
+1993).  CTH  uses  an  Eulerian  mesh  to  solve  the  mass,  momentum  and  energy 
+conservation  equations.  The  mesh  is  fixed  in  space,  and  the  material  flows 
+tiirough  the  mesh  in  response  to  boundary  and  initial  conditions.  The  mesh  is 
+made  up  of  computational  cells,  each  of  which  can  contain  multiple  materials 
+and  voids. 
+
+The  solution  of  the  conservation  equations  (in  the  CTH  codes)  is  performed 
+in  two  steps:  a  Lagrangian  step  and  a  remap  step.  In  the  Lagrangian  step,  the 
+Lagrangian  forms  of  the  governing  equations  are  integrated  across  a  time  step, 
+resulting  in  a  distorted  mesh  with  no  mass  flux  across  cell  boundaries.  In  the 
+remap  step,  the  distorted  cells  are  remapped  back  into  the  original  mesh.  As  a 
+result  of  this  solution  scheme,  mass  is  conserved.  The  remaining  conservation 
+equations  are  replaced  with  explicit  finite  volume  approximations. 
+
+CTH  contains  models  for  material  strengtii,  fiacture,  porous  materials,  and 
+high  e5q)losive  initiation  and  detonation.  These  models  are  applied  during  the 
+Lagrangian  step,  and  the  resulting  velocities,  energies,  stress  deviators  and 
+internal  state  variables  are  m^ped  back  into  the  initial  mesh.  Thermodynamic 
+material  behavior  is  incorporated  through  two  equation-of-state  packages,  the 
+Analytic  Equation-Of  State  (ANEOS)  package  and  the  tabular  SNL-SESAME 
+package.  Tabular  equation-of-state  data  for  ejq)losive  materials  are  provided  in 
+the  JWL  data  package.  Tables  in  this  package  are  derived  fi-om  the  Jones- 
+Wilkinson-Lee  formula 
+
+
+Computer  Model  Development 
+
+
+The  scaling  relation  between  model  and  prototype  was  developed  as  follows. 
+The  access  turmel  in  the  prototype  was  assumed  to  have  a  rectangular 
+
+
+Chapters  Computer  Model 
+
+
+9 
+
+
+cross-section,  5  m  wide  by  5  m  high.  Assuming  a  circular  cross-section  of  the 
+same  area,  the  equivalent  diameter  was  computed  to  be  5.64  m.  The  diameter  of 
+the  access  tunnel  in  the  small-scale  model  was  0.364  m.  Therefore,  the 
+geometric  scale  factor  relating  model  and  prototype  is  the  ratio  of  the  access 
+tunnel  diameters  (5.64/0.364  =  15.52).  Assuming  that  the  chamber  loading 
+density  was  1.028  kg/m^  and  the  charge  mass  in  the  model  was  0.28  kg  C-4,  the 
+equivalent  charge  mass  of  C-4  in  the  prototype  computes  to  be  1,049  kg.  The 
+dimensions  of  the  model  were  scaled  to  prototype  size  by  multiplying  by  the 
+scale  factor  of  15.52  (note:  for  convenience,  this  is  referred  to  as  the  lh5-scale 
+model).  A  grid  was  superimposed  on  the  prototype  magazine  (2.5  cm  square 
+cells)  and  the  dimensions  of  the  prototype  were  adjusted  to  make  grid  boundaries 
+coincide  with  cell  boundaries.  After  gridding  the  prototype  for  the  CTH 
+calculation,  the  actual  prototype  charge  mass  used  in  the  calculation  was  1,049 
+kg  C-4. 
+
+The  prototype  underground  magazine  was  numerically  modeled  as 
+axisymmetric.  The  computational  model  included  three  materials:  C-4 
+explosive,  steel,  and  air.  The  SNL-SESAME  tabular  equations-of-state  were 
+used  to  define  the  properties  of  the  air  and  steel  materials  fiiroughout  the  CTH 
+computations.  The  C-4  equation-of-state  properties  were  obtained  from 
+interpolation  of  the  JWL  ^les  in  CTH.  A  uniform  cell  spacing  of  2.5  cm  was 
+^plied  to  die  x  and  y  coordinate  directions  in  the  prototype  underground 
+magazine  problem.  A  gr^h  of  the  initial  state  (before  charge  detonation)  of  the 
+axisymmetric  computational  model  is  shown  in  Figure  4.  The  x  coordinate  axis 
+is  the  axis  of  symmetry  for  the  calculation.  The  prototype  calculation  contained 
+a  total  of  1,131,900  cells. 
+
+
+10 
+
+
+Chapters  Computer  Model 
+
+
+4  Results  and  Discussions 
+
+
+Airblast  Data 
+
+Fourteen  pressure  channels  were  recorded  on  each  of  the  six  experiments. 
+One  channel  was  lost  during  Experiment  5  (1.36  kg  C-4)  due  to  gage  failure  at 
+the  airblast  shock  front  arrival.  Five  gages  on  this  esqperiment  were  overdriven 
+when  the  airblast  pressure  exceeded  the  maximum  range  of  the  recording  system. 
+The  remaining  gages  yielded  excellent  data.  The  airblast  arrival  times,  peak 
+pressures,  peak  impulse  values  (from  integration  of  the  time  histories)  and  gage 
+location  data  from  the  airblast  effects  experiments  are  presented  in  Tables  3 
+through  8.  Plots  of  the  recorded  waveforms  are  given  in  Appendix  A  through  F 
+at  the  end  of  this  report. 
+
+
+Arrival  Time 
+
+The  arrival  time  data  recorded  from  the  pressure  gages  are  plotted  versus 
+distance  from  the  center  of  the  explosive  charge  in  Figure  5.  Lines  derived  from 
+least-square  fits  to  the  data  are  shown  for  each  charge  weight.  The  arrival  time 
+data  exhibits  a  consistency,  the  shock  wave  arrival  times  from  decrease  as  the 
+charge  weight  is  increased.  Figure  5  also  shows  that  the  shock  velocity 
+approaches  the  sonic  velocity  in  air  (358  m/s)  at  greater  distances  from  the 
+source. 
+
+
+Measured  Peak  Pressure 
+
+
+Peak  measured  pressure  data  are  plotted  versus  distance  from  the  center  of 
+the  explosive  charge  in  Figures  6  through  9,  respectively.  The  peak  pressure 
+data  from  a  0.045  kg  spherical  C-4  detonation  are  plotted  in  Figure  6.  Separate 
+least-square  lines  have  been  fit  to  the  internal  and  free-field  data.  As  shown  in 
+Figure  6,  the  side-on  peak  pressure  data  from  the  probe  gages  (square  symbol) 
+plots  below  the  trend  for  the  wall-mounted  gages  (least-squares  line).  It  is 
+^parent  that  the  baffle  on  the  probe  gages  reduced  the  measured  peak  value. 
+Peak  total  pressure  (diamond  symbol)  measured  at  the  front  end  of  the  probe 
+
+
+12 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+mount  is  also  presented  in  Figure  6.  The  peak  total  pressure  is  approximately  1.6 
+times  greater  ftan  the  side-on  pressure  curve  (least-squares  data  fit). 
+
+Peak  pressure  data  from  three  0. 1 1-kg  C-4  experiments  are  presented  in 
+Figure  7.  Although  the  internal  gages  show  some  peak  data  scatter,  the  trend  is 
+similar  to  that  shown  for  the  0.045  kg  experiment  (Figure  6).  The  fi-ee-field  peak 
+pressure  data  exhibit  good  repeatability  with  a  low  degree  of  scatter.  The  peak 
+total  presstne  values  are  approximately  2.5  time  greater  than  the  side-on  pressure 
+curve  (least-squares  data  fit). 
+
+Figure  8  presents  peak  pressure  data  fi’om  a  0.28-kg  spherical  C-4  detonation 
+in  the  small-scale  vented  “shot-gun”  magazine.  Here  again,  the  probe-mounted 
+side-on  pressure  gages  record  slightly  lower  vales  of  peak  pressure  than  at  the 
+vent  tube  side-on  pressure  gages.  The  peak  total  pressure  values  are 
+^proximately  three  times  greater  than  the  side-on  pressure  curve  (least-squares 
+data  fit).  The  increase  in  total  pressure  is  due  to  the  factor  of  two  increase  in  the 
+explosive  charge  mass,  fi’om  0.1 1  kg  to  0.28  kg. 
+
+A  comparison  of  pressures  produced  by  spherical  and  rectangular  parallel 
+’  piped  charge  geometries  is  presented  in  Figure  9.  A  1 .3  6-kg  e3q)eriment  was 
+conducted  in  the  US/ROK  R&D  Program  using  a  rectangular  charge  that 
+measured  5 1  by  76  by  220  mm  which  gives  an  L/Ds  ratio  =  3.1.  As  shown  in 
+Figure  9,  data  from  the  two  charge  geometries  plot  within  normal  measurement 
+scatter  and  are  essentially  equal.  The  side-on  pressures  recorded  by  the  gages 
+inside  the  probe  mount  cannot  be  differentiated  from  the  vent  tube  side-on  peak 
+data. 
+
+The  stagnation  pressure  values  recorded  fi'om  the  US/ROK  ejq)eriment  are 
+less  than  the  total  (stagnation)  pressure  data  measured  with  the  probe  mounts. 
+The  stagnation  gages  were  placed  12.7  nun  in  fi'ont  of  a  25.4-mm  steel  cube 
+welded  to  the  inside  wall  of  the  vent  tube.  The  measured  stagnation  pressures 
+are  influenced  by  wall  turbulence  and  drag,  which  reduces  the  peak  values.  The 
+peak  total  (stagnation)  pressure  values  at  the  center  of  the  tube  are  ^proximately 
+five  times  greater  than  the  side-on  pressure  curve  (least-squares  data  fit).  The 
+increase  in  total  pressure  compared  to  side-on  pressure  for  this  experiment  is  due 
+to  the  factor  of  10  increase  in  the  ejqrlosive  charge  mass,  fi'om  0.28  kg  to  1.36 
+kg- 
+
+
+Total  or  stagnation  pressure  is  the  pressure  exerted  on  a  stationary  object  in  a 
+flow  field.  The  pressure  recorded  on  this  stationary  object  is  greater  tihan  the 
+overpressure  (side-on)  within  the  flow.  Total  pressure  is  equal  to  the  sum  of  the 
+overpressure  and  dynamic  pressure  at  a  point  within  an  incompressible  flow 
+where  dynamic  pressure  is  the  impact  component  of  the  flow  (King,  1985). 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+13 
+
+
+Peak  Impulse 
+
+
+The  pressure  waveforms  were  integrated  to  obtain  impulse  time  histories. 
+
+The  peak  impulse  data  from  the  0.045-kg  ejqperiment  is  plotted  in  Figure  10.  As 
+shown  in  Figure  10,  the  impulse  data  from  die  probe-mounted  gages  behind  the 
+baffle  are  indistinguishable  from  the  impulse,  values  measured  at  the  vent  tube 
+side-on  pressure  gages.  The  value  of  the  impulse  lost  through  the  baffle 
+reduction  of  the  peak  pressure  is  very  small  compared  to  the  total  impulse,  and 
+does  not  significantly  affect  the  peak  impulse  values.  The  total  pressure  impulse 
+values  are  ^proximately  1.7  times  greater  than  the  side-on  impulse  curve  (least- 
+squares  data  fit). 
+
+Peak  impulse  data  from  the  three  0. 1 1-kg  spherical  C-4  detonations  are 
+plotted  in  Figure  1 1 .  Although  there  the  data  exhibits  some  scatter  it  falls  within 
+normal  bounds  for  typical  experimental  data.  The  total  pressure  impulse  is 
+^proximately  1.7  times  greater  than  the  side-on  impulse  curve  (least-squares 
+data  fit). 
+
+Figure  12  shows  the  peak  impulse  data  from  the  0.28-kg  spherical  C-4  charge  ’ 
+detonation.  The  total  pressure  impulse  is  approximately  1.7  time  greater  than  the 
+side-on  impulse  curve  (least-squares  data  fit). 
+
+A  comparison  of  measured  impulse  data  produced  by  spherical  and 
+rectangular  parallelepiped  charge  geometries  is  presented  in  Figure  13.  The 
+1.36-kg  experiment  using  the  rectangular  charge  was  conducted  in  the  US/ROK 
+R&D  Program.  As  shown  in  Figure  9,  internal  data  from  the  two  charge 
+geometries  plot  within  normal  measurement  scatter  and  are  essentially  equal. 
+
+The  side-on  pressure  recorded  by  the  gages  inside  the  probe  moxmt  cannot  be 
+differentiated  from  the  vent  tube  side-on  peak  data.  The  external  impulse  data 
+from  the  US/ROK  experiment  decrease  much  faster  than  the  spherical  charge 
+data.  This  is  attributed  to  a  difference  in  the  experimental  setup.  The  portal  of 
+the  US/ROK  experiment  vented  onto  a  horizon^  platform  (0.61  m  long  by 
+0.91  m  wide)  that  was  connected  to  a  sloped  section  to  the  ground.  The 
+spherical  charge  experiments  of  this  program  were  conducted  with  the  portal 
+venting  at  ground  level.  Therefore,  the  decreased  free-field  impulse  values  are 
+attributed  to  the  presence  ofthe  sloped  section.  The  total  pressure  impulse  is 
+approximately  1.7  time  greater  than  the  side-on  impulse  curve  (least-squares  data 
+fit). 
+
+
+Loading  Density 
+
+Peak  pressure  data  are  plotted  versus  loading  density  in  Figure  14.  Total 
+loading  density  is  the  explosive  weight  divided  by  the  total  volume  of  the 
+chamber/tunnel  system  that  is  pressurized  by  the  detonation  at  the  time  the 
+pressure  wave  reaches  the  gage.  A  least-squares  curve  has  been  fit  to  all  the 
+side-on  pressure  data  (spherical  and  rectangular  charges)  for  all  shots  in  this 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+series.  The  slope  of  the  total  pressure  least-squares  data  fit  is  a  factor  of  four 
+times  the  slope  of  the  side-on  pressure  curve. 
+
+Peak  airblast  impulse  is  plotted  versus  loading  density  in  Figure  15.  A  least- 
+squares  curve  has  been  fit  to  all  the  side-on  impulse  data  (spherical  and 
+rectangular  charges).  The  slope  of  the  total  impulse  curve  (least-squares  data  fit) 
+is  a  factor  of  two  times  the  slope  of  the  side-on  impulse  curve.  Thus,  the  impluse 
+loading  on  targets  along  the  flow  path  is  a  factor  of  two  greater  than  that  on 
+targets  subjected  to  side-on  loading. 
+
+
+Calculated  Data 
+
+The  CTH  code  was  used  to  calculate  pressure  profiles  for  a  detonation  of 
+1049  kg  in  a  full-scale  version  of  the  model  magazine.  Six  contour  plots  are 
+plotted  in  Figure  16,  giving  a  sequence  of  pressure  contours  for  the  shock  fi-ont 
+and  detonation  products.  The  shock  fi-ont  is  shown  impinging  on  fee  storage 
+chamber  walls  at  1  ms  after  detonation.  The  pressure  contour  plot  at  2  ms  shows 
+fee  shock  front  reflecting  from  fee  chamber  wall.  At  4  ms  fee  reflected  waves 
+meet  at  fee  chamber  centerline,  amplifying  fee  pressure  on  that  axis  of 
+symmetry.  The  contour  plot  at  4  ms  also  shows  fee  shock  wave  traveling  at  a 
+higher  velocity  through  the  steel  of  fee  chamber  wall.  The  remaining  pressure 
+contour  plots,  at  26, 47  and  69  ms  after  detonation,  show  fee  progress  of  fee 
+shock  front  along  fee  access  tuimel  toward  the  portal. 
+
+Figure  17  compares  the  measured  side-on  pressure  waveform  for  Gage  AB-5 
+in  fee  model,  scaled  up  by  fee  1 : 15-scale  factor,  to  fee  CTH  calculation  for  fee 
+same  location  in  the  full-scale  tunnel  As  shoAvn  here,  there  is  a  very  good 
+comparison  in  arrival  times  of  the  various  portions  of  fee  waveform.  The  major 
+difference  is  for  fee  second  peak  of  fee  calculation,  which  is  fee  reflection  of  fee 
+incident  wave  off  fee  rear  wall  of  fee  detonation  chamber.  This  calculated  peak 
+is  approximately  twice  the  measured  value.  It  is  postulated  feat  fee  reflecting 
+surface  is  much  stiffer  in  fee  calculational  model  than  it  was  in  fee  small-scale 
+physical  model. 
+
+A  comparison  of  three  calculated  waveforms  ~  for  side-on,  dynamic,  and 
+total  pressure  -  is  shown  in  Figure  18.  The  CTH  computer  code  calculated  the 
+side-on  pressure  waveform  directly,  but  not  fee  dynamic  pressure.  The 
+calculated  air  density  and  particle  velocity  waveforms  for  each  gage  location 
+were  used  to  calculate  fee  dynamic  pressure  waveform  using  fee  following 
+equation; 
+
+
+(1) 
+
+
+where 
+
+^dyn  ~  dynamic  pressure  component  at  each  time  increment. 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+15 
+
+
+p  =  the  air  density  component  at  each  time  increment,  and 
+u  =  the  particle  velocity  component 
+The  total  pressure  waveform  was  computed  using  the  following  relation, 
+
+
+Pt  =  P^  -  P. 
+
+
+so 
+
+
+(2) 
+
+
+where 
+
+Pt  =  the  total  pressure  component  at  each  time  increment,  and 
+
+Pjo  =  the  side-on  pressure  component. 
+
+The  calculated  waveform  comparison  shown  in  Figure  18  is  for  the  gage  location 
+in  the  full-scale  computational  model  corresponding  to  Gage  AB-7  in  the  small- 
+scale  physical  model. 
+
+A  comparison  of  the  calculated  full-scale  total  pressure  waveform  and  the 
+scaled  iq)  waveform  from  the  physical  model  is  presented  in  Figure  19.  The 
+small-scale  data  is  converted  to  frill-scale  by  multiplying  the  time  scale  by  the 
+scale  factor  (15.52).  As  shown  in  Figure  19,  the  waveforms  are  in  good 
+agreement  except  for  the  reflected  peak  value  (second  pressure  peak  at 
+^proximately  46  msec),  where  the  calculated  peak  is  more  than  twice  the 
+measured  value. 
+
+An  overpressure  waveform  comparison  at  a  full-scale  distance  of  38.3  m  from 
+the  center  of  the  explosive  charge  is  shown  in  Figure  20.  This  location 
+corresponds  to  Gage  AB-6  in  the  physical  model.  The  measured  and  calculated 
+waveforms  are  in  relatively  good  agreement.  The  measured  waveform  does  not 
+have  the  rapid  rise  time  response  seen  in  the  calculation  because  this  gage  is 
+located  behind  a  baffle  on  the  side  of  the  total  pressure  probe.  A  CONWEP 
+(Hyde  1988)  calculated  full-scale  free-field  overpressure  waveform  at  the  same 
+distance  from  the  same  charge  is  included  in  Figure  20  for  an  additional 
+comparison.  This  comparison  emphasizes  how  the  confinement  of  the 
+detonation  chamber  and  tuimel  increase  the  pressure  at  a  given  location, 
+compared  to  an  open  air  detonation. 
+
+Figure  21  compares  the  total  pressure  and  side-on  overpressure  impulse 
+waveforms  in  the  confined  space  of  the  underground  facility  to  calculated 
+(CONWEP,  Hyde  1988)  free-field  waveforms  produced  by  an  unconfined 
+explosive  source  of  the  same  yield  at  the  same  distance.  Note  the  dramatic 
+increase  in  impulse  resulting  from  confinement.  As  shown  in  Figure  21,  the 
+calculated  total  impulse  is  a  factor  of  1.5  greater  than  the  measured  side-on 
+impulse  at  this  location. 
+
+Calculated  waveforms  on  the  centerline  of  the  access  tunnel  at  52.8  m  (full- 
+scale)  from  the  center  of  the  explosive  charge  (Gage  AB-9  in  the  physical  model) 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+are  shown  in  Figure  22.  CTH  calculated  the  side-on  pressure,  air  density  and 
+particle  velocity  waveforms  at  this  position  in  the  tunnel.  The  dynamic  pressure 
+waveform  was  computed  using  Equation  1.  The  sum  of  the  side-on  and  dynamic 
+pressure  waveforms  yields  the  total  pressure  waveform  (Equation  2). 
+
+A  comparison  of  the  calculated  full-scale  total  pressure  waveform  (from 
+Figure  22)  and  the  scaled  up  measured  waveform  from  the  physical  model  (full- 
+scale  distance  of  52.8  m)  is  presented  in  Figure  23.  The  small-scale  data  is 
+converted  to  full-scale  by  multiplying  the  time  scale  by  the  scale  factor  (15.52). 
+As  shown  in  Figure  23,  the  waveforms  are  in  good  agreement.  The  calculated 
+waveform  does  not  exhibit  the  large  peak  reflection  seen  in  previous  waveform 
+comparisons. 
+
+An  overpressure  waveform  comparison  at  a  full-scale  distance  of  53.9  m  from 
+the  center  of  the  explosive  charge  is  shown  in  Figure  24.  This  location 
+corresponds  to  Gage  AB-8  in  the  physical  model.  The  measured  and  calculated 
+waveforms  are  in  relatively  good  agreement.  The  measured  waveform  does  not 
+have  the  rapid  rise  time  response  seen  in  the  calculation  because  fliis  gage  is 
+located  behind  a  baffle  on  the  side  of  the  total  pressure  probe.  A  CONWEP 
+(Hyde  1988)  calculated  full-scale  free-field  overpressure  waveform  is  included 
+in  Figure  24  for  an  additional  comparison.  This  comparison  emphasizes  how  the 
+confinement  of  the  chamber  and  tunnel  increases  the  pressure. 
+
+Figure  25  compares  the  total  airblast  impulse,  and  overpressure  impulse 
+waveforms  in  the  confined  space  of  the  underground  facility,  to  the  free-field 
+calculated  (CONWEP,  Hyde  1988)  impulse  waveform  produced  by  an  explosive 
+source  of  the  same  explosive  yield  at  the  same  distance  from  the  source.  Note 
+the  dramatic  increase  in  impulse  resulting  from  confinement.  As  shown  in 
+Figure  25,  the  peak  total  calculated  impulse  is  a  factor  of  1.7  greater  than  the 
+peak  side-on  (measured  overpressure)  impulse  at  fliis  location. 
+
+A  plot  of  peak  overpressure  versus  distance  from  the  rear  wall  of  the 
+detonation  chamber  is  shown  in  Figure  26.  Overpressures  were  calculated  on  the 
+centerline  and  side  wall  throughout  the  chamber/tunnel  facility.  The  measured 
+peak  overpressure  data  are  plotted  in  Figure  26  for  comparison.  The  calculated 
+(wall)  curve  is  a  factor  of  two  or  more  greater  than  the  measured  data.  As  was 
+shown  in  Figures  17, 18, 19, 20, 22,  and  24,  flie  greater  calculated  overpressure 
+values  are  due  to  the  reflected  (second)  peak  found  in  these  waveforms. 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+17 
+
+
+ARRIVAL  TIME,  msec 
+
+
+0 1  — I _ I _ I _ u _ I _ I _ I _ I _ 1 _ I _ I - 1 - 1 
+
+0  2  4  6  8  10  12  14 
+
+
+DISTANCE  FROM  CENTER  OF  CHARGE,  m 
+
+
+Figure  5.  Airblast  shock  front  arrival  time  versus  distance  from  the  center 
+of  the  explosive  charge,  from  airblast  effects  experiments  with 
+spherical  C-4  charges  in  small-scale  vented  “shot-gun" 
+magazines 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+PEAK  PRESSURE  -  P,  MPa 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+PEAK  PRESSURE  - 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+DISTANCE  FROM  CSVITER  OF  CHARGE  -  R,  m 
+
+
+Figure  9.  Peak  airblast  pressure  versus  distance  from  the  center  of  the 
+explosive  charge  for  a  1 .36  kg  C-4  charge  detonation,  from 
+airblast  effects  experiments  in  small-scale  vented  “shot-gun" 
+magazines.  Comparison  is  shown  between  peak  pressure  data 
+from  spherical  and  parallelepiped  (rectilinear)  charge  geometries 
+
+
+22 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+PEAK  IMPULSE  - 1,  kPa-sec 
+
+
+Figure  10.  Peak  airblast  impulse  versus  distance  from  the  center  of  the 
+
+explosive  charge  for  a  0.045  kg  spherical  C-4  charge  detonation 
+from  airblast  effects  experiments  in  small-scale  vented  “shot¬ 
+gun"  magazines 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+PEAK  IMPULSE  - 1,  kPa-sec 
+
+
+Figure  1 1 .  Peak  airblast  impulse  versus  distance  from  the  center  of  the 
+
+
+explosive  charge  for  a  0.1 1  kg  spherical  C-4  charge 
+
+
+detonation,  from  airblast  effects  experiments  in  small-scale 
+
+
+vented  "shot-gun"  magazines 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+PEAK  IMPULSE- 1,  kPa-sec 
+
+
+101 
+
+
+0.28  kg  Spherical  04  Charge 
+
+
+DISTANCE  FROM  CENTER  OF  CHARGE  -  R,  m 
+
+
+Figure  12.  Peak  airblast  impulse  versus  distance  from  the  center  of  the 
+explosive  charge  for  a  0.28  kg  spherical  C-4  charge 
+detonation,  from  airblast  effects  experiments  in  small-scale 
+vented  “shot-gun"  magazines 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+DISTANCE  FROM  CENTER  OF  CHARGE  -  R,  m 
+
+
+Figure  1 3.  Peak  airbiast  impulse  versus  distance  from  the  center  of  the 
+explosive  charge  for  a  1 .36  kg  C-4  charge  detonation,  from 
+airbiast  effects  experiments  in  small-scale  vented  “shot-gun” 
+magazines.  Comparison  is  shown  between  peak  impulse  data 
+from  spherical  and  rectangular  parallel  piped  (rectilinear)  charge 
+geometries 
+
+
+26 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Peak  Pressure  -  P,  MPa 
+
+
+Figure  1 4.  Peak  airblast  pressure  in  vent  pipe  versus  explosive 
+
+loading  density,  from  airblast  effects  experiments  in  small- 
+scale  vented  “shot-gun”  magazines  (loading  density  is  the 
+expiosive  mass  divided  by  the  total  encompassed  volume 
+to  the  measurement  point).  Open  symbols  are  for  tests  in 
+this  program  using  spherical  charges;  solid  symbols  are  for 
+rectangular  charges  used  in  the  US/ROK  program 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+27 
+
+
+30000 
+
+
+Figure  1 5.  Peak  airblast  impulse  in  vent  pipe  versus  explosive  loading 
+density  for  small-scale  “shot-gun”  magazines.  Open  symbols 
+are  for  tests  in  this  program  using  spherical  charges:  solid 
+symbols  are  for  rectangular  charges  used  in  the  US/ROK 
+program 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Pressure,  kPa  «5'  Overpressure,  kPa 
+
+
+jre  17.  Comparison  of  measured  (1:1 5-scale)  and  calculated  (CTH  full-scale)  overpressure 
+
+waveforms  on  the  side  wall  of  the  exit  tunnel  at  26.5  m  (full-scale  distance)  from  the 
+center  of  the  explosive  charge.  The  explosive  charge  was  0.28  kg  for  the  model 
+experiment  that  scaled  to  1 049  kg  in  the  full-scale  calculation 
+
+
+Figure  18.  Calculated  (CTH)  pressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  37.2  m 
+from  the  center  of  the  explosive  charge.  The  calculated  overpressure  waveform  (CTH) 
+is  compared  with  dynamic  pressure  (from  CTH-calculated  air  density  and  shock 
+velocity)  and  total  pressure  (sum  of  side-on  and  dynamic  pressure  waveforms) 
+
+
+30 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Overpressure,  kPa  ^  Total  Pressure,  kPa 
+
+
+jre  19.  Comparison  of  measured  (1 : 15-scale)  and  calculated  ICTH  derived  full-scale)  total 
+
+pressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  37.2  m  from  the  center  of 
+the  explosive  charge.  The  explosive  charge  was  0.28  kg  for  the  model  experiment  that 
+scaled  to  1 049  kg  in  the  full-scale  calculation 
+
+
+Figure  20.  Comparison  of  measured  (1:1 5-scale)  and  calculated  (CTH  and  CONWEP)  full-scale 
+overpressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  38.3  m  from  the 
+center  of  the  explosive  charge.  The  measured  waveform  was  recorded  from  a  gage 
+located  behind  a  baffle  on  the  side  of  the  total  pressure  probe 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+31 
+
+
+Figure  21 .  Airblast  impulse  waveforms  obtained  by  integrating  the  total  and  side-on  pressure 
+waveforms  presented  in  Figure  16 
+
+
+Figure  22.  Calculated  (CTH)  pressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  52.8  m 
+from  the  center  of  the  explosive  charge.  The  calculated  overpressure  waveform  (CTH) 
+is  compared  with  dynamic  pressure  (from  CTH-calculated  air  density  and  shock 
+velocity)  and  total  pressure  (sum  of  side-on  and  dynamic  pressure  waveforms) 
+
+
+32 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Overpressure,  kPa  S'  Total  Pressure,  kPa 
+
+
+ire  23.  Comparison  of  measured  (1 : 15-scale)  and  calculated  (CTH  derived  full-scale)  total 
+
+pressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  52.8  m  from  the  center  of 
+the  explosive  charge.  The  explosive  charge  was  0.28  kg  for  the  model  experiment 
+that  scaled  to  .1 049  kg  in  the  full-scale  calculation 
+
+
+Figure  24.  Comparison  of  measured  (1 : 15-scale)  and  calculated  (CTH  and  CONWEP)  full-scale 
+overpressure  waveforms  on  the  center  line  of  the  exit  tunnel  at  53.9  m  from  the 
+center  of  the  explosive  charge.  The  measured  waveform  was  recorded  from  a  gage 
+located  behind  a  baffle  on  the  side  of  the  total  pressure  probe 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+33 
+
+
+Figure  25.  Airblast  impulse  waveforms  obtained  by  integrating  the  total  and  side-on  pressure 
+waveforms  presented  in  Figure  21 
+
+
+Figure  26.  Comparison  of  peak  overpressures  along  the  surface  of  the  walld  :1 5-  and  full-scale) 
+and  center  line  (full-scale)  of  the  chamber/tunnel,  from  airblast  effects  experiments  in 
+small-scale  vented  “shot-gun”  magazines 
+
+
+34 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Table  3 
+
+Small-Scale  Chamber/Tunnel  Airblast  Experiments:  Experiment  1,  0.11-kg  Spherical  C-4  Charge 
+
+
+Table  4 
+
+Small-Scale  Chamber/Tunnel  Airblast  Experiments:  Experiment  2,  0.11-kg  Spherical  C-4  Charge 
+
+
+Table  5 
+
+Small-Scale  Chamber/Tunnel  Airblast  Experiments:  Experiment  3,  0.11-kg  Spherical  C-4  Charge 
+
+
+38 
+
+
+Chapter  4  Results  and  Discussion 
+
+
+Table  7 
+
+Small-Scale  Chamber/Tunnel  Airblast  Experiments:  Experiment  5,  1.36-kg  Spherical  C-4  Charge 
+
+
+5 
+
+
+Conclusions  and 
+Recommendations 
+
+
+Conclusions 
+
+Tunnel  airblast  effects  from  an  explosion  in  a  full-scale  underground  storage 
+chamber  were  calculated  with  the  CTH  hydrocode,  and  the  results  were  compared 
+to  measurements  obtained  from  experiments  in  a  1: 1 5-scale  model  of  the  same 
+geometry.  A  total  pressure  waveform  was  computed  using  the  CTH-  calculated 
+side-on  pressure,  air  density,  and  particle  velocity  waveforms.  Excellent 
+agreements  were  shown  when  the  calculated  results  were  compared  to  full-scale 
+conversions  of  the  model  tests  data. 
+
+Confinement  in  an  underground  fecility  dramatically  increases  the  amplitudes 
+of  pressure  and  impulse  waveforms  compared  to  those  generated  by  detonations 
+in  the  free-field.  Comparisons  show  that  the  internal  pressure  and  impulse 
+waveforms  are  orders  of  magnitude  greater  than  the  free-field  pressures  for  equal 
+yield  and  distance. 
+
+Analysis  of  the  data  indicates  that  a  1  kg/m^  increase  in  loading  density 
+produces  a  corresponding  1.7  MPa  (approximately)  increase  in  overpressure  and 
+
+7.2  MPa  increase  in  total  pressure.  Sirnilarly,  a  1  kg/m^  increase  in  loading 
+density  produces  a  corresponding  4.7  MPa-msec  increase  in  side-on  impulse  and 
+
+9.3  MPa-msec  increase  in  total  impulse.  Total  impulse  is  on  the  order  of  1.5  to 
+2.0  times  the  side-on  impulse.  These  observations  are  site  specific  and  limited  to 
+the  magazine  design  used  in  these  experiments  and  to  the  range  of  explosive  mass 
+and  loading  density  of  the  experiments. 
+
+
+Recommendations 
+
+
+These  experiments  and  corresponding  calculations  demonstrate  that  CTH  is 
+capable  of  calculating  the  internal  airblast  environment  from  an  explosion  in  a 
+simple  tunnel/chamber  system.  The  CTH  analysis  can  provide  insight  and 
+imderstanding  of  the  airblast  environment  beyond  that  allowed  by  the  Imuted  data 
+
+
+Chapter  5  Conclusions  and  Recommendations 
+
+
+41 
+
+
+from  the  small-scale  testing.  It  is  recommended  that  the  CTH  code  be  used  to 
+study  increasingly  more  complex  tunnel/chamber  systems  that  are  more 
+representative  of  actual  imdergroimd  ammunition  storage  facilities.  This  code  can 
+also  be  utilized  to  investigate  multiple  detonations  within  the  tuimel  chamber 
+systems.  Additional  small-scale  experiments  should  be  conducted  to  ensure  that 
+CTH  is  providing  accurate  results  for  these  more  complex  tunnel/chamber 
+arrangements. 
+
+
+42 
+
+
+Chapter  5  Conclusions  and  Recommendations 
+
+
+References 
+
+
+Britt,  J.  R.  and  Lumsden,  M.  G.  (1994).  “Internal  Blast  and  Thermal 
+
+Enviromnent  from  Internal  and  External  Explosions:  A  User’s  guide  for  the 
+BLASTX  Code,  Version  3.0.”  SAIC  405-94-2,  Science  Applications 
+International  Corporation,  St.  Joseph,  LA. 
+
+
+Hertel,  G.  I.,  McGaun,  J.  M.,  Petney,  S.  V.,  Silling,  S.  A.,  Tayor,  P.  A.,  and 
+Yarrington,  L.  (1993).  “CTH:  A  Software  Family  for  Multi-Dimensional 
+Shock  Physics  Analysis,”  Proceedings  of  the  19th  International  Symposium 
+on  Shock  Waves,  Vol.  1. 
+
+Hyde,  David  W.  (1988).  “User’s  Guide  for  Microcomputer  Programs 
+CONWEP  and  FUNPRO,  Applications  of  TM5-855-1,  Fundamentals  of 
+Protective  Design  for  Conventional  Weapons,”  Instruction  Report  SL-88-1, 
+U.S.  Army  Engineer  Waterways  Experiment  Station,  Vicksburg,  MS. 
+
+Joachim,  C.  E..  (1994).  “Parameter  Study  for  Underground  Ammunition 
+Storage  Magazines:  Results  of  Explosion  Tests  in  Small-Scale  Models,” 
+Twenty-Sixth  Explosives  Safety  Seminar,  Miami,  FL. 
+
+Kiimey,  Gilbert  F.,  and  Graham,  Kennedi  J.  (1985).  “Explosive  Shocks  in  Air,” 
+Springer-Verlag,  New  York,  NY. 
+
+McGaun,  J.  M.,  Thompson,  S.  L.,  and  Elrick,  M.  G.  (1990).  “CTH:  A  Three 
+Dimensional  Shock  Wave  Physics  Code,”  International  Journal  of  Impact 
+Engineering,  Vol.  10,351-360. 
+
+
+References 
+
+
+43 
+
+
+Appendix  A 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  1 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+0.11  kg  Sphericai  C-4  Charge 
+
+
+Appendix  A  Airblast  Effects  Research  Small-Scaie  Magazine  Experiment  1 
+
+
+Pressure,  psi  ^  Pressure,  psi 
+
+
+AB-1  Test  #1: 0.11kg  Spherical  C-4  Charge  TdrOOI.001 
+
+250.0  kHz  09-26-199711:28:03 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Al.  Pressure  and  impulse-time  histories,  Gage  AB-1  on  rear  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.90  m  from 
+the  center  of  the  explosive  charge.  Experiment  1. 
+
+AB-2  Test  #1:0.1 1kg  Spherical  C-4  Charge  Tdr002.001 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaM  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  A2.  Pressure  and  impulse-time  histories.  Gage  AB-2  on  side  wall  of  the 
+detonation  chamber  at  a  horizontal  distance  of  0.45  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  1. 
+
+
+A2 
+
+
+Appendix  A  Aiiblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-3  Test  #1:  0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaNI 323.061 ,  CBS=-0.0867456 
+
+
+0.8 
+
+0.4 
+
+0 
+
+-0.4 
+
+-0.8 
+
+-1.2 
+
+-1.6 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  A3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  1.35  m  from 
+the  rear  wall  of  the  detonation  chamber,  Experiment  1. 
+
+AB-5  Test  #1:  0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-26-199711:28:03 
+Cal  val»1323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  A4.  Pressure  and  impulse-time  histories.  Gage  AB-5,  on  wall  of  the  access 
+tunnel  at  a  horizontal  distance  of  2.61  m  from  rear  wall  of  detonation 
+chamber.  Experiment  1. 
+
+
+Appendix  A  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+A3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-6  Test#1:  0.11kg  Spherical  C-4  Charge  TdrOOO.OOl 
+
+250.0  kHz  09-26-199711:28:03 
+
+
+Time,  msec 
+
+
+Figure  AS.  Pressure  and  impulse-time  histories,  Gage  A-6  in  baffled  chamber  i 
+side  of  probe  mount  at  a  horizontal  distance  of  3.37  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  1. 
+
+AB-7  Test  #1:  0.11kg  Spherical  C-4  Charge  Tdr007.001 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaNI 323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+Figure  A6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+mount  at  a  horizontal  distance  of  3.30m  from  the  rear  wall  of  the 
+detonation  chamber.  Experiment  1. 
+
+
+A4 
+
+
+Appendix  A  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-8  Test  #1:0.1 1kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-26-199711:28:03 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+A7.  Pressure  and  impulse-time  histories,  Gage  AB-8  in  baffled 
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+4.37  m  from  the  rear  w^l  of  the  detonation  chamber, 
+
+AB-9  Test#1:  0.11kg  Spherical  C-4  Charge  TdrOOO.OOl 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaN1323.061,  CBS»-0.0867456 
+
+
+Time,  msec 
+
+Figure  A8.  Total  pressure  and  impulse-time  histories.  Gage  AB-9  on  probe 
+mount  at  a  horizontal  distance  of  4.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  1. 
+
+
+Appendix  A  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+A5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-10  Test #1:  0.11kg  Spherical  C-4  Charge  TdrOIO.001 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+Figure  A9.  Pressure  and  impulse-time  histories,  Gage  AB-10  on  wall  of 
+access  tunnel  at  a  horizontal  distance  of  5.30  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  1. 
+
+AB-1 1  Test  #1 :  0.1 1  kg  Spherical  C-4  Charge  TdrO1 1 .001 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaN1323.061,  CBSs-0.0867456 
+
+
+Figure  AlO.  Pressure  and  impulse-time  histories.  Gage  AB-11  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  1. 
+
+
+A6 
+
+
+Appendix  A  Aitblast  Effects  Research  Small-Scale  I\/Iaga2ine  Experiment  1 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-12  Test  #1:0.1 1kg  Spherical  C-4  Charge  Tdr012.001 
+250.0  kHz  09-26-199711:28:03 
+Cal  val=1 323.061 ,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  All.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-12  at 
+the  surface  of  the  ground  at  a  horizontal  distance  of  1.80  m 
+from  the  portal,  Experiment  1. 
+
+
+AB-13  Test#1:  0.11kg  Spherical  C-4  Charge  TdrOIS.OOl 
+250.0  kHz  09-26-1997  11:28:03 
+Cal  val=1 323.061 ,  CBS=-0.0867456 
+
+
+Figure  A12.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-13  on 
+
+the  surface  ofthe  ground  at  a  horizontal  distance  of  3.00  m 
+from  the  portal.  Experiment  1. 
+
+
+Appendix  A  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+A7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-15  Test#1:  0.11kg  Spherical  C-4  Charge  TdiDIS.OOl 
+
+250.0  kHz  09-26-199711:28:03 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  A13.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-15  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  4.80  m  from  the 
+portal,  Experiment  1. 
+
+
+AB-17  Test  #1:  0.11kg  Spherical  C-4  Charge  Tdr017.001 
+250.0  kHz  09-26-199711:28:03 
+Cal  vaN1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  A14.  Pressure  and  impulse-time  histories,  fleld-field  Gage  AB-17  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  8.00  m  from 
+the  portal.  Experiment  1. 
+
+
+A8 
+
+
+Appendix  A  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  1 
+
+
+Impulse,  psi-sec  impulse,  psi-sec 
+
+
+Appendix  B 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  2 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+0.11  kg  Spherical  C-4  Charge 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+B1 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-1  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOOI.001 
+250.0  kHz  09-26-1997 12:39:55 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  Bl. 
+
+
+Pressure  and  impulse-time  histories,  Gage  AB-1  on  rear  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.90  m  from 
+
+
+the  center  of  the  explosive  charge.  Experiment  2. 
+
+
+AB-2  Test  #2:  0.11kg  Spherical  C-4  Charge  Tdr002.001 
+250.0  kHz  09-26-1997  12:39:55 
+Cal  vaNI  323.061,  CBS=;-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  B2.  Pressure  and  impulse-time  histories.  Gage  AB-2  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.45  m  from 
+the  rear  wall  of  the  detonation  chamber.  Experiment  2. 
+
+
+B2 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-3  Test  #2:  0.11kg  Spherical  M  Charge  TdrOOS.OOl 
+250.0  kHz  09-26-1997  12:39:55 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+gure  B3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  the  side  wall 
+of  the  detonation  chamber  at  a  horizontal  distance  of  1.35  m 
+from  the  rear  wall  of  the  detonation  chamber,  Experiment  2. 
+
+
+AB-5  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+
+250.0  kHz  09-26-199712:39:55 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  B4.  Pressure  and  Impulse-time  histories.  Gage  AB-5  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  2.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  2. 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+B3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-6  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOOO.OOl 
+
+250.0  kHz  09-26-1997 12:39:55 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+B5.  Pressure  and  impulse-time  histories,  Gage  AB-6  in  baffled 
+chamber  on  the  side  of  probe  mount  at  horizontal  distance  of 
+3.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  2. 
+
+AB-7  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOOT.OOl 
+250.0  kHz  09-26-1997 12:39:55 
+Cal  vaM  323.061,  CBS~-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  B6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+mount  at  horizontal  distance  of  3.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  2. 
+
+
+B4 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-8  Test#2: 0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+
+250.0  kHz  09-26-1997 12:39:55 
+
+
+.60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+gure  B7.,  Pressure  and  impulse-time  histories,  Gage  AB-8  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+4.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  2. 
+
+
+AB-9  Test#2:  0.11kg  Spherical  C-4  Charge  Tdr009.001 
+
+250.0  kHz  09-26-1997 12:39:55 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  B8.  Total  pressure  and  impulse-time  histories.  Gage  AB-9  on  probe 
+mount  at  a  horizontal  distance  of  4.30  m  from  the  rear  wall  of  the 
+detonation  chamber.  Experiment  2. 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+B5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-10  Test #2:  0.11kg  Spherical  C-4  Charge  TdrOIO.001 
+250.0  kHz  09>26-1997 12:39:55 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+B9.  Pressure  and  impulse-time  histories,  Gage  AB-10  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  5.30  m  from  the  rear 
+wall  of  the  detonation  chamber,  Experiment  2. 
+
+AB-1 1  Test  #2: 0.1 1  kg  Spherical  C-4  Charge  TdrO1 1 .001 
+250.0  kHz  09-26-1997  12:39:55 
+Cal  va|s1323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+Figure  BIO.  Pressure  and  impulse-time  histories.  Gage  AB-11  on  the  wall  of 
+the  access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the 
+rear  wall  of  the  detonation  chamber.  Experiment  2. 
+
+
+B6 
+
+
+Appendix  B  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  ;3i  Pressure,  psi 
+
+
+AB-12  Test  #2:  0.11kg  Spherical  C-4  Charge  Tdr012.001 
+
+250.0  kHz  09-26-1997  12:39:55 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Bll.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-12  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  1.80  m 
+from  the  portal,  Experiment  2. 
+
+
+AB-13  Test#2:  0.11kg  Spherical  C-4  Charge  Tdr013.001 
+250.0  kHz  09-26-1997  12:39:55 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Figure  B12.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-13  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  3.00  m 
+from  the  portal.  Experiment  2. 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Maga2ine  Experiment  2 
+
+
+B7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-15  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOIS.OOl 
+
+250.0  kHz  09-26-1997  12:39:55 
+Cal  vaN:1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  B13.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-15  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  4.80  m  from  the 
+portal.  Experiment  2. 
+
+
+AB-17  Test  #2:  0.11kg  Spherical  C-4  Charge  TdrOIT.OOl 
+
+250.0  kHz  09-26-1997  12:39:55 
+Cal  val=1323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  B14.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-17  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  8.00  m  from  the 
+portal.  Experiment  2. 
+
+
+B8 
+
+
+Appendix  B  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  2 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Appendix  C 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  3 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+0.11  kg  Spherical  C-4  Charge 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+C1 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-1  Test#3: 0.11kg  Spherical  C-4  Charge  TdrOOI.001 
+250.0  kHz  09-26-1997 14:43:52 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Cl.  Pressure  and  impulsetime  histories,  Gage  AB-1  on  the  rear  wall 
+of  the  detonation  chamber  at  a  horizontal  distance  of  0.90  m 
+from  the  center  of  the  explosive  chaise.  Experiment  3. 
+
+
+AB-2  Test  #3:  0.1 1kg  Spherical  C'4  Charge  Tdr002.001 
+250.0  kHz  09-26-1997  14:43:52 
+Cal  vaM  323.061,  CBSs4).0867456 
+
+
+Time,  msec 
+
+
+Figure  C2.  Pressure  and  impulsetime  histories,  Gage  AB-2  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.45  m  from 
+the  rear  wail  of  the  detonation  chamber.  Experiment  3. 
+
+
+C2 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-3  Test  #3:  0.1 1kg  Spherical  C-4  Charge  Tdr003.001 
+
+250.0  kHz  09-26-1997  14:43:52 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+Figure  C3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  the  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  1.35  m  from  the 
+rear  wall  of  the  detonation  chamber,  Experiment  3. 
+
+AB-5  Test#3:  0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+
+250.0  kHz  09-26-1997  14:43:52 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+Figure  C4.  Pressure  and  impulse-time  histories.  Gage  AB-5  on  the  wall  of  the 
+
+access  tunnel  at  a  horizontal  distance  of  2.61  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  3. 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+C3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-6  Test#3:  0.11kg  Spherical  C-4  Charge  TdrOOO.OOl 
+250.0  kHz  09-26-1997  14:43:52 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+C5.  Pressure  and  impulse-time  histories,  Gage  AB-6  in  a  baffled 
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+3.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  3. 
+
+AB-7  Test#3:  0.11kg  Spherical  C-4  Charge  Tdr007.001 
+
+250.0  kHz  09-26-1997 14:43:52 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Figure  C6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+mount  at  a  horizontal  distance  of  3.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  3. 
+
+
+C4 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-8  Test#3:  0.11kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-26-1997  14:43:52 
+Cal  vaNI  323.061,  CBS=-C.0867456 
+
+
+Figure  Cl.  Pressure  and  impulse-time  histories,  Gage  AB-8  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+4.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  3. 
+
+AB-9  Test  #3: 0.11kg  Spherical  C-4  Charge  TdrOOO.OOl 
+250.0  kHz  09-26-199714:43:52 
+Cal  vai=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  C8.  Total  pressure  and  impulse-time  histories.  Gage  AB-9  on  probe 
+mount  at  horizontal  distance  of  4.30  m  from  the  rear  wall  of  the 
+detonation  chamber.  Experiment  3. 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+C5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-10  Test  #3:  0.11kg  Spherical  Charge  TdrOIO.001 
+250.0  kHz  09-26-1997  14:43:52 
+Cai  val=1 323.061,  CBS=-0.0867456 
+
+
+0.75 
+0.6 
+0.45 
+0.3 
+0.15 
+0 
+
+-0.15 
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+
+Time,  msec 
+
+
+Figure  C9.  Pressure  and  impulse-time  histories,  Gage  AB-10  on  wall  of 
+access  tunnel  at  a  horizontal  distance  of  5.30  m  from  ther  ear 
+wall  of  the  detonation  chamber.  Experiment  3. 
+
+
+AB-1 1  Test  #3:  0.1 1  kg  Spherical  C-4  Charge  TdrO1 1 .001 
+250.0  kHz  09-26-1997  14:43:52 
+Cal  vaNI  323.061,  CBSs-0.0867456 
+
+
+Figure  CIO.  Pressure  and  impulse-time  histories.  Gage  AB-11  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  3. 
+
+
+C6 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB<12  Test#3:  0.11kg  Spherical  C-4  Charge  Tdr012.001 
+
+250.0  kHz  09-26-1997  14:43:52 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+gure  Cll.  Pressure  and  impulse-time  histories,  free-fleld  Gage  AB-12  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  1.80  m  from  the 
+portal,  Experiment  3. 
+
+
+AB-13  Test#3: 0.11kg  Spherical  C-4  Charge  Tdr013.001 
+
+250.0  kHz  09-26-1997 14:43:52 
+
+
+-60  0  60  . 120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  C12.  Pressure  and  impulse-time  histories,  free-fleld  Gage  AB-13  on 
+surface  of  the  ground  at  a  horizontal  distance  of  3.00  m  from 
+the  portal.  Experiment  3. 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+C7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  jg  Pressure,  psi 
+
+
+AB-15  Test  #3: 0.11kg  Spherical  C-4  Charge  TdrOI 5.001 
+250.0  kHz  09-26-1997  14:43:52 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+0.0075 
+0.006 
+0.0045 
+0.003 
+0.0015 
+0 
+
+-0.0015 
+
+-60  0  60  120  180  240  300  360  420  460  540 
+
+Time,  msec 
+
+
+1 
+
+— tf 
+
+v 
+
+\y 
+
+A 
+
+f  * 
+
+gure  C13.  Pressure  and  impulse-time  histories,  free-fleld  Gage  AB-15  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  4.80  m 
+from  the  portal,  Experiment  3 
+
+AB-17  Test  #3:  0.11kg  Spherical  C-4  Charge  Tdr017.001 
+
+250.0  kHz  09-26-1997  14:43:52 
+Cal  val=1323.061,  CBSs4>.0867456 
+
+
+0.0032 
+
+0.0024 
+
+0.0016 
+
+0.0008 
+
+0 
+
+-0.0008 
+
+-0.0016 
+
+
+-60 
+
+
+60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  C14.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-17  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  8.00  m  from  the 
+portal.  Experiment  3. 
+
+
+Appendix  C  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Appendix  D 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  4 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+0.28  kg  Sphericai  C-4  Charge 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+D1 
+
+
+Pressure,  pst  g  Pressure,  psi 
+
+
+AB-1  Test #4: 0.28kg  Spherical  0-4  Charge  TdrOOI.001 
+
+250.0  kHz  09-29-199711:12:44 
+Cal  vai=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Dl.  Pressure  and  impulse-time  histories,  Gage  AB-1  on  rear  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.90  m  from 
+the  center  of  the  explosive  charge.  Experiment  4. 
+
+AB-2  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr002.001 
+250.0  kHz  09-29-199711:12:44 
+Cal  valsl 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Figure  D2.  Pressure  and  impulse-time  histories.  Gage  AB-2  on  side  wall  fo 
+the  detonation  chamber  at  a  horizontal  distance  of  0.45  m  from 
+the  rear  wall  of  the  detonation  chamber.  Experiment  4 
+
+
+D2 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+Impulse,  psl-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-3  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr003.001 
+
+250.0  kHz  09-29-199711:12:44 
+Cal  val=1 323.061,  CBS=:-0.0867456 
+
+
+.60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+D3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  1.35  m  from 
+the  rear  wall  of  the  detonation  chamber,  Experiment  4. 
+
+
+AB-5  Test  #4: 0.28kg  Spherical  C-4  Charge  TdrOOS.OOl 
+
+250.0  kHz  09-29-199711:12:44 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  D4.  Pressure  and  impulse-time  histories.  Gage  AB-5  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  2.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  4. 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+D3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-6  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr006.001 
+250.0  kHz  09-29-199711:12:44 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+D5.  Pressure  and  impulse-time  histories,  Gage  AB-6  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+3.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  4. 
+
+AB-7  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr007.001 
+250.0  kHz  09-29-1997 11:12:44 
+Cal  val=1323.061,  CBSs4).0867456 
+
+
+Time,  msec 
+
+Figure  D6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+mount  at  a  horizontal  distance  of  3.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  4. 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+M 
+
+a 
+
+2 
+
+3 
+
+W 
+
+10 
+
+£ 
+
+0. 
+
+
+AB-8  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr008.001 
+250.0  kHz  09-29-199711:12:44 
+Cal  vaNI  323.061 ,  CBS=-0.0867456 
+
+
+Figure  D7.  Pressure  and  impulse-time  histories,  AB-8  in  baffled  chamber  on 
+the  side  of  the  probe  mount  at  a  horizontal  distance  of  4.37  m 
+from  the  rear  wall  of  the  detonation  chamber,  Experiment  4. 
+
+AB-9  Test#4:  0.28kg  Spherical  C-4  Charge  TdrOOO.OOl 
+250.0  kHz  09-29-1997  11:12:44 
+Cal  val3l323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  D8.  Total  pressure  and  impulse-time  histories.  Gage  AB-9  on  probe 
+mount  at  a  horizontal  distance  of  4.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  4. 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+D5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-10  Test #4:  0.28kg  Spherical  C-4  Charge  TdrOIO.001 
+250.0  kHz  09-29-1 997 1 1 :1 2:44 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+1.25 
+1 
+
+0.75 
+0.5 
+0.25 
+0 
+
+-0.25 
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  D9.  Pressure  and  impulse-time  histories,  Gage  AB-10  on  wall  of 
+access  tunnel  at  a  horizontal  distance  of  5.30  m  from  the  rear 
+wall  of  the  detonation  chamber,  Experiment  4. 
+
+
+AB-11  Test  #4:  0.28kg  Spherical  C-4  Charge  TdrO1 1.001 
+250.0  kHz  09-29-199711:12:44 
+Cal  vaNI  323.061 ,  CBSs-0.0867456 
+
+
+-60 
+
+
+60  120  180  240  300 
+
+Time,  msec 
+
+
+360 
+
+
+420 
+
+
+480 
+
+
+0.75 
+
+0.6 
+
+0.45 
+
+0.3 
+
+0.15 
+
+0 
+
+
+-0.15 
+
+
+540 
+
+
+Figure  DIO.  Pressure  and  impulse-time  histories.  Gage  AB-11  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  4. 
+
+
+D6 
+
+
+Appendix  D  Aittlast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-12  Test  #4:  0.28kg  Spherical  C-4  Charge  TdrOI  2.001 
+
+250.0  kHz  09-29-199711:12:44 
+
+
+^  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+gure  Dll.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-12  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  1.80  m 
+from  the  portal,  Experiment  4. 
+
+
+AB-13  Test  #4:  0.28kg  Spherical  C-4  Charge  TdrOI  3.001 
+
+250.0  kHz  09-29-199711:12:44 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+Figure  D12.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-13  on 
+
+the  surface  of  the  ground  at  a  horizontal  distance  of  3.00  m  from 
+the  portal.  Experiment  4 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+D7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-15  Test  #4:  0.28kg  Spherical  C-4  Charge  Tdr01 5.001 
+250.0  kHz  09-29-1997  11:12:44 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  D13.  Pressure  and  impulse*time  histories,  free-fleld  Gage  AB-15  on 
+
+surface  of  the  ground  at  a  horizontal  distance  of  4.80  m  from  the 
+portal,  Experiment  4 
+
+
+AB-17  Test  #4:  0.28kg  Spherical  C-4  Charge  TdrOI  7.001 
+250.0  kHz  09-29-1997 11:12:44 
+Cal  val=1323.061,  CBSs4).0867456 
+
+
+Time,  msec 
+
+
+Figure  D14.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-17  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  8.00  m  from  the 
+portal.  Experiment  4. 
+
+
+D8 
+
+
+Appendix  D  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  4 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Appendix  E 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  5 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+1.36  kg  Sphericai  C-4  Charge 
+
+
+Appendix  E  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+El 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-1  Test #5: 1.36kg  Spherical  C-4  Charge  TdrOOI.001 
+250.0  kHz  09-29-1 997 1 2:1 2:07 
+Cal  val^l  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  £1.  Pressure  and  impulse-time  histories,  Gage  AB-1  on  rear  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.90  m  from 
+the  center  of  the  explosive  charge.  Experiment  5. 
+
+
+AB-2  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr002.001 
+250.0  kHz  09-29-1997 12:12:07 
+Cal  vaNI  323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  E2.  Pressure  and  impulse-time  histories.  Gage  AB-2  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.45  m  from 
+the  rear  wall  of  the  detonation  chamber.  Experiment  5. 
+
+
+E2 
+
+
+Appendix  E  Aiiblast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-3  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr003.001 
+250.0  kHz  09-29-1997 12:12:07 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  E3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  1.35  m  from 
+the  rear  wall  of  the  detonation  chamber.  Experiment  5. 
+
+
+AB-5  Test  #5: 1.36kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-29-199712:12:07 
+Cal  vals1323.061,  CBSb.0.0867456 
+
+
+Figure  E4.  Pressure  and  impulse-time  histories.  Gage  AB-5  on  the  wall  of 
+the  access  tunnel  at  a  horizontal  distance  of  2.61  m  from  the 
+rear  wall  of  the  detonation  chamber.  Experiment  5. 
+
+
+Appendix  E  Aiitlast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+E3 
+
+
+Impulse,  psi-sec  impulse,  psi-sec 
+
+
+Pressure,  psi  ;g  Pressure,  psi 
+
+
+AB-6  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr006.001 
+
+250.0  kHz  09-29-1 997  1 2:1 2:07 
+Cat  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+£5.  Pressure  and  impulse-time  histories,  Gage  AB-6  in  baffled 
+
+chamber  on  side  of  the  probe  mount  at  a  horizontal  distance  of 
+3.37  m  from  the  rear  of  the  detonation  chamber,  Experiment  5. 
+
+AB-7  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr007.001 
+250.0  kHz  09-29-1997 12:12:07 
+Cal  va|s1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Figure  E6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+mount  at  a  horizontal  distance  of  3.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  5. 
+
+
+E4 
+
+
+Appendix  E  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-8  Test  #5: 1.36kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-29-1 997 1 2:1 2:07 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+E7.  Pressure  and  impulse-time  histories,  Gage  AB-8  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+4.37  m  from  the  rear  wall  of  the  detonation  chamber, 
+Experiment  5. 
+
+AB.9  Test  #5: 1.36kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-29-1997  12:12:07 
+Cal  vak=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Figure  E8.  Total  pressure  and  impulse-time  histories,  Gage  AB-9  on  probe 
+mount  at  a  horizontal  distance  of  4.30  m  from  the  rear  of  the 
+detonation  chamber.  Experiment  5 
+
+
+Appendix  E  Aitblast  Effects  Research  Small-Scale  Magazine  Ejqaeriment  5 
+
+
+E5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  IS  Pressure,  psi 
+
+
+AB-11  Test#5: 1.36kg  Spherical  C-4  Charge  TdrO1 1.001 
+250.0  kHz  09>29-1 997 12:12:07 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  £9.  Pressure  and  impulse-time  histories,  Gage  AB-11  on  wall  of  the 
+
+
+access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the  rear 
+
+
+wall  of  the  detonation  chamber.  Experiment  5. 
+
+
+AB-12  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr012.001 
+250.0  kHz  09-29-1 997 1 2:1 2:07 
+Cal  val»1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  £10.  Pressure  and  impulse-time  histories,  free-Held  Gage  AB-12  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  1.80m 
+from  the  portal,  Experiment  5. 
+
+
+E6 
+
+
+Appendix  E  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+Impulse,  psi-sec  Impulse,  psl-sec 
+
+
+AB-13  Test  #5: 1.36kg  spherical  C-4  Charge  Tdr013.001 
+
+250.0  kHz  09-29-1997  12:12:07 
+Cal  val=1323.061,  CBS=-0.0867456 
+
+
+Figure  Ell.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-13  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  3.00  m  from  the 
+portal,  Experiment  5. 
+
+
+AB-15  Test  #5: 1.36kg  Spherical  C-4  Charge  TdrOIS.OOl 
+250.0  kHz  09-29-1 997 1 2:1 2:07 
+Cal  vaN1323.061,  CBS--0.0867456 
+
+
+Figure  E12.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-15  on 
+
+the  surface  of  the  ground  at  a  horizontal  distance  of  4.80  m  from 
+the  portal.  Experiment  5. 
+
+
+Appendix  E  Airblast  Effects  Research  Small-Scale  Magazine  E>qjeriment  5 
+
+
+E7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-17  Test  #5: 1.36kg  Spherical  C-4  Charge  Tdr017.001 
+250.0  kHz  09-29-1997  12:12:07 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  £13.  Pressure  and  impulse-time  histories,  free-fleld  Gage  AB-17  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  8.00  m 
+from  the  portal,  Experiment  5. 
+
+
+E8 
+
+
+Appendix  E  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  5 
+
+
+Impulse,  psi-sec 
+
+
+Appendix  F 
+
+Airblast  Effects  Research 
+Small-Scale  Magazine 
+Experiment  6 
+
+
+Pressure-Time  Histories  from  the  Detonation  of 
+0.045  kg  Spherical  C-4  Charge 
+
+
+Appendix  F  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+F1 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-1  Test#6:  0.045kg  Spherical  C-4  Charge  Tdr001.001 
+250.0  kHz  09-29-1997 14:18:54 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+FI.  Pressure  and  impulse-time  histories,  Gage  AB-1  on  the  rear  wall 
+of  the  detonation  chamber  at  a  horizontal  distance  of  0.90  m 
+from  the  center  of  the  explosive  charge,  Experiment  6. 
+
+
+AB-2  Test  #6:  0.045kg  Spherical  C-4  Charge  Tdr002.001 
+250.0  kHz  09-29-1997 14:18:54 
+Cal  valsl  323.061,  CBSs.0.0867456 
+
+
+Time,  msec 
+
+Figure  F2.  Pressure  and  impulse-time  histories.  Gage  AB-2  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  0.45  m  from 
+the  rear  wall  of  the  detonation  chamber.  Experiment  6. 
+
+
+F2 
+
+
+Appendix  F  Aiiblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  g  Pressure,  psi 
+
+
+AB-3  Test  #6: 0.045kg  Spherical  C-4  Charge  Tdr003.001 
+250.0  kHz  09-29-199714:18:54 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+gure  F3.  Pressure  and  impulse-time  histories,  Gage  AB-3  on  side  wall  of 
+the  detonation  chamber  at  a  horizontal  distance  of  1.35  m  from 
+the  rear  wall  of  the  detonation  chamber,  Experiment  6 
+
+
+AB-5  Test  #6:  0.045kg  Spherical  C-4  Charge  Tdr005.001 
+
+250.0  kHz  09-29-199714:18:54 
+Cal  vaNI  323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  F4.  Pressure  and  Impulse-time  histories.  Gage  AB-5  on  wall  of  the 
+access  tunnel  at  a  horizontal  distance  of  2.61  m  from  the  rear 
+wall  of  the  detonation  chamber.  Experiment  6. 
+
+
+Appendix  F  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+F3 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-6  Test  #6:  0.045kg  Spherical  C-4  Charge  TdrOOO.OOl 
+250.0  kHz  09-29-1997 14:18:54 
+Cal  vaNI 323.061,  CBS=-0.0867456 
+
+
+Figure  F5.  Pressure  and  impulse-time  histories.  Gage  AB-6  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+3.37  m  from  the  rear  w^l  of  the  detonation  chamber, 
+Experiment  6. 
+
+AB-7  Test  #6:  0.04Skg  Spherical  C-4  Charge  TdrOOT.OOl 
+250.0  kHz  09-29-1997  14:18:54 
+Cal  vaNI  323.061,  CBS=-0.0867456 
+
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+
+Figure  F6.  Total  pressure  and  impulse-time  histories.  Gage  AB-7  on  probe 
+
+mount  at  horizontal  distance  of  3.30  m  from  rear  wall  of  detonation 
+chamber.  Experiment  6. 
+
+
+Appendix  F  Aitblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-8  Test  #6:  0.045kg  Spherical  C-4  Charge  TdrOOS.OOl 
+250.0  kHz  09-29-1997 14:18:54 
+Cal  val=1 323.061 ,  CBS=-0.0867456 
+
+
+Figure  FT.  Pressure  aud  impulse-time  histories,  Gage  AB-8  in  baffled 
+
+chamber  on  the  side  of  probe  mount  at  a  horizontal  distance  of 
+4.37  m  from  the  rear  of  the  detonation  chamber,  Experiment  6. 
+
+
+AB-9  Test  #6: 0.045kg  Spherical  C-4  Charge  Tdr009.001 
+250.0  kHz  09-29-199714:18:54 
+Cal  vaNI  323.061,  CBSs-0.0867456 
+
+
+-60 
+
+
+60  120  180  240  300 
+
+Time,  msec 
+
+
+360 
+
+
+420 
+
+
+480 
+
+
+0.5 
+
+0.4 
+
+0.3 
+
+0.2 
+
+0.1 
+
+0 
+
+
+-0.1 
+
+
+540 
+
+
+Figure  F8.  Total  pressure  and  impulse-time  histories.  Gage  AB-9  on  probe 
+mount  at  a  horizontal  distance  of  4.30  m  from  the  rear  wall  of 
+the  detonation  chamber.  Experiment  6. 
+
+
+Appendix  F  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+F5 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+AB-10  Test #6:  0.045kg  Spherical  C-4  Charge  TdrOIO.001 
+250.0  kHz  09-29-199714:18:54 
+Cal  val=1 323.061,  CBS=-0.0867456 
+
+0.25 
+0.2 
+0.15 
+0.1 
+0.05 
+0 
+
+-0.05 
+
+-60  0  60  120  180  240  300  360  420  480  540 
+
+Time,  msec 
+
+Figure  F9.  Pressure  and  impulse-time  histories,  Gage  AB-10  on  wall  of  access 
+tunnel  at  a  horizontal  distance  of  5.3  m  from  rear  of  the  detonation 
+chamber.  Experiment  6. 
+
+AB-11  Test  #6:  0.045kg  Spherical  C-4  Charge  TdrO1 1.001 
+250.0  kHz  09-29-199714:18:54 
+Cal  vaNI 323.061,  CBSs-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  FIO.  Pressure  and  impulse-time  histories.  Gage  AB-11  on  wall  of  the 
+
+access  tunnel  at  a  horizontal  distance  of  5.61  m  from  the  rear  wall  of 
+the  detonation  chamber,  Experiment  6. 
+
+
+F6 
+
+
+Appendix  F  Aiitlast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  Pressure,  psi 
+
+
+AB-12  Test  #6:  0.045kg  Spherical  C-4  Charge  TdrOI 2.001 
+250.0  kHz  09-29-1997 14:18:54 
+Cal  vaN1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+Fll.  Pressure  and  impulse-time  histories,  free-field  Gage  AB-12  on 
+the  surface  of  the  ground  at  a  horizontal  distance  of  1.80  m  from 
+the  portal,  Experiment  6. 
+
+
+AB-13  Test  #6:  0.045kg  Spherical  C-4  Charge  Tdr013.001 
+250.0  kHz  09-29-1997  14:18:54 
+Cal  vaNI 323.061,  CBS»-0.0867456 
+
+
+Time,  msec 
+
+Figure  Fll.  Pressure  and  impulse-time  histories,  free-field  Gages  AB-13  on 
+surface  of  the  ground  at  a  horizontal  distance  of  3.00  m  from  the 
+portal.  Experiment  6. 
+
+
+Appendix  F  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+F7 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+Pressure,  psi  hg  Pressure,  psi 
+
+
+AB-15  Test  #6:  0.045kg  Spherical  C-4  Charge  TdrOIS.OOl 
+
+250.0  kHz  09-29-1997 14:18:54 
+Cal  vai=1323.061,  CBS=-0.0867456 
+
+
+Time,  msec 
+
+
+Pressure  and  impulse-time  histories,  free-field  Gage  AB-15  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  4.80  m  from  the 
+portal,  Experiment  6. 
+
+
+AB-17  Test  #6:  0.045kg  Spherical  C-4  Charge  Tdr017.001 
+250.0  kHz  09-29-1997  14:18:54 
+Cal  vaN1323.061,  CBSb-0.0867456 
+
+
+Time,  msec 
+
+
+Figure  F14.  Pressure  and  impulse-time  histories,  free-fleld  Gage  AB-17  on  the 
+surface  of  the  ground  at  a  horizontal  distance  of  8.00  m  from  the 
+portal.  Experiment  6. 
+
+
+F8 
+
+
+Appendix  F  Airblast  Effects  Research  Small-Scale  Magazine  Experiment  6 
+
+
+Impulse,  psi-sec  Impulse,  psi-sec 
+
+
+REPORT  DOCUMENTATION  PAGE 
+
+Form  Approved 
+
+0MB  No.  0704-0188 
+
+Public  reporting  burden  for  this  collection  of  information  is  estimated  to  average  1  hour  per  response,  including  the  time  for  reviewing  instructions,  searching  existing  data  sources,  gathering  and  maintaining 
+the  data  needed,  and  completing  and  reviewing  the  collection  of  information.  Send  comments  regarding  this  burden  estimate  or  any  other  aspect  of  this  collection  of  information,  including  suggestions 
+for  reducing  this  burden,  to  Washington  Headquarters  Services,  Directorate  for  Information  Operations  and  Reports,  1215  Jefferson  Davis  Highway,  Suite  1204,  Arlington,  VA  22202-4302,  and  to  the 
+Office  of  Management  and  Budget,  Paperwork  Reduction  Project  (0704-0188),  Washington,  DC  20503. 
+
+1.  AGENCY  USE  ONLY  ^Leave  Wan/9  2.  REPORT  DATE  3.  REPORT  TYPE  AND  DATES  COVERED 
+
+August  1999  Final  report 
+
+4.  TITLE  AND  SUBTITLE 
+
+Airblast  Effects  Research: 
+
+Small-Scale  Experiments  and  Calculations 
+
+5.  FUNDING  NUMBERS 
+
+6.  AUTHOR(S) 
+
+Charles  E.  Joachim,  Gordon  W.  McMahon,  Christo  V.  Lunderman, 
+
+Sharon  B.  Gamer 
+
+7.  PERFORMING  ORGANIZATION  NAME(S)  AND  ADDRESS(ES) 
+
+U.S.  Army  Engineer  Waterways  Experiment  Station 
+
+3909  Halls  Ferry  Road 
+
+Vicksburg,  MS  39180-6199 
+
+8.  PERFORMING  ORGANIZATION 
+
+REPORT  NUMBER 
+
+Technical  Report  SL-99-5 
+
+9.  SPONSORING/MONITORING  AGENCY  NAME(S)  AND  ADDRESS(ES} 
+
+Army  Materiel  Command 
+
+Special  Projects  Support  Activity 
+
+Fort  Belvoir,  Virginia  22060 
+
+10.  SPONSORING/MONITORING 
+
+AGENCY  REPORT  NUMBER 
+
+1 11 .  SUPPLEMENTARY  NOTES 
+
+Available  from  National  Technical  Information  Service,  5285  Port  Royal  Road,  Springfield,  VA  22161 . 
+
+12a.  DISTRIBUTION/AVAILABILITY  STATEMENT 
+
+Approved  for  public  release;  distribution  is  unlimited. 
+
+12b.  DISTRIBUTION  CODE 
+
+13.  ABSTRACT  (Maximum  200  words) 
+
+A  series  of  1: 15-scale  model  experiments  were  conducted  to  investigate  the  effects  of  loading  density  on  the  dynamic 
+airblast  flow  parameters  produced  by  spherical  charge  detonations  in  an  underground  ammunition  storage  magazine  (shotgun 
+design).  Chamber  loading  densities  ranged  from  0.4  to  5.0  kg/cubic  meter  (TNT  Equivalent).  Total  pressure  measurements 
+were  made  on  the  center  line  of  the  model  access  tunnel  using  a  miniaturized,  probe-type,  pressure  mount.  Side-on  and  total 
+pressure  measurements  provide  the  data  required  to  quantify  the  pressure  regime  at  these  locations  within  the  model.  The 
+data  also  provide  an  estimate  of  the  dynamic  flow  regime.  Calculations  for  a  full-scale  magazine  were  performed  using  the 
+
+CTH  hydrocode. 
+
+Comparisons  of  the  CTH  calculated  full-scale  pressure  waveforms  with  the  scaled-up  recorded  waveforms  are  excellent. 
+Detonations  in  an  underground  magazine  are  confined  so  that  the  blast  wave  follows  a  restricted  flow  path  to  the  portal. 
+Comparisons  of  the  measured  and  calculated  pressures  show  that  this  confinement  drastically  increases  the  pressures  of  the 
+blast  wave  by  an  order  of  magnitude  or  more  above  that  produced  in  the  free  field  by  the  same  explosion  source. 
+
+14.  SUBJECT  TERMS 
+
+Airblast  impulse  Overpressure 
+
+Airblast  total  pressure  Underground  magazine 
+
+CTH  hydrocode  calculations 
+
+15.  NUMBER  OF  PAGES 
+
+99 
+
+16.  PRICE  CODE 
+
+17.  SECURITY  CLASSIFICATION 
+OF  REPORT 
+
+UNCLASSIFIED 
+
+18.  SECURITY  CLASSIFICATION 
+OF  THIS  PAGE 
+
+UNCLASSIFIED 
+
+19.  SECURITY  CLASSIFICATION 
+OF  ABSTRACT 
+
+20.  LIMITATION  OF  ABSTRACT 
+
+NSN  7540-01-280-5500 
+
+
+Standard  Form  298  (Rev.  2-89) 
+
+Prescribed  by  ANSI  Std.  Z39-18 
+298-102 
+
+

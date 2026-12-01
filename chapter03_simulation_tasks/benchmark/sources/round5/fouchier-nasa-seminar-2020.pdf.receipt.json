@@ -1,0 +1,12 @@
+{
+  "requested_url": "https://www.nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf",
+  "captured_utc": "2026-10-25T09:19:19.242726+00:00",
+  "transport_exit_code": 60,
+  "http_and_final_url": "000\nhttps://www.nas.nasa.gov/assets/nas/pdf/ams/2020/AMS_20200728_Fouchier.pdf\n",
+  "stderr": "curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - 目标主要名称不正确。\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.\n",
+  "bytes": 0,
+  "sha256": null,
+  "pdf_signature": false,
+  "scope": "A06 author seminar slides, distinct from conference/journal articles",
+  "redistribution_license": "Not established; private research/construction evidence only."
+}

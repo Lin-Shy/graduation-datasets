@@ -1,0 +1,159 @@
+{
+  "id": "A06",
+  "name": "1:200 缩尺 T 型街口爆炸",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "test",
+  "parent_case_id": null,
+  "source_family_id": "fouchier-urban",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "fouchier"
+  ],
+  "scenario_tags": [
+    "junction",
+    "street_canyon"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot",
+    "positive_impulse"
+  ],
+  "status": "blocked",
+  "source_verification": "partially_verified",
+  "agent_input": {
+    "instruction_zh": "从空白 case 目录建立1:200 缩尺 T 型街口爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [],
+    "target_conditions": {
+      "selected_case": "configuration4-PartB/RP83",
+      "street_width_m": 0.25,
+      "building_height_m": 0.1,
+      "wood_wall_thickness_m": 0.01,
+      "RDX_mass_kg": 0.001031,
+      "PETN_mass_kg": null,
+      "PETN_discrepancy": "70mg prose / 80mg Table1; unresolved",
+      "evidence": "sources/downloaded/fouchier-conference-web-verification.json",
+      "sensor_coordinates_m": null,
+      "EOS": null,
+      "selection_state": "fixed_candidate_not_complete_contract"
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": null
+  },
+  "private_contract": "references/contracts/A06.yaml",
+  "reference": {
+    "gold_status": "pending_gold",
+    "gold_manifest": "references/gold/A06/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "unverified",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "保留T形街区局部几何约束；C8/C10距离以C6为参照。原文PETN70/80mg冲突、爆源中心高度、混合材料EOS和完整测点坐标仍缺；不能把突出长度当中心高度。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": null,
+    "source_verified": false,
+    "contract_frozen": false,
+    "reference_input_built": false,
+    "reference_run_complete": false,
+    "gold_generated": false,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [],
+    "evidence": [],
+    "blocked_reasons": [
+      "保留T形街区局部几何约束；C8/C10距离以C6为参照。原文PETN70/80mg冲突、爆源中心高度、混合材料EOS和完整测点坐标仍缺；不能把突出长度当中心高度。",
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": "digitization_pending",
+    "numerical_review_status": null,
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A06.json",
+        "sha256": "361c7c72cef6d96a8462949dd9e556684870c60e630e5ef34f113373d842481d"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "形成带来源页码的局部几何/距离约束；C8/C10距C6不能写成距爆源。RP83的PETN70/80mg冲突、源中心高度、混合EOS及完整坐标仍缺。"
+    },
+    "round4_blocked_reasons_retained": [
+      "已核验TAMU会议版25页原文，固定configuration4-PartB/RP83候选：街宽25cm、障碍高10cm；已存C4/C6/C8/C10距离依据。",
+      "本地下载403；会议版与期刊版未逐字核对，PETN70/80mg表述冲突；缺完整笛卡尔几何/测点映射、混合装药EOS及曲线数字化，不混入直街结果。"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A06.json",
+        "sha256": "7d9496bbcc8c7dee584b3e9174163af084df7960ab4782d50d880eee9675f928"
+      },
+      "next_evidence": "保留T形街区局部几何约束；C8/C10距离以C6为参照。原文PETN70/80mg冲突、爆源中心高度、混合材料EOS和完整测点坐标仍缺；不能把突出长度当中心高度。",
+      "common_C4_transport_risk": false
+    }
+  }
+}

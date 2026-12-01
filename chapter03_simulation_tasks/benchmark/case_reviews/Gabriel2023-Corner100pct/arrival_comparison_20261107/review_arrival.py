@@ -9,16 +9,12 @@ from pathlib import Path
 from statistics import fmean
 import sys
 
-import matplotlib
-
-matplotlib.use("Agg")
-from matplotlib import pyplot as plt
-
-
 HERE = Path(__file__).resolve().parent
 CASE = HERE.parent
+sys.path.insert(0, str(CASE.parent))
 sys.path.insert(0, str(CASE / "native_c_20261107"))
 from audit_arrival_reference import first_arrival_ms
+from plot_pressure_review_20261110 import AUTHOR, EXPERIMENT, NATIVE_STYLE, REFERENCE_ALPHA, finish, plt
 from review_collected import trace
 
 
@@ -88,7 +84,7 @@ def load_predictions(case, binding, baseline):
     return archive_sha, predictions
 
 
-def chart(binding, rows, attempts, output):
+def chart(binding, rows, attempts, output, *, figure_path=None):
     fig, grid = plt.subplots(1, len(attempts), figsize=(5 * len(attempts), 4.6), layout="constrained",
                             sharey=True, squeeze=False)
     axes = grid[0]
@@ -99,23 +95,57 @@ def chart(binding, rows, attempts, output):
             published, = [r["reference_arrival_ms"] for r in refs if r["group"] == "published_Viper"]
             native = attempt["gauges"][gauge]["arrival_ms"]
             axis.scatter(measured, [position + .10] * len(measured), marker="|", s=165,
-                         color="#166d86", label="Experiment" if position == 0 else None)
-            axis.scatter(published, position - .10, marker="D", s=36, color="#8a62ad",
-                         label="Viper" if position == 0 else None)
+                         color=EXPERIMENT, alpha=REFERENCE_ALPHA, label="实测" if position == 0 else None)
+            axis.scatter(published, position - .10, marker="D", s=36, color=AUTHOR,
+                         alpha=REFERENCE_ALPHA, label="作者 Viper" if position == 0 else None)
             if native is not None:
-                axis.scatter(native, position, marker="x", s=56, color="#b8531d",
-                             label="blastFoam" if position == 0 else None)
+                axis.plot(native, position, ls="none", marker="x", ms=7, mew=NATIVE_STYLE["lw"],
+                          **NATIVE_STYLE, label="本次仿真" if position == 0 else None)
             else:
-                axis.text(binding["fixed_gate_end_ms"][gauge], position, "unresolved",
-                          ha="left", va="center", color="#b8531d", fontsize=8)
-        axis.set(title=f'{binding["transport_mesh_mm"][job]} mm mesh · job {job}',
-                 xlabel="First arrival after detonation (ms)", xlim=(.22, 2.15),
+                axis.text(binding["fixed_gate_end_ms"][gauge], position, "待辨识",
+                          ha="left", va="center", color=NATIVE_STYLE["color"], fontsize=8)
+        axis.set(title=f'{binding["transport_mesh_mm"][job]} mm 网格 · 作业 {job}',
+                 xlabel="起爆后首波到达时间（ms）", xlim=(.22, 2.15),
                  yticks=range(4), yticklabels=binding["required_gauges"])
         axis.grid(alpha=.2)
         axis.legend(frameon=False, loc="upper right")
     axes[0].invert_yaxis()
-    fig.savefig(output / "arrival_comparison.png", dpi=150)
-    plt.close(fig)
+    finish(fig, figure_path or output / "arrival_comparison.png")
+
+
+def redraw(output=HERE, *, figure_path):
+    binding_path = HERE / "binding.json"
+    binding = read(binding_path)
+    result = read(output / "independent_recalculation.json")
+    assert result["binding_sha256"] == sha(binding_path)
+    if output == CASE / "job-8953046/arrival":
+        binding["transport_mesh_mm"]["8953046"] = 7
+    rows = csv_rows(output / "comparison.csv")
+    for row in rows:
+        row["reference_arrival_ms"] = float(row["reference_arrival_ms"])
+    chart(binding, rows, result["attempts"], output, figure_path=figure_path)
+
+
+def redraw_pointwise(pointwise, mesh_by_job, *, figure_path):
+    binding = read(HERE / "binding.json")
+    binding["transport_mesh_mm"].update(mesh_by_job)
+    references = reference_rows(binding)
+    rows = csv_rows(pointwise)
+    attempts, seen = {}, set()
+    for row in rows:
+        job, group, gauge, trial = (row[key] for key in ("job_id", "group", "gauge", "trial"))
+        trial = int(trial) if group == "experiment" else trial
+        key = (job, group, trial, gauge)
+        assert job in mesh_by_job and key not in seen
+        seen.add(key)
+        row["reference_arrival_ms"] = float(row["reference_arrival_ms"])
+        assert row["reference_arrival_ms"] == references[group][trial, gauge]
+        native = float(row["native_arrival_ms"]) if row["native_arrival_ms"] else None
+        gauges = attempts.setdefault(job, {"gauges": {}})["gauges"]
+        assert gauges.setdefault(gauge, {"arrival_ms": native})["arrival_ms"] == native
+    assert seen == {(job, group, trial, gauge) for job in mesh_by_job
+                    for group, entries in references.items() for trial, gauge in entries}
+    chart(binding, rows, attempts, pointwise.parent, figure_path=figure_path)
 
 
 def source_partition_contract(case, binding):

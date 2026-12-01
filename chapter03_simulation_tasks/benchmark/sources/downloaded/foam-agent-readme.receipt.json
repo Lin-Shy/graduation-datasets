@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-agent-readme",
+  "url": "https://raw.githubusercontent.com/csml-rpi/Foam-Agent/main/README.md",
+  "accessed_at": "2026-10-21T13:48:32.208297+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/csml-rpi/Foam-Agent/main/README.md",
+  "path": "sources/downloaded/foam-agent-readme.txt",
+  "size_bytes": 22415,
+  "sha256": "fb2d5a7dbc7f1eb5de5328eec5cb1ab3029e25b0876d3969feac6cb151cb06b7",
+  "content_type": "text/plain; charset=utf-8"
+}

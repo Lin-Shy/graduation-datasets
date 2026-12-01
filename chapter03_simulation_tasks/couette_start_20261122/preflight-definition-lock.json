@@ -1,0 +1,19 @@
+{
+  "design_hashes": {
+    "graduation-thesis-materials\\graduation-research\\OVERVIEW.md": "de5aa0a5916857ab872370465b19289752b7841596dedf67ecce46f1e050fd7a",
+    "graduation-thesis-materials\\graduation-research\\benchmarks\\chapter03.md": "edd4670c15c5c7d39362ced53f1c4bd4001dc30e8b6fd88daaa73598d834ca5d",
+    "graduation-thesis-materials\\graduation-research\\chapters\\chapter03.md": "196cc0e485a72d516c790261b3b7ef45910f91146ae48808a948ce8e6ef0866e"
+  },
+  "files": {
+    "README.md": "bd72e967012bf2d419a20a4de4daa5020f3c03111dd716a1edc5b37e5ee5b95d",
+    "grading\\definition.json": "51c6525df60e4e760ae0bb431c53403d96c5a53e0f030c6ebc5e1c571e729ac5",
+    "public.zip": "6b4851d865d082f7d8cbdb6b94665cb6ec7546af97b38aae29eb4b42fa99081a",
+    "public\\TASK.md": "548afdc0f192a24684c20c0796f172d809e884d1e0f4a547739dfaeb1dc7fd92",
+    "public\\settings.json": "63bf1176f51131e62daef6a851225e3301b523929f49428a4cc8bd382f6306e9"
+  },
+  "model_calls": 0,
+  "node_jobs": 0,
+  "public_sha256": "6b4851d865d082f7d8cbdb6b94665cb6ec7546af97b38aae29eb4b42fa99081a",
+  "status": "awaiting_engineering_readiness",
+  "task_id": "COUETTE-START01"
+}

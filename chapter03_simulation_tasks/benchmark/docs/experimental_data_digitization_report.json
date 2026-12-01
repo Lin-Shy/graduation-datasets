@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "updated_at": "2026-10-22",
+  "scope": "Benchmark construction only; no Agent scores or scientific approvals",
+  "counts": {
+    "extraction_bundles": 6,
+    "pressure_curves": 5,
+    "scalar_datasets": 1,
+    "scalar_observations": 5,
+    "current_candidate_condition_bundles": 3,
+    "formal_eligible_bundles": 0,
+    "independent_human_approved_bundles": 0
+  },
+  "datasets": [
+    {
+      "dataset_id": "gajewski_day1_B1_trial2",
+      "task_id": "A04",
+      "tasks": [
+        "A04"
+      ],
+      "source_id": "gajewski",
+      "data_tier": "R3",
+      "source_doi": "10.1007/s00193-020-00936-1",
+      "figure": 3,
+      "dataset_path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+      "directory": "references/experiments/round3-digitization/gajewski_day1_B1_trial2",
+      "source_metadata_path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_overlay.png",
+      "curve_count": 1,
+      "scalar_observations": 0,
+      "samples": 137,
+      "quality_status": "low_confidence",
+      "centerline_quality_status": null,
+      "current_candidate_condition": true,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": null,
+      "centerline_peak_Pa": 45936.59942363112,
+      "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7"
+    },
+    {
+      "dataset_id": "gavart_IRSN027_figure16",
+      "task_id": "A02",
+      "tasks": [
+        "A02"
+      ],
+      "source_id": "gavart",
+      "data_tier": "R3",
+      "source_doi": "10.1007/s00193-023-01135-4",
+      "figure": 16,
+      "dataset_path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitized_scalars.csv",
+      "directory": "references/experiments/round3-digitization/gavart_IRSN027_figure16",
+      "source_metadata_path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_overlay.png",
+      "curve_count": 0,
+      "scalar_observations": 5,
+      "samples": 5,
+      "quality_status": "moderate_confidence",
+      "centerline_quality_status": null,
+      "current_candidate_condition": true,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": null,
+      "centerline_peak_Pa": null,
+      "sha256": "8416e809ecc2b3a43b9c275b17cf560360ad89db1efc61e290e61fb6b544db62"
+    },
+    {
+      "dataset_id": "johansson_location1_BA3L",
+      "task_id": "A05",
+      "tasks": [
+        "A05"
+      ],
+      "source_id": "johansson",
+      "data_tier": "R3",
+      "source_doi": null,
+      "figure": 6,
+      "dataset_path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.csv",
+      "directory": "references/experiments/round3-digitization/johansson_location1_BA3L",
+      "source_metadata_path": "references/experiments/round3-digitization/johansson_location1_BA3L/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_overlay.png",
+      "curve_count": 1,
+      "scalar_observations": 0,
+      "samples": 1549,
+      "quality_status": "low_confidence",
+      "centerline_quality_status": "low_confidence_for_sharp_peaks",
+      "current_candidate_condition": false,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": 71514.92990842923,
+      "centerline_peak_Pa": 55584.76296965297,
+      "sha256": "4488ad1c851f1e63780109345907da9bee7d1fb06ff74105b0b9dfd8bbe2aa5d"
+    },
+    {
+      "dataset_id": "johansson_location2_BA3L",
+      "task_id": "A05",
+      "tasks": [
+        "A05"
+      ],
+      "source_id": "johansson",
+      "data_tier": "R3",
+      "source_doi": null,
+      "figure": 6,
+      "dataset_path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.csv",
+      "directory": "references/experiments/round3-digitization/johansson_location2_BA3L",
+      "source_metadata_path": "references/experiments/round3-digitization/johansson_location2_BA3L/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_overlay.png",
+      "curve_count": 1,
+      "scalar_observations": 0,
+      "samples": 1562,
+      "quality_status": "low_confidence",
+      "centerline_quality_status": "low_confidence_for_sharp_peaks",
+      "current_candidate_condition": false,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": 298723.63757307676,
+      "centerline_peak_Pa": 270685.77882868296,
+      "sha256": "6076efc4024d4d8aacaedc15f1f50b01ef1a157406e75be84631775a910a9b58"
+    },
+    {
+      "dataset_id": "johansson_location3_BB3L",
+      "task_id": "A05",
+      "tasks": [
+        "A05"
+      ],
+      "source_id": "johansson",
+      "data_tier": "R3",
+      "source_doi": null,
+      "figure": 6,
+      "dataset_path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+      "directory": "references/experiments/round3-digitization/johansson_location3_BB3L",
+      "source_metadata_path": "references/experiments/round3-digitization/johansson_location3_BB3L/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_overlay.png",
+      "curve_count": 1,
+      "scalar_observations": 0,
+      "samples": 1511,
+      "quality_status": "moderate_confidence",
+      "centerline_quality_status": "low_confidence_for_sharp_peaks",
+      "current_candidate_condition": false,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": 53987.26610057662,
+      "centerline_peak_Pa": 44918.20130565702,
+      "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0"
+    },
+    {
+      "dataset_id": "johansson_location4_FF02",
+      "task_id": "A05",
+      "tasks": [
+        "A05"
+      ],
+      "source_id": "johansson",
+      "data_tier": "R3",
+      "source_doi": null,
+      "figure": 6,
+      "dataset_path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.csv",
+      "directory": "references/experiments/round3-digitization/johansson_location4_FF02",
+      "source_metadata_path": "references/experiments/round3-digitization/johansson_location4_FF02/source_metadata.json",
+      "quality_path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_quality.json",
+      "overlay_path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_overlay.png",
+      "curve_count": 1,
+      "scalar_observations": 0,
+      "samples": 1505,
+      "quality_status": "moderate_confidence",
+      "centerline_quality_status": "low_confidence_for_sharp_peaks",
+      "current_candidate_condition": true,
+      "physical_match": "pending",
+      "digitization_status": "digitization_review_required",
+      "human_review": "pending",
+      "formal_eligible": false,
+      "native_envelope_peak_Pa": 119100.72608680741,
+      "centerline_peak_Pa": 113035.75369550574,
+      "sha256": "16b4d59d2514c5a47286b8123ee5bd73fc6159f56bb455c461d7d863cb47e09b"
+    }
+  ],
+  "sources": [
+    {
+      "task_id": "A02",
+      "source_id": "gavart",
+      "available_tiers": [
+        "R3"
+      ],
+      "new_datasets": 1,
+      "state": "digitization_review_required",
+      "evidence": "references/experiments/round3-digitization/gavart_IRSN027_figure16",
+      "remaining": "五个IRSN0.27m归一化峰值已提取；Hexomax EOS、Patm、源支架高度和传感器全局映射未冻结；Fig14为1.6m/3.2m不同工况，不套用。"
+    },
+    {
+      "task_id": "A03",
+      "source_id": "mendeley",
+      "available_tiers": [
+        "R1"
+      ],
+      "new_datasets": 0,
+      "state": "raw_data_preferred",
+      "evidence": "references/experiments/mendeley-zv7y78twd9-v2",
+      "remaining": "原始四次压力数据保持R1；压力基线、time-zero、壁面传感器/模型可比性及有效窗口待审。没有降级成R3。"
+    },
+    {
+      "task_id": "A04",
+      "source_id": "gajewski",
+      "available_tiers": [
+        "R2",
+        "R3"
+      ],
+      "new_datasets": 1,
+      "state": "digitization_review_required",
+      "evidence": "references/experiments/round3-digitization/gajewski_day1_B1_trial2",
+      "remaining": "R2保留27试次。R3仅day1/B1/trial2可见早期137列；二次峰被图例遮挡、同色细冲量线、源尺寸mm与200g冲突，禁止完整NRMSE/冲量。"
+    },
+    {
+      "task_id": "A05",
+      "source_id": "johansson",
+      "available_tiers": [
+        "R2",
+        "R3"
+      ],
+      "new_datasets": 4,
+      "state": "digitization_review_required",
+      "evidence": "references/experiments/round3-digitization/johansson_location4_FF02",
+      "remaining": "四面板实验红矢量已提取，仅#4/FF02与当前候选同location；另外三条不作为#4真值。column midpoint会削峰；R2用于峰/到达/冲量。"
+    },
+    {
+      "task_id": "A06",
+      "source_id": "fouchier",
+      "available_tiers": [
+        "published_figures_not_locally_extracted"
+      ],
+      "new_datasets": 0,
+      "state": "digitization_pending",
+      "evidence": "sources/downloaded/round3-fouchier-conference.denied.html",
+      "remaining": "机构25页会议版web可读、直接本地下载403；正确T工况4-PartB对应Fig10/12/13/14，非直街Fig6/8或十字街Fig16。Fig13为RP83 C4/C6/C8/C10，C8=450mm/C6、C10=800mm/C6。尚未得到本地可复现原图，不报告数值提取。"
+    },
+    {
+      "task_id": "A07",
+      "source_id": "brittle",
+      "available_tiers": [],
+      "new_datasets": 0,
+      "state": "source_pending",
+      "evidence": "references/experiments/burrows-2021/primary_source_verification.json",
+      "remaining": "原Brittle论文仍未取得。官方/后续引用有学位类型冲突；Burrows2021 69gPE4可破坏木构不同工况，不替代Brittle16gTNT当量/1:50原试验。"
+    },
+    {
+      "task_id": "A08",
+      "source_id": "reconass",
+      "available_tiers": [],
+      "new_datasets": 0,
+      "state": "not_extractable_from_available_source",
+      "evidence": "references/experiments/round3-digitization/reconass-asi-page1.png",
+      "remaining": "ASI已有一页是结构/AEM结果，无压力坐标；EC CORDIS项目报告说明位移/应变/加速度监测，未提供同工况公开压力波形。"
+    },
+    {
+      "task_id": "A09",
+      "source_id": "xiao",
+      "available_tiers": [],
+      "new_datasets": 0,
+      "state": "source_pending",
+      "evidence": "sources/downloaded/xiao-crossref.json",
+      "remaining": "出版社预览确认五次试验/33压力计；合法全文/测点坐标/实验图未取得；未绕过付费访问，不以结构破坏图评分。"
+    },
+    {
+      "task_id": "B04-1/B04-2",
+      "source_id": "beyer",
+      "available_tiers": [
+        "R2"
+      ],
+      "new_datasets": 0,
+      "state": "independent_validation_only",
+      "evidence": "references/experiments/beyer-1986/table5_test4_no_canopy.csv",
+      "remaining": "Beyer Test4表5是8lbC4/无棚单墙独立实验；不当作修改墙高/源距变体的真值。未新增描点。"
+    },
+    {
+      "task_id": "B07-1/B07-2",
+      "source_id": "joachim",
+      "available_tiers": [
+        "R2"
+      ],
+      "new_datasets": 0,
+      "state": "independent_validation_only",
+      "evidence": "references/experiments/joachim-1999/tables3-5_0.11kg.csv",
+      "remaining": "AB7/AB9总压、AB6/AB8挡板小室侧压，5ms不覆盖长时冲量；变体只用自身R0。未新增描点。"
+    },
+    {
+      "task_id": "B08-1/B08-2",
+      "source_id": "fouchier",
+      "available_tiers": [
+        "published_figures_not_locally_extracted"
+      ],
+      "new_datasets": 0,
+      "state": "independent_validation_only",
+      "evidence": "sources/downloaded/fouchier-conference-web-verification.json",
+      "remaining": "会议论文直街图6/8不能充当A06 T型街口，修改街宽/高度后的Basic变体不能套原波形。"
+    }
+  ],
+  "tests": {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "graduation-datasets/chapter03_simulation_tasks/benchmark/tests",
+      "-p",
+      "test_round3_experimental_assets.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "passed": 9,
+    "failed": 0
+  },
+  "scientific_approval": "awaiting_human_review"
+}

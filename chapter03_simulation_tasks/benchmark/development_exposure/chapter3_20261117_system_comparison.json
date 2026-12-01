@@ -1,0 +1,15 @@
+{
+  "date":"2026-11-17",
+  "chapter":3,
+  "scenes":["S10"],
+  "activity":"Researcher prepared public conditional-model development task from staged_S10_v1 initial_state and three material/discretization dictionaries; both arms receive identical scaffolding",
+  "reference_case_exported_to_agents":false,
+  "exported_case_files":["constant/phaseProperties","system/fvSchemes","system/fvSolution"],
+  "reference_peaks_or_review_figures_exported":false,
+  "model_execution":false,
+  "numerical_accuracy":"pending",
+  "held_out_claim":false,
+  "evidence":"graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/system_comparison_20261117/pair_v2",
+  "new_model_calls":0,
+  "new_cluster_jobs":0
+}

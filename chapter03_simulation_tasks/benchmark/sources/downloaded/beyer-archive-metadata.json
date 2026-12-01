@@ -1,0 +1,232 @@
+{"alternate_locations":{"servers":[{"server":"dn760004.eu.archive.org","dir":"/0/items/DTIC_ADP005331"}],"workable":[{"server":"dn760004.eu.archive.org","dir":"/0/items/DTIC_ADP005331"}]},"created":1792648177,"d1":"ia601603.us.archive.org","d2":"ia801603.us.archive.org","dir":"/19/items/DTIC_ADP005331","files":[{"name":"DTIC_ADP005331.gif","source":"derivative","format":"Animated GIF","original":"DTIC_ADP005331_jp2.zip","mtime":"1446104813","size":"178151","md5":"10f6c1085198606c9dfa7ded8ed546bd","crc32":"da177459","sha1":"64e73738871438fbe114acf5ff285b1eb0399be3"},{"name":"DTIC_ADP005331.pdf","source":"original","mtime":"1446104672","size":"2279927","md5":"525f6561199818532329b7dc2471b89c","crc32":"038cc11c","sha1":"a15346651f9394ec0aab0b342c3c0b4770346d8c","format":"Text PDF"},{"name":"DTIC_ADP005331_abbyy.gz","source":"derivative","format":"Abbyy GZ","original":"DTIC_ADP005331_jp2.zip","mtime":"1446105147","size":"464634","md5":"9d4c8a1d0519f6f67cc3b76483716a5b","crc32":"1e07a14e","sha1":"ae05624afdb50cc08f8f21dc48e9b80be7d0c402"},{"name":"DTIC_ADP005331_archive.torrent","source":"metadata","btih":"e0a97ba1c1c3ef2ca948cf57ec94e4a6627efe94","mtime":"1769471074","size":"4680","md5":"ec8f04b756ac39952cf728c03bd8b208","crc32":"bb996e27","sha1":"5887c8f2d2c440b9aaaeac7d5c1250fe97725bc4","format":"Archive BitTorrent"},{"name":"DTIC_ADP005331_chocr.html.gz","source":"derivative","ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","format":"chOCR","original":"DTIC_ADP005331_abbyy.gz","mtime":"1707079695","size":"423480","md5":"df36110df21b2acef2ca82a281662e90","crc32":"76fa6b3b","sha1":"1ceddde591ec074dc866fe5c622a0a212ff2fe03"},{"name":"DTIC_ADP005331_cloth_detection.log","source":"derivative","format":"Cloth Cover Detection Log","original":"DTIC_ADP005331_scandata.xml","mtime":"1707080236","size":"519","md5":"c8b3d2ebfe24175af5aa1dee91fb4797","crc32":"0e17fe40","sha1":"7bf859b1e2c3edf7aba0f0294c3307f91c7b58bf"},{"name":"DTIC_ADP005331_djvu.txt","source":"derivative","format":"DjVuTXT","original":"DTIC_ADP005331_djvu.xml","mtime":"1707080038","size":"35409","md5":"c03b6ea23d9592cb069f329975aa2635","crc32":"3482e86d","sha1":"ab4c0241c558664d26625ca35193856f44edd3f7"},{"name":"DTIC_ADP005331_djvu.xml","source":"derivative","format":"Djvu XML","original":"DTIC_ADP005331_hocr.html","mtime":"1707079922","size":"647470","md5":"7804a33112c73a22fd5e8857aeefdf66","crc32":"652e2cd6","sha1":"0b40fcc7d12f84ff2ea0704c54f74e1b088d2259"},{"name":"DTIC_ADP005331_files.xml","source":"original","format":"Metadata","md5":"9fb2d8d1255ab332de98a3ef5f778d34","summation":"md5"},{"name":"DTIC_ADP005331_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.2.0","hocr_char_to_word_hocr_version":"1.1.45","ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","format":"hOCR","original":"DTIC_ADP005331_chocr.html.gz","mtime":"1707079859","size":"1775523","md5":"dbc7ba7c97121708001ef282d0a8098c","crc32":"e04b7839","sha1":"cf96e4972de492f6906bb8ca4ffc3348ccc4b34b"},{"name":"DTIC_ADP005331_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"DTIC_ADP005331_hocr.html","mtime":"1707079958","size":"366","md5":"2d3587c0fd4c16c6152a14189df884a0","crc32":"9fb7ce0d","sha1":"6bda061bc0e95456ba4733e52bda35846cdb8183"},{"name":"DTIC_ADP005331_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"2149","word_conf_11_20":"551","word_conf_21_30":"548","word_conf_31_40":"632","word_conf_41_50":"650","word_conf_51_60":"558","word_conf_61_70":"381","word_conf_71_80":"255","word_conf_81_90":"170","word_conf_91_100":"2423","format":"OCR Search Text","original":"DTIC_ADP005331_hocr.html","mtime":"1707080015","size":"11473","md5":"a37270eb1d14e8cd71d5878a98f9661d","crc32":"6e17124b","sha1":"45ff69558277b1ba87bf2f69b0bde343ed728d19"},{"name":"DTIC_ADP005331_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"DTIC_ADP005331.pdf","mtime":"1446104794","size":"11818339","md5":"5c29bdb9bd9684a58ac97285d878669f","crc32":"2f8f9cee","sha1":"4dbf27ff9de8e3698f206cd7b24b6f83157d1413","filecount":"32"},{"name":"DTIC_ADP005331_meta.sqlite","source":"original","mtime":"1463403238","size":"9216","format":"Metadata","md5":"c7cefd50a0da82400b5319424eeea36b","crc32":"f9a46489","sha1":"dad6177296ae631228fa6fd8c769bcee111236e7"},{"name":"DTIC_ADP005331_meta.xml","source":"original","mtime":"1769471073","size":"1954","format":"Metadata","md5":"295577e466b8aab3e76855658aee8dd2","crc32":"78ef8849","sha1":"9e7844b6dcf73d5a64740e1805a640c63260cc98"},{"name":"DTIC_ADP005331_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.3","hocr_pagenumber_hocr_version":"1.1.54","hocr_pagenumber_confidence":"74","format":"Page Numbers JSON","original":"DTIC_ADP005331_hocr.html","mtime":"1707080183","size":"5586","md5":"48e1e0ca27c141a07671a4847c4fe6cc","crc32":"626c06ed","sha1":"7c6c05ae5f7770c4e1f502298ab0489937db7302"},{"name":"DTIC_ADP005331_scandata.xml","source":"derivative","format":"Scandata","original":"DTIC_ADP005331_djvu.xml","mtime":"1707080183","size":"10874","md5":"7f265e321ff1802d0d11d5c71cafec92","crc32":"593bc7c9","sha1":"3e08da4757615410a09029fb45ac14c1765f12f5"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1769471074","size":"12526","md5":"59afbba8090dbcf490767ecabaf77ea6","crc32":"e0a572e0","sha1":"b8b06cf5e1857a1776636bbedcc76a3043687e55","format":"Item Tile","rotation":"0"}],"files_count":18,"item_last_updated":1769471075,"item_size":17680127,"metadata":{"identifier":"DTIC_ADP005331","creator":"Defense Technical Information Center","date":"1986-08-28","description":"This paper presents preliminary design criteria for vertical cantilever blast deflector walls intented to reduce the blast environment from explosions detonated immediately behind the walls. The design criteria relates the peak blast overpressure, total blast impulse, and effective duration of the overpressure in a format that facilitates the design of blast deflector walls and the predication of the blast environment behind walls.","language":"english","mediatype":"texts","subject":"DTIC Archive; Beyer, Mary E ; NAVAL CIVIL ENGINEERING LAB PORT HUENEME CA; *BLAST LOADS; *SHOCK RESISTANCE; *WALLS; CANTILEVER BEAMS; DEFLECTION; EXPLOSIONS; OVERPRESSURE; STRUCTURAL ENGINEERING; VERTICAL ORIENTATION;","title":"DTIC ADP005331: Blast Loads Behind Vertical Walls","year":"1986","collection":["dticarchive","usgovernmentmirrors","government-documents"],"publicdate":"2015-10-29 07:44:33","uploader":"slaxemulator@gmail.com","addeddate":"2015-10-29 07:44:33","identifier-access":"http://archive.org/details/DTIC_ADP005331","identifier-ark":"ark:/13960/t7wm50h6h","imagecount":"32","ppi":"300","repub_state":"4","backup_location":"ia905504_11","foldoutcount":"0","ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","page_number_confidence":"74","page_number_module_version":"1.0.3","collection_added":["usgovernmentmirrors","government-documents"]},"page_numbers":{
+    "identifier": "DTIC_ADP005331",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 74,
+    "pages": [
+        {
+            "leafNum": 0,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 1,
+            "confidence": 85,
+            "pageNumber": "767",
+            "pageProb": 75,
+            "wordConf": 40
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "768",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "769",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 4,
+            "confidence": null,
+            "pageNumber": "770",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 5,
+            "confidence": 66,
+            "pageNumber": "771",
+            "pageProb": 56,
+            "wordConf": 16
+        },
+        {
+            "leafNum": 6,
+            "confidence": null,
+            "pageNumber": "772",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 7,
+            "confidence": null,
+            "pageNumber": "773",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 8,
+            "confidence": null,
+            "pageNumber": "774",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 9,
+            "confidence": null,
+            "pageNumber": "775",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 10,
+            "confidence": null,
+            "pageNumber": "776",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 11,
+            "confidence": 86,
+            "pageNumber": "777",
+            "pageProb": 76,
+            "wordConf": 73
+        },
+        {
+            "leafNum": 12,
+            "confidence": null,
+            "pageNumber": "778",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 13,
+            "confidence": null,
+            "pageNumber": "779",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 14,
+            "confidence": null,
+            "pageNumber": "780",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 15,
+            "confidence": 70,
+            "pageNumber": "781",
+            "pageProb": 60,
+            "wordConf": 55
+        },
+        {
+            "leafNum": 16,
+            "confidence": null,
+            "pageNumber": "782",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 17,
+            "confidence": 87,
+            "pageNumber": "783",
+            "pageProb": 77,
+            "wordConf": 40
+        },
+        {
+            "leafNum": 18,
+            "confidence": 74,
+            "pageNumber": "784",
+            "pageProb": 64,
+            "wordConf": 47
+        },
+        {
+            "leafNum": 19,
+            "confidence": 86,
+            "pageNumber": "785",
+            "pageProb": 76,
+            "wordConf": 22
+        },
+        {
+            "leafNum": 20,
+            "confidence": null,
+            "pageNumber": "786",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 21,
+            "confidence": null,
+            "pageNumber": "787",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 22,
+            "confidence": null,
+            "pageNumber": "788",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 23,
+            "confidence": null,
+            "pageNumber": "789",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 24,
+            "confidence": null,
+            "pageNumber": "790",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 25,
+            "confidence": null,
+            "pageNumber": "791",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 26,
+            "confidence": 75,
+            "pageNumber": "792",
+            "pageProb": 65,
+            "wordConf": 52
+        },
+        {
+            "leafNum": 27,
+            "confidence": null,
+            "pageNumber": "793",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 28,
+            "confidence": null,
+            "pageNumber": "794",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 29,
+            "confidence": null,
+            "pageNumber": "795",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 30,
+            "confidence": 74,
+            "pageNumber": "796",
+            "pageProb": 64,
+            "wordConf": 28
+        },
+        {
+            "leafNum": 31,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"server":"ia601603.us.archive.org","uniq":116361227,"workable_servers":["ia601603.us.archive.org","ia801603.us.archive.org"]}

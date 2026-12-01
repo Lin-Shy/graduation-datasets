@@ -1,0 +1,823 @@
+{
+  "unique_source_files": 24,
+  "source_references": 102,
+  "references": [
+    {
+      "sample_id": "V-80744e455b83",
+      "evidence_id": "X_arrhenius_activation",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1240,
+      "end": 1261,
+      "verified": true
+    },
+    {
+      "sample_id": "V-9ac94791f197",
+      "evidence_id": "X_linear_activation",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1158,
+      "end": 1180,
+      "verified": true
+    },
+    {
+      "sample_id": "V-9ac94791f197",
+      "evidence_id": "X_activation_energy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1120,
+      "end": 1156,
+      "verified": true
+    },
+    {
+      "sample_id": "V-dd9367dee0e8",
+      "evidence_id": "couple_readme",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\preCICE\\flap\\README.md",
+      "start": 1,
+      "end": 5,
+      "verified": true
+    },
+    {
+      "sample_id": "V-dd9367dee0e8",
+      "evidence_id": "couple_mesh",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\preCICE\\flap\\Fluid\\constant\\dynamicMeshDict",
+      "start": 12,
+      "end": 54,
+      "verified": true
+    },
+    {
+      "sample_id": "V-efb46b9fb84f",
+      "evidence_id": "overpressure",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 121,
+      "end": 129,
+      "verified": true
+    },
+    {
+      "sample_id": "V-efb46b9fb84f",
+      "evidence_id": "X_extrema",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 45,
+      "end": 54,
+      "verified": true
+    },
+    {
+      "sample_id": "V-02b5e491c02f",
+      "evidence_id": "X_jwlc",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 688,
+      "end": 715,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3df9f76b5a99",
+      "evidence_id": "X_mapped_script",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\mappedBuilding3D\\Allrun",
+      "start": 14,
+      "end": 67,
+      "verified": true
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "evidence_id": "v2_gidaspow",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 110,
+      "end": 123,
+      "verified": true
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "evidence_id": "v2_ergun",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 57,
+      "end": 64,
+      "verified": true
+    },
+    {
+      "sample_id": "V-bd9cdbad010a",
+      "evidence_id": "v2_wy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 37,
+      "end": 55,
+      "verified": true
+    },
+    {
+      "sample_id": "V-28ef349ce7fb",
+      "evidence_id": "atmos_rule",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\16_utilities.md",
+      "start": 225,
+      "end": 229,
+      "verified": true
+    },
+    {
+      "sample_id": "V-26917a3cbb30",
+      "evidence_id": "X_murnaghan",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 777,
+      "end": 794,
+      "verified": true
+    },
+    {
+      "sample_id": "V-26917a3cbb30",
+      "evidence_id": "X_birch",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 817,
+      "end": 833,
+      "verified": true
+    },
+    {
+      "sample_id": "V-26917a3cbb30",
+      "evidence_id": "two_rdx",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 18,
+      "end": 98,
+      "verified": true
+    },
+    {
+      "sample_id": "V-47657aa88850",
+      "evidence_id": "X_amr_lohner",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 132,
+      "end": 147,
+      "verified": true
+    },
+    {
+      "sample_id": "V-96d93e392fdb",
+      "evidence_id": "X_solvers",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\19_solvers.md",
+      "start": 3,
+      "end": 35,
+      "verified": true
+    },
+    {
+      "sample_id": "V-17dcccd51c67",
+      "evidence_id": "amr_value",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 62,
+      "end": 75,
+      "verified": true
+    },
+    {
+      "sample_id": "V-17dcccd51c67",
+      "evidence_id": "amr_delta",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 77,
+      "end": 90,
+      "verified": true
+    },
+    {
+      "sample_id": "V-7993ebf19e92",
+      "evidence_id": "X_arrhenius_activation",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1240,
+      "end": 1261,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "evidence_id": "two_rdx",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 18,
+      "end": 98,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "evidence_id": "two_tnt",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 100,
+      "end": 185,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "evidence_id": "two_gas",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 187,
+      "end": 218,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4b01978c16b1",
+      "evidence_id": "detonating",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1065,
+      "end": 1077,
+      "verified": true
+    },
+    {
+      "sample_id": "V-83457f9b454f",
+      "evidence_id": "X_dynamic_pressure",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 106,
+      "end": 119,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c954b2511d69",
+      "evidence_id": "v2_gao",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 57,
+      "end": 69,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c954b2511d69",
+      "evidence_id": "v2_lebo",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 71,
+      "end": 78,
+      "verified": true
+    },
+    {
+      "sample_id": "V-8b8c4eb172d4",
+      "evidence_id": "X_thermo_initialization",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1412,
+      "end": 1414,
+      "verified": true
+    },
+    {
+      "sample_id": "V-bb8c3c78d477",
+      "evidence_id": "X_amr_cell",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 46,
+      "end": 60,
+      "verified": true
+    },
+    {
+      "sample_id": "V-a6d57a7b29e7",
+      "evidence_id": "v2_granular_energy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\02_governing_equations.md",
+      "start": 185,
+      "end": 302,
+      "verified": true
+    },
+    {
+      "sample_id": "V-a6d57a7b29e7",
+      "evidence_id": "v2_gp",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 233,
+      "end": 260,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3e79a6881ef9",
+      "evidence_id": "X_activation_energy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1120,
+      "end": 1156,
+      "verified": true
+    },
+    {
+      "sample_id": "V-8f09fe232458",
+      "evidence_id": "X_amr_cell",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 46,
+      "end": 60,
+      "verified": true
+    },
+    {
+      "sample_id": "V-6a4e034c6941",
+      "evidence_id": "X_mach",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 96,
+      "end": 104,
+      "verified": true
+    },
+    {
+      "sample_id": "V-edc2ad023dfa",
+      "evidence_id": "X_conserved",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 64,
+      "end": 72,
+      "verified": true
+    },
+    {
+      "sample_id": "V-061754947ab4",
+      "evidence_id": "X_econst",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 100,
+      "end": 115,
+      "verified": true
+    },
+    {
+      "sample_id": "V-061754947ab4",
+      "evidence_id": "X_epower",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 131,
+      "end": 150,
+      "verified": true
+    },
+    {
+      "sample_id": "V-9b0a7d4d7458",
+      "evidence_id": "toa",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 140,
+      "end": 146,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c89c6122aeaa",
+      "evidence_id": "X_miller",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1294,
+      "end": 1317,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c89c6122aeaa",
+      "evidence_id": "X_internal_readme",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\internalDetonation\\internalDetonation\\README.md",
+      "start": 1,
+      "end": 9,
+      "verified": true
+    },
+    {
+      "sample_id": "V-92a6ee50b759",
+      "evidence_id": "couple_mesh",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\preCICE\\flap\\Fluid\\constant\\dynamicMeshDict",
+      "start": 12,
+      "end": 54,
+      "verified": true
+    },
+    {
+      "sample_id": "V-92a6ee50b759",
+      "evidence_id": "couple_rule",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\14_precice_coupling.md",
+      "start": 1,
+      "end": 3,
+      "verified": true
+    },
+    {
+      "sample_id": "V-7573584e5b45",
+      "evidence_id": "blast_numerics",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\freeField\\system\\fvSchemes",
+      "start": 18,
+      "end": 53,
+      "verified": true
+    },
+    {
+      "sample_id": "V-7573584e5b45",
+      "evidence_id": "hllc",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\10_flux_evaluation.md",
+      "start": 84,
+      "end": 118,
+      "verified": true
+    },
+    {
+      "sample_id": "V-6429cc2c075c",
+      "evidence_id": "v2_gidaspow",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 110,
+      "end": 123,
+      "verified": true
+    },
+    {
+      "sample_id": "V-6429cc2c075c",
+      "evidence_id": "v2_ergun",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 57,
+      "end": 64,
+      "verified": true
+    },
+    {
+      "sample_id": "V-6429cc2c075c",
+      "evidence_id": "v2_wy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 37,
+      "end": 55,
+      "verified": true
+    },
+    {
+      "sample_id": "V-6069217e3083",
+      "evidence_id": "X_fsi_readme",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFSIFoam\\flap\\README.md",
+      "start": 1,
+      "end": 11,
+      "verified": true
+    },
+    {
+      "sample_id": "V-86e4982a1a2c",
+      "evidence_id": "X_thermo_roles",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 3,
+      "end": 48,
+      "verified": true
+    },
+    {
+      "sample_id": "V-8ff6b00843fe",
+      "evidence_id": "toa",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 140,
+      "end": 146,
+      "verified": true
+    },
+    {
+      "sample_id": "V-eb20057e1422",
+      "evidence_id": "X_amr_lohner",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 132,
+      "end": 147,
+      "verified": true
+    },
+    {
+      "sample_id": "V-58889f0ea051",
+      "evidence_id": "v2_pack_const",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 381,
+      "end": 387,
+      "verified": true
+    },
+    {
+      "sample_id": "V-58889f0ea051",
+      "evidence_id": "v2_yu",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 389,
+      "end": 424,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4d0fa38209f2",
+      "evidence_id": "v2_tabiso",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1057,
+      "end": 1059,
+      "verified": true
+    },
+    {
+      "sample_id": "V-4d0fa38209f2",
+      "evidence_id": "v2_tabaniso",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1061,
+      "end": 1063,
+      "verified": true
+    },
+    {
+      "sample_id": "V-2b6edb960e59",
+      "evidence_id": "couple_mesh",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\preCICE\\flap\\Fluid\\constant\\dynamicMeshDict",
+      "start": 12,
+      "end": 54,
+      "verified": true
+    },
+    {
+      "sample_id": "V-2b6edb960e59",
+      "evidence_id": "couple_rule",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\14_precice_coupling.md",
+      "start": 1,
+      "end": 3,
+      "verified": true
+    },
+    {
+      "sample_id": "V-ae408049d3ae",
+      "evidence_id": "X_burst_general",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\07_burst_patches.md",
+      "start": 1,
+      "end": 12,
+      "verified": true
+    },
+    {
+      "sample_id": "V-ae408049d3ae",
+      "evidence_id": "X_burst_p_boundary",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\burstingWindow_workshop\\0\\p.orig",
+      "start": 17,
+      "end": 46,
+      "verified": true
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "evidence_id": "blast_scope",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\freeField\\README.md",
+      "start": 1,
+      "end": 6,
+      "verified": true
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "evidence_id": "blast_numerics",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\freeField\\system\\fvSchemes",
+      "start": 18,
+      "end": 53,
+      "verified": true
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "evidence_id": "flux_roles",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\10_flux_evaluation.md",
+      "start": 3,
+      "end": 8,
+      "verified": true
+    },
+    {
+      "sample_id": "V-675a227d89db",
+      "evidence_id": "time_scheme",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\10_flux_evaluation.md",
+      "start": 416,
+      "end": 428,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c671dbb97726",
+      "evidence_id": "X_amr_balance",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 206,
+      "end": 208,
+      "verified": true
+    },
+    {
+      "sample_id": "V-13863a263daa",
+      "evidence_id": "X_amr_multi",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 148,
+      "end": 205,
+      "verified": true
+    },
+    {
+      "sample_id": "V-f14ab0a880da",
+      "evidence_id": "X_econst",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 100,
+      "end": 115,
+      "verified": true
+    },
+    {
+      "sample_id": "V-f14ab0a880da",
+      "evidence_id": "X_epower",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 131,
+      "end": 150,
+      "verified": true
+    },
+    {
+      "sample_id": "V-e40f1f6c647f",
+      "evidence_id": "X_solvers",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\19_solvers.md",
+      "start": 3,
+      "end": 35,
+      "verified": true
+    },
+    {
+      "sample_id": "V-75c41a65546d",
+      "evidence_id": "overpressure",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 121,
+      "end": 129,
+      "verified": true
+    },
+    {
+      "sample_id": "V-75c41a65546d",
+      "evidence_id": "X_extrema",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 45,
+      "end": 54,
+      "verified": true
+    },
+    {
+      "sample_id": "V-e465c1a1352b",
+      "evidence_id": "X_vtk",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\16_utilities.md",
+      "start": 160,
+      "end": 176,
+      "verified": true
+    },
+    {
+      "sample_id": "V-ffdd35fbd174",
+      "evidence_id": "two_tnt",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 100,
+      "end": 185,
+      "verified": true
+    },
+    {
+      "sample_id": "V-ffdd35fbd174",
+      "evidence_id": "X_pressure_activation",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1208,
+      "end": 1238,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "evidence_id": "two_rdx",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 18,
+      "end": 98,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "evidence_id": "two_tnt",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 100,
+      "end": 185,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "evidence_id": "two_gas",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\twoChargeDetonation\\constant\\phaseProperties",
+      "start": 187,
+      "end": 218,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1a1c58b3248e",
+      "evidence_id": "detonating",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 1065,
+      "end": 1077,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c6d52d68c1cb",
+      "evidence_id": "X_refined_fields",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\16_utilities.md",
+      "start": 5,
+      "end": 78,
+      "verified": true
+    },
+    {
+      "sample_id": "V-e80703700ce0",
+      "evidence_id": "X_solvers",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\19_solvers.md",
+      "start": 3,
+      "end": 35,
+      "verified": true
+    },
+    {
+      "sample_id": "V-484234400f69",
+      "evidence_id": "amr_value",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 62,
+      "end": 75,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3a1a2f3a03ae",
+      "evidence_id": "hllc",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\10_flux_evaluation.md",
+      "start": 84,
+      "end": 118,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3a1a2f3a03ae",
+      "evidence_id": "blast_numerics",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\freeField\\system\\fvSchemes",
+      "start": 18,
+      "end": 53,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3a1a2f3a03ae",
+      "evidence_id": "flux_roles",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\10_flux_evaluation.md",
+      "start": 3,
+      "end": 8,
+      "verified": true
+    },
+    {
+      "sample_id": "V-3883dbd71b42",
+      "evidence_id": "amr_general",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 3,
+      "end": 44,
+      "verified": true
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "evidence_id": "reacting_scope",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\reacting\\README.md",
+      "start": 1,
+      "end": 7,
+      "verified": true
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "evidence_id": "species_select",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\reacting\\constant\\phaseProperties",
+      "start": 16,
+      "end": 26,
+      "verified": true
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "evidence_id": "species_o2",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\reacting\\constant\\thermo.compressibleGas",
+      "start": 9,
+      "end": 42,
+      "verified": true
+    },
+    {
+      "sample_id": "V-179a7028c29a",
+      "evidence_id": "sutherland",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 922,
+      "end": 939,
+      "verified": true
+    },
+    {
+      "sample_id": "V-f71d43c7d75a",
+      "evidence_id": "impulse",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 131,
+      "end": 138,
+      "verified": true
+    },
+    {
+      "sample_id": "V-a8c2cbcf3f1d",
+      "evidence_id": "amr_value",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 62,
+      "end": 75,
+      "verified": true
+    },
+    {
+      "sample_id": "V-a8c2cbcf3f1d",
+      "evidence_id": "amr_delta",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 77,
+      "end": 90,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c5b801d7cd6f",
+      "evidence_id": "v2_granular_energy",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\02_governing_equations.md",
+      "start": 185,
+      "end": 302,
+      "verified": true
+    },
+    {
+      "sample_id": "V-c5b801d7cd6f",
+      "evidence_id": "v2_gintro",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 1,
+      "end": 24,
+      "verified": true
+    },
+    {
+      "sample_id": "V-0a6766242eb2",
+      "evidence_id": "v2_hybrid",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 316,
+      "end": 337,
+      "verified": true
+    },
+    {
+      "sample_id": "V-0a6766242eb2",
+      "evidence_id": "v2_jj",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\04_granular_models.md",
+      "start": 266,
+      "end": 291,
+      "verified": true
+    },
+    {
+      "sample_id": "V-2d12b725face",
+      "evidence_id": "v2_consttransport",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\05_fluid_solid_thermo.md",
+      "start": 908,
+      "end": 920,
+      "verified": true
+    },
+    {
+      "sample_id": "V-2d12b725face",
+      "evidence_id": "v2_pr",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\03_interfacial_models.md",
+      "start": 169,
+      "end": 178,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1f58f4e66a71",
+      "evidence_id": "probe_rule",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 29,
+      "end": 43,
+      "verified": true
+    },
+    {
+      "sample_id": "V-1f58f4e66a71",
+      "evidence_id": "probe_case",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\tutorials\\blastFoam\\axisymmetricCharge\\system\\controlDict",
+      "start": 94,
+      "end": 116,
+      "verified": true
+    },
+    {
+      "sample_id": "V-5174063e4900",
+      "evidence_id": "X_amr_cell",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\11_amr.md",
+      "start": 46,
+      "end": 60,
+      "verified": true
+    },
+    {
+      "sample_id": "V-404c3d5aacb3",
+      "evidence_id": "X_conserved",
+      "path": "graduation-experiment-results\\chapter2_retrieval\\data\\resources\\corpus\\manual\\markdown\\15_function_objects.md",
+      "start": 64,
+      "end": 72,
+      "verified": true
+    }
+  ],
+  "all_current_answers_and_scores_match": true
+}

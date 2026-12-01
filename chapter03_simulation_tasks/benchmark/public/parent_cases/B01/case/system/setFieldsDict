@@ -1,0 +1,5 @@
+FoamFile { version 2.0; format ascii; class dictionary; object setFieldsDict; }
+
+defaultFieldValues (volScalarFieldValue alpha.c4 0);
+regions (sphereToCell { centre (0.0 0.0 0.0); radius 0.075;
+fieldValues (volScalarFieldValue alpha.c4 1); });

@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "actor": "researcher; no tested-agent execution",
+  "scope": "read approved scene metadata and human decisions for research planning; S10 source PDF pp81-82; B01-2 historical raw sessions for offline audit; historical tutorial adapter first-case dry-run",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "formal_gold": false,
+      "decision_sha256": "cda7f756271a519ad4f37d7392d4da4920927fb39587a12f09230b5fe7ecb26e",
+      "decision": "qualified_for_benchmark_use",
+      "reviewed_job_id": "见批复与运行收据",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S02",
+      "formal_gold": false,
+      "decision_sha256": "f0e68001aa74bd9bf925de5390429ed2791294486190a8c358501f5d694e989f",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8943527",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S04",
+      "formal_gold": false,
+      "decision_sha256": "b3553b81b0fa22e5372b3b175bc372928153534cdaf544f1c35c19042c2faeea",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8980940",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S05",
+      "formal_gold": false,
+      "decision_sha256": "f9c89922d7bcff7045439eae08623ab1e9e1811ecaf3f3f9685cf736f2ca8a13",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8963364",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S06",
+      "formal_gold": false,
+      "decision_sha256": "3f029d45e4796990f4c30ed553828c266cb0ee2b6162c73cd21a12502681be2f",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8991717",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S07",
+      "formal_gold": false,
+      "decision_sha256": "a9b8b51830fa40399a87af36ef88ce211b2c0084b9b2705708839c3f819b6834",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8991098",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S10",
+      "formal_gold": false,
+      "decision_sha256": "46a1e2e33e8a87afa588fcbb279f0cc4141c84e72fd5094e09dee57990d89a37",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8953576",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S11",
+      "formal_gold": false,
+      "decision_sha256": "48244f0d2c397a97f258d524c9c93e87b0786ef0898ae9fad55bb6a19d7846bd",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8976290",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    },
+    {
+      "scene_id": "S12",
+      "formal_gold": false,
+      "decision_sha256": "14166520eafc4f8629184550f9587952a06b7794709d76d71023dbf0a40b7692",
+      "decision": "human_qualified_selected",
+      "reviewed_job_id": "8941511",
+      "researcher_exposure": "admission metadata and decision; no new tested-agent exposure"
+    }
+  ],
+  "tested_agent_new_exposure": false,
+  "claim": "No independent unseen-test qualification asserted. Future architecture/validator decisions must retain this researcher exposure.",
+  "evidence": "../../../../graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/README.md"
+}

@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-guide",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/README.md",
+  "accessed_at": "2026-10-21T13:36:31.676785+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/README.md",
+  "path": "sources/downloaded/foam-guide.txt",
+  "size_bytes": 4777,
+  "sha256": "53452f5358f2e1d5f8ccec58b75b738413396874ad4b031f626532b2d87ffaa9",
+  "content_type": "text/plain; charset=utf-8"
+}

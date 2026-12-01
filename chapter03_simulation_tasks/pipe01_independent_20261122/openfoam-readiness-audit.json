@@ -1,0 +1,30 @@
+{
+  "jobs_denominator": 2,
+  "completed_preprocessing_jobs": 1,
+  "completed_solver_jobs": 0,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "rows": [
+    {
+      "run": "openfoam_cavity_readiness_20261122",
+      "job": "9259052",
+      "scheduler": "FAILED",
+      "pipeline_exit": "1",
+      "archive_sha256": "4a1b709b3713c930ac898c592a7d2a37b21b95a8207c81c6123d694733c76a8e"
+    },
+    {
+      "run": "openfoam_cavity_readiness_20261122_r2",
+      "job": "9259089",
+      "scheduler": "COMPLETED",
+      "pipeline_exit": "0",
+      "archive_sha256": "7cbb4b8ba5134ecdb91c991c14ee65127486cefdfa8f553e3f8949eb57500f0b",
+      "mesh_ok": true,
+      "initialized_fields": [
+        "U",
+        "p"
+      ],
+      "solver_complete": false,
+      "verified_files": 7
+    }
+  ]
+}

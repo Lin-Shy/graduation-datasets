@@ -1,0 +1,11 @@
+{
+  "source_id": "cityscape",
+  "url": "https://www.blastfoam.org/examples/cityscape-modeling/",
+  "accessed_at": "2026-10-21T13:36:37.332185+00:00",
+  "http_status": 200,
+  "final_url": "https://www.blastfoam.org/examples/cityscape-modeling/",
+  "path": "sources/downloaded/cityscape.html",
+  "size_bytes": 115587,
+  "sha256": "e8f4cb93f12a5fd732831e05fd4f263819f077dd7b36f29b3f97b0274dfe2b28",
+  "content_type": "text/html; charset=UTF-8"
+}

@@ -1,0 +1,93 @@
+{
+  "budget": 50,
+  "first_attempts": 4,
+  "requests": 29,
+  "maintenance_requests": 0,
+  "index_sha256": "63b6548ae0697dad1ab5bbb3cec3f5bef3d68189dc56b4bff91fc33c9f80f48a",
+  "rows": [
+    {
+      "task": "C3X15",
+      "revision": "old",
+      "source_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "session": "c3-27e9ff19-773a-4a27-b24b-b8e9c09b2fd6",
+      "requests": 8,
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/audit_live_50/C3X15/old/professional/submission.zip",
+      "submission_sha256": "46864c6b09efe72439acc13f639cbda79d54cec6adc02eed2e98f3904b4d2272",
+      "report_sha256": "60bfab3771bc78d9dec99e2b5c5736e77f116448b11ecc14795bc3bfca4cf735",
+      "grade": {
+        "id": "C3X15",
+        "pass": false,
+        "fields": {
+          "terms": true,
+          "amount": false,
+          "decision": false,
+          "evidence": true
+        }
+      },
+      "independent_agreement": true
+    },
+    {
+      "task": "C3X15",
+      "revision": "revised",
+      "source_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "session": "c3-d3039c74-f26d-4b27-abd1-3c33a7eda1d7",
+      "requests": 7,
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/audit_live_50/C3X15/revised/professional/submission.zip",
+      "submission_sha256": "efaa4b5340cff51c3f762465d4af9eff60930ed86a03b6c07cab6bab600b1ce5",
+      "report_sha256": "12abdec4cddf03efbc7bd859d83f1ca3f8b33a94ae3300aa87ae28970de6e765",
+      "grade": {
+        "id": "C3X15",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "independent_agreement": true
+    },
+    {
+      "task": "C3D03",
+      "revision": "revised",
+      "source_sha256": "877e749a30959566e8baae066aed4bb5813eeab3426544b1f2542bc5ed9d3566",
+      "session": "c3-f6f011f3-f0a9-4601-a6df-3c81968fbe4e",
+      "requests": 7,
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/audit_live_50/C3D03/revised/professional/submission.zip",
+      "submission_sha256": "9705138644523a0d7bc610fb913a2e9a414e4794b8e9066a9320dee4c2b19a91",
+      "report_sha256": "2d88e8785e9f99f4443f5276929bb3826010900ac42ac66b2eeb3ba694bca380",
+      "grade": {
+        "id": "C3D03",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "independent_agreement": true
+    },
+    {
+      "task": "C3D03",
+      "revision": "old",
+      "source_sha256": "877e749a30959566e8baae066aed4bb5813eeab3426544b1f2542bc5ed9d3566",
+      "session": "c3-8f4cb4c6-fe65-4357-bab1-8a4918d9a4b4",
+      "requests": 7,
+      "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_paired_control_20261122/audit_live_50/C3D03/old/professional/submission.zip",
+      "submission_sha256": "d19e333618ab67a2ecc79c2c6383f3602ef3335a279cac584057cf2c7ec66f08",
+      "report_sha256": "a15e8a4465707c68497e6e204294db7237fcdc7248f04659f4620ae4603d8844",
+      "grade": {
+        "id": "C3D03",
+        "pass": true,
+        "fields": {
+          "terms": true,
+          "amount": true,
+          "decision": true,
+          "evidence": true
+        }
+      },
+      "independent_agreement": true
+    }
+  ]
+}

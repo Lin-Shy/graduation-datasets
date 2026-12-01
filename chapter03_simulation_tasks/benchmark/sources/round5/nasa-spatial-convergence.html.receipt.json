@@ -1,0 +1,12 @@
+{
+  "retrieved_utc": "2026-10-25T08:26:06.665226+00:00",
+  "source_url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/spatconv.html",
+  "http_status": 200,
+  "tool": "curl.exe using Windows certificate trust",
+  "body_path": "sources/round5/nasa-spatial-convergence.html",
+  "bytes": 29126,
+  "sha256": "bd279deb8664487d47500c03b06997ee9f5c052ab8a8ea19ea41e639386bd1f0",
+  "pdf_signature": false,
+  "complete_pdf_eof": false,
+  "scientific_acceptance": false
+}

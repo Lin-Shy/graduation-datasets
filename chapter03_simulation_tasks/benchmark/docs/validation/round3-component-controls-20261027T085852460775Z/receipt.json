@@ -1,0 +1,236 @@
+{
+  "kind": "current_evaluator_on_existing_A10_no_new_solver",
+  "remote_root": "/home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z",
+  "started_utc": "2026-10-27T08:58:52.469712+00:00",
+  "limits": {
+    "threads": 1,
+    "address_space_gib": 4,
+    "cpu_seconds": 240,
+    "wall_seconds": 300,
+    "file_size_mib": 256
+  },
+  "files": [
+    {
+      "path": "evaluator/__init__.py",
+      "sha256": "e55a7d59a233164ce969174b378e66e7811e9e7b36d4d205f0f649b2373c58e1"
+    },
+    {
+      "path": "evaluator/case_validator.py",
+      "sha256": "1511d37f0b23cc5616b0a0b80abee9411a95e3339217352e3acdd625b370b961"
+    },
+    {
+      "path": "evaluator/cli.py",
+      "sha256": "9bebe39fe01948fa3e6ad565ac5e85064cd5e30854f30a2e0dfb32bf999fbfa8"
+    },
+    {
+      "path": "evaluator/collect_evidence.py",
+      "sha256": "f78eded26ce0af9a758f59621adcf51e995b44bc9929e4de1b412d115b864bc5"
+    },
+    {
+      "path": "evaluator/conservation_diagnostics.py",
+      "sha256": "648ff46f6eba09d4f7158052c5ab365395f9446bfed25f98161bc91e0bfee9f4"
+    },
+    {
+      "path": "evaluator/construction_queue_state.py",
+      "sha256": "5d33c0435f849fe752dc7ef9212a9a00ee3897c4ebd60af80ba612c942cd96b0"
+    },
+    {
+      "path": "evaluator/digitization.py",
+      "sha256": "6390d57ad6623fc578e4c5f58c1d6384237e1d78d56519964a206f06089b5e7d"
+    },
+    {
+      "path": "evaluator/execution_validator.py",
+      "sha256": "a7430a1b54183b0b4a01ada6b5466d02d8a231cf20351a867d3445eeebc40706"
+    },
+    {
+      "path": "evaluator/experimental_metrics.py",
+      "sha256": "ceee38cfbd274bf00671175a888ccdfa69e4aff673d6a8fcd1cc2ad6a75087d6"
+    },
+    {
+      "path": "evaluator/experimental_reference.py",
+      "sha256": "142b44f187f86ed161cc16a85d0973c5d07f3713871ce6e5b63335ae21cd5f52"
+    },
+    {
+      "path": "evaluator/foam_fields.py",
+      "sha256": "36eb0dde71a5948b21d41c94588f8206c9f50ad3d5ed2f41bda3768f4b737a5d"
+    },
+    {
+      "path": "evaluator/foam_mesh.py",
+      "sha256": "6dd50d6591deaa7b9682a2192e1cba2066c0816a4296f8524068eafefd4314f6"
+    },
+    {
+      "path": "evaluator/mesh_validator.py",
+      "sha256": "122da9dd8010462ecf069be8a2d4381866e01e00ee535f96e84e7265bb2e237a"
+    },
+    {
+      "path": "evaluator/numerical_metrics.py",
+      "sha256": "7b3f3351ec26ea0a8df270791e630842a24808622fcdb4d2cdd6effcf2cb018b"
+    },
+    {
+      "path": "evaluator/output_validator.py",
+      "sha256": "e9d3f0fb4c26326935664693e857e025f5ae2abd80b868aed10ab0086f95cb71"
+    },
+    {
+      "path": "evaluator/phase_closure.py",
+      "sha256": "7bd3693dd19d303caf77774c6ad46ca402207f1bb67f68d3b0f0f80d4831b27e"
+    },
+    {
+      "path": "evaluator/physical_validator.py",
+      "sha256": "1e26ff310502f19959e6d2eb9cd816701e49e9bb246e4974dfcf65c146b4ed60"
+    },
+    {
+      "path": "evaluator/reporting.py",
+      "sha256": "74a24a2487ad0f418a29bad1451994be971665c7d7563fd213ea504a98e2bd02"
+    },
+    {
+      "path": "evaluator/restart_lineage.py",
+      "sha256": "d437db0c871165f24084592623939f34747e7e8eb136791b4738ecbbbf46ffdb"
+    },
+    {
+      "path": "evaluator/schemas.py",
+      "sha256": "1f76508750e9e53795ad1315f5e391ce37e9eab95db93b60e3513d4d26e849c9"
+    },
+    {
+      "path": "evaluator/scientific_readiness.py",
+      "sha256": "6d27948ae707f4bb38aa3c1ea81598a9eabfa75009e7a94aff7caaf3eac0ba60"
+    },
+    {
+      "path": "evaluator/scoring.py",
+      "sha256": "448902a8fb3047c1ca033ded3fc93b500cb87ab67d2447a563dd934bf5636fdd"
+    },
+    {
+      "path": "evaluator/source_audit.py",
+      "sha256": "36528972bc1a31802f9d9703dcabab657ccae8087c36e510cc9e9e77bb7ac455"
+    },
+    {
+      "path": "evaluator/split_audit.py",
+      "sha256": "142de1c31f0f19c9ced5d7f620be56b3e95d6c688eb34c76f9dc9762803d71a9"
+    },
+    {
+      "path": "evaluator/staging.py",
+      "sha256": "5e11037f2e66121baa56a9c91813a699263a3cade7dcaa80bdda266fa955a1bc"
+    },
+    {
+      "path": "evaluator/table_metrics.py",
+      "sha256": "00976976515001c793ae800de830d6fc7a71c0cbc87764f4fa2e4cbdb1d3d2ff"
+    },
+    {
+      "path": "evaluator/task_loader.py",
+      "sha256": "f543643e1c9e9a5e983a73861d5ff542a1ccd07d1dac8e8b7a4e45374db91204"
+    },
+    {
+      "path": "evaluator/temperature_applicability.py",
+      "sha256": "e18eb98e89da55d621d15932f2318977b84aae8dd3f4a2bff96e533d5d376ccf"
+    },
+    {
+      "path": "tools/check_real_reference_controls.py",
+      "sha256": "6b375e3ba2f758a442e59be10bb176ee90e10a3025a1b0b8e091bdc9debced9c"
+    },
+    {
+      "path": "references/contracts/A10.yaml",
+      "sha256": "41d6354a4c745db57a8703b23a5c39a695804dae85b6154b75ec8383d54a7e8c"
+    }
+  ],
+  "package_sha256": "f43653b04301b9226e7fdecebbd74f3dc63da79efb735720b8a46be41c668da9",
+  "commands": [
+    {
+      "argv": [
+        "ssh",
+        "-o",
+        "BatchMode=yes",
+        "yan_yun_agent",
+        "/data/miniconda3/bin/python3 -c 'import pathlib,sys,tarfile\np=pathlib.Path(sys.argv[1]);p.mkdir(parents=True,exist_ok=False)\nwith tarfile.open(fileobj=sys.stdin.buffer,mode='\"'\"'r|'\"'\"') as t:\n for m in t:\n  target=p/m.name\n  if not m.isfile() or m.issym() or m.islnk() or not target.resolve().is_relative_to(p.resolve()):raise ValueError('\"'\"'unsafe_member'\"'\"')\n  target.parent.mkdir(parents=True,exist_ok=True)\n  target.write_bytes(t.extractfile(m).read())\nprint(p)\n' /home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "ssh",
+        "-o",
+        "BatchMode=yes",
+        "yan_yun_agent",
+        "/data/miniconda3/bin/python3 -c 'from pathlib import Path\nfrom datetime import datetime,timezone\nimport hashlib,json,os,resource,subprocess,sys,time\nroot=Path(sys.argv[1]);case=Path('\"'\"'/home/agent/principia/benchmark-build/continuation-20261022-conservative/A10'\"'\"')\ndef digest(p):\n h=hashlib.sha256()\n with p.open('\"'\"'rb'\"'\"') as f:\n  for block in iter(lambda:f.read(1048576),b'\"'\"''\"'\"'):h.update(block)\n return h.hexdigest()\ndef manifest():return {p.relative_to(case).as_posix():digest(p) for p in sorted(case.rglob('\"'\"'*'\"'\"')) if p.is_file()}\nrecord={'\"'\"'started_utc'\"'\"':datetime.now(timezone.utc).isoformat(),'\"'\"'uid'\"'\"':os.getuid(),'\"'\"'original_case'\"'\"':str(case),'\"'\"'original_case_files_before'\"'\"':manifest()}\nrecord['\"'\"'original_run_sha256'\"'\"']=digest(case.parent/(case.name+'\"'\"'-run.json'\"'\"'))\ndef limit():\n resource.setrlimit(resource.RLIMIT_AS,(4*1024**3,4*1024**3))\n resource.setrlimit(resource.RLIMIT_CPU,(240,245))\n resource.setrlimit(resource.RLIMIT_FSIZE,(256*1024**2,256*1024**2))\nargv=['\"'\"'/bin/bash'\"'\"','\"'\"'-c'\"'\"','\"'\"'source /data/OpenFOAM/OpenFOAM-9/etc/bashrc; source /data/OpenFOAM/blastfoam/etc/bashrc; exec \"$@\"'\"'\"','\"'\"'controls'\"'\"','\"'\"'/data/miniconda3/bin/python3'\"'\"',str(root/'\"'\"'tools/check_real_reference_controls.py'\"'\"'),'\"'\"'--case'\"'\"',str(case),'\"'\"'--contract'\"'\"',str(root/'\"'\"'references/contracts/A10.yaml'\"'\"'),'\"'\"'--output'\"'\"',str(root/'\"'\"'controls.json'\"'\"')]\nrecord['\"'\"'argv'\"'\"']=argv;started=time.monotonic()\nwith (root/'\"'\"'controls.stdout.log'\"'\"').open('\"'\"'wb'\"'\"') as stdout,(root/'\"'\"'controls.stderr.log'\"'\"').open('\"'\"'wb'\"'\"') as stderr:\n try:\n  p=subprocess.run(argv,cwd=root,stdout=stdout,stderr=stderr,preexec_fn=limit,timeout=300,env={**os.environ,'\"'\"'OMP_NUM_THREADS'\"'\"':'\"'\"'1'\"'\"','\"'\"'OPENBLAS_NUM_THREADS'\"'\"':'\"'\"'1'\"'\"','\"'\"'MKL_NUM_THREADS'\"'\"':'\"'\"'1'\"'\"'})\n  record['\"'\"'exit_code'\"'\"']=p.returncode;record['\"'\"'timed_out'\"'\"']=False\n except subprocess.TimeoutExpired:\n  record['\"'\"'exit_code'\"'\"']=124;record['\"'\"'timed_out'\"'\"']=True\nrecord['\"'\"'wall_seconds'\"'\"']=time.monotonic()-started\nrecord['\"'\"'original_case_files_after'\"'\"']=manifest()\nrecord['\"'\"'original_case_unchanged'\"'\"']=record['\"'\"'original_case_files_before'\"'\"']==record['\"'\"'original_case_files_after'\"'\"']\nrecord['\"'\"'finished_utc'\"'\"']=datetime.now(timezone.utc).isoformat()\nrecord['\"'\"'artifacts'\"'\"']=[{'\"'\"'path'\"'\"':p.name,'\"'\"'sha256'\"'\"':digest(p)} for p in sorted(root.glob('\"'\"'controls*'\"'\"')) if p.is_file()]\n(root/'\"'\"'remote-receipt.json'\"'\"').write_text(json.dumps(record,indent=2)+'\"'\"'\\n'\"'\"')\nprint(json.dumps({k:record[k] for k in ['\"'\"'exit_code'\"'\"','\"'\"'timed_out'\"'\"','\"'\"'wall_seconds'\"'\"','\"'\"'original_case_unchanged'\"'\"']}))\n' /home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "scp",
+        "-q",
+        "yan_yun_agent:/home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z/controls.json",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3-component-controls-20261027T085852460775Z\\controls.json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scp",
+        "-q",
+        "yan_yun_agent:/home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z/controls.stdout.log",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3-component-controls-20261027T085852460775Z\\controls.stdout.log"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scp",
+        "-q",
+        "yan_yun_agent:/home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z/controls.stderr.log",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3-component-controls-20261027T085852460775Z\\controls.stderr.log"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "scp",
+        "-q",
+        "yan_yun_agent:/home/agent/principia/benchmark-build/round3-evaluator-controls-20261027T085852460775Z/remote-receipt.json",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3-component-controls-20261027T085852460775Z\\remote-receipt.json"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  ],
+  "finished_utc": "2026-10-27T08:59:10.946066+00:00",
+  "artifacts": [
+    {
+      "path": "controls.json",
+      "sha256": "42ee01c995f564f6755679fac366c2dfc46ed82c281fd1f50c22bc20a235428b"
+    },
+    {
+      "path": "controls.stderr.log",
+      "sha256": "89f3934010894486bc08977b0e9f534d18fcd7eb424f1020742d7692181fbc07"
+    },
+    {
+      "path": "controls.stdout.log",
+      "sha256": "42ee01c995f564f6755679fac366c2dfc46ed82c281fd1f50c22bc20a235428b"
+    },
+    {
+      "path": "deploy.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "deploy.stdout.log",
+      "sha256": "845273a21f06441cb1736ca40c2d4e1a3ad52606671b7438b74af01a4814be34"
+    },
+    {
+      "path": "execute.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "execute.stdout.log",
+      "sha256": "57f7a85c29f4843c2d3fd044a754518926d09a732002df51916e00ae20ee96a5"
+    },
+    {
+      "path": "input.tar",
+      "sha256": "f43653b04301b9226e7fdecebbd74f3dc63da79efb735720b8a46be41c668da9"
+    },
+    {
+      "path": "remote-receipt.json",
+      "sha256": "11a8a6e3269ad0f9e5956d65b998b44f479dbdaa657d49bb55997145f94ce7c4"
+    }
+  ]
+}

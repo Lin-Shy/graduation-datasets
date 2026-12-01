@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Content-Type: application/pdf
+Last-Modified: Thu, 13 Jun 2019 06:20:58 GMT
+ETag: "1D521B02A018100"
+Content-Security-Policy: default-src 'self'; img-src 'self' data: *.msb.se *.mcf.se; frame-src 'self' mailto: qcnl.tv api.screen9.com www.google.com *.mynewsdesk.com brandrisk.smhi.se lastkaj.msb.se lastkaj.mcf.se mcf.ungapped.io ui.ungapped.com; font-src 'self' data: fonts.gstatic.com; connect-src 'self' *.readspeaker.com tracking.webbanalys.msb.se www.google.com; style-src 'self' 'unsafe-inline' *.readspeaker.com; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' sr.artologik.net srtry.artologik.net *.mynewsdesk.com tracking.webbanalys.msb.se *.readspeaker.com www.google.com www.gstatic.com dashboard.webbanalys.msb.se/js/container_F96Nf4nS_preview.js; frame-ancestors 'self';
+Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer-when-downgrade
+Cache-Control: public, max-age=604800
+Expires: Sun, 01 Nov 2026 09:18:34 GMT
+Date: Sun, 25 Oct 2026 09:18:34 GMT
+Transfer-Encoding:  chunked
+Connection: keep-alive
+Connection: Transfer-Encoding
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=600
+

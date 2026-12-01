@@ -1,0 +1,9 @@
+{
+  "id": "CH3-DEV-B01",
+  "version": "1.0.0",
+  "family": "lai-2018",
+  "lane": "CFD",
+  "title": "六颗粒相中间时刻截面",
+  "exposure": "既有开发题；真实模型逐题暴露未知",
+  "zip": "CH3-DEV-B01-1.0.0.zip"
+}

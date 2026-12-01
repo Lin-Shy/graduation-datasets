@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/agent/principia/benchmark-build/check_sandbox_lifecycle.py", line 33, in <module>
+    member=archive.getmember('A10/'+row['path'])
+  File "/data/miniconda3/lib/python3.13/tarfile.py", line 2082, in getmember
+    raise KeyError("filename %r not found" % name)
+KeyError: "filename 'A10/0/alpha.c4' not found"

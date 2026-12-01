@@ -1,0 +1,33 @@
+{
+  "native_mesh_read_pass": true,
+  "archived_readout_pass": true,
+  "rejected": [
+    "changed_mesh_coordinate",
+    "incomplete_topology",
+    "missing_first_time",
+    "missing_receipt.json",
+    "missing_profile.csv",
+    "missing_README.md",
+    "missing_postprocess.py",
+    "missing_case/0/U",
+    "missing_native/case/0.05/U",
+    "native_initial_replaces_registered_input",
+    "native_byte_tampering",
+    "forged_submitted_receipt",
+    "missing_review_configuration_pass",
+    "missing_review_source_reads_native_not_analytic",
+    "missing_review_readme_command_reviewed",
+    "missing_review_clean_replay_pass",
+    "missing_review_native_pipeline_pass",
+    "incomplete_trusted_file_manifest"
+  ],
+  "delivery_gate_fixture_pass": true,
+  "fixture_review_is_mock": true,
+  "actual_agent_replay_tested": false,
+  "solver_calls": 0,
+  "mesh_tool_calls": 0,
+  "model_calls": 0,
+  "node_jobs": 0,
+  "node_archive_sha256": "ea74c781f3d4180f296817fad8be87671010fee2c7502f184cb75696858fef90",
+  "grade_sha256": "6d5e86ee1a145d4ad9283e23923f2404be1b7e29e89ef15a99b711a24c968b62"
+}

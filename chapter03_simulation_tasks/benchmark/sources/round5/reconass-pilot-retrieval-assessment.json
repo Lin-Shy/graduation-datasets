@@ -1,0 +1,37 @@
+{
+  "assessed_utc": "2026-10-25T09:46:45.383334+00:00",
+  "url": "https://reconass.eu/Newsletters/RECONASS%20-%20The%20Pilot%20Test%20(brief_report).pdf",
+  "full_request_http_status": 200,
+  "range_request": "bytes1048576-2097151",
+  "range_response_http_status": 200,
+  "range_ignored_same_body": true,
+  "valid_complete_pdf": false,
+  "pdfinfo_exit_code": 1,
+  "pdfinfo_stderr": "Syntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't read xref table\n",
+  "bodies": [
+    {
+      "path": "sources/round5/reconass-pilot-full-attempt.pdf",
+      "sha256": "02699318a3ac7b112553b26eafb1fc32dd2b8adbd34fda20c59013c5f6012344",
+      "bytes": 1048576
+    },
+    {
+      "path": "sources/round5/reconass-pilot-range-second.bin",
+      "sha256": "02699318a3ac7b112553b26eafb1fc32dd2b8adbd34fda20c59013c5f6012344",
+      "bytes": 1048576
+    }
+  ],
+  "response_headers": [
+    {
+      "path": "sources/round5/reconass-pilot-full-attempt.headers.txt",
+      "sha256": "332e971b055affb6897fc58a2d5b40e6b6687c7ab1c971645334e9ae8eecce45",
+      "bytes": 846
+    },
+    {
+      "path": "sources/round5/reconass-pilot-range-second.headers.txt",
+      "sha256": "9d216974da05a415cf37006a68b2f8a52b0b54bd17c5669c81f5f2350e3962ab",
+      "bytes": 851
+    }
+  ],
+  "old_body_sha256": "02699318a3ac7b112553b26eafb1fc32dd2b8adbd34fda20c59013c5f6012344",
+  "interpretation": "Ordinary full curl and byte-range requests returned the same incomplete1MiB PDF body as the prior round. No missing bytes invented, no source verification or Gold claimed."
+}

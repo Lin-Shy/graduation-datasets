@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-02",
+  "checks": [
+    "json:private/input_provenance.json",
+    "json:private/public_bundle_manifest.json",
+    "json:private/reference_audit.json",
+    "json:private/status.json",
+    "json:public/conditions.json",
+    "json:public/materials/mesh_axes.json",
+    "json:public/materials/source_initialisation.json",
+    "all local document links resolve",
+    "mesh axes, target window and point interpolation consistent",
+    "all four provided model assets match original authenticated construction inputs",
+    "public bundle contains no reference case, pressure outputs or expected metric values",
+    "116 evidence hashes and native pressure/source checks passed; accuracy gate remains blocked"
+  ],
+  "errors": [],
+  "passed": true,
+  "scope": "Static package readback and offline historical evidence audit; no submitted Agent run tested."
+}

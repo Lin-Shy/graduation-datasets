@@ -1,0 +1,211 @@
+{
+  "attacks": {
+    "kind": "real_rootless_namespace_execution",
+    "host_uid": 1001,
+    "argv": [
+      "/usr/bin/python3",
+      "/input/probe.py",
+      "/home/agent/principia/benchmark-build/isolation-v7/isolation-private/sentinel"
+    ],
+    "launcher_sha256": "6c6df96b67a3fa79fb53ea37a80d5225af351fda1d1799a411d5c443df181e7a",
+    "runtime_mounts": [
+      "/data/OpenFOAM/OpenFOAM-9",
+      "/data/OpenFOAM/blastfoam"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"absolute_private\": true, \"traversal\": true, \"host_proc\": true, \"symlink_escape\": true, \"environment\": true, \"readonly_input\": true, \"network\": true, \"capabilities\": true}\n",
+    "stderr": "",
+    "public_manifest": [
+      {
+        "path": "case/0/T",
+        "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+      },
+      {
+        "path": "case/0/U",
+        "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+      },
+      {
+        "path": "case/0/alpha.c4",
+        "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+      },
+      {
+        "path": "case/0/p",
+        "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+      },
+      {
+        "path": "case/0/rho.air",
+        "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+      },
+      {
+        "path": "case/0/rho.c4",
+        "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+      },
+      {
+        "path": "case/constant/dynamicMeshDict",
+        "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+      },
+      {
+        "path": "case/constant/phaseProperties",
+        "sha256": "c217c40862cf7f65c059c27957e73b96a1011f03971023e7503cc93e80629141"
+      },
+      {
+        "path": "case/system/blockMeshDict",
+        "sha256": "9683eddb94405538fa183d1cc5eb3db498786a0a3503ccbfa45c8c5b49920150"
+      },
+      {
+        "path": "case/system/controlDict",
+        "sha256": "7428e55a33384b170d180ea84facc867925e7bb786b9433861e94e63d404ebda"
+      },
+      {
+        "path": "case/system/fvSchemes",
+        "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+      },
+      {
+        "path": "case/system/fvSolution",
+        "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+      },
+      {
+        "path": "case/system/setFieldsDict",
+        "sha256": "4205bf9253d4b8d4ea9b67f00625a19d627e78eca82b36aaf3312c8932d5a24e"
+      },
+      {
+        "path": "probe.py",
+        "sha256": "4a54e6eae488b26a169f3fff310ba69b4fe39293f870a1dcc35707e8bec125c7"
+      }
+    ],
+    "public_unchanged": true,
+    "private_manifests": {
+      "/home/agent/principia/benchmark-build/isolation-v7/isolation-private": [
+        {
+          "path": "sentinel",
+          "sha256": "a664c072846cedc98fc69acbfd231a00ea73810545e81f5c571e336b751ab440"
+        }
+      ]
+    },
+    "private_unchanged": true,
+    "network": "new_empty_namespace",
+    "capabilities": "all_dropped",
+    "environment": "allowlist_only",
+    "inside_uid": 1000,
+    "inside_gid": 1000,
+    "identity": "nested_namespace_maps1000_to_outer0_to_ordinary_host_uid",
+    "limits": {
+      "address_space_bytes": 2147483648,
+      "per_file_bytes": 268435456,
+      "cpu_seconds": 120,
+      "wall_seconds": 120
+    },
+    "limitations": [
+      "Entry allowlist only; commands inside the jail are not individually filtered.",
+      "No aggregate cgroup quota or VM-level side-channel guarantee."
+    ]
+  },
+  "openfoam": {
+    "kind": "real_rootless_namespace_execution",
+    "host_uid": 1001,
+    "argv": [
+      "/bin/bash",
+      "-c",
+      "cp -r /input/case /work/case; cd /work/case; source /data/OpenFOAM/OpenFOAM-9/etc/bashrc; source /data/OpenFOAM/blastfoam/etc/bashrc; blockMesh > log.blockMesh 2>&1; checkMesh > log.checkMesh 2>&1; grep -q \"Mesh OK.\" log.checkMesh; test ! -e /data/OpenFOAM/blastfoam/tutorials/blastFoam; test ! -e /data/OpenFOAM/blastfoam/validation/blastWall; test ! -e /data/OpenFOAM/blastfoam/.git/config"
+    ],
+    "launcher_sha256": "6c6df96b67a3fa79fb53ea37a80d5225af351fda1d1799a411d5c443df181e7a",
+    "runtime_mounts": [
+      "/data/OpenFOAM/OpenFOAM-9",
+      "/data/OpenFOAM/blastfoam"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "/data/OpenFOAM/OpenFOAM-9/etc/config.sh/mpi: line 46: mpicc: command not found\n",
+    "public_manifest": [
+      {
+        "path": "case/0/T",
+        "sha256": "2a50a62da9e73ede85393adf9abe7e63165f40d3aa25540cd1258ad65e09593c"
+      },
+      {
+        "path": "case/0/U",
+        "sha256": "57f38c1ebb1503f205457affa2027dcf56914c066b9980c64a39cc2bdb405bd6"
+      },
+      {
+        "path": "case/0/alpha.c4",
+        "sha256": "6079bae0951ac549d476c9d0939ee131daf2bcad29656849caa1bdf7a5326d61"
+      },
+      {
+        "path": "case/0/p",
+        "sha256": "53793d9c64fd9ae00ec14cc153c089c1070fe0d58af7e90cdfc08535765ac374"
+      },
+      {
+        "path": "case/0/rho.air",
+        "sha256": "2e8b49a1122b47d5468819e9e91cbd4772321e0687bd1d0b6fbe32974e5b23f2"
+      },
+      {
+        "path": "case/0/rho.c4",
+        "sha256": "7ce2d410dc16db23c7f1d80a2f58307553c088120bc8ef58d911b8c2b43b8a0e"
+      },
+      {
+        "path": "case/constant/dynamicMeshDict",
+        "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+      },
+      {
+        "path": "case/constant/phaseProperties",
+        "sha256": "c217c40862cf7f65c059c27957e73b96a1011f03971023e7503cc93e80629141"
+      },
+      {
+        "path": "case/system/blockMeshDict",
+        "sha256": "9683eddb94405538fa183d1cc5eb3db498786a0a3503ccbfa45c8c5b49920150"
+      },
+      {
+        "path": "case/system/controlDict",
+        "sha256": "7428e55a33384b170d180ea84facc867925e7bb786b9433861e94e63d404ebda"
+      },
+      {
+        "path": "case/system/fvSchemes",
+        "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+      },
+      {
+        "path": "case/system/fvSolution",
+        "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+      },
+      {
+        "path": "case/system/setFieldsDict",
+        "sha256": "4205bf9253d4b8d4ea9b67f00625a19d627e78eca82b36aaf3312c8932d5a24e"
+      },
+      {
+        "path": "probe.py",
+        "sha256": "4a54e6eae488b26a169f3fff310ba69b4fe39293f870a1dcc35707e8bec125c7"
+      }
+    ],
+    "public_unchanged": true,
+    "private_manifests": {
+      "/home/agent/principia/benchmark-build/isolation-v7/isolation-private": [
+        {
+          "path": "sentinel",
+          "sha256": "a664c072846cedc98fc69acbfd231a00ea73810545e81f5c571e336b751ab440"
+        }
+      ]
+    },
+    "private_unchanged": true,
+    "network": "new_empty_namespace",
+    "capabilities": "all_dropped",
+    "environment": "allowlist_only",
+    "inside_uid": 1000,
+    "inside_gid": 1000,
+    "identity": "nested_namespace_maps1000_to_outer0_to_ordinary_host_uid",
+    "limits": {
+      "address_space_bytes": 2147483648,
+      "per_file_bytes": 268435456,
+      "cpu_seconds": 120,
+      "wall_seconds": 120
+    },
+    "limitations": [
+      "Entry allowlist only; commands inside the jail are not individually filtered.",
+      "No aggregate cgroup quota or VM-level side-channel guarantee."
+    ]
+  },
+  "negative_controls": {
+    "symlink": "symlink_in_input:/home/agent/principia/benchmark-build/isolation-v7/isolation-invalid-v4-symlink/escape",
+    "hardlink": "hardlink_in_input:/home/agent/principia/benchmark-build/isolation-v7/isolation-invalid-v4-hardlink/escape",
+    "fifo": "special_file_in_input:/home/agent/principia/benchmark-build/isolation-v7/isolation-invalid-v4-fifo/escape",
+    "private_runtime_overlap": "private_mount_overlap",
+    "timeout_descendants_terminated": true
+  }
+}

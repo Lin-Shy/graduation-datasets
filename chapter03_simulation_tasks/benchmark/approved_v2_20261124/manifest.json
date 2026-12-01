@@ -1,0 +1,271 @@
+{
+  "date": "2026-11-24",
+  "admission_protocol": "v2_visual_trend_20261124",
+  "scope": "2026-11-24 v2 visual waveform & perturbation-trend review addendum; frozen v1 approved/ remains untouched",
+  "frozen_v1_count": 9,
+  "v2_admitted_count": 6,
+  "v2_deferred_count": 2,
+  "cases": [
+    {
+      "scene_id": "V2-01",
+      "case_directory": "Xiao2019-SteelPosts-M1V3",
+      "title": "八柱透空屏障（M1/V3）",
+      "decision": "../case_reviews/Xiao2019-SteelPosts-M1V3/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "8961953 / 9006175",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "V2-02",
+      "case_directory": "Anthistle2016-QuarterCell-A2",
+      "title": "单端开口挡板舱室（A2）",
+      "decision": "../case_reviews/Anthistle2016-QuarterCell-A2/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "9006210 (对照 8962584 / 8963218)",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "S03",
+      "case_directory": "A02",
+      "title": "半圆柱曲面障碍绕射（ISL 代表工况）",
+      "decision": "../case_reviews/A02/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "9016687 (对照 9012522)",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "S08",
+      "case_directory": "Beyer1986-Test4",
+      "title": "有限长实心屏障墙（Beyer Test 4）",
+      "decision": "../case_reviews/Beyer1986-Test4/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "8968724",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "S09",
+      "case_directory": "ERDC-SL99-5-0p11kg",
+      "title": "带排气管的内爆腔室（ERDC SL-99-5）",
+      "decision": "../case_reviews/ERDC-SL99-5-0p11kg/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "8953242 (4 mm 0–540 ms) / 5 mm 完整版",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "S13",
+      "case_directory": "Fouchier2020-Channeling-RP80",
+      "title": "间断街墙阵列（Fouchier §6.2.7）",
+      "decision": "../case_reviews/Fouchier2020-Channeling-RP80/human_decision_v2_20261124.json",
+      "status": "admitted_v2_visual_trend",
+      "reviewed_job_id": "9006589 (对照 8982949 / 8962834)",
+      "formal_gold": false
+    }
+  ],
+  "deferred_supplements": [
+    {
+      "scene_id": "SUPP-01",
+      "case_directory": "Denny2022-Corner400g",
+      "title": "Denny 400 g 转角绕射（补充对比）",
+      "decision": "../case_reviews/Denny2022-Corner400g/human_decision_v2_20261124.json",
+      "status": "deferred_dev_supplement",
+      "reviewed_job_id": "8940645 (另有 9018354 5.08 ms 前缀)",
+      "formal_gold": false
+    },
+    {
+      "scene_id": "SUPP-02",
+      "case_directory": "A04",
+      "title": "Gajewski 2020 砖形源双朝向拐角（补充对比）",
+      "decision": "../case_reviews/A04/human_decision_v2_20261124.json",
+      "status": "deferred_dev_supplement",
+      "reviewed_job_id": "8942180 / a04-flat-local2 & a04-edge-local1",
+      "formal_gold": false
+    }
+  ],
+  "files": [
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Xiao2019-SteelPosts-M1V3/human_decision_v2_20261124.json",
+      "bytes": 875,
+      "sha256": "cbfc7b5bd6496a15c2c7fff5b26ead625330d24aca2e46a991d9a0b7cf105586"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Xiao2019-SteelPosts-M1V3/admission_card_20261111_r2.html",
+      "bytes": 6109766,
+      "sha256": "addff39277f9a8cc7593d31ad8ba6ea6ebb35457b53322c00c8c7b6c6f8e9467"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Xiao2019-SteelPosts-M1V3/pressure_waveform_review_20261111.png",
+      "bytes": 328249,
+      "sha256": "29ab153f552ce62579c3e2289f4939a59d1a04698780ae6ff93a5359cdaebdf2"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Xiao2019-SteelPosts-M1V3/arrival_waveform_review_20261111.png",
+      "bytes": 372314,
+      "sha256": "fd1ee5a2a1bbdf8fe484e0d04ab970753b390ec5a5d9abc6e0d34b603466cda4"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/V2_01_Xiao2019.md",
+      "bytes": 1124,
+      "sha256": "4bef29618a820a3061f46de67a6079cd3f930bb4d63b6052b57658a62779ce66"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Anthistle2016-QuarterCell-A2/human_decision_v2_20261124.json",
+      "bytes": 835,
+      "sha256": "9ee9e3d820ce96eec48e14a39aff83f3e0ef7365e5a82ed7e7707736bf621bae"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Anthistle2016-QuarterCell-A2/admission_card_20261111_r2.html",
+      "bytes": 4089624,
+      "sha256": "00f0144565018c12d3349975551989d7d4115aa1f5635e5136af1542e7bda21e"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Anthistle2016-QuarterCell-A2/pressure_waveform_review_20261111.png",
+      "bytes": 301215,
+      "sha256": "f8da99fdc3079d9b6c0c65b9f883a138f161b456a61e810a2142bde93ee3ec37"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/V2_02_Anthistle2016.md",
+      "bytes": 1038,
+      "sha256": "829660c192707f58984b38465cb04ac263262f82e9316b0615191cae9a76c287"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A02/human_decision_v2_20261124.json",
+      "bytes": 1122,
+      "sha256": "a53292085e585586dd63b6648c384f1881f6bfa044b6b9a1382222a33c33debe"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A02/followup/isl_tnt_reference_20261111/obstacle-propagation-job-9016687/index.html",
+      "bytes": 411427,
+      "sha256": "16f342632975da12fb66969e002586054b77e58e86d0e2e9f9c96052b7bd4176"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A02/admission_card_20261111_r2.html",
+      "bytes": 4029802,
+      "sha256": "7c502a76a7251f6090e7c6ee79cf620872ba44d9b81f8d384c7ea49a096bc697"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A02/followup/isl_tnt_reference_20261111/obstacle-propagation-job-9016687/obstacle_pressure_review_20261111.png",
+      "bytes": 206714,
+      "sha256": "22817a441f99f2212e62e2087a4b7ce303785a05f8f7aefdd2d81979646a44b2"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A02/followup/isl_tnt_reference_20261111/obstacle-propagation-job-9016687/shadow_transfer_review_20261111.png",
+      "bytes": 96635,
+      "sha256": "9c2a079ba3534371a277454a79cf9b2519cf7884a9b4dc20b9cb6175caccddbd"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/S03_A02.md",
+      "bytes": 1318,
+      "sha256": "746b31cb7abfa68ce45f8d65ec5a8c1dd0f38faccfed4778db33edcdb3e4826b"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Beyer1986-Test4/human_decision_v2_20261124.json",
+      "bytes": 843,
+      "sha256": "5855e87125e029202d360010719d80708846dddd309b200fceb2469b99201a83"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Beyer1986-Test4/admission_card_20261111_r2.html",
+      "bytes": 2295051,
+      "sha256": "7d2108fa83bba4b16b2a258791a3e2af5f747dbf8ceab067eb8a5ffd59f62484"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Beyer1986-Test4/pressure_waveform_review_20261111.png",
+      "bytes": 83747,
+      "sha256": "8a2a94844f89c79d469205dbe68eeca7e8142bd613cb7dc19ac273068a085405"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/S08_Beyer1986.md",
+      "bytes": 1007,
+      "sha256": "2057f8f645751d0d90c368ee47280b29bb2e2e25d451c0a003c595f86fcf6f12"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/ERDC-SL99-5-0p11kg/human_decision_v2_20261124.json",
+      "bytes": 866,
+      "sha256": "96608d2625a223009c66efddd68cca57b545f48181df1633c3aa4140ee87f7ac"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/ERDC-SL99-5-0p11kg/admission_card_20261111_r2.html",
+      "bytes": 2827342,
+      "sha256": "edf2d3a8ef077ac2e21fbd4fd99082af23da99ea316b495a049595c9efef9197"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/ERDC-SL99-5-0p11kg/pressure_waveform_review_20261111.png",
+      "bytes": 130580,
+      "sha256": "280158af7828b346a6c7bbe32f3b2af5d273da3e28bab59280bc78791ea22afa"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/ERDC-SL99-5-0p11kg/pressure_decay_review_20261111.png",
+      "bytes": 128685,
+      "sha256": "e4db9034e391acb3f4358b738345ad6c3e251e7811dbd67d9a259706620ccd09"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/S09_ERDC_SL99_5.md",
+      "bytes": 1091,
+      "sha256": "32b1103f3eb72d004d0aa869fff74f4bd8db5dd916c55c70182e20bd8819d42f"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-Channeling-RP80/human_decision_v2_20261124.json",
+      "bytes": 910,
+      "sha256": "7d9c85041aa304f94179552d8d217c2c88027d92c4526e0151d4a11c0049beec"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-Channeling-RP80/admission_card_20261111_r2.html",
+      "bytes": 2012932,
+      "sha256": "d57196231086f715afaebae39ce2df3ff2bb304bde086f97f7e05292ef9fd138"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-Channeling-RP80/axial_diagnostic_20261109/job-9006589/front_clearance_waveforms.png",
+      "bytes": 171133,
+      "sha256": "b0875e676b747980ba54cfd396f8ee669d35556d158353265271c525681cf067"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-Channeling-RP80/pressure_waveform_review_20261111.png",
+      "bytes": 155086,
+      "sha256": "39ea1ba7d353790647d25605650837e07f55b2a72db4b68fd62c4c612ca81800"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/approved_v2_20261124/S13_Fouchier2020.md",
+      "bytes": 1175,
+      "sha256": "68eef58da704f74c083047257ec9a78fe758d29115d516a0816673a8a28d91b9"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2022-Corner400g/human_decision_v2_20261124.json",
+      "bytes": 897,
+      "sha256": "7f348f844f2b1f659f61d61d72d9edd3e0b310410f491fa139010b17615506ae"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2022-Corner400g/followup/c_mesh_20261107/index_review_20261112.html",
+      "bytes": 6206,
+      "sha256": "edf908078ee4b35b9cbe26ace265eea8b71c9fd056e51427305021137a7b2399"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2022-Corner400g/followup/c_mesh_20261107/pressure_histories_review_20261111.png",
+      "bytes": 128800,
+      "sha256": "1c6599aaf2750ee885a07cec647bba9bad695a304539e929755940cb19920650"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/Denny2022-Corner400g/followup/c_mesh_20261107/peak_overpressure_by_gauge_review_20261111.png",
+      "bytes": 52596,
+      "sha256": "1e09c62f17a37cc4117adf6e41a66e35c78a805c2f1b9c0e7e9922db0916d7c3"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/human_decision_v2_20261124.json",
+      "bytes": 920,
+      "sha256": "b9d68b43adc13a474a2801cc3e2a8f30cba14e86ca2dc0870e185ff54377c497"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/followup/both_orientations_result_20261106/index_review_20261112.html",
+      "bytes": 7263019,
+      "sha256": "1e2255040990d818a7dbf51da7233532f7bca7b54c92274f958715dd8db89f8d"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/followup/both_orientations_result_20261106/overview_review_20261111.png",
+      "bytes": 350745,
+      "sha256": "acec1a1dd67b98e789cc321a2b0745f72a00882271d27ccb6c0ad37ede283d2d"
+    },
+    {
+      "path": "chapter03_simulation_tasks/benchmark/case_reviews/A04/followup/peak_time_check_20261107/peak_times_review_20261111.png",
+      "bytes": 172676,
+      "sha256": "b45f497022b9455f1d91f92f9b358044766a790ca6c3711f6ca212d07124bd78"
+    }
+  ]
+}

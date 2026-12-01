@@ -1,0 +1,9 @@
+{
+  "postprocess_sha256": "2af781275a37858d110aa02b9994a3f810f5fdb4aede8d03b502b7637e75c718",
+  "sealed_only_exit": 2,
+  "sealed_only_stderr": "error: case directory not found: C:\\Users\\28027\\AppData\\Local\\Temp\\mod05-diagnostic-lm9tupg3\\native\\case\r\n",
+  "separate_diagnostic_with_operator_native_exit": 1,
+  "separate_diagnostic_stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\28027\\AppData\\Local\\Temp\\mod05-diagnostic-lm9tupg3\\postprocess.py\", line 434, in <module>\r\n    raise SystemExit(main())\r\n                     ^^^^^^\r\n  File \"C:\\Users\\28027\\AppData\\Local\\Temp\\mod05-diagnostic-lm9tupg3\\postprocess.py\", line 382, in main\r\n    volumes = cell_volumes_divergence(points, faces, owner, neighbour, n_cells)\r\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\28027\\AppData\\Local\\Temp\\mod05-diagnostic-lm9tupg3\\postprocess.py\", line 298, in cell_volumes_divergence\r\n    area_vec = face_area_vector(pts, face)\r\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\28027\\AppData\\Local\\Temp\\mod05-diagnostic-lm9tupg3\\postprocess.py\", line 277, in face_area_vector\r\n    p0 = pts[face[0]]\r\n         ~~~^^^^^^^^^\r\nIndexError: list index out of range\r\n",
+  "not_a_delivery_replay": true,
+  "model_submission_unchanged": true
+}

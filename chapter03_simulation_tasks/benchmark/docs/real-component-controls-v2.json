@@ -1,0 +1,82 @@
+{
+  "kind": "actual_solver_result_component_controls",
+  "case": "/home/agent/principia/benchmark-build/continuation-20261022-conservative/A10",
+  "contract_sha256": "8b8a3eb55e06a0a5f55bd46518ef217214c52ad48092b05361c6b95f7cef9409",
+  "run_sha256": "e93d93ca172ec68503d38b6f39773a1c74e0832a2dcfb0dd02748df5d213b299",
+  "results": {
+    "real_reference_C": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_M": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_E": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_O": {
+      "passed": true,
+      "errors": []
+    },
+    "real_reference_P": {
+      "passed": true,
+      "errors": []
+    },
+    "wrong_detonation_speed": {
+      "passed": true,
+      "errors": [
+        "condition_mismatch:constant/phaseProperties:c4/initiation/vDet"
+      ]
+    },
+    "wrong_actual_geometry": {
+      "passed": true,
+      "errors": [
+        "actual_mesh_geometry_mismatch"
+      ]
+    },
+    "short_physical_time": {
+      "passed": true,
+      "errors": [
+        "solver_log_time_incomplete"
+      ]
+    },
+    "self_reported_success": {
+      "passed": true,
+      "errors": [
+        "no_solver_process_receipt"
+      ]
+    },
+    "missing_pressure": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:[Errno 2] No such file or directory: '/tmp/real-reference-controls-up98qexv/case/postProcessing/probes/0/p'",
+        "invalid_probe:P2:[Errno 2] No such file or directory: '/tmp/real-reference-controls-up98qexv/case/postProcessing/probes/0/p'",
+        "invalid_probe:P3:[Errno 2] No such file or directory: '/tmp/real-reference-controls-up98qexv/case/postProcessing/probes/0/p'"
+      ]
+    },
+    "input_pressure_unit": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:probe_units_must_be_Pa"
+      ]
+    },
+    "input_pressure_definition": {
+      "passed": true,
+      "errors": [
+        "invalid_probe:P1:unsupported_probe_pressure_definition"
+      ]
+    },
+    "missing_experiment": {
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "reason": "missing_experimental_observations",
+        "metrics": {}
+      }
+    }
+  },
+  "passed": true,
+  "limitation": "Does not approve scientific validity, freeze thresholds, perform official N scoring or promote readiness."
+}

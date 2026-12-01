@@ -1,0 +1,11 @@
+{
+  "source_id": "blastfoam-commit",
+  "url": "https://api.github.com/repos/synthetik-technologies/blastfoam/commits/master",
+  "accessed_at": "2026-10-21T13:22:10.800641+00:00",
+  "http_status": 200,
+  "final_url": "https://api.github.com/repos/synthetik-technologies/blastfoam/commits/master",
+  "path": "sources/downloaded/blastfoam-commit.json",
+  "size_bytes": 6471,
+  "sha256": "b49d5075344971a46516472e670d773a0550721bd49f801025c98dd82ab066c5",
+  "content_type": "application/json; charset=utf-8"
+}

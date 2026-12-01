@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "samples": ["B01-2 development task", "S02 historical reference-building failures"],
+  "materials": ["B01 case-setup native session seq165, 579-615", "B01 terminal helper source and public mesh_axes.json", "prior S02 source/specification cross-comparison"],
+  "use": "Retrospective repair replay; successful historical caller supplied by researcher. Pure axis-list helpers only, no mesh/initialization/solver.",
+  "independent_samples": "B01 five successive calls are one task, not five scenes; S02 retains reference-building identity",
+  "model_input_export": false,
+  "new_model_calls": 0,
+  "new_remote_connections": 0,
+  "new_cluster_jobs": 0,
+  "formal_pass_decisions": 0,
+  "evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/interface_repair",
+  "result_boundary": "Named adapter adds no semantic result over ordinary known caller repair; complete source reading is ordinary engineering support, not demonstrated agent mechanism benefit."
+}

@@ -1,0 +1,8 @@
+{
+  "attribution": "Benchmark author numerical initialisation; not a fitted experimental parameter",
+  "shape": "sphere at source.centre_m with source.sphere_radius_m; rho.c4=1601kg/m3",
+  "quadrature": "For each fluid Cartesian cell: closest squared box/sphere distance>=R² gives0; farthest squared corner distance<=R² gives1; otherwise recursively average8 equal subcells to depth4, then use midpoint strictly inside R.",
+  "volume_correction": "Vtarget=4*pi*R³/3; delta=Vtarget-sum(alpha_i*V_i). Only partial cells0<alpha<1 change. Let room_i=1-alpha_i if delta>0 else alpha_i; capacity=sum(room_i*V_i); alpha_i+=delta*room_i/capacity. Reject insufficient capacity or bounds violation.",
+  "constraints": "Sphere entirely in fluid and inside domain. Initialise air as complement; preserve original pressure/velocity/material definitions. No curve fitting.",
+  "partial_cell_uncertainty": "Spatial sensitivity remains required; conservation alone is not pressure convergence."
+}

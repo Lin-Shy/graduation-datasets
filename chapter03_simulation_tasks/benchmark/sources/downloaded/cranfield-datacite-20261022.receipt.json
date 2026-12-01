@@ -1,0 +1,6 @@
+{
+  "source_id": "cranfield-datacite-20261022",
+  "url": "https://api.datacite.org/dois/10.17862/cranfield.rd.8175026",
+  "accessed_at": "2026-10-22T07:01:39.333195+00:00",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+}

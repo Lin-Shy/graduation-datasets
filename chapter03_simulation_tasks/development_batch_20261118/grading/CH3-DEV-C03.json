@@ -1,0 +1,9 @@
+{
+  "id": "CH3-DEV-C03",
+  "version": "1.0.0",
+  "family": "kristoffersen-2024",
+  "lane": "读出仿真",
+  "title": "从校验信号创建双路采集工程",
+  "exposure": "与 B11 共用 S01 校验信号；已审核，模型暴露未知",
+  "zip": "CH3-DEV-C03-1.0.0.zip"
+}

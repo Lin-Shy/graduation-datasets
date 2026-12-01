@@ -1,0 +1,20 @@
+{
+  "version": "1.1",
+  "status": "awaiting_engineering_readiness",
+  "parent_public_sha256": "6b4851d865d082f7d8cbdb6b94665cb6ec7546af97b38aae29eb4b42fa99081a",
+  "parent_definition_lock_sha256": "789e320f2b174626b1ff7996f654c3e2458f9478c16296f4d97d3d55fc701d59",
+  "public_sha256": "93c90e6610a3c518034cc2079fed479c7a128ab0a7e15ed3d4c231c71b5bec0d",
+  "changes": [
+    "Explicit required delivery/receipt.json path; trusted operator receipt match"
+  ],
+  "unchanged": [
+    "Physical settings",
+    "Numerical thresholds",
+    "From-scratch starting point"
+  ],
+  "files": {
+    "public\\settings.json": "63bf1176f51131e62daef6a851225e3301b523929f49428a4cc8bd382f6306e9",
+    "public\\TASK.md": "a16dca33e61f133e13afb996b5eb731ae4c79cec8a08880d84988660be5d82b8",
+    "public.zip": "93c90e6610a3c518034cc2079fed479c7a128ab0a7e15ed3d4c231c71b5bec0d"
+  }
+}

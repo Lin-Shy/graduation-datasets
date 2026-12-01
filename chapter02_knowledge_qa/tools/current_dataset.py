@@ -116,7 +116,7 @@ def main():
         for part in ('open','objective'):
             p=ROOT/part/'review/records.json';records=load(p)
             q={x['id']:x for x in load(ROOT/part/'model/questions.json')};g={x['id']:x for x in load(ROOT/part/'scoring/annotations.json')}
-            records.update(dataset_binding_sha256=report['dataset_sha256'],review_scope='Current questions and Gold; independent review records.')
+            records.update(dataset_binding_sha256=report['dataset_sha256'],review_scope='Current questions and reference answers; independent review records.')
             for row in records['items']:
                 row['question_sha256']=digest(encoded(q[row['id']]));row['annotation_sha256']=digest(encoded(g[row['id']]))
             p.write_bytes(encoded(records))

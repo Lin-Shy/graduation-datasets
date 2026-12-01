@@ -1,0 +1,11 @@
+{
+  "source_id": "documentation",
+  "url": "https://www.blastfoam.org/documentation/",
+  "accessed_at": "2026-10-21T13:22:33.134343+00:00",
+  "http_status": 200,
+  "final_url": "https://www.blastfoam.org/documentation/",
+  "path": "sources/downloaded/documentation.html",
+  "size_bytes": 396282,
+  "sha256": "10ada8783f395fed318124f8a4b431b9d9b1b04f36869d46585bbaf7c4d2906e",
+  "content_type": "text/html; charset=UTF-8"
+}

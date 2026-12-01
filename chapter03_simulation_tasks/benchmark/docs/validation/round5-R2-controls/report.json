@@ -1,0 +1,434 @@
+{
+  "passed": true,
+  "controls": [
+    {
+      "sensor_id": "FF01",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "FF02",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "FF03",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "FF12",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "FF13",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA1L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA2L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA3L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA4L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA6L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA7L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB1L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB2L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB3L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB4L",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA1C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA3C",
+      "source_reliable": false,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA4C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BA5R",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB1C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB3C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB4C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BB5R",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BC2C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    },
+    {
+      "sensor_id": "BD2C",
+      "source_reliable": true,
+      "passed_rejection_control": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R2",
+        "reasons": [
+          "unverified_experimental_physical_match",
+          "unverified_experimental_sensor_mapping",
+          "unverified_experimental_time_basis"
+        ],
+        "metrics": {}
+      }
+    }
+  ],
+  "source_reliable_rows": 24,
+  "formal_experimental_scores_generated": 0,
+  "agent_experiments": 0,
+  "scope": "Actual source R2 applicability rejection controls; no synthetic measurement, Agent output or scientific approval."
+}

@@ -5,3 +5,10 @@ __pycache__/
 .env.*
 !.env.example
 .secrets/
+
+# Large untracked native simulation archives, logs, and reference runs stay local (already-tracked review cards remain tracked).
+/chapter03_simulation_tasks/benchmark/case_reviews/
+/chapter03_simulation_tasks/benchmark/references/
+/chapter03_simulation_tasks/benchmark/supplementary_simulations/
+*.tar
+*.tar.gz

@@ -1,0 +1,35 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "tests",
+    "-q"
+  ],
+  "started_utc": "2026-10-22T13:29:28.084756+00:00",
+  "finished_utc": "2026-10-22T13:29:42.443730+00:00",
+  "exit_code": 0,
+  "scope": "All benchmark software tests present at invocation; synthetic controls are not Gold scientific validation",
+  "files": [
+    {
+      "path": "evaluator/experimental_reference.py",
+      "sha256": "8365a657f45ba39a88123c4b2c3f173044af029c38a1a0beb76ebe5d9ec8a3b8"
+    },
+    {
+      "path": "evaluator/experimental_metrics.py",
+      "sha256": "ceee38cfbd274bf00671175a888ccdfa69e4aff673d6a8fcd1cc2ad6a75087d6"
+    },
+    {
+      "path": "evaluator/table_metrics.py",
+      "sha256": "00976976515001c793ae800de830d6fc7a71c0cbc87764f4fa2e4cbdb1d3d2ff"
+    },
+    {
+      "path": "evaluator/scoring.py",
+      "sha256": "448902a8fb3047c1ca033ded3fc93b500cb87ab67d2447a563dd934bf5636fdd"
+    },
+    {
+      "path": "tests/test_r3_reference.py",
+      "sha256": "664ef2f3825eae21549ce40319691f2452addfcdfb85e67e00b150f955e34f7e"
+    }
+  ]
+}

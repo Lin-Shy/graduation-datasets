@@ -1,0 +1,1864 @@
+{
+  "samples": [
+    {
+      "sample_id": "R-22fc0a271924",
+      "order": 1,
+      "task_id": "5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/answer.json",
+          "sha256": "aed4c7c1abf6f2b11fdde76898dee392fb896a8abd9276fde00cc0eedfd2459d",
+          "bytes": 770230,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/gpt_sol.json",
+          "sha256": "1d86f7b160dd14750402a7e02aeff64b91adad1af041a07c6da4cf2cf42fdb3e",
+          "bytes": 2180,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/deepseek_flash.json",
+          "sha256": "2400a75d0a2b9711aade6319e37fa9f75485846db667a450a31896763088c90c",
+          "bytes": 3016,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/mean.json",
+          "sha256": "d646febc783b4eec60916db6c3b0b04ca94c7cdce875334c8253d67c1563b674",
+          "bytes": 1222,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5672933715d8ad00875a9f99c2e8ab06cdd10402e606039a946632ea7d8c9c45/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-150962443949",
+      "order": 2,
+      "task_id": "b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/answer.json",
+          "sha256": "7953999be4792b3ba43fa4d6eed5df90aad7891f256623bde30e46a4d25be5f7",
+          "bytes": 41363,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/gpt_sol.json",
+          "sha256": "4547ae9eaa40200384e2226421718283aa100db3ce432bc6e47c1e11f4cc4d92",
+          "bytes": 2101,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/deepseek_flash.json",
+          "sha256": "2f31ac0c927ae801c74e7b79fb59db4696b6c63ad18669eff2c20082b3ee21f0",
+          "bytes": 2609,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/mean.json",
+          "sha256": "c30f4b07d96b19cfade60e4ebb81f29aa2e7640d8450ecbefafda85b020abe41",
+          "bytes": 1179,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/means/b36fb1458b12160c93471ad7297eaa3f8c3025a3e723350658da4bf1049630fe/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-235d4357f6f9",
+      "order": 3,
+      "task_id": "e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/answer.json",
+          "sha256": "c81be74fb499eb3804c82fa5ab4bc4eb7d8e6fef3c40074276991bfb280d4972",
+          "bytes": 2874,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/gpt_sol.json",
+          "sha256": "372073f2e67fb62d33dac5650bdb15d7479d81951bea12c81a534338ddb89ee0",
+          "bytes": 2476,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/deepseek_flash.json",
+          "sha256": "0583709ddf78d7e549b529a5e9e79087a086c54de532a6dfc2a76414a65dbb9e",
+          "bytes": 2390,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/mean.json",
+          "sha256": "b00735ce077f7ec11e6d65ffc5553e44f12e38cfe7d3d284643f1fd8204bf86a",
+          "bytes": 1261,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e1ccfb29a224e0e2aef06ac713b808581ce56d621b1e226a51875d90e7c38dc4/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-a4d15ed2fed1",
+      "order": 4,
+      "task_id": "842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/answer.json",
+          "sha256": "9e806e53efffbae4c2bf550edd9c319fc6436701c58d631c556916b992955145",
+          "bytes": 989905,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/gpt_sol.json",
+          "sha256": "a8d30b6e769d3de1e8e041751605c77c098bad4cac4125d5459857061f112aeb",
+          "bytes": 2027,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/deepseek_flash.json",
+          "sha256": "ed13a0457c2b51fae7b6dfedb33f817cfa5c721148f6a1ef4228c712e07d8581",
+          "bytes": 2376,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/mean.json",
+          "sha256": "c8892b2c1b6350d129e968282f3bc7163043b773b0d0d638595e6eb246374c93",
+          "bytes": 1156,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/842bd2b2d496cea036f5e57617f871283c1600b846c71dd984089dd657335b33/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-0f32329417ab",
+      "order": 5,
+      "task_id": "df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/answer.json",
+          "sha256": "115cc571c0f2d1e1e4ffd6073b90f1c2a6ad60764e68447f6ccee2f6cff73f13",
+          "bytes": 651182,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/gpt_sol.json",
+          "sha256": "ca863722adab150a233c87a7da85022c3e5c6302760235ae186cb2903c6965fc",
+          "bytes": 2284,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/deepseek_flash.json",
+          "sha256": "4fd575c69e1e88c7b00f54fa93c767f3ee630fc7071f78cd85388299b864beb6",
+          "bytes": 2495,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/mean.json",
+          "sha256": "2dfa4585f996df7c7bebbee64e9b60057acb533024bf9696fb93f13765289f9c",
+          "bytes": 1297,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/df0d1638817f3ea03c4010cfe43b5676e8384168ea434d76bad8dc209cd0c5b5/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-961e29e7b822",
+      "order": 6,
+      "task_id": "eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/answer.json",
+          "sha256": "4fa4a8a24ca126bf4db71c8354da4892264d69a3ead391571ded713f26267489",
+          "bytes": 38376,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/gpt_sol.json",
+          "sha256": "c5317d2d3e019cf4cf075b4879f5d47bbaf8e5a06ccb52c3a09639c696cef0b9",
+          "bytes": 2031,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/deepseek_flash.json",
+          "sha256": "f59e018aba89d553e58612dd400d4f4d64ddf5b121c27fe80b449001bcedb78a",
+          "bytes": 2435,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/mean.json",
+          "sha256": "625e993698e5f2f7ca8546dc9fc2ea2abb3476bf26e9e2a1ad6beb3842c25ffb",
+          "bytes": 1198,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/eb24471ba88f72cd911251c9884ba3c16d3df760b1dda7cb0c6c62e0d6dce28b/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-68d99d07ca65",
+      "order": 7,
+      "task_id": "9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/answer.json",
+          "sha256": "82b98725d6225525969e734bf4640fa945c0853489f899ed7f1a280943e3c4f7",
+          "bytes": 597420,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/gpt_sol.json",
+          "sha256": "0c875499524957419a1f01d133c09b7318ab132b7e6235a5cba46e328cd21dc0",
+          "bytes": 2715,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/deepseek_flash.json",
+          "sha256": "721a91a0fc95418031ac97104f9def463c22ccd826e875e464f3e44591ae9523",
+          "bytes": 2730,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/mean.json",
+          "sha256": "2c33f36ba26cf3680e3145353683eebde348bd28dce16a6b3ab6600afb91585f",
+          "bytes": 1232,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9895bb37e50340a7d7e9cea7efe2f867b0db7ec230df803d928503bb651b7c75/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-ea296aac041f",
+      "order": 8,
+      "task_id": "53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/answer.json",
+          "sha256": "782a05dd66d95e559181cba28f3e630ba9c18a0dbf78191c0f0e373563a7fa68",
+          "bytes": 3080,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/gpt_sol.json",
+          "sha256": "bc97d15e051affcf57864d70de928edc7f1fbeac69f4d4f988f7f814ae7a2358",
+          "bytes": 2400,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/deepseek_flash.json",
+          "sha256": "2c32b363ca058541064f0001ec3457c7ec5d7360407d5d28f61e8294609fba98",
+          "bytes": 2523,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/mean.json",
+          "sha256": "98b998ec425772816383b68cc323c2f964475eb59b9213df08fba72a8502b773",
+          "bytes": 1262,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/53abf711c750622ce9dde34b492c54ac0c3167b6f9d33896a50395f337af9a1c/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-dcab767cce7f",
+      "order": 9,
+      "task_id": "317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/answer.json",
+          "sha256": "dd99f66aaf03c5984f451f6011126ec06b90da3f2eb3c0cb8a3454e384976dbf",
+          "bytes": 585071,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/gpt_sol.json",
+          "sha256": "4b03b9f09ef6506e80d64eda3f9e91ff6cabc871d92ff54dab9dfb7e0329386d",
+          "bytes": 2098,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/deepseek_flash.json",
+          "sha256": "2a8fd18810f8246562f49b72dc3ded716bbb1da77526f35227bd10cbf1a950ea",
+          "bytes": 2269,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/mean.json",
+          "sha256": "b94baa300a756fd9446677e2c053e55f75df9db7ea62fe84957624e894ddcdca",
+          "bytes": 1211,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/317a31b2eb93441710045e43cada907a69eda1e294f79f36d210d290b5ce0087/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-1f44efb07946",
+      "order": 10,
+      "task_id": "bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/answer.json",
+          "sha256": "e9caa4c3596594e117115aff941837936994115d4c39bc6d78059888754098f1",
+          "bytes": 1173571,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/gpt_sol.json",
+          "sha256": "8187e7bddcba8f2a57343953fa5af41d6046542c05f27df9129c44547139ce1f",
+          "bytes": 2057,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/deepseek_flash.json",
+          "sha256": "ccb0df1f96c2cad801969bd6bc9aa2a38a00b44e13f9e755cb615b12282792e8",
+          "bytes": 2261,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/mean.json",
+          "sha256": "5f4da0edc6c282caa0ee8f12eed26765b390033687135774602572bc101c90d0",
+          "bytes": 1174,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bc5a122f37d921ba7bbc2b4ec13f25276106eaef0a788a87312746255de227bd/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-175dcf3ef079",
+      "order": 11,
+      "task_id": "8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/answer.json",
+          "sha256": "a3cd2db1bfbd24e543ce35cea3bdce7e5f516cb86d3e0472773c38b0ed24efef",
+          "bytes": 737411,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/gpt_sol.json",
+          "sha256": "757e99f97b5442262190290b5cd3e946d4c69c7bc2809759f5cb375027aa99cb",
+          "bytes": 1984,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/deepseek_flash.json",
+          "sha256": "021d23754b2e3386d4f291af441f6565d5d10181553d07a41895f0a17789e1b0",
+          "bytes": 2294,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/mean.json",
+          "sha256": "181fda5e754ea834c56583c94b67bb95888862b267b46b32f4448be119df328a",
+          "bytes": 1178,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8330a96a1a87e165d06381d4f348870bea7a646cc28373ac8c555e41e6211305/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-cfc0ed22da7f",
+      "order": 12,
+      "task_id": "4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/answer.json",
+          "sha256": "44ed2982e85e85a6683a4829ad361f8166a855702cb2bb445aafd7475bdd3959",
+          "bytes": 263349,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/gpt_sol.json",
+          "sha256": "8276f8419af178db2fad48fb99a3a6264f739dcf48a41ec6ce1c579170657b25",
+          "bytes": 2521,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/deepseek_flash.json",
+          "sha256": "c21724d197faca868659f8d68abb7c455330725e1635f9e9a9cdc86eed7c7247",
+          "bytes": 2509,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/mean.json",
+          "sha256": "4ee7b6232e21bdf28c8315f25954fb4350cc0ca8ac9ffd0898e939d2be3bb412",
+          "bytes": 1302,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4bef1bd647704c63c75b8fe1e9954cd8d1ca42458298d8800bbd0e3bf5e69f09/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-fbb64ddc54d5",
+      "order": 13,
+      "task_id": "885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/answer.json",
+          "sha256": "b93a84f31f9dd9bcfd2345ac9be9492d4ad2382e8d2ac633f3671581a16f142d",
+          "bytes": 100818,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/gpt_sol.json",
+          "sha256": "837d66339a34eb28158755d1ce627c6707df4ff9a048ce0ceb16d017fb5c72b1",
+          "bytes": 2235,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/deepseek_flash.json",
+          "sha256": "b35ed8570df979d7e07314ebb444993de697b100fd65c5eb98086a1bf8fdfa99",
+          "bytes": 2492,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/mean.json",
+          "sha256": "802dfb2143c8e63c852d175bdc217036500976f667f10c38234fbf03f6a37c57",
+          "bytes": 1234,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/885e388a8bc79df44cb6c502a53b84807a96935b8330ddfb8d0c176f4cf235f9/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-05d7618f80f0",
+      "order": 14,
+      "task_id": "c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/answer.json",
+          "sha256": "839df4dc6b483fea8fb2f0acdd5f3d3a2ed438bf97b1645d3ec27472d9d07331",
+          "bytes": 37407,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/gpt_sol.json",
+          "sha256": "f110c079ba6a83d3dd10e03fd53ce17f28c3f8fbb7b05e46a5b1745f2bb18715",
+          "bytes": 1983,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/deepseek_flash.json",
+          "sha256": "326b1dace4987f3d7f13963a163f09aeadfebbde8c7832e0f3d6392fe963560e",
+          "bytes": 2560,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/mean.json",
+          "sha256": "f59d604057b7f115220512187836372d38ec3d5f1eaa77c4cc879d0f00143247",
+          "bytes": 1173,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c2e4f26ca476b5e824e8ae75459f84e03112ad4c2e8f765c26cb1af2fe9af8d3/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-7cc108391aa2",
+      "order": 15,
+      "task_id": "250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/answer.json",
+          "sha256": "f0aed829dab51c64d5f9e5d6d47adde9e7deeb1db1bb6bc20d194819ccd42b4b",
+          "bytes": 23075,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/gpt_sol.json",
+          "sha256": "0fe91b76cb76ac4fb7ec97da3b93f0ee55beb663e4f70016ba1260b00eda195c",
+          "bytes": 2159,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/deepseek_flash.json",
+          "sha256": "5b2b4c81075052843a2680565d1b7e2c449bf709e06475b6f161992481912380",
+          "bytes": 2728,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/mean.json",
+          "sha256": "5eb76512475043a264cc8d45c39a459506bd9c2d9b44a25718136155e9b5882a",
+          "bytes": 1300,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/250cb38e12c35386c52dc4aadd1b6b7ae2e4bab02244e7d885ab362fd4b9cdb8/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-f7293acb12b5",
+      "order": 16,
+      "task_id": "3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/answer.json",
+          "sha256": "0924591629d656be1ac97bc777d4efbd41da6b07eb234a2f0bc708762b0d42b8",
+          "bytes": 85649,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/gpt_sol.json",
+          "sha256": "b898c4896ed2800ef96abb785b307217bbb0235be19659868febeb915ff7cb3d",
+          "bytes": 2057,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/deepseek_flash.json",
+          "sha256": "a69aeef9b45ce6055d40dfa0634750f4f67127caed2bc5bfe1969931240f4293",
+          "bytes": 2078,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/mean.json",
+          "sha256": "56d1a1764fa3f5b00755c1ad21f8ccc8e2800f60f08636655ec5b44179f303f2",
+          "bytes": 1177,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3ef81b4a0767d6f3f4a03a0f0e6096391af1324d8672677713430131873f1758/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-0e43fccfa926",
+      "order": 17,
+      "task_id": "e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/answer.json",
+          "sha256": "7e2c77a33a27a0accd56fcd15d34f8546ed7043154f8d274e13e45cf7766ca47",
+          "bytes": 808399,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/gpt_sol.json",
+          "sha256": "c8b8047232e419f131d8411e011a91b97a729f14a60988db5aaaf046f77d8b5c",
+          "bytes": 2189,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/deepseek_flash.json",
+          "sha256": "5e9e8bbf5dbf2eafbba4504dcdf3ff27feff92db63f9734a391fad8725f92159",
+          "bytes": 2683,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/mean.json",
+          "sha256": "67f544216c58a592f2843cb09a6a8475af9988a871913954a7b59a8ff6818da3",
+          "bytes": 1232,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e4f8cd321a164b3ca5e774b0151049674d8ba6287530ae56bf866e8827f07ea2/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-48d679ae4f9c",
+      "order": 18,
+      "task_id": "95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/answer.json",
+          "sha256": "2bf1a2a2b306ccbafb7ca160ff2502ace89f66180f8e3532e3309a35faa56589",
+          "bytes": 3246,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/gpt_sol.json",
+          "sha256": "b8488c0b89a683c00c453ea475b46419bc65be49dcb73e012a26ed0e4d10b471",
+          "bytes": 2705,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/deepseek_flash.json",
+          "sha256": "e5fb9e9b12d7dc87505241225afc1c3bd6718954c0bc8213f2a9238dcb137da6",
+          "bytes": 2607,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/mean.json",
+          "sha256": "90c9850037c0dc7dcb37dfac4d76df46b9b270bc10f2c4380b08128fd3a7175e",
+          "bytes": 1298,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/95da43045737741c678274fe4de827bdf7c26f46e0323d745ba420c59f3fdca5/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-082de350f0cf",
+      "order": 19,
+      "task_id": "c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/answer.json",
+          "sha256": "14e1bf0e6b7a47e5ecfa6fe55b73bb82c57c48934a88ebcde724b02f584ee51e",
+          "bytes": 630839,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/gpt_sol.json",
+          "sha256": "8c2d8f49408d66b9d20420678e4bd5b65df44a0119d991fbe3191f6e802fa6ff",
+          "bytes": 2050,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/deepseek_flash.json",
+          "sha256": "6c91da333d95e8e9ea3a4730d71a81a0f5bc9aca1909f57e6f65f69c3d41e041",
+          "bytes": 2668,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/mean.json",
+          "sha256": "8eeb773560281b9c3521f33e7c85c176aac3593cf65b8bad61da3882d538786c",
+          "bytes": 1220,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c7430cdfa2bebaf85ff1d90cc77ce5fa7386ac549efc511de4d179d3e2ce0fd4/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-9b6416d2dbc2",
+      "order": 20,
+      "task_id": "0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/answer.json",
+          "sha256": "9889a1bb3a51ae177c5a9d1dfd3245de54afe4e38b6ffe3a3c623f43c77058ed",
+          "bytes": 3451,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/gpt_sol.json",
+          "sha256": "e841213c84a4d160e73abd23f6018a24016216a0b5755875446aa72a02d5f484",
+          "bytes": 2151,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/deepseek_flash.json",
+          "sha256": "99642bed8ef359b9ecb08e48abb5dd2a4edc36be354b563ba34e1acb1ea7248a",
+          "bytes": 2596,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/mean.json",
+          "sha256": "478ae73fa307899bc8a463b1777d7655b918020ca42e8560ed2e643633a52542",
+          "bytes": 1234,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/0ff80a5474ff138a5b1fcb475e1ca8f32bc8ba989ec3c773ba63dcfdf31e0cdb/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-17351f869755",
+      "order": 21,
+      "task_id": "cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/answer.json",
+          "sha256": "772fb16654fe621861c9dd144d46c7d5406c339ae3936ee272817155cbcc2151",
+          "bytes": 40786,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/gpt_sol.json",
+          "sha256": "8dffc6807e09b7bd2e91d277ec92c6a26438546893a117f56266d007f369ff49",
+          "bytes": 2282,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/deepseek_flash.json",
+          "sha256": "0a10ace84a0b8c39b49ed9412f22b87f77545e058d7f303c37c23018b8891adb",
+          "bytes": 2639,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/mean.json",
+          "sha256": "d7811c4dd95a871c6bd9cbe35f05513f199649af372fbdb0665cf8c072816e20",
+          "bytes": 1227,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/cfafbdd527b29203bddb4416fd5683e77ce3f492ed9e5d8b47b043e63f91b1e0/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-f298e6a7dd65",
+      "order": 22,
+      "task_id": "12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/answer.json",
+          "sha256": "95ffd9a3a1218be8fad32838768fa2ebdbeae28095ffa9c8471b73de8456b5fe",
+          "bytes": 578617,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/gpt_sol.json",
+          "sha256": "0627fd264b9d65196d4a4c0150ccc0751987d486d25727ec0245cc82a424fadf",
+          "bytes": 2137,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/deepseek_flash.json",
+          "sha256": "e3b01493ebbe913b72a35ef7df66e267a7509d7be6dfff3c8c1ca4aa6a1e4ab5",
+          "bytes": 2510,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/mean.json",
+          "sha256": "6ddb5590e12baaacc92a3abc4b6cdbf875f294e028eab65ae15e2095a2df2128",
+          "bytes": 1221,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/12dc8d66b733a9829df23ddd0b08a778b2bda19eed30d28816cad555b18616a7/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-22468dd2c615",
+      "order": 23,
+      "task_id": "d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/answer.json",
+          "sha256": "a6232f44d201462a0171ea437990230ff94c646004015236fb7bfb8837134e23",
+          "bytes": 40429,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/gpt_sol.json",
+          "sha256": "fb89f94cdd8b11e8ed42924e7eaf64a78ba92ceaab89ba9b1c0ae0e25d741783",
+          "bytes": 2195,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/deepseek_flash.json",
+          "sha256": "45e26cc40c7466a684f8b3746da35412f3218f68dffecd8d8deb121ad4c4bcd6",
+          "bytes": 2459,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/mean.json",
+          "sha256": "1209d92a993733e95164db3d2655c302a623cc3085247d5f4ac7dc44d842115b",
+          "bytes": 1158,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5ca3650223beb3df400e62e91119ad3a0068db6b826c288b3915390ec41e15a/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-e7f9c4154a66",
+      "order": 24,
+      "task_id": "e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/answer.json",
+          "sha256": "76733e09cd495bb7598b03547aabd217d9e0b28697d9eb3ea0cff1ae76861e25",
+          "bytes": 819640,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/gpt_sol.json",
+          "sha256": "8cfecb89069dedfb74f150929abcc6767d103bb30e8f8cc5203ead479281aef8",
+          "bytes": 1954,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/deepseek_flash.json",
+          "sha256": "0d00e5a5ab8b1ca85be628fc3a7a8b5b8fc08b90458c75a237d45cb16c8d2b9e",
+          "bytes": 2233,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/mean.json",
+          "sha256": "47f31e81f16112e2d607a03dc17ec24edcb9e8b1817cf88c54740d1eca2d8bd7",
+          "bytes": 1160,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e2289da780a4d5f1b0b81d53c0acc38dfd584a2706e8436a462533c5c949b173/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-cf56a2b952e5",
+      "order": 25,
+      "task_id": "9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/answer.json",
+          "sha256": "efa015e6596df4abc5afad950e2f7c871aa254e18f375c4e3fdf7925673c41fe",
+          "bytes": 1173263,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/gpt_sol.json",
+          "sha256": "9f733e5e0b4cd7966da0019efc6e2f2782df3a10fd19b493473b89b0333b7790",
+          "bytes": 2210,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/deepseek_flash.json",
+          "sha256": "492715ba7e1f76eae27853a17f42d8f9dd2d1d04ceb20da3d72d059d37fa5c56",
+          "bytes": 2427,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/mean.json",
+          "sha256": "67dfe62a2328efba58b1329295c53c64f22fd3a15c292efc2a969a618259db92",
+          "bytes": 1232,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/9ba521ec255782be77273ec9c6d3ab1075b8bbf31d77c2fe05e588581334c2a2/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-28a6dd388a39",
+      "order": 26,
+      "task_id": "c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/answer.json",
+          "sha256": "497798d7d2606c0e8a63b4cad1a51da802bfed6dcb3e6f2136761f84b47c1378",
+          "bytes": 3100,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/gpt_sol.json",
+          "sha256": "791b7eb95def2f50ac2597e5135f2af5348ff6e49400d46656739ff0d2644d0d",
+          "bytes": 2037,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/deepseek_flash.json",
+          "sha256": "267e1fd1137ba33c6ec4e70072021377ef01ed04bdda9e6dbbd70529e7418de8",
+          "bytes": 2544,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/mean.json",
+          "sha256": "7a5f6c123bec6522b76423612c623eba39b7a9f98c6e7c5cf5a773c3396a34ad",
+          "bytes": 1227,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c31fa7725deaa50d24300c1b0478a796f8052d04aa94a76782786d2326134db0/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-fdb7ecb35617",
+      "order": 27,
+      "task_id": "ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/answer.json",
+          "sha256": "3d7463761859082be17fc1d096faa068b8ea38d20caddac2703764b84a9ec28f",
+          "bytes": 66927,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/gpt_sol.json",
+          "sha256": "39c9ef7d336525468e2ca7aa948b4f393de8326d89f48584b460844fa33c353d",
+          "bytes": 2027,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/deepseek_flash.json",
+          "sha256": "32643d322259b25cbdbde865883ff1eee3b86b54c93003c2233c64af9e03689c",
+          "bytes": 2600,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/mean.json",
+          "sha256": "d25e27a34dc59ec06510d1cd578aa3362caa0f325bf52e0637ead344681d6af6",
+          "bytes": 1284,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/ca9f6ca9c8bf65149771c2be3184a927c4541dfc5d4fdd853b32fa200bbb79d8/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-29dfa00d1883",
+      "order": 28,
+      "task_id": "89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/answer.json",
+          "sha256": "025048c3861d4a732e4e74e62d871aad3bf3041ebcadad7e6847dc0469aabe0c",
+          "bytes": 2887,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/gpt_sol.json",
+          "sha256": "4a21a521b08803d83db19a114e2c7c073049224eec3b4a500dade8c90c66fefc",
+          "bytes": 2192,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/deepseek_flash.json",
+          "sha256": "b0bb2e129cfb207bb1edf4f19a7783a51d939d35c6f9ed2d4c8f9d1f9f876659",
+          "bytes": 2879,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/mean.json",
+          "sha256": "1e9345ff3075f31b8a0ccb1fac57e78f1bc1611d78afc0aba8cee9eabc87fc89",
+          "bytes": 1307,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/89512995e2b552e6046e2c128c9d8f6ebe29865cfbb68f7f2b8d50ebdc58a483/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-da938412101c",
+      "order": 29,
+      "task_id": "85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/answer.json",
+          "sha256": "75e2350228c1cacbbe2421780c6f844e10d47b10029f770802d050091c400538",
+          "bytes": 11678847,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/gpt_sol.json",
+          "sha256": "796e93d94184a6797f6277c57bc99b773564288e3cbb8254aac3f9d3c7681de2",
+          "bytes": 2191,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/deepseek_flash.json",
+          "sha256": "351ccfd24dfa89ccdaadf2288724aa87a6af3c5b8f9f8a43f040abc91f9ca281",
+          "bytes": 2647,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/mean.json",
+          "sha256": "23f652b5705896bb922541b2fd1de4f97dacc4aece8d2329a28809a2fb4d2d97",
+          "bytes": 1306,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/85382166e84b2b004fa25cebe3cdaa66fe7c3f6ca05ab9ea0fe37c9294db8aea/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-2be92336740e",
+      "order": 30,
+      "task_id": "17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/answer.json",
+          "sha256": "432719e87e38d834e37890fec41d94909c4107568d44c6c642386ef760e75d90",
+          "bytes": 81122,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/gpt_sol.json",
+          "sha256": "69fc6d9ab7e2d4ea93afe6caf34e630589ca77088be230a03369ceb06250a917",
+          "bytes": 2710,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/deepseek_flash.json",
+          "sha256": "c6c591b8f29fafadcb96eb0b799275cb5f411269a2f73d406114f3a4370f3433",
+          "bytes": 2718,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/mean.json",
+          "sha256": "f8c21dbd1eb1ee54ebb51b6be427547663f4ab8736c8a16f1ffc3c4cec33c410",
+          "bytes": 1302,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/17a0f778a273976390696f981b11fc9bf039a873dc72e8c1550b463b311082e9/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-34d9eabf96e5",
+      "order": 31,
+      "task_id": "412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/answer.json",
+          "sha256": "0b32a88dab9f014f578ce6a1f19f019e56eb717199ba57550e9802c75b427616",
+          "bytes": 108187,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/gpt_sol.json",
+          "sha256": "7d766e86a218e02b93530694f6142d1b48c355585da14a4f13920b5d7d91ccdb",
+          "bytes": 2118,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/deepseek_flash.json",
+          "sha256": "bbc4d4c2cdc3270b60cffaf9a3373b95e4cf675b033fdaf6ff740a22fb7f1f27",
+          "bytes": 2635,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/mean.json",
+          "sha256": "5d82194d16125a3f1429f025f0f1eeb6a8ec35f748f1ac31d7f86d157e790206",
+          "bytes": 1245,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/412223a7818e3e1e415da40105588dc9fea18973ae6d51963f308b139ac433e2/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-b6cec0b1c437",
+      "order": 32,
+      "task_id": "287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/answer.json",
+          "sha256": "e8484b181f395f4ff660753ca8eccba8b2ecab64ddc63d101075111bd10c30cd",
+          "bytes": 347951,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/gpt_sol.json",
+          "sha256": "8de3193f1a2d98b4d01f74899b36f670d1ce4a97eea002f2678916a254bbc4bf",
+          "bytes": 2674,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/deepseek_flash.json",
+          "sha256": "c69fdf9f271e37b83e085df8f5649a047f532f6afbca95a98ee1b3f45bec311f",
+          "bytes": 2691,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/agentic/L/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/mean.json",
+          "sha256": "2ad8085872ec8a4295081c337e787d8c2db6e848dbbf6fa27ab6ef8f3d6bb96c",
+          "bytes": 1249,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/287ba756eaa2427bdf9c6d30f9a51da1b9ce84561b9adba9a38311f319a7e2a9/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-e688146d2842",
+      "order": 33,
+      "task_id": "055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/answer.json",
+          "sha256": "f4f847480e4359e5fad5788be5e054f4ec1d1e83b3f35ae7746a83eed41c837f",
+          "bytes": 1966656,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/gpt_sol.json",
+          "sha256": "3ed609f9a49803dcea9173198d55f1be9544d36c934ee95770098fc8b0acb704",
+          "bytes": 2150,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/deepseek_flash.json",
+          "sha256": "ae0485e9befb335941716c0d4a9f6c8876774bf2143a59b65d48fb1975b19fbd",
+          "bytes": 2741,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/mean.json",
+          "sha256": "e98c39e06a47d6fbf576711885b7eecef31e07334a4415f91ef08c24085eb313",
+          "bytes": 1296,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/055572954957d8a301218cd94128b3109baa3a3d5e91d0ef68bb85ccd2a8dc38/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-331fe77a13cb",
+      "order": 34,
+      "task_id": "8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/answer.json",
+          "sha256": "e6c164b88eca4fa1544214be846ba0125295f9da008cc7dc64dcd27fef27c34b",
+          "bytes": 607678,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/gpt_sol.json",
+          "sha256": "9b936fdc3bd39634c1581b6eb68f47be3172d9b5f9043922a415331ab875c398",
+          "bytes": 2283,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/deepseek_flash.json",
+          "sha256": "cf0851c9704540c0002a0dd3a5ae0a1a27b865d962a960c10cb2e559cbb70171",
+          "bytes": 2547,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/graph/single_pass/M/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/mean.json",
+          "sha256": "b2da4e7015c1741a05e7958b52c3c34e09ad51be58a8384917641c54355dccc6",
+          "bytes": 1311,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8b0b1415cf7fd65506a3dfe87171d0a8a77fad3e7f46296cf33ff7dba2660cb6/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-98886a357967",
+      "order": 35,
+      "task_id": "565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/answer.json",
+          "sha256": "9e38d7a5a024829d88a44b71e6079db8bb588c680c444b12ba2e9727a955214b",
+          "bytes": 5702,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/gpt_sol.json",
+          "sha256": "632b2d5d93fe470f071653f8391a84a56044d6947925f91ff8e4e41be642acd5",
+          "bytes": 2729,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/deepseek_flash.json",
+          "sha256": "679eb8b6869913a3f6ea5b9bcd24ebff6e8b4bc47aabb7a2418e9d830c6bdde8",
+          "bytes": 2811,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/mean.json",
+          "sha256": "ee43698c4014d716dd33a5b27cfd60b0a08c2c964e9060f71407560d4ed56d54",
+          "bytes": 1162,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/565853bcd05b4e78a832a9f360ea3721470f3c4ed321242f20aa8d38750f7b11/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-f4bede873d54",
+      "order": 36,
+      "task_id": "2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/answer.json",
+          "sha256": "5ff96545ba9a237d78fd553177d9c92bb0df2402c495ed90cbeb31f8296e8ac4",
+          "bytes": 37819,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/gpt_sol.json",
+          "sha256": "cea8de325bb171f4ae8d952b0cc6c1f80c300088c3a6187f0876f1c7056dc614",
+          "bytes": 2327,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/deepseek_flash.json",
+          "sha256": "acdd993ed168c1cdde4c3005f03e2ae69358b5ae9cfbef55a9653b8cdad0924f",
+          "bytes": 2399,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/mean.json",
+          "sha256": "393c1bbac813047bc32b10950d084f2f592053bea62291361631e723f918b191",
+          "bytes": 1235,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/2acc2ecf35993de4006c769a089db114668e02946f154095304e1c4491047c2d/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-3f18ac0bff71",
+      "order": 37,
+      "task_id": "a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/answer.json",
+          "sha256": "7bfebae496a20d6eb79e5664a708d156c33a42fd5e8db481705d9895ea99e73a",
+          "bytes": 2984,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/gpt_sol.json",
+          "sha256": "319e89da8d5da77d4c947df18551b8ae2badcfa671458328800818a631f60eb5",
+          "bytes": 2213,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/deepseek_flash.json",
+          "sha256": "6dd1e022a5395909249262046a68639e024727d807e1ee808323956d4cae63fa",
+          "bytes": 2012,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/mean.json",
+          "sha256": "f14e5a01dacd7f7dcae30548e4c5d686dfd20281bffe3424db76a8aa9f3e0135",
+          "bytes": 1238,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/a7268d5884cb8d9342c3544819aa667cf4347bb90d8197a3d88a860c991b4749/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-2c7b5589f53f",
+      "order": 38,
+      "task_id": "4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/answer.json",
+          "sha256": "437ce6f1f11941b169fa2671d5518e00853f509140e45206e9df5eb93390e9f7",
+          "bytes": 2581,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/gpt_sol.json",
+          "sha256": "07cd9dc87c3b2f0785d353a53c9c85d2d5f65d54d13b82994a37a1dc5cc027ed",
+          "bytes": 2305,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/deepseek_flash.json",
+          "sha256": "e891e657a4522e3ca572f4f0fc39783beec6d28d99706550718f47a8db28d5a9",
+          "bytes": 2624,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/mean.json",
+          "sha256": "b8e3a14390fdbee60af92696bb6f4956e482497c321aadea3eb20f9c1071b3e1",
+          "bytes": 1226,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/4015785ce502559174a4da39a03c37bd9822e2da119ccdce50cec03de67bb031/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-40ad04c05441",
+      "order": 39,
+      "task_id": "574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/answer.json",
+          "sha256": "b89b380aa522534506e329f523cb54fbe42e8a4b435d8b6f96cef4c2c164b9b0",
+          "bytes": 66499,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/gpt_sol.json",
+          "sha256": "b47e1f68581d6643f5c9ce8194d34c042886d503093a3980b4a2e2ee7f8adca7",
+          "bytes": 2207,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/deepseek_flash.json",
+          "sha256": "43ac4b32a766d9a7da25d67ae552155ad67b9152633a11104ca5e32769c2d7a5",
+          "bytes": 2380,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/single_pass/L/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/mean.json",
+          "sha256": "25a949558934d35452472a59a41bbbf988b5dba13b18da334fc17b5f8f17c292",
+          "bytes": 1236,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/574c405ec45860d45cd39bf23015bc9ed922b16a7cdccfb22212e10bdb367014/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-26e923f25df8",
+      "order": 40,
+      "task_id": "bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/answer.json",
+          "sha256": "b928ee434fbde7604054f65bd5443f0c0cddd613ac00ae50b892981ab7b78594",
+          "bytes": 40866,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/gpt_sol.json",
+          "sha256": "f07605b9507022aeda76c6f17abf158fcc61a3c457a09e15c6e49c11b4cc44aa",
+          "bytes": 2057,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/deepseek_flash.json",
+          "sha256": "caabaf79b1f7706931c9fbdca697544b211cb0cd0acd89a9f8a2ff8d68944aeb",
+          "bytes": 2418,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/single_pass/S/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/mean.json",
+          "sha256": "660874c91b09b4b0535763776a636cee125f88866356f0b0c857b3e2caf4c7e2",
+          "bytes": 1178,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bb87c10db40d100a1483d02fcf2317e42e798f844d6b8fc3a303c3a4a92da801/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-7b677bd47600",
+      "order": 41,
+      "task_id": "d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/answer.json",
+          "sha256": "df5bfd1ab9c144cf60e80c70075d22bdcd92292a5c1438d849f0c22358bf6eb1",
+          "bytes": 4020378,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/gpt_sol.json",
+          "sha256": "eef3695eb0a666e97b9f0e3c31fe550eeed956d5901ffdfd149ecade436d34df",
+          "bytes": 1954,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/deepseek_flash.json",
+          "sha256": "4895fbd74121640dc63933436ce2177fa4f2d016c14bc0b9ec0ef35b4da443f7",
+          "bytes": 2356,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/agentic/M/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/mean.json",
+          "sha256": "a13b491d8607431a7466e67d7ebf4e037f099b2ac33b47514b5ac74c10e13764",
+          "bytes": 1155,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d195ab69ea3a7d42de693498c82289d2056bfe180a11fbea77fa861674653326/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-e45115863a24",
+      "order": 42,
+      "task_id": "44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/answer.json",
+          "sha256": "5c8eeccb12714c3e4b381e3a069ef77ff85de22ab90d0d5072fdab98ae22f5f2",
+          "bytes": 3021,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/gpt_sol.json",
+          "sha256": "9f3eda30d9cf470d7743ab70adfe0ddb48116fe636dc87652bd96c5b65d42c24",
+          "bytes": 2191,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/deepseek_flash.json",
+          "sha256": "f1fb0864900039e83bd081dc83dbeb78d566b392ea4f0ba2fb6888c8f3e19916",
+          "bytes": 2839,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/direct/direct/none/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/mean.json",
+          "sha256": "3fa719a5be7f0bffb84964d89a14aa872debe6d84112729107d1c0519d5e4cbc",
+          "bytes": 1217,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/44d9171e7a74b9235218e5f3dd971e6bcbac82f3af1fe6f60daa52120287bc14/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-e016f1e548e9",
+      "order": 43,
+      "task_id": "22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/answer.json",
+          "sha256": "bfc218d51fd610b89678e6d52fbc55108a594564cbb467b78f0f806335598234",
+          "bytes": 916950,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/gpt_sol.json",
+          "sha256": "e999b3bd2e77f8dbbe8a4625bd243d28fa9282983d133e68f44b869586231f41",
+          "bytes": 2497,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/deepseek_flash.json",
+          "sha256": "eb3b2d6002df824c4b7d21c8e9cbfdd5ad7c2b7f7b561ab7dd7728f67f4a24c8",
+          "bytes": 2566,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/mean.json",
+          "sha256": "23da43f2424a203de229bc7c7f22d3f7293c2b10dd0df17d2606ba541559603b",
+          "bytes": 1310,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/22d677cf1844bd34cceba4925b1f8f144c153ef225428e77d12db629d20a1e7a/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-f34c62b0d4e1",
+      "order": 44,
+      "task_id": "86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/answer.json",
+          "sha256": "9faa3f54b3bf94a27b576708aeca5357c0cdb3fc42f33753d5957f398c517d8c",
+          "bytes": 829189,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/gpt_sol.json",
+          "sha256": "35ac9fab881eca0460f48e1ecb900d03577627df91a1fd20b60a83877addd807",
+          "bytes": 2342,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/deepseek_flash.json",
+          "sha256": "7355c2915735fce6b0f59bd5b384f37f9696d3f8525c6b39d606074713fcfb38",
+          "bytes": 2661,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/single_pass/L/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/mean.json",
+          "sha256": "810f68c236697605120b4a02b18c1086075b1feaf2a4a6a97529fddee20f0cdd",
+          "bytes": 1300,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/86c7680be032859188c0f47cd0945df3f6e24223c6f1d3bf9cfba9681210fe61/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-5809ba6709ff",
+      "order": 45,
+      "task_id": "3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/answer.json",
+          "sha256": "bbb4dc28d2bebc475fc1d913c6495ed8eda0c237801108877ed17eac72553a1f",
+          "bytes": 981976,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/gpt_sol.json",
+          "sha256": "0dbc45221d3a4f8abe574c085a377d9ba71d07c8ed9a0d40b986ef98092a2444",
+          "bytes": 2407,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/deepseek_flash.json",
+          "sha256": "8b1d4f0e0b764d717f3d1db04b74c2776951e6a504dac2e1b35d774f45177d80",
+          "bytes": 2539,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/mean.json",
+          "sha256": "e97b4bd03588d6ac9de253f978a39c9163450e54b0c11e022005d9959cf58c37",
+          "bytes": 1201,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/3fc11fea244eb7e134df5a09ec845380d3d448b5403affea3df545188989f67d/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-6dee51e8518d",
+      "order": 46,
+      "task_id": "1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/answer.json",
+          "sha256": "47d49a3e2ef472f856aa1843d40a4d2a348d47b7bbfcfe7cb5f7c952e6b8b975",
+          "bytes": 3883,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/gpt_sol.json",
+          "sha256": "a3481f9a831d39623831ef8d3d2c238786d9f1b6934e11eb443ccd832dbd3693",
+          "bytes": 2186,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/deepseek_flash.json",
+          "sha256": "4aa85a2f0e47d7dedd760473dfa7bd01147e177df93de9c9eaa19507897fbb93",
+          "bytes": 2748,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/mean.json",
+          "sha256": "9f6b78396e6d3e84f73fc7ad3a33cf4317ef1a3498e9b7bd302dccbd3811b3c1",
+          "bytes": 1306,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/1a0ebfad0feeda97effe1a7fd7cc2ab603eb8a83833fd3ca9dcb8df849992c56/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-c5e196c041d7",
+      "order": 47,
+      "task_id": "e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/answer.json",
+          "sha256": "eb3c4dc15a07d7156d45ade34e72427b8e8aa99e1b78999045f15f67f6a85e36",
+          "bytes": 709378,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/gpt_sol.json",
+          "sha256": "6e857fdf2224a4164bc35b5275e4604af130a563240d599fe045f42a8aea5d22",
+          "bytes": 2151,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/deepseek_flash.json",
+          "sha256": "cb2a2ec43b7ffd1228a55b5478752bd133c4ea3c7eb16216b6ffa715a7416c14",
+          "bytes": 2970,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/graph/single_pass/S/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/mean.json",
+          "sha256": "bd0ad3d49ed26bfe17f2e014a0958887477280c0e6a007734bee5783140e8203",
+          "bytes": 1300,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/e639e1984edba01858d8b6c98ab5c86185b4acd12cb1c9a989553b9b8871e517/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-c972eef4bd61",
+      "order": 48,
+      "task_id": "c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/answer.json",
+          "sha256": "3b45f99a33798ee4908eccc431f6b362bba12a4c74e8b6ce7f0de54d8774cbaf",
+          "bytes": 47264,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/gpt_sol.json",
+          "sha256": "6bbaec035b2523a8f976c2bde48b783423da19bdaf51ea1ed3af8c2208056294",
+          "bytes": 2634,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/deepseek_flash.json",
+          "sha256": "505c11f1290f776ee47bacce5c9d9874db146c1803579f53b03fbde3c72b6bf6",
+          "bytes": 2904,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/mean.json",
+          "sha256": "5cb90f2c21611964ce3b4a03cc633d5537c715afd68a01778fc68b9a75611028",
+          "bytes": 1292,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/c4ef95ba25862c80116dc17a6ae70995ccfdba0bec534196908518abbbcc23b4/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-b4b3db33fb3d",
+      "order": 49,
+      "task_id": "d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/answer.json",
+          "sha256": "a622ae5b78dbf3ba2cfe917b8ff7666d345b635a0de538b8342648e849b38975",
+          "bytes": 49254,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/gpt_sol.json",
+          "sha256": "8701741f9d360afe359a4eaf475a1833f2c1721d1b270f7a573e97e5a2b753c6",
+          "bytes": 1723,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/deepseek_flash.json",
+          "sha256": "2ca9a5cd755fa47eb220bc7a92b4b2df27aef6224f995f57250cafbd5e4d8adf",
+          "bytes": 1744,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/mean.json",
+          "sha256": "d9cec7cdd641ed6918efdda433d30b4f746d4a222ddcc2ad1bf1f382f82a0664",
+          "bytes": 1168,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/d5f527466506eead51bbe07ff78b32b02121379390eec137a9b0676778db0ee1/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-9467c32eb158",
+      "order": 50,
+      "task_id": "08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/answer.json",
+          "sha256": "aa89d3dfd9546581b290c5f5aad3cb6a52ee2fd7b931260a424bb9f77e67ef13",
+          "bytes": 412113,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/gpt_sol.json",
+          "sha256": "29760398376170855f4da4ab6d8df91cc52dbf490ef66f6f797442dc52d6ee6b",
+          "bytes": 2440,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/deepseek_flash.json",
+          "sha256": "6b7385297eaf56b9b54bf86fb092c1a122e2b209a554aeac91d665b50346231c",
+          "bytes": 2904,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/mean.json",
+          "sha256": "08386c47ddb67984e3d454b95aeb24cd7d883705ecc46e392f8e670be078be1b",
+          "bytes": 1298,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/means/08c92a08cefe66fc81da1f6ddbc025dc1cc88ccee46b030c8739f51730dc2d2b/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-c80c58dd1b5c",
+      "order": 51,
+      "task_id": "30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/answer.json",
+          "sha256": "7390ef2d25fbbead1ef4ada249fbd4012159c2d7cbf3cb78d740cf764c2dee63",
+          "bytes": 256637,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/gpt_sol.json",
+          "sha256": "bb5191f875eb152df7846bf9a14495c44a141025ce17c2825ce9e1bd02a4d745",
+          "bytes": 2721,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/deepseek_flash.json",
+          "sha256": "574d4a7c78cd15939e29d4f1456d16e68abed7bd8590b462727771a9e8fc4261",
+          "bytes": 2863,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/mean.json",
+          "sha256": "5b2f773a0e54e5ce6bd813d6a4b60bf8185654237d9bf660db24963d55a7777e",
+          "bytes": 1247,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/30c272b32b4820410db9d8b6e4c3f6edc13583721109585186a41da62729a8c3/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-343bd92380f4",
+      "order": 52,
+      "task_id": "24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/answer.json",
+          "sha256": "1dac2822152917b6161d9eefa688d65e7371066d9a94eb5849558a0d379312ab",
+          "bytes": 60038,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/gpt_sol.json",
+          "sha256": "3d95145599c97828ca7e7604605fc9635359dd34f7571049aaf2431d97a7060b",
+          "bytes": 2481,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/deepseek_flash.json",
+          "sha256": "879daff749fd00402475542eea4c5946b053fd292f7493e02161bbe3bfd3a495",
+          "bytes": 2478,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/mean.json",
+          "sha256": "999d9bf271c891d7976da14397f0c28987f90cb3d24556847126c6c569bbbe9c",
+          "bytes": 1215,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/24932129167ea63f1f734bda8b14c209db03c9abd742c627b1e5cef60c4775ea/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-900601bb50b8",
+      "order": 53,
+      "task_id": "668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/answer.json",
+          "sha256": "f8da1c33a6cb1c46cb25a74d17c40c60aaaf1cca6800756b9e245cc61cc4826c",
+          "bytes": 70932,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/gpt_sol.json",
+          "sha256": "0d517a8daed989036c620b9031e1b94a9aad5541183260c80bd9b5d347f1a827",
+          "bytes": 2259,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/deepseek_flash.json",
+          "sha256": "9b22b22211570ab672017470088892eb95b8fdefc8e2b5b2ad817a50dc31ea0e",
+          "bytes": 2484,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/bm25/agentic/S/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/mean.json",
+          "sha256": "ad977579e494d141428640626c440b7968d2b9072101e7095cb4f8e2ae05f272",
+          "bytes": 1280,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/668dfaaeae519fa3a5e1bc1a72fe9cd3645d27b3e0d1919b4e249d97ef927f6b/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-05fe8aa0dce8",
+      "order": 54,
+      "task_id": "72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/answer.json",
+          "sha256": "4c74fe9c677d27e07f199902fa044e697b6988192160425fece7836ed67cf7a6",
+          "bytes": 34090,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/gpt_sol.json",
+          "sha256": "3eff1e2cef6d3b328de6258ee0db5fa820c04c38c876c85a2af35eddbbfcdf96",
+          "bytes": 2343,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/deepseek_flash.json",
+          "sha256": "1eb4f370224ed0ae62bca2e08ea76a8dcd30ab6d69c935b10eb1ebe3855fe1c2",
+          "bytes": 2480,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/agentic/L/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/mean.json",
+          "sha256": "8a4536cb8ba278e0cf9da922acc4d3f6928d2f0b0d062354cea454b5384362c0",
+          "bytes": 1199,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/72d27603527f8549fa1a0b52dc90ae1a09bf8f5e65bf9904cf3f664068c8b22e/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-520ce5f2523e",
+      "order": 55,
+      "task_id": "5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/answer.json",
+          "sha256": "de152f471aa3692dd0df06b6d878eae77f287dd5fd9d00962242b5898d7b89a3",
+          "bytes": 3614,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/gpt_sol.json",
+          "sha256": "71db758dd1a3c885a096a923a0cda88a3688320c34c93da05d439bd263912e77",
+          "bytes": 2048,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/deepseek_flash.json",
+          "sha256": "7c76890e269359ff5a108f3e79c030167e5057e92370a30ad3a6abe9d0bb98ee",
+          "bytes": 2481,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/direct/direct/none/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/mean.json",
+          "sha256": "ad36b5a4e69118abf630c6c4227359dcb2f407381f9d5b4dd529b0acb44825cd",
+          "bytes": 1182,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/5d79f718b71e02baa7fc01d909f8e29d55baf71044ce42985e1f0a612a47e00f/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-db0305de9868",
+      "order": 56,
+      "task_id": "facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/answer.json",
+          "sha256": "ab53ff3056bdb394c7d4811050574a6dfda0f87ae10abf1795c5571254728323",
+          "bytes": 56908,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/gpt_sol.json",
+          "sha256": "cdd5c2d71f1474b27216cbc2998b29c192279fb2adcd93673f796a2f9b7abdd5",
+          "bytes": 1984,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/deepseek_flash.json",
+          "sha256": "6fb5729cd7e68f8f233119c297ce5ece8cfe603e0944189a9f31e284bab832d3",
+          "bytes": 2249,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/bm25/single_pass/M/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/mean.json",
+          "sha256": "e134b7269ca405e47327a58a2591db811b24fc6929955d1f28693e5f30c1fe02",
+          "bytes": 1180,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/facabe2cf07f637872df93c8f1fa74fdaa7e114f76a59d5a8e405ceda1f84288/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-6529c9e34ec5",
+      "order": 57,
+      "task_id": "05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/answer.json",
+          "sha256": "ad48c6a3456b568485c6a9af5beb4d53b4c69d1b74f8f4d4d1244302452c4fb4",
+          "bytes": 43124,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-14b/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/gpt_sol.json",
+          "sha256": "4cfcb455325900cbd59ceae50e119b05185dd1b4c19200891014855a75dd77fc",
+          "bytes": 2815,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/deepseek_flash.json",
+          "sha256": "22cd662e7f95c2140d7064778091fd639e62961acb2b320174e7f36f427f4b72",
+          "bytes": 2773,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-14b/bm25/agentic/M/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/mean.json",
+          "sha256": "eef63275b60c7296bb092f389a9d3abd52202360413296418920bbdfe5e12e50",
+          "bytes": 1296,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/05259031c6b39fbb4cca191f2607752856cf7988798f2fe761b8793215324497/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-5204052d62d1",
+      "order": 58,
+      "task_id": "1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/answer.json",
+          "sha256": "636c968d12b0d868fa6640676e84ad383842fadb6996435008df80ba2338dc2c",
+          "bytes": 2993,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/gpt_sol.json",
+          "sha256": "a726b8e343c231c1f108f49bfd82e5d14cefe35ed0b696e62ff444a7fb6a0d02",
+          "bytes": 2632,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/deepseek_flash.json",
+          "sha256": "3451d49503d092ffb417b6e9df22c38471481225036eafc77db834f41b6927f7",
+          "bytes": 2885,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/results/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/mean.json",
+          "sha256": "fff74e5e3bdaf34b2cdb5014f6e7062eec6746ca5e3a5fdd113a1dc83a463d06",
+          "bytes": 1257,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/execution_updates/judge_supplement_20261111/means/1271f0b3e3585087da425ed9335d3d85a92379773b7b8f2b7cff5e869837ebcd/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-0849ab52ed58",
+      "order": 59,
+      "task_id": "bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/answer.json",
+          "sha256": "e76df8f757331eec354a006b8a698a1743e5aa44020dfd25b5cd42b8a19ab04e",
+          "bytes": 2565,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/qwen3-8b/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/gpt_sol.json",
+          "sha256": "cbdafe34782d4a29999cfe55e2603b2dc0c297cb27abcdac342447d97a4d0e03",
+          "bytes": 2736,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/deepseek_flash.json",
+          "sha256": "411feffcbd0bea2ebe86214865ae125a58f772d8dbb2b837ef8a1115ee18bbc6",
+          "bytes": 2673,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/qwen3-8b/direct/direct/none/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/mean.json",
+          "sha256": "6ded04d1a8d5abced0a577e22c6cba49a629f0147944c8419d2c26e4cbd3e4dd",
+          "bytes": 1252,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/bd833e8e7b7cfc61f8d71e876e9d9a18604823a399c569c58b7f1845b0d8dbd7/mean.json"
+        }
+      }
+    },
+    {
+      "sample_id": "R-a021a4d085b9",
+      "order": 60,
+      "task_id": "8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7",
+      "files": {
+        "answer": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/answer.json",
+          "sha256": "e32aac7501808d255054a80752e7cf4ae139accad25bb03af6edb23320c94fb6",
+          "bytes": 585869,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/generation/llama3.1-8b/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/result.json"
+        },
+        "gpt_sol": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/gpt_sol.json",
+          "sha256": "526da4a97acede87f9beddd9fc7be2369e437e45b5624dae1f7aa8ab8cc331ba",
+          "bytes": 2337,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/gpt_sol/result.json"
+        },
+        "deepseek_flash": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/deepseek_flash.json",
+          "sha256": "cc6168c354e15ee5783e7351ea1a520e152e8b91e51017db8074398bf30950e3",
+          "bytes": 2778,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/deepseek_flash/result.json"
+        },
+        "mean": {
+          "path": "graduation-experiment-results/chapter2_retrieval/current/open/llama3.1-8b/graph/agentic/S/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/mean.json",
+          "sha256": "531ca9384e1208350c001ee063aa866f016f5c126e1d15f34bd148eb575c0cbd",
+          "bytes": 1287,
+          "previous_source": "graduation-experiment-results/chapter2_retrieval/formal/95a4872aacdd/open/8bd13e4d2552f60a25093380874a7234950747a97e5ac8bd7fc24700f78883a7/mean.json"
+        }
+      }
+    }
+  ]
+}

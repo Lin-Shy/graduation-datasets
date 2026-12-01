@@ -1,0 +1,32 @@
+{
+  "title": "Predicting explosion and blast effects: a multi-scale experimental approach",
+  "authors": [
+    "Sophie Trelat",
+    "Michel-Olivier Sturtzer"
+  ],
+  "year": 2019,
+  "doi": "10.2495/SAFE-V9-N4-356-370",
+  "primary_url": "https://www.iieta.org/download/file/fid/23385",
+  "files": [
+    {
+      "path": "sources/round5/trelat-sturtzer-2019-context.pdf",
+      "sha256": "974ce3e110220e3d44615f0003305861ab8164aedb549cd0b05bd25bd7c0a39a",
+      "bytes": 4417846
+    },
+    {
+      "path": "sources/round5/trelat-sturtzer-2019-context.txt",
+      "sha256": "973ca025e60a87761836030d900bef49e49e829999216805449a0d45a3f08160",
+      "bytes": 37087
+    }
+  ],
+  "related_IRSN_free_field_source": {
+    "mass_kg": 0.0416,
+    "diameter_m": 0.0466,
+    "density_kg_m3": 1580,
+    "source_location": "Table2"
+  },
+  "A02_selected_Gavart_source_mass_kg": 0.0415,
+  "same_experiment_as_selected_A02": false,
+  "scope": "Related primary context only. Do not assign its density or free-field source dimensions to the selected Gavart hemisylinder test without same-condition evidence.",
+  "redistribution_license": "Not independently established; private construction evidence."
+}

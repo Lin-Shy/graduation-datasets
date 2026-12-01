@@ -1,0 +1,83 @@
+{
+  "model_calls": 0,
+  "cluster_jobs": 0,
+  "read_isolation_verified": false,
+  "catalogs": {
+    "general": {
+      "profile": "general",
+      "driver": "direct DSH tool dispatch; no model",
+      "skills": [],
+      "tools": [
+        "create_goal",
+        "edit",
+        "exit_plan_mode",
+        "get_goal",
+        "glob",
+        "grep",
+        "interrupt_agent",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "ralph",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "str_replace_editor",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "write"
+      ],
+      "calls": []
+    },
+    "professional": {
+      "profile": "professional",
+      "driver": "direct DSH tool dispatch; no model",
+      "skills": [
+        "blastfoam-quality-review",
+        "engineering-delivery",
+        "measurement-review"
+      ],
+      "tools": [
+        "convert_volume_rates",
+        "create_goal",
+        "edit",
+        "exit_plan_mode",
+        "get_goal",
+        "glob",
+        "grep",
+        "interrupt_agent",
+        "interval_coverage",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "latest_attempt_events",
+        "list_agents",
+        "pressure_window",
+        "pwsh",
+        "ralph",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "str_replace_editor",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "write"
+      ],
+      "calls": []
+    }
+  }
+}

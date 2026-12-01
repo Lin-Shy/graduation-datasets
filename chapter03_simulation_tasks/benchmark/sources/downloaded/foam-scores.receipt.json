@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-scores",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/score_calculation.py",
+  "accessed_at": "2026-10-21T13:36:28.811639+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/score_calculation.py",
+  "path": "sources/downloaded/foam-scores.txt",
+  "size_bytes": 1701,
+  "sha256": "b9b7f2215db77e6152bcabc10df4f1fa40210d9680c54b4897eb23512fa5253d",
+  "content_type": "text/plain; charset=utf-8"
+}

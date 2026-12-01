@@ -1,0 +1,18 @@
+{
+  "source_sha256": "1e3425fca4db7a5c437fbf15d84a96ec447887e22e0c0268195def766e7b84e0",
+  "triangles": 20,
+  "bounds_stl_units": [
+    [
+      -500.0,
+      -500.0,
+      0.0
+    ],
+    [
+      2500.0,
+      2500.0,
+      2000.0
+    ]
+  ],
+  "non_two_incidence_edges": 0,
+  "semantics": "upstream README: source inside L-shaped building; not an exterior single block or building group"
+}

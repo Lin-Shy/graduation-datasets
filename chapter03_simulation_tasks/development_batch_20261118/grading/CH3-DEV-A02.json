@@ -1,0 +1,9 @@
+{
+  "id": "CH3-DEV-A02",
+  "version": "1.0.0",
+  "family": "tabulated-gas",
+  "lane": "CFD",
+  "title": "改变网格并检查终态覆盖",
+  "exposure": "已作公共教程及 A01/B01 开发输入；逐系统读取情况未知",
+  "zip": "CH3-DEV-A02-1.0.0.zip"
+}

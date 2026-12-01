@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "purpose": "Complete-task failure attribution and retrospective decision-evidence design; no new adapter/router/controller",
+  "admitted_log_scenes": ["S02", "S04", "S05", "S06", "S07", "S11", "S12"],
+  "missing_under_manifest_log_rule": ["S01", "S10"],
+  "development_sample": "B01-2 v11; native sessions, log, task requirements, operator stop and external delivery check",
+  "source_rule": "All current approved manifest .log files with solver/blastFoam in filename; hashes verified. Continuations do not imply complete prior history.",
+  "model_input_export": false,
+  "new_model_calls": 0,
+  "new_remote_connections": 0,
+  "new_cluster_jobs": 0,
+  "formal_pass_decisions": 0,
+  "evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/task_outcomes",
+  "limits": "Seven reference construction outcomes are not agent trials. Retrospective information views are not independent scenes or policy-benefit results. All earlier negative evidence remains retained."
+}

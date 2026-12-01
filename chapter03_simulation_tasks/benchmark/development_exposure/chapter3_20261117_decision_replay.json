@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "sources": ["B01-2 recovered terminal evidence", "S02", "S04", "S05", "S06", "S07", "S11", "S12"],
+  "scope": "Researcher-defined retrospective evidence-acquisition checkpoint task; no complete scientific task scoring",
+  "actual_policies": "Deterministic fixed and conditional query orders, not model agents",
+  "information_boundary": "B01 available-channel arm uses later recovered operator evidence and is counterfactual to the original agent visibility. Reference snapshots remain researcher-only.",
+  "independence": "Factorial evaluations and permutations reuse eight snapshots; no new independent scenes",
+  "unsupported": ["S01/S10 missing selected logs", "live continuation without timestamp-matched process receipt", "checkpoint recovery without qualified checkpoint receipt"],
+  "model_input_export": false,
+  "new_model_calls": 0,
+  "new_remote_connections": 0,
+  "new_cluster_jobs": 0,
+  "formal_pass_decisions": 0,
+  "evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/decision_replay"
+}

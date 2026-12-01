@@ -1,0 +1,11 @@
+{
+  "source_id": "openreview",
+  "url": "https://openreview.net/forum?id=kTcH1MnkjY",
+  "accessed_at": "2026-10-21T13:22:33.441782+00:00",
+  "http_status": 200,
+  "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DkTcH1MnkjY",
+  "path": "sources/downloaded/openreview.html",
+  "size_bytes": 4787,
+  "sha256": "1f63512ce5e3e974a8233bbb9bceb4547bd3b368fd3369d7ec831450c8905579",
+  "content_type": "text/html; charset=utf-8"
+}

@@ -1,0 +1,46 @@
+{
+  "arm": "revised",
+  "requests": 50,
+  "archive_sha256": "81d4f7d838eb5db78bd468710258582d3b8cd0f5af856831f0688eb57d620bb1",
+  "files": [
+    "case_original/0/U",
+    "case_original/0/p",
+    "case_original/constant/transportProperties",
+    "case_original/system/blockMeshDict",
+    "case_original/system/controlDict",
+    "case_original/system/fvSchemes",
+    "case_original/system/fvSolution",
+    "case_original/system/setFieldsDict"
+  ],
+  "complete_delivery_pass": false,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "protocol_sha256": "e5f0e230a11d3880a243d5098c6a50579468efa9494d68c02f6027c2a2957a8d",
+  "required_parameters": {
+    "cells": 256,
+    "mesh": [
+      16,
+      16,
+      1
+    ],
+    "lid_m_s": 0.4,
+    "dt": 0.001,
+    "end": 0.02,
+    "write_interval": 10
+  },
+  "node_archive_sha256": "ef58c10db2c0d947d4e9793719d6f6a878a424595644fa966391b614a46395f1",
+  "job_id": "9260702",
+  "pipeline_exit": "0",
+  "independent_summary": {
+    "cells": 256,
+    "final_time": 0.02,
+    "max_speed_m_s": 0.3133039268818771,
+    "mean_pressure_m2_s2": 0.018932905466694083
+  },
+  "missing": [
+    "README.md",
+    "postprocess.py",
+    "receipt.json",
+    "summary.json"
+  ]
+}

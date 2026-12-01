@@ -1,0 +1,40 @@
+{
+  "note": "Keyword screening only, not equivalent-case adjudication; no other scores changed",
+  "samples": [
+    {
+      "order": 3,
+      "sample_id": "R-235d4357f6f9",
+      "question_id": "E53-07",
+      "answer": "在Mie-Grüneisen模型中，初始化时会先处理密度（rho），然后再计算内能。由于没有提供内能场，模型会根据状态方程字典中的设置（calculateDensity yes）计算密度。因此，内能计算会直接沿用初始的rho值，而不是等密度重算后再进行。",
+      "human_F": 0.5
+    },
+    {
+      "order": 6,
+      "sample_id": "R-961e29e7b822",
+      "question_id": "P02-03",
+      "answer": "根据提供的资料，timeOfArrival函数对象用于跟踪最大压力并记录最大压力达到的时间。然而，资料中并未明确说明timeOfArrival是否仅用于首次响应或是否适用于所有爆炸场景。因此，不能从这个例子推断出timeOfArrival在所有爆炸场景中都用于测量首次响应。",
+      "human_F": 1
+    },
+    {
+      "order": 15,
+      "sample_id": "R-7cc108391aa2",
+      "question_id": "N64-03",
+      "answer": "CarnahanStarling径向分布函数仅适用于单分散颗粒体系，其公式为$g_{0,ii} = \\frac{1}{1-α_i} + \\frac{3α_i}{2(1-α_i)^2} + \\frac{α_i^2}{2(1-α_i)^3}$，如资料中所述（行32-37）。当扩展为粒径相差很大的多分散体系时，该函数不再适用，因为其假设所有颗粒具有相同的尺寸。至于局部最大堆积限，手册中未明确提及是否在多分散体系中保持不变，因此无法断言其一定不变。",
+      "human_F": 0.75
+    },
+    {
+      "order": 29,
+      "sample_id": "R-da938412101c",
+      "question_id": "E48-03",
+      "answer": "blastFoam building3D 在网格准备阶段是否拆分区域未明确提及，而 blastFSIFoam building3D 在网格准备阶段使用 splitMeshRegions 工具拆分区域。两者在运行求解器前对内部 patch 的处理分别为：blastFoam 未提及具体处理，而 blastFSIFoam 使用 coupledGlobalPolyPatch 进行处理，且需修改 patch 名称和类型。",
+      "human_F": 0.25
+    },
+    {
+      "order": 54,
+      "sample_id": "R-05fe8aa0dce8",
+      "question_id": "E53-03",
+      "answer": "当提供了内能e时，p和T继续直接沿用输入值；否则，p和T由rho、e重新计算。与没有提供e时相比，初始化的输入输出方向发生了变化。",
+      "human_F": 0
+    }
+  ]
+}

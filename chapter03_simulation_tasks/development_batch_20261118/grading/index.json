@@ -1,0 +1,128 @@
+[
+  {
+    "id": "CH3-DEV-A01",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-A01-1.0.0-grading.zip",
+    "sha256": "781bfdc9c2b198e1e1e9e0e6b083407000724e649c37152a12937f5a193fcfde",
+    "public_sha256": "6683d8be37ea3d68e344f6dd688a3fc22ac85951ce8cf6f171f74160f561a0de"
+  },
+  {
+    "id": "CH3-DEV-A02",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-A02-1.0.0-grading.zip",
+    "sha256": "1aae39020860e2b50cc1c44dad2968c8470681363f3034d4c7c8a448d878b18f",
+    "public_sha256": "3e41da45bfb33ee2e5513970285137d4530daf1dab34dacf865046d3d775d9c9"
+  },
+  {
+    "id": "CH3-DEV-A03",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-A03-1.0.0-grading.zip",
+    "sha256": "a63b07607b1f96a75036276f538a0357670261e63b10f9a0954ea8a59429856a",
+    "public_sha256": "20e8fab2c74f17237b363e33464610c2e9ff376f8a4b6a047a095a72e8e19bc2"
+  },
+  {
+    "id": "CH3-DEV-B01",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B01-1.0.0-grading.zip",
+    "sha256": "2fe6e0f5a15d4c24f06e651193e7512e5772de397ba327bb82aea166cbe98367",
+    "public_sha256": "e36717352e7a960275bb623ac168e246e0e12792087066ab49ecfd9c1e7b0d30"
+  },
+  {
+    "id": "CH3-DEV-B02",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B02-1.0.0-grading.zip",
+    "sha256": "670f3e830a38b21210775f41a4604df9b7ef5ca668771a647c75182297b2e60c",
+    "public_sha256": "5c630147903255ab3c8b154f6d83cee0de8caed806faf3a9719b8ddd9d411255"
+  },
+  {
+    "id": "CH3-DEV-B03",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B03-1.0.0-grading.zip",
+    "sha256": "fa97f92e45af9eac62d5efda522658576ca7afcdcafa802e21d4650992016914",
+    "public_sha256": "2338200d60f8102e286080df3ba390c0fffa7cea7fb393c601d5bb9124198d4b"
+  },
+  {
+    "id": "CH3-DEV-B11",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B11-1.0.0-grading.zip",
+    "sha256": "a7fd4a55cd69256b5fe89903f0107a855a7be6a11e2571064eb041895e125529",
+    "public_sha256": "f874fc474139e48e7d2662529e1272f1cb94d4a484f58043861689362ea45d34"
+  },
+  {
+    "id": "CH3-DEV-B12",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B12-1.0.0-grading.zip",
+    "sha256": "ae62a53753f17b7f219a9dc64869732b867f38efeeefa51e810d588211970930",
+    "public_sha256": "c4a8ff162df9d6becfaf058c41e316b4187a7894262599c2ee87ad425263ebcd"
+  },
+  {
+    "id": "CH3-DEV-B14",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B14-1.0.0-grading.zip",
+    "sha256": "686296a2352446f4f2c2f9f59d1ee5aba06fb96cbc5901cc451c9b7cbef2ae48",
+    "public_sha256": "86b517504dbc5917059d7cfa24d7c8b5d44f888d340a7af99e6ce5a021f95292"
+  },
+  {
+    "id": "CH3-DEV-B15",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B15-1.0.0-grading.zip",
+    "sha256": "e4bb055f479e4a63d03757d1b31f524d17595016c03ca294d468271b8c508121",
+    "public_sha256": "c72d2ef07c2a82f52df25c4c2317ca3adb03dcf48f9ca2f502ae24aa7137b9fa"
+  },
+  {
+    "id": "CH3-DEV-B16",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B16-1.0.0-grading.zip",
+    "sha256": "c937bc158f9efbd42192cccec4cb498393188c67accf7e4d9024d33099a826ef",
+    "public_sha256": "771fe30d1de3bf108a44aabe09d688424d7a2432dca6ca97a7460806bdd9e666"
+  },
+  {
+    "id": "CH3-DEV-B17",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B17-1.0.0-grading.zip",
+    "sha256": "b83b515495baa3f4676b85c4f9f9a01a659948c51b9844e2893ccfa81fee9526",
+    "public_sha256": "e632b75ddf5019045b6e57e1ea18c6ec802fdaee4a807c62f702e55af2aa7a7d"
+  },
+  {
+    "id": "CH3-DEV-B20",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B20-1.0.0-grading.zip",
+    "sha256": "3842f7858c98e62c4a16505620a3a58228b6996260d36a7ad0319467430b7f2c",
+    "public_sha256": "76c6cd46371bacee25b082fbfdc8bed1dadf7103328e66b929579a1c7ba273f0"
+  },
+  {
+    "id": "CH3-DEV-B21",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B21-1.0.0-grading.zip",
+    "sha256": "4bc36a0a7c042847dc3d6eda1965fdd60bdeed5939d3da640408403ef31df24b",
+    "public_sha256": "4e89d000e7ebd555e25877d6c33b4808753814ac89724c4fb9f38f4542c59cf1"
+  },
+  {
+    "id": "CH3-DEV-B22",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-B22-1.0.0-grading.zip",
+    "sha256": "f6cfb564e8576d956e9d80c4c305163e8c326ad163c185cbf6ee8bfce423dd02",
+    "public_sha256": "dd7d6f39097b2c13ac7229ea9654f088354b831f53357d6c901aef4ea814b932"
+  },
+  {
+    "id": "CH3-DEV-C01",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-C01-1.0.0-grading.zip",
+    "sha256": "a713a51e58e3fc902aed1090b0488a7896b6fb3ef192c5dfd9f7c1bf1995098d",
+    "public_sha256": "84999f7ed23f332a0413fefccf8007d7ec0dfd40b2ba02d6f76a146122d62860"
+  },
+  {
+    "id": "CH3-DEV-C02",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-C02-1.0.0-grading.zip",
+    "sha256": "4cb0894698fae99adeb46ffa750544d03098462c1c7b432a2b67a9a8b21bac55",
+    "public_sha256": "a9dd3d68519a867717350492f123b33976d212bd54ba68b6f43df30f0a42587c"
+  },
+  {
+    "id": "CH3-DEV-C03",
+    "version": "1.0.0",
+    "grading_zip": "CH3-DEV-C03-1.0.0-grading.zip",
+    "sha256": "7a5f88e4fcf387e3f4290c9392fbbdc3e8fb367d7940023af0ba55501ed57b44",
+    "public_sha256": "5509996fc272ad2146f8e3b364141ee185be651e04e1659b70a88020e451ca39"
+  }
+]

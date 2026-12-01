@@ -1,0 +1,446 @@
+{
+  "kind": "actual_published_R3_formal_scoring_rejection_controls",
+  "generated_utc": "2026-10-22T13:44:20.709724+00:00",
+  "passed": true,
+  "results": [
+    {
+      "source_directory": "references/experiments/round3-digitization/gajewski_day1_B1_trial2",
+      "sensor_id": "B1_trial2",
+      "csv_samples": 137,
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "-m",
+        "evaluator.experimental_reference",
+        "--root",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark",
+        "--reference",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\gajewski_day1_B1_trial2\\reference.json",
+        "--prediction",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\gajewski_day1_B1_trial2\\prediction.json",
+        "--contract",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\gajewski_day1_B1_trial2\\contract.json",
+        "--comparison-kind",
+        "gold_vs_experiment",
+        "--output",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\gajewski_day1_B1_trial2\\result.json"
+      ],
+      "exit_code": 2,
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R3",
+        "reasons": [
+          "digitization_quality_ineligible",
+          "digitization_human_review_required",
+          "review_not_bound_to_digitized_curve",
+          "unverified_physical_match",
+          "unverified_time_basis",
+          "unverified_pressure_basis",
+          "digitization_uncertainty_not_qualified"
+        ],
+        "metrics": {}
+      },
+      "source_files": [
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/source_panel.png",
+          "sha256": "f55887ec841a66cb1ffefa24008421c1377de0e396aec8534631eab6985c8d06",
+          "role": "source_image"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/calibration.json",
+          "sha256": "ae9ce6b5e53c4610ca67bcd12c65392cc912429cca9a5dbefc3e52bdb4860183",
+          "role": "calibration"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/pixel_points.csv",
+          "sha256": "fdf990b9b97719413e72ab3b81902e82f120512f21a41b70a844188ad856f08f",
+          "role": "picked_points"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+          "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7",
+          "role": "digitized_csv"
+        }
+      ],
+      "control_files": [
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/contract.json",
+          "sha256": "64db4ae47ad91faf166a36b8914570e170af5d7411f31e23a6519b9237f33f3b"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/prediction.json",
+          "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/reference.json",
+          "sha256": "233cb635a3837c6ed03ad27416633557317e753b700a0a599fbc1f9f17ca41a9"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/result.json",
+          "sha256": "98cc2d8de05119cbd039d008f17c197f1af2f79bfbb2fe5a903b300bfc03c55e"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/gajewski_day1_B1_trial2/stdout.log",
+          "sha256": "6fd01f870c45d655d8a08755447500a9f985b7c4a9f7394d56300a6d7c2d7a6e"
+        }
+      ]
+    },
+    {
+      "source_directory": "references/experiments/round3-digitization/johansson_location1_BA3L",
+      "sensor_id": "BA3L",
+      "csv_samples": 1549,
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "-m",
+        "evaluator.experimental_reference",
+        "--root",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark",
+        "--reference",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location1_BA3L\\reference.json",
+        "--prediction",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location1_BA3L\\prediction.json",
+        "--contract",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location1_BA3L\\contract.json",
+        "--comparison-kind",
+        "gold_vs_experiment",
+        "--output",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location1_BA3L\\result.json"
+      ],
+      "exit_code": 2,
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R3",
+        "reasons": [
+          "digitization_quality_ineligible",
+          "digitization_human_review_required",
+          "review_not_bound_to_digitized_curve",
+          "unverified_physical_match",
+          "unverified_time_basis",
+          "unverified_pressure_basis",
+          "digitization_uncertainty_not_qualified"
+        ],
+        "metrics": {}
+      },
+      "source_files": [
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/source_panel.png",
+          "sha256": "083b69faaa5d944674b6bb4de121ff751d337dc6f87d3d999b71aba0d016678b",
+          "role": "source_image"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/calibration.json",
+          "sha256": "6d28434fd91c50ba41a692fdbc16e67097086f90969c4b0b312c3dfbbafe64d2",
+          "role": "calibration"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/pixel_points.csv",
+          "sha256": "a7d526ec69d3a3bafff59acb9808da2c655d504620950bf3f3217a3352a0096e",
+          "role": "picked_points"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.csv",
+          "sha256": "4488ad1c851f1e63780109345907da9bee7d1fb06ff74105b0b9dfd8bbe2aa5d",
+          "role": "digitized_csv"
+        }
+      ],
+      "control_files": [
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/contract.json",
+          "sha256": "0eb97516b86d2d732a1e9374245bc4eccf50a75870af5667ab03d195f1f20226"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/prediction.json",
+          "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/reference.json",
+          "sha256": "5d1fd76f70536d99162bd3ceb345eef59fedea4c662073ab2c599c9e12999a6d"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/result.json",
+          "sha256": "98cc2d8de05119cbd039d008f17c197f1af2f79bfbb2fe5a903b300bfc03c55e"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location1_BA3L/stdout.log",
+          "sha256": "6fd01f870c45d655d8a08755447500a9f985b7c4a9f7394d56300a6d7c2d7a6e"
+        }
+      ]
+    },
+    {
+      "source_directory": "references/experiments/round3-digitization/johansson_location2_BA3L",
+      "sensor_id": "BA3L",
+      "csv_samples": 1562,
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "-m",
+        "evaluator.experimental_reference",
+        "--root",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark",
+        "--reference",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location2_BA3L\\reference.json",
+        "--prediction",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location2_BA3L\\prediction.json",
+        "--contract",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location2_BA3L\\contract.json",
+        "--comparison-kind",
+        "gold_vs_experiment",
+        "--output",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location2_BA3L\\result.json"
+      ],
+      "exit_code": 2,
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R3",
+        "reasons": [
+          "digitization_quality_ineligible",
+          "digitization_human_review_required",
+          "review_not_bound_to_digitized_curve",
+          "unverified_physical_match",
+          "unverified_time_basis",
+          "unverified_pressure_basis",
+          "digitization_uncertainty_not_qualified"
+        ],
+        "metrics": {}
+      },
+      "source_files": [
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/source_panel.png",
+          "sha256": "53361259cb334004c3c4174c2b58f97219720b693e6d99dc690203e84e3e8bf5",
+          "role": "source_image"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/calibration.json",
+          "sha256": "b644c37d8728cd1da47043cc65d796d21e076ccc6c2026010a35cd14cd5764da",
+          "role": "calibration"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/pixel_points.csv",
+          "sha256": "d6cf62ddd8b84305eba4335e79a13e4536b75d2a14543b4c1dd63557c0746c33",
+          "role": "picked_points"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.csv",
+          "sha256": "6076efc4024d4d8aacaedc15f1f50b01ef1a157406e75be84631775a910a9b58",
+          "role": "digitized_csv"
+        }
+      ],
+      "control_files": [
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/contract.json",
+          "sha256": "2470b5095867a09eefc4e8e8272eeb985f300f85bad8723642b9fb1a9dbf5475"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/prediction.json",
+          "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/reference.json",
+          "sha256": "a61b1192cf3f059390c53c36864c5d9a4ccec3f9838b8b03dd027bc346d62ee1"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/result.json",
+          "sha256": "98cc2d8de05119cbd039d008f17c197f1af2f79bfbb2fe5a903b300bfc03c55e"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location2_BA3L/stdout.log",
+          "sha256": "6fd01f870c45d655d8a08755447500a9f985b7c4a9f7394d56300a6d7c2d7a6e"
+        }
+      ]
+    },
+    {
+      "source_directory": "references/experiments/round3-digitization/johansson_location3_BB3L",
+      "sensor_id": "BB3L",
+      "csv_samples": 1511,
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "-m",
+        "evaluator.experimental_reference",
+        "--root",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark",
+        "--reference",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location3_BB3L\\reference.json",
+        "--prediction",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location3_BB3L\\prediction.json",
+        "--contract",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location3_BB3L\\contract.json",
+        "--comparison-kind",
+        "gold_vs_experiment",
+        "--output",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location3_BB3L\\result.json"
+      ],
+      "exit_code": 2,
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R3",
+        "reasons": [
+          "digitization_human_review_required",
+          "review_not_bound_to_digitized_curve",
+          "unverified_physical_match",
+          "unverified_time_basis",
+          "unverified_pressure_basis",
+          "digitization_uncertainty_not_qualified"
+        ],
+        "metrics": {}
+      },
+      "source_files": [
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/source_panel.png",
+          "sha256": "1bbd4d4c8b1e6418638f3cad5b1fd3dd774d9ad3a5a249c39164a78e93573857",
+          "role": "source_image"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/calibration.json",
+          "sha256": "a1997e8502c529cd30117b3bbcaed625e7656adad78c08a59148a2584411f63f",
+          "role": "calibration"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/pixel_points.csv",
+          "sha256": "786422efa919410fe73d99dfbec9ce9e8718d928865823d7f4c2e0eae864d9df",
+          "role": "picked_points"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+          "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0",
+          "role": "digitized_csv"
+        }
+      ],
+      "control_files": [
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/contract.json",
+          "sha256": "0eb97516b86d2d732a1e9374245bc4eccf50a75870af5667ab03d195f1f20226"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/prediction.json",
+          "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/reference.json",
+          "sha256": "cc52c3230664290a7f558e9dbdd945940ee2215a749dd6b17d1ed427139e7e70"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/result.json",
+          "sha256": "1371fad4e103cd104b74b41fe46991416d6fe492d22ba9c1c2864f1bceb122e1"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location3_BB3L/stdout.log",
+          "sha256": "6fd01f870c45d655d8a08755447500a9f985b7c4a9f7394d56300a6d7c2d7a6e"
+        }
+      ]
+    },
+    {
+      "source_directory": "references/experiments/round3-digitization/johansson_location4_FF02",
+      "sensor_id": "FF02",
+      "csv_samples": 1505,
+      "command": [
+        "D:\\anaconda3\\python.exe",
+        "-m",
+        "evaluator.experimental_reference",
+        "--root",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark",
+        "--reference",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location4_FF02\\reference.json",
+        "--prediction",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location4_FF02\\prediction.json",
+        "--contract",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location4_FF02\\contract.json",
+        "--comparison-kind",
+        "gold_vs_experiment",
+        "--output",
+        "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\benchmark\\docs\\validation\\round3_r3_release_controls\\johansson_location4_FF02\\result.json"
+      ],
+      "exit_code": 2,
+      "passed": true,
+      "result": {
+        "status": "not_evaluable",
+        "formal_scoring_eligible": false,
+        "comparison_kind": "gold_vs_experiment",
+        "data_tier": "R3",
+        "reasons": [
+          "digitization_human_review_required",
+          "review_not_bound_to_digitized_curve",
+          "unverified_physical_match",
+          "unverified_time_basis",
+          "unverified_pressure_basis",
+          "digitization_uncertainty_not_qualified"
+        ],
+        "metrics": {}
+      },
+      "source_files": [
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/source_panel.png",
+          "sha256": "3a34ff3f044eb6b1e80b52614a1a502b5d3442cda31357239ab9604c2a86cd5a",
+          "role": "source_image"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/calibration.json",
+          "sha256": "d47d5a5e3a409faad659a52eac3e3c14a65e54d59200a3da1f1b078c2f386bcc",
+          "role": "calibration"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/pixel_points.csv",
+          "sha256": "3f29e077f0ebb08400b726de73a2d8212f24e579f63d190da86fbafadca17a46",
+          "role": "picked_points"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.csv",
+          "sha256": "16b4d59d2514c5a47286b8123ee5bd73fc6159f56bb455c461d7d863cb47e09b",
+          "role": "digitized_csv"
+        }
+      ],
+      "control_files": [
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/contract.json",
+          "sha256": "aa4ae14454f4379803f2fbe2a3487ccbbda0733cdc165855e4bcff04d9b7a834"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/prediction.json",
+          "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/reference.json",
+          "sha256": "56b99221c724b72a33b482f113771eee9ad4e7b5c3e91be78842668710aed124"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/result.json",
+          "sha256": "1371fad4e103cd104b74b41fe46991416d6fe492d22ba9c1c2864f1bceb122e1"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "docs/validation/round3_r3_release_controls/johansson_location4_FF02/stdout.log",
+          "sha256": "6fd01f870c45d655d8a08755447500a9f985b7c4a9f7394d56300a6d7c2d7a6e"
+        }
+      ]
+    }
+  ],
+  "limitation": "No Agent runs, no Gold/experiment numerical scores, no condition matching or human approvals are asserted."
+}

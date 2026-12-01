@@ -1,0 +1,11 @@
+{
+  "source_id": "mendeley",
+  "url": "https://data.mendeley.com/datasets/zv7y78twd9/2",
+  "accessed_at": "2026-10-21T13:22:13.746499+00:00",
+  "http_status": 200,
+  "final_url": "https://data.mendeley.com/datasets/zv7y78twd9/2",
+  "path": "sources/downloaded/mendeley.html",
+  "size_bytes": 127157,
+  "sha256": "4c994397936d9b17e8ab73786d3d9ce5aa8ba6712f0c63baba075edfe05de074",
+  "content_type": "text/html; charset=utf-8"
+}

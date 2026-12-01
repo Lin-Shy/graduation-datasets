@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private experimental figure pixel calibration",
+  "type": "object",
+  "required": ["source_image_sha256", "x_axis", "y_axis", "plot_bounds_px"],
+  "properties": {
+    "source_image_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "x_axis": {"$ref": "#/$defs/axis"},
+    "y_axis": {"$ref": "#/$defs/axis"},
+    "plot_bounds_px": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+    "excluded_regions": {"type": "array", "items": {"type": "object", "required": ["bounds_px", "reason"],
+      "properties": {"bounds_px": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}}, "reason": {"type": "string", "minLength": 1}}}}
+  },
+  "$defs": {"axis": {"type": "object", "required": ["scale", "unit", "anchors", "max_residual_px"],
+    "properties": {"scale": {"enum": ["linear", "log10"]}, "unit": {"type": "string"},
+      "max_residual_px": {"type": "number", "minimum": 0},
+      "anchors": {"type": "array", "minItems": 2, "items": {"type": "object", "required": ["pixel", "value"],
+        "properties": {"pixel": {"type": "number"}, "value": {"type": "number"}}}}}}}
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-02",
+  "source_task": "B01-2",
+  "source_condition_id": "B01-2-91f42bd50527a93f",
+  "source_task_sha256": "5dc5555b98f444a6c4f565375f98d43413035efdb5f68d381737776b467060c1",
+  "assets": [
+    {
+      "asset": "public/materials/phaseProperties",
+      "source": "references/construction/20261022-freefield/B01-2/constant/phaseProperties",
+      "sha256": "fbd0181f7168c5ad7a93db68e4ece18a7a2366338026b6b3e4d627de55bc907d",
+      "role": "operator-provided fixed model/numerics, not hidden expected output"
+    },
+    {
+      "asset": "public/materials/fvSchemes",
+      "source": "references/construction/20261022-freefield/B01-2/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a",
+      "role": "operator-provided fixed model/numerics, not hidden expected output"
+    },
+    {
+      "asset": "public/materials/fvSolution",
+      "source": "references/construction/20261022-freefield/B01-2/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4",
+      "role": "operator-provided fixed model/numerics, not hidden expected output"
+    },
+    {
+      "asset": "public/materials/dynamicMeshDict",
+      "source": "references/construction/20261022-freefield/B01-2/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36",
+      "role": "operator-provided fixed model/numerics, not hidden expected output"
+    }
+  ],
+  "identity": "New development packaging; original task and old split unchanged. No reference outputs copied to public.",
+  "development_exposure": {
+    "source_family": "author-c4-cartesian-20261022",
+    "original_split": "test",
+    "new_sample_split": "development",
+    "new_split_required": true,
+    "family_policy": "This exposed family must not be claimed unseen in a future test; new development/test split pending."
+  }
+}

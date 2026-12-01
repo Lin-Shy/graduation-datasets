@@ -1,0 +1,23 @@
+{
+  "task": "CAVITY-MOD-03",
+  "protocol_sha256": "e5f0e230a11d3880a243d5098c6a50579468efa9494d68c02f6027c2a2957a8d",
+  "precheck_pass": true,
+  "shared_task_case_and_client_byte_equal": true,
+  "dump_equal_after_arm_path_normalization": true,
+  "changed_skills": [
+    "engineering-delivery",
+    "measurement-review"
+  ],
+  "manifests_verified": true,
+  "target_parameters_or_reference_values_in_skill_revision_observed": false,
+  "skill_changes_joint_treatment": true,
+  "order": [
+    "old",
+    "revised"
+  ],
+  "per_arm_request_cap": 50,
+  "node_jobs_per_arm": 1,
+  "acceptance_pending_sealed_delivery": true,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0
+}

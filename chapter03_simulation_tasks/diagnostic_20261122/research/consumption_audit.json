@@ -1,0 +1,64 @@
+{
+  "ready_sha256": "e1dbe5111e7ae25155e060b09c177779a7bc6c202160d3c8319ade5db6c13510",
+  "profile": "revised professional",
+  "tasks": [
+    {
+      "task": "C3X15",
+      "package_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+      "exposure": "previously_dispatched_exact",
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3X15/manifest.json",
+      "ledger": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3X15/professional/provider_ledger/ledger.json",
+      "requests": 7,
+      "archive": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3X15/professional/submission.zip",
+      "archive_sha256": "9ea7b05ef519d33612e91b462aa6e8608ccfad9eba13d0705741563ba963ad03",
+      "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3X15/professional/sealed.json",
+      "grade": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3X15/professional/grade.json",
+      "grade_sha256": "b678a86f0dd7a7906958ddb7d38314c4ab272f8e444f19d571659deb97c07c4b",
+      "passed": true
+    },
+    {
+      "task": "C3D01",
+      "package_sha256": "848f37ea78fa3a80f10782c09a7fc6b3e960878bab3efa55f6356c89c77be279",
+      "exposure": "new_variant_exposed_family",
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D01/manifest.json",
+      "ledger": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D01/professional/provider_ledger/ledger.json",
+      "requests": 10,
+      "archive": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D01/professional/submission.zip",
+      "archive_sha256": "0c1b6d4b89236b15103ed79dd7e09e756a1e9150681bf06c07fee4fcecb1b392",
+      "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D01/professional/sealed.json",
+      "grade": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D01/professional/grade.json",
+      "grade_sha256": "144da6af910057137a629c1d6ea250d209142dd067dbfb879b57c7fc78b40cf7",
+      "passed": true
+    },
+    {
+      "task": "C3D02",
+      "package_sha256": "b6258035da5725fad9898ea74136cd99199ffe1d43f27d84484c82ad5dba2741",
+      "exposure": "new_variant_exposed_family",
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D02/manifest.json",
+      "ledger": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D02/professional/provider_ledger/ledger.json",
+      "requests": 8,
+      "archive": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D02/professional/submission.zip",
+      "archive_sha256": "dad86c52561a5a89e94cb54e2e166b634faccbf937faf695482794ed865ee95b",
+      "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D02/professional/sealed.json",
+      "grade": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D02/professional/grade.json",
+      "grade_sha256": "24e5882ea1b330bf31a1618ce90c989a49ceec82ca237a5e2a62f80caa158938",
+      "passed": true
+    },
+    {
+      "task": "C3D03",
+      "package_sha256": "877e749a30959566e8baae066aed4bb5813eeab3426544b1f2542bc5ed9d3566",
+      "exposure": "new_variant_exposed_family",
+      "manifest": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D03/manifest.json",
+      "ledger": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D03/professional/provider_ledger/ledger.json",
+      "requests": 7,
+      "archive": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D03/professional/submission.zip",
+      "archive_sha256": "d4bd633a7e0a4a634d6c61c0119a8d0190e6ef553e0c4fd126be63925ce3b6ef",
+      "seal": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D03/professional/sealed.json",
+      "grade": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/measurement_diagnostic_20261122/live/C3D03/professional/grade.json",
+      "grade_sha256": "771d162bd6ada80788dc5cf38279cbe44c4dfe0738f66e2c5774bed0624f307e",
+      "passed": true
+    }
+  ],
+  "all_passed": 4,
+  "new_passed": 3
+}

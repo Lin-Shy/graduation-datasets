@@ -1,0 +1,11 @@
+{
+  "source_id": "agentbench-readme",
+  "url": "https://raw.githubusercontent.com/THUDM/AgentBench/main/README.md",
+  "accessed_at": "2026-10-21T13:22:12.948238+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/THUDM/AgentBench/main/README.md",
+  "path": "sources/downloaded/agentbench-readme.txt",
+  "size_bytes": 11704,
+  "sha256": "1b7d1f1cd7a74ac9497c639324ec342dd3f8769e9c0c4cd2cd92a4eb6740ac98",
+  "content_type": "text/plain; charset=utf-8"
+}

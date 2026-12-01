@@ -1,0 +1,57 @@
+{
+  "samples": 60,
+  "unique_questions": 50,
+  "overlap_with_calibration": [],
+  "counts": {
+    "model": {
+      "llama3.1-8b": 20,
+      "qwen3-8b": 20,
+      "qwen3-14b": 20
+    },
+    "method": {
+      "anchor_only": 4,
+      "graph": 5,
+      "bm25_bge_m3": 11,
+      "bm25": 6,
+      "direct": 1,
+      "bm25_parent": 8,
+      "basic": 6,
+      "no_traversal": 1,
+      "no_cross": 3,
+      "e5": 7,
+      "bge_m3": 4,
+      "bm25_e5": 3,
+      "no_aliases": 1
+    },
+    "mode": {
+      "agentic": 26,
+      "single_pass": 33,
+      "direct": 1
+    },
+    "budget": {
+      "M": 28,
+      "L": 20,
+      "null": 1,
+      "S": 11
+    }
+  },
+  "capabilities": {
+    "S1": 15,
+    "M1": 15,
+    "S0": 15,
+    "M0": 15
+  },
+  "generation_statuses": {
+    "answered": 60
+  },
+  "judge_statuses": {
+    "gpt_sol": {
+      "complete": 60
+    },
+    "deepseek_flash": {
+      "complete": 60
+    }
+  },
+  "human_completed": 0,
+  "effective_overlay_correction": "2026-11-12; original-only counts preserved in superseded_original_only"
+}

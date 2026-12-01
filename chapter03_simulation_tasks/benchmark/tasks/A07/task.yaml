@@ -1,0 +1,153 @@
+{
+  "id": "A07",
+  "name": "1:50 缩尺复杂城市街区爆炸",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "test",
+  "parent_case_id": null,
+  "source_family_id": "brittle-city",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "brittle",
+    "burrows-2021"
+  ],
+  "scenario_tags": [
+    "complex_cityscape"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot"
+  ],
+  "status": "blocked",
+  "source_verification": "partially_verified",
+  "agent_input": {
+    "instruction_zh": "从空白 case 目录建立1:50 缩尺复杂城市街区爆炸的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [],
+    "target_conditions": null,
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": null
+  },
+  "private_contract": "references/contracts/A07.yaml",
+  "reference": {
+    "gold_status": "pending_gold",
+    "gold_manifest": "references/gold/A07/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "unverified",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "原Brittle实验几何/源模型/测点仍缺。已执行预先批准的独立六箱体作者候选1.5ms窗口求解尝试；不得用它或另一实验替换原任务。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": null,
+    "source_verified": false,
+    "contract_frozen": false,
+    "reference_input_built": false,
+    "reference_run_complete": false,
+    "gold_generated": false,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "已区分后续城市试验与Brittle原研究；未擅自采用新几何、源条件或破坏后压力作为原任务参考"
+    ],
+    "evidence": [
+      {
+        "path": "references/experiments/burrows-2021/primary_source_verification.json",
+        "sha256": "2cde74f53ab85440f1770734c40663757cd410e5b69e48cde906dd1cc3894d03"
+      }
+    ],
+    "blocked_reasons": [
+      "原Brittle实验几何/源模型/测点仍缺。已执行预先批准的独立六箱体作者候选1.5ms窗口求解尝试；不得用它或另一实验替换原任务。",
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": "digitization_pending",
+    "numerical_review_status": null,
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A07.json",
+        "sha256": "9ad03dc7f929f5cb497a7cbcc0f5b541ac76dbed6422e72f85fbb8fe2b6b20eb"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "另建六箱体不规则街区作者候选，几何/源/测点均显式自建；不替换原Brittle实验，原始几何、爆源及测点数据仍缺。"
+    },
+    "round4_blocked_reasons_retained": [
+      "已取得Burrows/Forth/Sheldon2021相关复现原文及Figure1；该文引用的CORD8175026属于后续不同试验，非Brittle原数据；DataCite与Figshare均404、落地页202空正文。",
+      "学位类型冲突仍保留；缺1:50不规则街区尺寸、源条件、测点与参考案例，未用其他论文街区替代。"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A07.json",
+        "sha256": "4ffb60a9374cbf27a1f8a660ff3b9abbedc6aa60bf2ea5a091ea16479d2176a9"
+      },
+      "next_evidence": "原Brittle实验几何/源模型/测点仍缺。已执行预先批准的独立六箱体作者候选1.5ms窗口求解尝试；不得用它或另一实验替换原任务。",
+      "common_C4_transport_risk": false
+    }
+  }
+}

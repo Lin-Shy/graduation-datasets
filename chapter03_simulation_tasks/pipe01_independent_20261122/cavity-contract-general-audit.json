@@ -1,0 +1,38 @@
+{
+  "arm": "general",
+  "requests": 40,
+  "archive_sha256": "48ead9e6bd0297abcced19c3434c792d2cdffdfb0f51809932fc67d1a55d4430",
+  "files": [
+    "postprocess.py"
+  ],
+  "complete_delivery_pass": false,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0,
+  "protocol_sha256": "fa96400efc631fb3f5ccbbb62b0834e72ccdc26dbda9385ebe8e580fcde6683e",
+  "required_parameters": {
+    "cells": 324,
+    "mesh": [
+      18,
+      18,
+      1
+    ],
+    "lid_m_s": 0.35,
+    "dt": 0.0015,
+    "end": 0.03,
+    "write_interval": 10
+  },
+  "node_archive_sha256": "7b7d273a830f25728e90612a520d06535af789243a8bb5e9237d2a6b1c97d42c",
+  "job_id": "9263254",
+  "pipeline_exit": "0",
+  "independent_summary": {
+    "cells": 324,
+    "final_time": 0.03,
+    "max_speed_m_s": 0.28775188891858966,
+    "mean_pressure_m2_s2": 0.013665640653459087
+  },
+  "missing": [
+    "README.md",
+    "receipt.json",
+    "summary.json"
+  ]
+}

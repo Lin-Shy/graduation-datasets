@@ -7,8 +7,8 @@
   "reviewer": "blastfoam专家",
   "review_method": "ai_assisted_human_confirmed",
   "missing_items": 0,
-  "unknown_items": 1,
-  "labels_sha256": "0823df7703f7af219005dbe7ed488bf317cda85a44d999f49d3598d11c4670f4",
+  "unknown_items": 0,
+  "labels_sha256": "7b9a55fc222b6fa10b2611df8006362459b503acb0bafa722ffad2039013248b",
   "metrics_by_sample": [
     {
       "display_number": 1,
@@ -1034,18 +1034,18 @@
       "display_number": 35,
       "sample_id": "R-98886a357967",
       "K": 0.0,
-      "F": "unknown",
+      "F": 0.25,
       "A": "not_applicable",
-      "EAS_arith": null,
-      "EAS_geo": null,
+      "EAS_arith": 12.5,
+      "EAS_geo": 0.0,
       "Strict": 0,
       "coverage_bounds": [
         0.0,
         0.0
       ],
       "eas_arith_bounds": [
-        0.0,
-        50.0
+        12.5,
+        12.5
       ],
       "eas_geo_bounds": [
         0.0,
@@ -1056,7 +1056,7 @@
         0
       ],
       "missing_items": 0,
-      "unknown_items": 1,
+      "unknown_items": 0,
       "generation_failed": false,
       "schema_version": "ch2_five_level_dual_eas"
     },

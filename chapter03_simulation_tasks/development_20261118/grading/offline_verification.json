@@ -1,0 +1,23 @@
+{
+  "CH3-DEV-A01": {
+    "version": "1.0.0",
+    "package_sha256": "6683d8be37ea3d68e344f6dd688a3fc22ac85951ce8cf6f171f74160f561a0de",
+    "files_including_manifest": 22,
+    "verified_originals": 22,
+    "solver_run_this_release": false
+  },
+  "CH3-DEV-B01": {
+    "version": "1.0.0",
+    "package_sha256": "e36717352e7a960275bb623ac168e246e0e12792087066ab49ecfd9c1e7b0d30",
+    "files_including_manifest": 51,
+    "verified_originals": 56,
+    "solver_run_this_release": false
+  },
+  "CH3-DEV-C01": {
+    "version": "1.0.0",
+    "package_sha256": "84999f7ed23f332a0413fefccf8007d7ec0dfd40b2ba02d6f76a146122d62860",
+    "files_including_manifest": 2,
+    "verified_originals": 1,
+    "solver_run_this_release": false
+  }
+}

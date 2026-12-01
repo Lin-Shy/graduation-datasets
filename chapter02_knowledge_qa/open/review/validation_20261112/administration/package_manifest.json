@@ -1,0 +1,23 @@
+{
+  "files": {
+    "reviewer/index.html": "f2f328e9307e84972c498aa7784ded0dfba66a6c70e922d80097e31d6f5d5960",
+    "reviewer/packets.json": "86879d13ab847ea94c77845fc337baa6108a8dffe7545f4818ba37af017fc22b",
+    "tools/audit_effective.py": "5d60386228f6fbec5dba2d1caaca4f22640f8e7c83325cb3e668c1c181dbd782",
+    "tools/check_form.mjs": "13d99254b7233c7446a0f0301fc4b68a4cad588bba5e75911f36c8cffca8fbbf",
+    "tools/compare.py": "3ac36c927362cccedaa0e91bb0731ff1f383c3c09d8107f0d3f5d410b74acc4f",
+    "tools/comparison_core.py": "f81ad9009f6d2f214c4d6646904b3199b076c07305a5b3f00a2f856d0a6679db",
+    "tools/judge_contract.py": "ddeba58f75701ea8f24bac79592d1fda746fc3ee7a5669ed50c4b99328bbe8b3",
+    "tools/judge_statistics.py": "fc97b6a4ed25c3ee4bdbfe4a200b586e1ba1115d2b5fba8b419479a355f45d2c",
+    "tools/prepare.py": "ab096baa1f81a7e78b43971a7f515ef37d7d57ed4e30b85b31ee27bf6ed401cc",
+    "tools/scoring_rules.json": "1081853b3f47b622eb9fe474804612c4e0324282ae4dc7a0ec6fdd5942d5439f",
+    "administration/comparison_test_receipt.json": "d35f25fcd19069a7893b89fe421230563fcb86082a45e48db1cbefe504f16e78",
+    "administration/EFFECTIVE_AUDIT_REPORT.md": "a68a0ecf5e0fad669b25ad816213ef3621b9b79abe52c66994f6b68a3f9fa6ef",
+    "administration/effective_full_audit.json": "4587f054b3a8f13d470a4fdb1b21fa7d9d0aec69021be2e0bc0f02cadc2675b0",
+    "administration/effective_score_correction.json": "52a860549e73004b38d4d03696550c2defad072f602ce0bbbca930dd9f487b5c",
+    "administration/existing_judge_results.json": "c49f4bd9452b486f4194dc36e0d9cf570262bf6534475827e8ffe08d14efdf3a",
+    "administration/human_form_checks.json": "ce49a562a821696d40ba3ee4de1a863b8ee91d6b702bc5e8efdcd919af31210e",
+    "administration/prepare_checks.json": "15ab6954cce14cf33f62859221930850b515b5853c7186c62b66f4daa1bfbcc3",
+    "administration/sample_mapping.json": "13728efb418949e2add0bae847e4e7c6b5c9d06c0613bd3b025abed9c876243b",
+    "administration/selection_commitment.json": "474eafa8de115add07abed21d492d82a72623e3ee74ca044d4631b0d57716c18"
+  }
+}

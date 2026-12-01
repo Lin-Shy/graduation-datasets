@@ -1,0 +1,23 @@
+{
+  "scope": "PIPE-01 20261122",
+  "trace_integrity_and_paired_returns_verified": true,
+  "general_parent_access_calls": 13,
+  "numerical_artifacts_recomputable": true,
+  "original_scores": {
+    "general": 0,
+    "professional": 1
+  },
+  "strict_equal_information_boundary_established": false,
+  "process_tree_fixture_status": "pending: restricted Node process exits 0xc0000022 before JavaScript starts",
+  "model_calls": 0,
+  "cluster_jobs": 0,
+  "evidence_sha256": {
+    "read_scope.json": "ca10d31c1b3d7a6cacb2e0ac34a10636bf4f02d5cac41772dcaf2748ab33975b",
+    "process_read_isolation/process_probe.json": "514e467d970b2468eb5e667c3f3243ddb075e0930ca9e0dde7ddc1eaf4cb8937"
+  },
+  "paired_attempt_denominator": 2,
+  "complete_delivery_passes": 1,
+  "task_identity_count": 1,
+  "exposure": "previously exposed PIPE-01 development task",
+  "normal_catalog_entry_independently_verified": true
+}

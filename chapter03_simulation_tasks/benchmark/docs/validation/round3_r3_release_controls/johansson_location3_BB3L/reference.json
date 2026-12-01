@@ -1,0 +1,103 @@
+{
+  "data_tier": "R3",
+  "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+  "sensor_id": "BB3L",
+  "time_unit": "s",
+  "pressure_unit": "Pa",
+  "digitization": {
+    "data_tier": "R3",
+    "quality_status": "moderate_confidence",
+    "operator": "Codex visual source/legend inspection and programmatic vector extraction; no human review claimed",
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "files": []
+    },
+    "physical_match": {
+      "status": "pending",
+      "evidence": [],
+      "detail": "Only location4_FF02 matches the selected location. Explosive EOS, source representation and complete geometry contract remain unverified."
+    },
+    "time_basis": {
+      "status": "pending",
+      "definition": "Original author Time t [ms], no shift. Physical detonation/trigger relation not explicitly established in this paper.",
+      "evidence": []
+    },
+    "pressure_basis": {
+      "status": "verified_from_figure",
+      "definition": "Published overpressure, not absolute; FF02 is a ground-mounted gauge. No total-pressure conversion.",
+      "evidence": []
+    },
+    "uncertainty": {
+      "status": "limits_not_predeclared",
+      "limits_evidence": [],
+      "calibration_max_residual_kPa": 0.054517451316712595,
+      "vector_stroke_width_pt": 0.892799973487854,
+      "stroke_halfwidth_pressure_Pa": 265.64520987030374,
+      "pdf_x_quantization_pt": 0.12,
+      "half_bin_time_s": 1.6556291390728477e-05,
+      "largest_same_x_pressure_range_Pa": 42203.30265147146,
+      "interpretation": "Deterministic graphics resolution bounds, not statistical confidence intervals. Column midpoint can lower short peaks; raw native vector envelope is retained separately."
+    },
+    "independent_human_repeat": {
+      "status": "pending"
+    },
+    "algorithmic_crosscheck": {
+      "method": "Independent raster threshold of rendered red stroke in first ten ms",
+      "vector_peak_Pa": 53987.26610057662,
+      "raster_peak_stroke_edge_Pa": 62276.555203515185,
+      "difference_Pa": 8289.289102938565
+    },
+    "published_table_crosscheck": {
+      "table": "Table2",
+      "peak_kPa": 54,
+      "native_vector_peak_kPa": 53.98726610057662,
+      "peak_APE_percent": 0.023581295228483314,
+      "arrival_ms": 8.39,
+      "native_peak_time_ms": 8.443707598755692,
+      "note": "Peak time is not arrival time; never substitute it for table arrival. Location1/2 include visible early spikes inconsistent with table maxima. Keep them, flag low quality; do not silently remove artifacts or choose favorable maxima."
+    },
+    "display_integral_diagnostic": {
+      "window_s": [
+        0.0,
+        0.05
+      ],
+      "positive_midpoint_Pa_s": 99.7163188717449,
+      "positive_lower_envelope_Pa_s": 95.52645521472951,
+      "positive_upper_envelope_Pa_s": 104.2940438914727,
+      "formal_impulse_eligible": false,
+      "reason": "Not a complete 50 ms acquisition and author sums all positive/negative phases; same-x path aliasing and baseline not approved."
+    },
+    "formal_scoring_eligible": false,
+    "centerline_quality_status": "low_confidence_for_sharp_peaks",
+    "centerline_peak_Pa": 44918.20130565702,
+    "native_envelope_peak_Pa": 53987.26610057662,
+    "overlay": {
+      "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_overlay.png",
+      "sha256": "acfddfbf5a41586c2d5583df21c17e7fea33881eaae6eb69582d800c8bb9a12c"
+    },
+    "provenance": [
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/source_panel.png",
+        "sha256": "1bbd4d4c8b1e6418638f3cad5b1fd3dd774d9ad3a5a249c39164a78e93573857",
+        "role": "source_image"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/calibration.json",
+        "sha256": "a1997e8502c529cd30117b3bbcaed625e7656adad78c08a59148a2584411f63f",
+        "role": "calibration"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/pixel_points.csv",
+        "sha256": "786422efa919410fe73d99dfbec9ce9e8718d928865823d7f4c2e0eae864d9df",
+        "role": "picked_points"
+      },
+      {
+        "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+        "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0",
+        "role": "digitized_csv"
+      }
+    ]
+  },
+  "control_scope": "No verified Gold condition mapping. This is a real-source rejection control only."
+}

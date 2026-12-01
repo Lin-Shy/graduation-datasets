@@ -1,0 +1,2889 @@
+{
+  "date": "2026-10-27",
+  "counts": {
+    "planned": 30,
+    "source_verified": 23,
+    "reference_inputs_built": 23,
+    "gold_generated": 22,
+    "candidate_complete_runs": 22,
+    "scientific_review_ready": 0,
+    "contract_frozen": 0,
+    "gold_validated": 0,
+    "ready": 0
+  },
+  "tasks": [
+    {
+      "task_id": "A01",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T04:50:43.966862+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "数值检查A01-fine（20261022-conservative）实际到0.0011442555803591s/0.0015s；未通过：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete",
+        "数值检查A01-fine（20261022-a01-recovery）实际到0.0015s/0.0015s；完整工程检查通过，尚非收敛批准",
+        "任务当前输入的独立完整重复求解通过；原生导出压力CSV逐字节相同",
+        "第三轮完整窗口数值比较 A01-coarse-fine：各测点原生峰值差 P1=60.798%, P2=134.853%, P3=1092.100%；仅描述性诊断，未冻结验收阈值"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-conservative/A01-build.json",
+          "sha256": "5837ef5a880916ba35aae931d66ce48937722ce62f5424c581dde122534ae39d"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A01-audit.json",
+          "sha256": "e812e4410a1d9b0dc0d2714cc75b7d9f5ad95258d72ad58e10f9a001dbf05f33"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A01-physics.json",
+          "sha256": "dcb9493dee711aac3ed1f53dc7d9963bdf8095ea5d74f94a4893f8824313e9e4"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A01-fine-audit.json",
+          "sha256": "b834c27d03519748062463643ec197b721a1219590fbd8a96f5620cf6274d45a"
+        },
+        {
+          "path": "references/runs/20261022-a01-recovery/A01-fine-audit.json",
+          "sha256": "587fdc39642db03e4cc4472601a6767972d1f6311d5ada36a780212e84fd8d8e"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A01-repeat-comparison.json",
+          "sha256": "4c130465659a5e233bd4bcf9764b5ed1a815ab681c5e96546849e45f30479720"
+        },
+        {
+          "path": "references/review/round3-numerical/A01-coarse-fine.json",
+          "sha256": "564cd6c65a3a40b8a1b26ddb724834ca5a00bc1986f30769604de1692a1bcf5e"
+        }
+      ],
+      "blocked_reasons": [
+        "保留原粗细峰差60.798%/134.853%/1092.100%。源质量一致仍不能消除源支持、采样和流场敏感性；先解开公共激活输运与焓重置问题，再进行独立空间验证。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/A01-physics.json",
+          "sha256": "dcb9493dee711aac3ed1f53dc7d9963bdf8095ea5d74f94a4893f8824313e9e4"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A01.json",
+          "sha256": "0566bcbf82cc8d1a0dab27e2e2eaace51523efe486cca86226679dab938adc7e"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "源质量及体积加权质心在粗细网格一致，测点相邻初场为纯空气；这不解释峰值差60.798%/134.853%/1092.100%。仍需分开量化源支持、采样和流场误差，细网格不作真值。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A01.json",
+          "sha256": "bc90ca55dbc0ed0e02776fdee722423ca0fc1c4d1463912850e79ca891c54211"
+        },
+        "next_evidence": "保留原粗细峰差60.798%/134.853%/1092.100%。源质量一致仍不能消除源支持、采样和流场敏感性；先解开公共激活输运与焓重置问题，再进行独立空间验证。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "A02",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "合法全文已确认IRSN半球形Hexomax手工金属模装药及底部起爆；能量当量不替代EOS，支架高度仍未知",
+        "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：gavart_IRSN027_figure16；不代表科学批准",
+        "第三轮已从合法原图提取1组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+      ],
+      "evidence": [
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/visual_review_user_confirmation.json",
+          "sha256": "df88c60f8d5fc0c8f600053f700e6fb77cf21283ed8262403345e46ab932032b"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitized_scalars.csv",
+          "sha256": "8416e809ecc2b3a43b9c275b17cf560360ad89db1efc61e290e61fb6b544db62"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gavart_IRSN027_figure16/digitization_quality.json",
+          "sha256": "5d29ad5af0d1d55e461951454d624174d36c0424c318675404d4a060b9368bd2"
+        }
+      ],
+      "blocked_reasons": [
+        "原生surfaceCheck确认半圆柱闭合；五点相对曲面坐标/法向保留。仍缺同工况Hexomax EOS/密度、半球/支架高度、全局源坐标与Patm数值；不得假定1bar或把标量变成时程。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_review_required",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A02.json",
+          "sha256": "fb580fa6b6434d45b700ac031d961de618bf891bad29504cbfc6e10d695f6723"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留原Figure16确认；已建半圆柱相对几何STL及K3/K4/K6/K7/K8角度/法向映射，原文已核验峰值超压/Patm定义。仍缺同工况Hexomax EOS/密度、源支架/中心高度、全局坐标与Patm实测值，不能填1bar或把标量变成时程。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已固定候选为IRSN 41.5g Hexomax、障碍物距源0.27m、直径0.4m长1.6m；半球源形状已由原文确认，尚缺支架高度、Hexomax材料参数及可审核的传感器表转录。",
+        "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先",
+        "Fig16当前提取为IRSN0.27m的对数纵轴无量纲压力标量；不是压力时序，Patm尚不能换成猜测的1bar"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A02.json",
+          "sha256": "7abf5b673392ba9048173a33791ee2ea5ea33e6717df98e0d4440a5008a21117"
+        },
+        "next_evidence": "原生surfaceCheck确认半圆柱闭合；五点相对曲面坐标/法向保留。仍缺同工况Hexomax EOS/密度、半球/支架高度、全局源坐标与Patm数值；不得假定1bar或把标量变成时程。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A03",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:01:56.596029+00:00",
+        "last_observed_time_s": 0.004,
+        "target_time_s": 0.004,
+        "budget_wall_s": 7200,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=1.322%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-a03/A03-build.json",
+          "sha256": "2b3bc7f1477d65fb65ac0afff6a7338e839de4e3565f6968fb4ab5b493117fbe"
+        },
+        {
+          "path": "references/runs/20261022-a03/A03-audit.json",
+          "sha256": "f37a1081e5b31739354e847cbd51e0c339d35fcdb2549a4ce788ee88de463054"
+        },
+        {
+          "path": "references/runs/20261022-a03/A03-wedge-physics.json",
+          "sha256": "59b9f58b67ba04663454274d22f297c23fa62c907207c3215d892b883852ee10"
+        }
+      ],
+      "blocked_reasons": [
+        "保留2ms完整候选和原试次。20g C4加作者2g雷管等效源、楔形源质量/旋转体积、NWLS差异与独立DAQ零点尚未闭合；同属公共激活输运风险。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/A03-physics.json",
+          "sha256": "59b9f58b67ba04663454274d22f297c23fa62c907207c3215d892b883852ee10"
+        }
+      ],
+      "round4_scientific_evidence": [
+        {
+          "path": "references/review/round4/science/A03-experiment-interface.json",
+          "sha256": "a1e1a6c32f67a8318a0d2a190bdeee84813c74324bb608388447da959928116b"
+        }
+      ],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A03.json",
+          "sha256": "712e1ab4036d1f86e279e3de20fbce474f347c4da201414ed3df313e2f5dd677"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保持原4ms完整候选及四份原始试次；22g作者等效源、楔质量、论文JWLS差异及独立DAQ零点/基线尚未闭合。"
+      },
+      "round4_blocked_reasons_retained": [
+        "离散装药体积偏差超过1%诊断标记；需保守初始化和网格敏感性复核，1%不是正式评分阈值",
+        "四重复原始数据和触发通道已审计；DAQ物理零点/基线校准仍缺；原生patchProbes提取已验证，曲面采样物理映射、初始楔形源约束的正式P适配与网格敏感性待复核",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A03.json",
+          "sha256": "0505355d70ed6d394de90d6ce5514b3995b71a0d0544a87aa82600774e9c0833"
+        },
+        "next_evidence": "保留2ms完整候选和原试次。20g C4加作者2g雷管等效源、楔形源质量/旋转体积、NWLS差异与独立DAQ零点尚未闭合；同属公共激活输运风险。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "A04",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已保存可复核的公开数值表与来源定位，未冒称原始测量波形",
+        "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：gajewski_day1_B1_trial2；不代表科学批准",
+        "第三轮已从合法原图提取1组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+      ],
+      "evidence": [
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/visual_review_user_confirmation.json",
+          "sha256": "610891f8a3bb3e0cf04a520b9b488e3827975753af9ae0e89a295d6d66cd827b"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+          "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7"
+        },
+        {
+          "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_quality.json",
+          "sha256": "cc6c8a7129abbd84b27e80a38b00b663d728fc35848ce8a339df91f4cef7538e"
+        }
+      ],
+      "blocked_reasons": [
+        "原200g TNT与5×2.5×10mm尺寸矛盾未解。已执行预先批准的独立球形C4作者候选完整5ms窗口求解尝试；仍不是实验复现，且不能转作Dev训练。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_review_required",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A04.json",
+          "sha256": "13066db74e1353cd110ca5ca1a1b30695bd478cb61ea06294601fc2c3105faaf"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "原TNT 200g与打印mm尺寸矛盾未解。已另建0.2kg球形C4作者候选；它不是实验复现，且共享Test构造族，禁止作为Dev训练或原A04替代。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已转录27试次Table2并固定day1/200g/B1的1–3重复；200g与5×2.5×10mm源尺寸矛盾仍未解决。",
+        "未建立匹配参考案例；表格到达定义与正相积分窗口未匹配，不能计算时程NRMSE。",
+        "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A04.json",
+          "sha256": "18af6b66bdd48667f9096f970bfafdfb3b6446ef83ef073f5f47ab7920370df3"
+        },
+        "next_evidence": "原200g TNT与5×2.5×10mm尺寸矛盾未解。已执行预先批准的独立球形C4作者候选完整5ms窗口求解尝试；仍不是实验复现，且不能转作Dev训练。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A05",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已保存可复核的公开数值表与来源定位，未冒称原始测量波形",
+        "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：johansson_location4_FF02；不代表科学批准",
+        "第三轮已从合法原图提取4组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+      ],
+      "evidence": [
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/visual_review_user_confirmation.json",
+          "sha256": "530e57b67f656786c06eaa3ed65214f6584e7b4210a17f0a02afb16a3d3632c5"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitized_curve.csv",
+          "sha256": "4488ad1c851f1e63780109345907da9bee7d1fb06ff74105b0b9dfd8bbe2aa5d"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location1_BA3L/digitization_quality.json",
+          "sha256": "77422775b5b2f10eec4123e9ef2d31e6e392743ef780d3f483d7c0618f6a520a"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitized_curve.csv",
+          "sha256": "6076efc4024d4d8aacaedc15f1f50b01ef1a157406e75be84631775a910a9b58"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location2_BA3L/digitization_quality.json",
+          "sha256": "86ad580c1645898f4586f2cc07eb357e65a3dec1cbbfb4603a43a3263411c244"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitized_curve.csv",
+          "sha256": "74538c8d0da5d0ff8a11df4f240ac31edcba0f0c8fc23fb5a4cec7f4ed067fa0"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location3_BB3L/digitization_quality.json",
+          "sha256": "8e25410a7aa05c9aa63887861f214ec6038656538c4bce7a7f9e5b505a886c39"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitized_curve.csv",
+          "sha256": "16b4d59d2514c5a47286b8123ee5bd73fc6159f56bb455c461d7d863cb47e09b"
+        },
+        {
+          "path": "references/experiments/round3-digitization/johansson_location4_FF02/digitization_quality.json",
+          "sha256": "ff1613fadc666b3d016acfbd5350fa68d68e9452fac8335dbb23da622bc33af2"
+        }
+      ],
+      "blocked_reasons": [
+        "A05全部25个原坐标已通过原生patchProbes表面身份测试；保留location4/FF02确认。仍缺m/46到纯PETN近似的完整初场/JWL转气体模型、独立触发时钟及到达算法；FF02首正相67与50ms累计正冲量141Pa·s不得混用。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_review_required",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A05.json",
+          "sha256": "ce19d0cb44c9c2f9c0f9d61c7d84c8b67b4d13cdba762c70f5237706a1440ac9"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留location4/FF02原确认。新取得官方MSB450扩展报告，作者0.344kg纯PETN近似及shot10/location4的25测点标量已映射，24行实验可靠；FF02首正相67与至50ms总正冲量141Pa-s分开。完整JWL/转气体初场、表中到达算法及独立时钟仍未闭合。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已取得主管机构原文，恢复四个2.3m箱体和位置#4的25测点，并转录15测点Table2实验列。",
+        "缺PETN JWL完整系数及blastFoam起爆映射、实际网格和50ms完整参考求解；表格/几何仍待独立复核。",
+        "未获用户视觉确认的R3资产仍待审核：johansson_location1_BA3L, johansson_location2_BA3L, johansson_location3_BB3L",
+        "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A05.json",
+          "sha256": "4910ae86db8788e988693610a6becbc7038a5efdf92e05c619a5ce932abfc2da"
+        },
+        "next_evidence": "A05全部25个原坐标已通过原生patchProbes表面身份测试；保留location4/FF02确认。仍缺m/46到纯PETN近似的完整初场/JWL转气体模型、独立触发时钟及到达算法；FF02首正相67与50ms累计正冲量141Pa·s不得混用。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A06",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [],
+      "evidence": [],
+      "blocked_reasons": [
+        "保留T形街区局部几何约束；C8/C10距离以C6为参照。原文PETN70/80mg冲突、爆源中心高度、混合材料EOS和完整测点坐标仍缺；不能把突出长度当中心高度。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_pending",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A06.json",
+          "sha256": "361c7c72cef6d96a8462949dd9e556684870c60e630e5ef34f113373d842481d"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "形成带来源页码的局部几何/距离约束；C8/C10距C6不能写成距爆源。RP83的PETN70/80mg冲突、源中心高度、混合EOS及完整坐标仍缺。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已核验TAMU会议版25页原文，固定configuration4-PartB/RP83候选：街宽25cm、障碍高10cm；已存C4/C6/C8/C10距离依据。",
+        "本地下载403；会议版与期刊版未逐字核对，PETN70/80mg表述冲突；缺完整笛卡尔几何/测点映射、混合装药EOS及曲线数字化，不混入直街结果。"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A06.json",
+          "sha256": "7d9496bbcc8c7dee584b3e9174163af084df7960ab4782d50d880eee9675f928"
+        },
+        "next_evidence": "保留T形街区局部几何约束；C8/C10距离以C6为参照。原文PETN70/80mg冲突、爆源中心高度、混合材料EOS和完整测点坐标仍缺；不能把突出长度当中心高度。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A07",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已区分后续城市试验与Brittle原研究；未擅自采用新几何、源条件或破坏后压力作为原任务参考"
+      ],
+      "evidence": [
+        {
+          "path": "references/experiments/burrows-2021/primary_source_verification.json",
+          "sha256": "2cde74f53ab85440f1770734c40663757cd410e5b69e48cde906dd1cc3894d03"
+        }
+      ],
+      "blocked_reasons": [
+        "原Brittle实验几何/源模型/测点仍缺。已执行预先批准的独立六箱体作者候选1.5ms窗口求解尝试；不得用它或另一实验替换原任务。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_pending",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A07.json",
+          "sha256": "9ad03dc7f929f5cb497a7cbcc0f5b541ac76dbed6422e72f85fbb8fe2b6b20eb"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "另建六箱体不规则街区作者候选，几何/源/测点均显式自建；不替换原Brittle实验，原始几何、爆源及测点数据仍缺。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已取得Burrows/Forth/Sheldon2021相关复现原文及Figure1；该文引用的CORD8175026属于后续不同试验，非Brittle原数据；DataCite与Figshare均404、落地页202空正文。",
+        "学位类型冲突仍保留；缺1:50不规则街区尺寸、源条件、测点与参考案例，未用其他论文街区替代。"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A07.json",
+          "sha256": "4ffb60a9374cbf27a1f8a660ff3b9abbedc6aa60bf2ea5a091ea16479d2176a9"
+        },
+        "next_evidence": "原Brittle实验几何/源模型/测点仍缺。已执行预先批准的独立六箱体作者候选1.5ms窗口求解尝试；不得用它或另一实验替换原任务。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A08",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [],
+      "evidence": [],
+      "blocked_reasons": [
+        "400kg TNT当量与13m仅为工程线索；不完整PDF仍标记不完整。缺选定工况的源形状/高度、开口、流场几何和压力测点，不能构造虚假复现。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_pending",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A08.json",
+          "sha256": "aea24e6cb8be748ad8ab332c5576695f8a37368f1ca2158b55914dbccaf1598d"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "仅保留400kg/13m工程线索；缺源形状、高度、流场几何/开口和同工况压力测点，原简报不完整文件不当作完整PDF。"
+      },
+      "round4_blocked_reasons_retained": [
+        "已核查官方项目与合作方报告线索；场景介绍和结构响应报告不构成压力参考数据。",
+        "缺建筑可核对尺寸/开口、源几何/物性、流场压力测点与原始结果，尚不能构建匹配Gold。"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A08.json",
+          "sha256": "7a48226bc765fb4c13a0a3dc5fca4d83c49d6dcef9b2bd8c6054ca0e73760b71"
+        },
+        "next_evidence": "400kg TNT当量与13m仅为工程线索；不完整PDF仍标记不完整。缺选定工况的源形状/高度、开口、流场几何和压力测点，不能构造虚假复现。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A09",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": null,
+      "source_verified": false,
+      "contract_frozen": false,
+      "reference_input_built": false,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [],
+      "evidence": [],
+      "blocked_reasons": [
+        "5试次/33测点仅为来源身份线索。缺选定试次、山墙/檐部完整几何、源模型和33点原始映射；另一篇防护墙论文不能补作该试验。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": "digitization_pending",
+      "numerical_review_status": null,
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A09.json",
+          "sha256": "467247d4a4dea128c803096263b1d7be29adc0732d34bcdde6c18b2adf86aebc"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "五试次、33测点身份与完整映射分开；仍缺选定试次、屋檐/坡屋顶几何、源模型及33测点压力，刚性流场不评价结构损伤。"
+      },
+      "round4_blocked_reasons_retained": [
+        "出版社摘要核实五次全尺度试验和33测点；机构年报仅确认论文身份。",
+        "全文/33测点坐标、坡屋顶与檐口尺寸、固定试验源参数及压力数据未取得；只保留刚性流场任务边界。"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A09.json",
+          "sha256": "aa355623681837ae3e657af20855dbbae8946d651b2ce99c48538d262485af41"
+        },
+        "next_evidence": "5试次/33测点仅为来源身份线索。缺选定试次、山墙/檐部完整几何、源模型和33点原始映射；另一篇防护墙论文不能补作该试验。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "A10",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T04:37:48.417101+00:00",
+        "last_observed_time_s": 0.003,
+        "target_time_s": 0.003,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "第三层229376单元实际几何与初始装药独立核验通过；0.448m³且仍需完成原3ms求解",
+        "数值检查A10-fine（20261022-conservative）实际到0.003s/0.003s；完整工程检查通过，尚非收敛批准",
+        "数值检查A10-finer（20261022-a10-finer）实际到Nones/0.003s；未通过：solver_not_completed;mesh_not_ok;field:rho:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\0\\\\rho';probe:0:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p';probe:1:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p';probe:2:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p'",
+        "数值检查A10-finer（20261022-a10-finer-v2）实际到0.002484s/0.003s；未通过：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete",
+        "数值检查A10-time-half（20261022-a10-time）实际到0.003s/0.003s；完整工程检查通过，尚非收敛批准",
+        "任务当前输入的独立完整重复求解通过；原生导出压力CSV逐字节相同",
+        "第三轮完整窗口数值比较 A10-coarse-fine：各测点原生峰值差 P1=65.894%, P2=6.836%, P3=10.016%；仅描述性诊断，未冻结验收阈值",
+        "第三轮完整窗口数值比较 A10-time-half：各测点原生峰值差 P1=0.602%, P2=3.081%, P3=4.451%；仅描述性诊断，未冻结验收阈值"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-conservative/A10-build.json",
+          "sha256": "fe3306799c6098937d2aafef989d311d654ddffb7b192f91ee2e98210d727dd5"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A10-audit.json",
+          "sha256": "71a58fbb6aa764ccbfd5b85eae618b3f6cda6fe41599e7d6f288bb5aff5d8d0c"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A10-physics.json",
+          "sha256": "3d7dc887ce4a1949c50385998ceec31c5ab5962617732870dd0f9ac86aeafdb8"
+        },
+        {
+          "path": "references/runs/20261022-a10-finer-v2/A10-finer-initial-geometry.json",
+          "sha256": "d2a7aa78f312e9250fb8084eb5afd5e3c5879c326e3d66d9985f4b8e01f201f8"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A10-fine-audit.json",
+          "sha256": "980d7735d881c4c1a0b2cc548f68a90f0654ef57c78750c3ef5804e6a9068668"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A10-fine-comparison.json",
+          "sha256": "38ae35eced8764e96b144301821c7780eec7aee4dab47326c2edf68982be783c"
+        },
+        {
+          "path": "references/runs/20261022-a10-finer/A10-finer-audit.json",
+          "sha256": "25361368ee98ed6489a6fa162e8b462e7a9deebe9c3331b5ad20360706be14fd"
+        },
+        {
+          "path": "references/runs/20261022-a10-finer-v2/A10-finer-audit.json",
+          "sha256": "612dbab5a6715262fd9e5de7e3d67a425c636b2f7758b8fc15b67f2c90774884"
+        },
+        {
+          "path": "references/runs/20261022-a10-time/A10-time-half-audit.json",
+          "sha256": "f5562f2bcc089f4feae11ec6343e88e76fa7969a8a1a9d0808371e005531adf1"
+        },
+        {
+          "path": "references/runs/20261022-conservative/A10-repeat-comparison.json",
+          "sha256": "e7e5924d58b7ab7500c2d45c2750555f8c0d83c69bdcbd2df9e4441e2218bfa0"
+        },
+        {
+          "path": "references/review/round3-numerical/A10-coarse-fine.json",
+          "sha256": "333477df7175fc85b991963e0ba0ee289667ea9561d9e31e4b1be53918daddc4"
+        },
+        {
+          "path": "references/review/round3-numerical/A10-time-half.json",
+          "sha256": "f92944b06da268e90741188372a7ffee654b8a1736232cf8798334cab3487baf"
+        }
+      ],
+      "blocked_reasons": [
+        "保留原空间峰差65.894%/6.836%/10.016%。P1邻近源支持及双采样差21.489%仍在；229376单元第三网格仅到2.484/3ms。不能以细网或最近单元为真值。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/A10-physics.json",
+          "sha256": "3d7dc887ce4a1949c50385998ceec31c5ab5962617732870dd0f9ac86aeafdb8"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/A10.json",
+          "sha256": "424722e3c1ee722aa4f54c346ea18be9c658222ced4029fe5033b4c4d2bb4fd9"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "同一流场双采样完整3ms已完成，各点cellPoint/nearestCell峰值差21.489% / 3.875% / 1.181%；原cellPoint原生压力是否逐字节一致：True。P1邻近初场C4支持差异及粗细65.894%峰差仍在，采样方案均不自动成为真值。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/A10.json",
+          "sha256": "5652928a3e68f4125d9f1365dfe4d9b45c4bf9df5a7e4cc4d677bb5ece7c1268"
+        },
+        "next_evidence": "保留原空间峰差65.894%/6.836%/10.016%。P1邻近源支持及双采样差21.489%仍在；229376单元第三网格仅到2.484/3ms。不能以细网或最近单元为真值。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B01-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T05:27:41.346211+00:00",
+        "last_observed_time_s": 0.0005,
+        "target_time_s": 0.0005,
+        "budget_wall_s": 5400,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "数值检查B01-1-fine（20261022-freefield）实际到0.000492s/0.0005s；未通过：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete",
+        "数值检查B01-1-fine（20261022-freefield-recovery）实际到0.0005s/0.0005s；完整工程检查通过，尚非收敛批准",
+        "第三轮完整窗口数值比较 B01-coarse-fine：各测点原生峰值差 P1=3.017%, P2=6.735%, P3=35.823%；仅描述性诊断，未冻结验收阈值"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-freefield/B01-1-build.json",
+          "sha256": "bb8251e72a118fecf6bd56c21126475275f00adcf12406bce442e6fec1521638"
+        },
+        {
+          "path": "references/runs/20261022-freefield/B01-1-audit.json",
+          "sha256": "484f2efbe63c6cb06903d6990d0a549814ec98c94bdcd52ae14756491dad08aa"
+        },
+        {
+          "path": "references/runs/20261022-freefield/B01-1-physics.json",
+          "sha256": "7a90c5f4200eb16d4e4a06f61c395195ef64c3dd714a6e7f4e44e2c4b5abcd2e"
+        },
+        {
+          "path": "references/runs/20261022-freefield/B01-1-fine-audit.json",
+          "sha256": "c99e4497e75d6c28b715f61234bac22ad38ac1de098fa48d958096ac7457c8b2"
+        },
+        {
+          "path": "references/runs/20261022-freefield-recovery/B01-1-fine-audit.json",
+          "sha256": "f15d64307daf6b45bbd506f2323a2bab7998daa9c4f603ed61c929a816c1e63a"
+        },
+        {
+          "path": "references/runs/20261022-freefield-recovery/B01-1-fine-comparison.json",
+          "sha256": "3762c9267b63fda38af4dad197a0fcfd13475ddbf48edf60bb568fcba5b02beb"
+        },
+        {
+          "path": "references/review/round3-numerical/B01-coarse-fine.json",
+          "sha256": "6d83f4bbb7ce3bb270a7642ab9e9a5e3a025317d2a35b7cdcdd4e7ec540e9b02"
+        }
+      ],
+      "blocked_reasons": [
+        "原64000/216000单元局部加密仍有P3峰差35.823%；不是全局r=2，不计算伪GCI。公共C4输运问题还会混入原网格比较。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B01-1-physics.json",
+          "sha256": "7a90c5f4200eb16d4e4a06f61c395195ef64c3dd714a6e7f4e44e2c4b5abcd2e"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B01-1.json",
+          "sha256": "c71e08e612858000ce7b254b9350e9b11a76d6d32ff07e5d3a2927d679e9620a"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "实际粗细64000/216000单元及源质心/质量已核对；局部各向加密不是全局r=2，P3峰值差35.823%仍未收敛，不计算假GCI。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B01-1.json",
+          "sha256": "a12b0d3ba4a716dda372d7b502879721e97bab58a21b2e881bd0e11fb3ef3f40"
+        },
+        "next_evidence": "原64000/216000单元局部加密仍有P3峰差35.823%；不是全局r=2，不计算伪GCI。公共C4输运问题还会混入原网格比较。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B01-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T05:59:40.471296+00:00",
+        "last_observed_time_s": 0.0005,
+        "target_time_s": 0.0005,
+        "budget_wall_s": 5400,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-freefield/B01-2-build.json",
+          "sha256": "46ca5f47b521d0f6aae0d7609152b09416820f8f24b5c14c35d458402096b688"
+        },
+        {
+          "path": "references/runs/20261022-freefield/B01-2-audit.json",
+          "sha256": "285d24b5df6f0cde02b39ba0d2abfea22eaabe72277048182dcbf4c05ece7cbf"
+        }
+      ],
+      "blocked_reasons": [
+        "保留位置变体原完整候选；不能复用B01-1的敏感性结论，仍需本题空间、时间和边界验证及公共模型诊断。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B01-2-physics.json",
+          "sha256": "5216ad63a9e22c970c8a17f935f155d5f0ab920a1f5323d8183b1d1e86b5a002"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B01-2.json",
+          "sha256": "e9074359a888c8cf813b55a64d2787dde773774c39fa613a3e0754794e5768cb"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留本变体完整Gold；源位置变体不能复用B01-1的敏感性或误差限，仍缺本变体的适用性与配对验证。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B01-2.json",
+          "sha256": "c99aeecec51d7433677c66c30b184a67e7f9f0af349c6fda3ace90195c206ee2"
+        },
+        "next_evidence": "保留位置变体原完整候选；不能复用B01-1的敏感性结论，仍需本题空间、时间和边界验证及公共模型诊断。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B02-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T05:47:52.591843+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b02/B02-1-build.json",
+          "sha256": "f38cd19dda472f6150d2341fd3093f40f7d91660a4ef1a68a152a0f1959dbfad"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b02/B02-1-audit.json",
+          "sha256": "51f554e2e7aea015fd7cf9569f6a3e20a97265a835a26fb2f1766d143f975e71"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b02/B02-1-physics.json",
+          "sha256": "d87fafd83a791e1b4b5366e94bf3eaf01c03220b7b6adea5a434eba7ec8aacbf"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B02-1-physics.json",
+          "sha256": "d87fafd83a791e1b4b5366e94bf3eaf01c03220b7b6adea5a434eba7ec8aacbf"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B02-1.json",
+          "sha256": "107e16d95dade3b6f36353262964556c836d5c050850fd8f2950a86d7a039dd3"
+        },
+        "completed_validation_checks": [
+          "boundary",
+          "repeat",
+          "space",
+          "timehalf"
+        ],
+        "next_evidence": "完整验证运行已归档：boundary, repeat, space, timehalf；四类运行齐全，敏感性接受依据仍需闭合。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B02-1.json",
+          "sha256": "09eed44076cc8938b3421a47576369c529071307c040efaa1e0bad72a9ca6fa0"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B02-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T05:51:59.374746+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b02/B02-2-build.json",
+          "sha256": "6de23e6ca3b5020934a385236eebd135cccf7d573785e4cb1ab492acdf293f64"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b02/B02-2-audit.json",
+          "sha256": "513d0afd6714726f33e0b60a9315fbc6a74ee41116fae921ea55836a232e324c"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B02-2-physics.json",
+          "sha256": "2cc0cd4f19f3f0adf8de9ef3dc22d9fbf86e83aaec4f8fdba619ad3f941516b0"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B02-2.json",
+          "sha256": "85b0342d31af511ae9fc23106d1dcd32625d2e6c177a040d917854a1dd7023fa"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "完整验证运行已归档：尚无；尚缺完整 repeat, space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B02-2.json",
+          "sha256": "f4ebe27159b44cae004f08bfed69140f7be612eae22a48aad1763b3fcca5c395"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B03-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T04:47:29.352254+00:00",
+        "last_observed_time_s": 0.0005,
+        "target_time_s": 0.0005,
+        "budget_wall_s": 7200,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已核对实际自适应网格，两种装药相均发生反应活化；剩余相反应进度与初末质量分别记录",
+        "第三轮已独立积分初始各相楔域质量/空间支持，并用原生二进制偏移复核同一末网格相分数"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-v1/B03-1-build.json",
+          "sha256": "b38fc6b389d1b9797478ea98cfc4fc68cd96f22472dab42c7f052c47a34aaa3d"
+        },
+        {
+          "path": "references/runs/20261022-v1/B03-1-audit.json",
+          "sha256": "6b756c78ba41bbe746d0c095cd4f0802f338a6c746091541a2ae5b582b13c8be"
+        },
+        {
+          "path": "references/runs/20261022-v1/B03-1-two-charge-physics.json",
+          "sha256": "c0308a96e4a9a8772b5875f898d9772e80343eede52f27487a38ae8e19047f01"
+        },
+        {
+          "path": "references/review/round3-numerical/B03-1-roundoff-and-support.json",
+          "sha256": "8ec785a7e1cdaefc17f9db49015339931a78f3771b93bec798b6a1d764c40983"
+        }
+      ],
+      "blocked_reasons": [
+        "已定位原0.1/0.5ms及同初始网格静态0.1ms的最差闭合单元和实际组成。最大残差0.0848104/0.0906383/0.0867710；AMR不是必要条件，三相输运/热力学更新与未标定TNT动力学仍需诊断。",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Native three-phase closure residual remains near0.05–0.11, including the exact initialized static-mesh control.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Native three-phase closure residual remains near0.05–0.11, including the exact initialized static-mesh control.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B03-1-physics.json",
+          "sha256": "c0308a96e4a9a8772b5875f898d9772e80343eede52f27487a38ae8e19047f01"
+        },
+        {
+          "path": "references/review/round4/candidates/B03-1-phase-closure.json",
+          "sha256": "d6e91cc5e65ad3f49444be43954f638cbc35906b9aba8503a67d3524bc2eba4c"
+        }
+      ],
+      "round4_scientific_evidence": [
+        {
+          "path": "references/review/round4/science/B03-execution-and-closure.json",
+          "sha256": "84399d3196a58f246d3c0a1ed57a50bc97ed58ff926e108756607ab0568c46ef"
+        }
+      ],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B03-1.json",
+          "sha256": "ebfeb1493dbb618b232852fcc45fdd21714b56a583c415da65579e1533976a83"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "同初始网格/字段的静态对照在0.1ms相闭合残差0.08677097；AMR不是异常发生的必要条件。已保留原始动态结果、静态检查点和诊断问题已回答的停止回执；needUpdate、相通量与激活输运尚未唯一归因，TNT动力学未标定。对照不计原任务成功。"
+      },
+      "round4_blocked_reasons_retained": [
+        "实际alpha相分数存在极小负值，严格[0,1]检查未过；浮点舍入政策须独立复核冻结，未事后放宽使其通过",
+        "开放边界相质量通量尚未积分；不能将剩余相反应率标作全装药转化率",
+        "正式P检查尚缺RDX/TNT初始装药实际质量/空间支持约束；作者C4球源检查不能直接替代动态双相适配",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略",
+        "同一保存末场max|sum(alpha)-1|=0.0906383；相闭合调用/写场与动态映射仍须复核，不能用微小负alpha容差解决此残差"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B03-1.json",
+          "sha256": "dfbed8e02f709291ec4dda106e07d47dc36ff56e88ec9cd264d0537c5f5255e2"
+        },
+        "next_evidence": "已定位原0.1/0.5ms及同初始网格静态0.1ms的最差闭合单元和实际组成。最大残差0.0848104/0.0906383/0.0867710；AMR不是必要条件，三相输运/热力学更新与未标定TNT动力学仍需诊断。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "B03-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T05:20:04.489553+00:00",
+        "last_observed_time_s": 0.0005,
+        "target_time_s": 0.0005,
+        "budget_wall_s": 7200,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已核对实际自适应网格，两种装药相均发生反应活化；剩余相反应进度与初末质量分别记录",
+        "第三轮已独立积分初始各相楔域质量/空间支持，并用原生二进制偏移复核同一末网格相分数"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-v1/B03-2-build.json",
+          "sha256": "fe4e85b1010b8d3d4e3269229dd1f0f84d1399d200a047ce921bc0e0d371d0a7"
+        },
+        {
+          "path": "references/runs/20261022-v1/B03-2-audit.json",
+          "sha256": "5c6d159a28a739c77ac24ffe5bb5b15e418909884a991f8e0bcf77b803e4ac6d"
+        },
+        {
+          "path": "references/runs/20261022-v1/B03-2-two-charge-physics.json",
+          "sha256": "a416b42f050b5dbd195f4d281d90e5d3edd30f9f0d6f9fd2a0aa0c4be38c8071"
+        },
+        {
+          "path": "references/review/round3-numerical/B03-2-roundoff-and-support.json",
+          "sha256": "e295431b75d42904d4c7a1a125bbb1fcd9678118ae7ed826de9cf79fb9a671c0"
+        }
+      ],
+      "blocked_reasons": [
+        "已定位原0.1/0.5ms及静态0.1ms的闭合单元。最大残差0.0686758/0.1118111/0.0504052；保留原动态结果，不将静态对照当成功。",
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Native three-phase closure residual remains near0.05–0.11, including the exact initialized static-mesh control.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:model_applicability requires independently justified task-specific evidence",
+        "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Native three-phase closure residual remains near0.05–0.11, including the exact initialized static-mesh control.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B03-2-physics.json",
+          "sha256": "a416b42f050b5dbd195f4d281d90e5d3edd30f9f0d6f9fd2a0aa0c4be38c8071"
+        },
+        {
+          "path": "references/review/round4/candidates/B03-2-phase-closure.json",
+          "sha256": "121d506df79598f74648432736a72c5456d7e59daa21010b2fe01d0e38e13a64"
+        }
+      ],
+      "round4_scientific_evidence": [
+        {
+          "path": "references/review/round4/science/B03-execution-and-closure.json",
+          "sha256": "84399d3196a58f246d3c0a1ed57a50bc97ed58ff926e108756607ab0568c46ef"
+        }
+      ],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B03-2.json",
+          "sha256": "602fabe077b9afcd7aab5fdc549e314239b68e76ab88a8d6a20e19881a572751"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "同初始网格/字段的静态对照在0.1ms相闭合残差0.05040520；AMR不是异常发生的必要条件。已保留原始动态结果、静态检查点和诊断问题已回答的停止回执；needUpdate、相通量与激活输运尚未唯一归因，TNT动力学未标定。对照不计原任务成功。"
+      },
+      "round4_blocked_reasons_retained": [
+        "开放边界相质量通量尚未积分；不能将剩余相反应率标作全装药转化率",
+        "正式P检查尚缺RDX/TNT初始装药实际质量/空间支持约束；作者C4球源检查不能直接替代动态双相适配",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略",
+        "同一保存末场max|sum(alpha)-1|=0.111811；相闭合调用/写场与动态映射仍须复核，不能用微小负alpha容差解决此残差"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B03-2.json",
+          "sha256": "810d9a32123b2f73dca93e6dca143a1eb24bbeced3308d633e75356395c29c7d"
+        },
+        "next_evidence": "已定位原0.1/0.5ms及静态0.1ms的闭合单元。最大残差0.0686758/0.1118111/0.0504052；保留原动态结果，不将静态对照当成功。",
+        "common_C4_transport_risk": false
+      }
+    },
+    {
+      "task_id": "B04-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:07:51.304892+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "历史blastWall已找回；Beyer ADP005331原文及Test4无棚8lbC4表已恢复，当前作者场景与原试验不同，不套用其实验误差"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b04/B04-1-build.json",
+          "sha256": "07ac0a4580d879edc277cb663a9512029c9b737e0e550d0129b0f193b231e9ec"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b04/B04-1-audit.json",
+          "sha256": "f144b504af37556714a7ea2318bd4c820012ece86f2269f2fbd5255ac672fc80"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b04/B04-1-physics.json",
+          "sha256": "ae1de8ad970360c8e17d6b668785a08c4c5048caefec05d9f7aadca5be1466b4"
+        },
+        {
+          "path": "references/experiments/beyer-1986/primary_source_verification.json",
+          "sha256": "97c1ae12264e54e30339691a664a9f21c81f0f4eb555b26ff200f932d968071c"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B04-1-physics.json",
+          "sha256": "ae1de8ad970360c8e17d6b668785a08c4c5048caefec05d9f7aadca5be1466b4"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B04-1.json",
+          "sha256": "5035ed45de94f3fc8631dae509809ebf3e6289007f4bb0658c1db457331df4b7"
+        },
+        "completed_validation_checks": [
+          "boundary",
+          "repeat",
+          "timehalf"
+        ],
+        "next_evidence": "完整验证运行已归档：boundary, repeat, timehalf；尚缺完整 space 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B04-1.json",
+          "sha256": "48f5f91c43ec4eb84319228705d50fd822cb04279d7bff4e61beee3b093aab71"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B04-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:11:51.105480+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "历史blastWall已找回；Beyer ADP005331原文及Test4无棚8lbC4表已恢复，当前作者场景与原试验不同，不套用其实验误差"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b04/B04-2-build.json",
+          "sha256": "11247d9581f3fc8acd480b2be4d08e83d5491f123ced27e8c85576abbfe3d137"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b04/B04-2-audit.json",
+          "sha256": "8e3a8d82cc017f2a5d40a0a4360f114da05fb638d254f53884666bacf815a648"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b04/B04-2-physics.json",
+          "sha256": "d9c22f231f980af8c9814025f7543643acc41d0d94547fffabb5094e46269101"
+        },
+        {
+          "path": "references/experiments/beyer-1986/primary_source_verification.json",
+          "sha256": "97c1ae12264e54e30339691a664a9f21c81f0f4eb555b26ff200f932d968071c"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B04-2-physics.json",
+          "sha256": "f7eaae4d127abae6b5afa97dc5f8cb682eab748a8f529a8f326843ab0d3b9b80"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B04-2.json",
+          "sha256": "a9a6013c57eee67bb9911325209ac11b65234b217ef6659328f155895552f6f5"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "完整验证运行已归档：尚无；尚缺完整 repeat, space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B04-2.json",
+          "sha256": "7f1b2d7889126259490d405b31e379f2971fa9e82c5ca9b4ee7230a23f8e9157"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B05-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:20:12.023263+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "已查明L_Wall是内部爆炸L形建筑；另建外部单体/真正三建筑几何"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b05/B05-1-build.json",
+          "sha256": "ebfb239815a3595ed1789bced4e99dee27c4e1baf0efc86a1633192045f70201"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b05/B05-1-audit.json",
+          "sha256": "1a69d411a74e3b0c0f2f8024801a7588c51a000a12526de7bed487ae899f5b28"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b05/B05-1-physics.json",
+          "sha256": "4ae5316ed67ee055a79845e7aa002f09a6861fc148d6a56bce3393cc6ef3deb0"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B05-1-physics.json",
+          "sha256": "4ae5316ed67ee055a79845e7aa002f09a6861fc148d6a56bce3393cc6ef3deb0"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B05-1.json",
+          "sha256": "5f97aea5689cf0c23df30e1e5fb81d5509b793bf3f86828c55c27a99d798543b"
+        },
+        "completed_validation_checks": [
+          "boundary",
+          "repeat",
+          "space",
+          "timehalf"
+        ],
+        "next_evidence": "完整验证运行已归档：boundary, repeat, space, timehalf；四类运行齐全，敏感性接受依据仍需闭合。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B05-1.json",
+          "sha256": "d3d122cd2bd173caa077e334d93e4cead9d14bed187921cfb7bc9c2b79708529"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B05-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:21:29.276480+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "已查明L_Wall是内部爆炸L形建筑；另建外部单体/真正三建筑几何"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b05/B05-2-build.json",
+          "sha256": "008ddd656f0cd274880295ce7cc9aa85731d5d582558ad6f131cca219feb9c04"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b05/B05-2-audit.json",
+          "sha256": "b36b2d078e0694f001069d95387e011e94e4dbd962bb2d5b910a9bd4ff3b1c7b"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b05/B05-2-physics.json",
+          "sha256": "a8f35b55ece50d16af67164e8d210e18f183dce2b38a7f3385a8c68104ed37df"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B05-2-physics.json",
+          "sha256": "a8f35b55ece50d16af67164e8d210e18f183dce2b38a7f3385a8c68104ed37df"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B05-2.json",
+          "sha256": "efc8d3d54c2411e995102eda27a3d7d6eaf59c7bbc9e1a5b59fd4b6914c33477"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "完整验证运行已归档：尚无；尚缺完整 repeat, space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B05-2.json",
+          "sha256": "2a986b94f3c06f768fa0dcd287307cca0b34e0a1941a0571b17cd5b9b20cafd3"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B06-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:27:37.809822+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "已查明L_Wall是内部爆炸L形建筑；另建外部单体/真正三建筑几何"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b06/B06-1-build.json",
+          "sha256": "2608871f09281a9d43a2574e749643c0cc80379dfae15797c31a78ef772d8122"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b06/B06-1-audit.json",
+          "sha256": "bf8d8c1bd5e7d0135cecf398f33754c2611ff33a37e12f79c2077f2fdb6edc99"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b06/B06-1-physics.json",
+          "sha256": "eb84853b1f54f7c41802408f1bf0a6ed2822b0b5965ab17b1fab6f070dc05e70"
+        }
+      ],
+      "blocked_reasons": [
+        "本变体已重算源质量与保存场温度/组成；仍缺独立空间、时间步、边界与EOS适用范围证据，公共C4风险未解除。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B06-1-physics.json",
+          "sha256": "eb84853b1f54f7c41802408f1bf0a6ed2822b0b5965ab17b1fab6f070dc05e70"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B06-1.json",
+          "sha256": "4222f3fe867fa51ca821f816719736a22ea267bc51ab7eecbcda4ab0519c24fc"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留原完整Gold；本变体仍缺空间、时间步及边界配对验证、模型适用范围与独立误差限。公共C4模型温度下限源码已核查，不推定本题全过程温度合格。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B06-1.json",
+          "sha256": "cbc27dc6f6cb1d77b8ce23fd0d9795d74d1d0315d4d4fe7f24be96aae855e469"
+        },
+        "next_evidence": "本变体已重算源质量与保存场温度/组成；仍缺独立空间、时间步、边界与EOS适用范围证据，公共C4风险未解除。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B06-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:32:06.330168+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "已查明L_Wall是内部爆炸L形建筑；另建外部单体/真正三建筑几何"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b06/B06-2-build.json",
+          "sha256": "d944f2ae8532f40982f3d58835cc1d3b1be8a84015fb5b4250d3266e2cc3ad61"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b06/B06-2-audit.json",
+          "sha256": "43f7e40c0475c838afa3f0b21e654376e0fd1f4827aed826f0eda8a12a713e58"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b06/B06-2-physics.json",
+          "sha256": "ff72903d9286e121bc73b87d578a5ad146e783e4599c5270756397b6e79da039"
+        }
+      ],
+      "blocked_reasons": [
+        "本变体已重算源质量与保存场温度/组成；仍缺独立空间、时间步、边界与EOS适用范围证据，公共C4风险未解除。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B06-2-physics.json",
+          "sha256": "ff72903d9286e121bc73b87d578a5ad146e783e4599c5270756397b6e79da039"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B06-2.json",
+          "sha256": "a28b970f41dee90a547e24727bc47e8bea833af21e865a8b279ce901eceaf264"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留原完整Gold；本变体仍缺空间、时间步及边界配对验证、模型适用范围与独立误差限。公共C4模型温度下限源码已核查，不推定本题全过程温度合格。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B06-2.json",
+          "sha256": "ad6bbb6646565a3a0c3bac247483f2c8b09ecb57d2eb6617d74c1fe3f4e77103"
+        },
+        "next_evidence": "本变体已重算源质量与保存场温度/组成；仍缺独立空间、时间步、边界与EOS适用范围证据，公共C4风险未解除。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B07-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T16:23:37.434689+00:00",
+        "last_observed_time_s": 0.005,
+        "target_time_s": 0.005,
+        "budget_wall_s": 10800,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已取得SL-99-5原报告并核对小尺度腔室/通道；三次0.11kg试验42行出版表已转录，total/static测点及报告15.52缩尺口径已区分"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-historical/B07-1-build.json",
+          "sha256": "d48c0460158a763a76a1440acf4b7723ffc010b21e5a4cd978affb3e9d6d970f"
+        },
+        {
+          "path": "references/review/round4/B07-1-restart-lineage.json",
+          "sha256": "7fe66123376df3386ff0938650576503af771f679ed90e479e0425b863fec314"
+        },
+        {
+          "path": "references/runs/20261022-b07-round3-1/B07-1-audit.json",
+          "sha256": "5881e09c3ddeee72e6772f008b08689a91898852d5f0e71d46e561608dadec0c"
+        },
+        {
+          "path": "references/experiments/joachim-1999/primary_source_verification.json",
+          "sha256": "d3108c8185156becea95046d2e9c42e60a6760a834dd401c1ffa1bd4e857a536"
+        }
+      ],
+      "blocked_reasons": [
+        "原5ms完整候选及重启血缘保留。新增楔形实际质量/能量重算；静压与原实验总压定义、源支持、敏感性和公共激活输运风险未解。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B07-1-physics.json",
+          "sha256": "344fe960f6a636e78b70da7e880324acb5b4d0767eae87a4be0cd6cf53ae0156"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B07-1.json",
+          "sha256": "74324b026280c7f85141c919e072f3dc1d7707140a5fcaa3f4ec489d8f9efd02"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "原5ms完整候选及单次续算血缘保留；楔源质量、空间/时间步/边界、重复性及静压与原实验总压定义差异未解除。"
+      },
+      "round4_blocked_reasons_retained": [
+        "原试验不匹配移动源/改通道变体；AB7/AB9总压不能评分当前P6/P7静压，5ms也不覆盖原表长时峰值/冲量；转录仍待独立复核",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B07-1.json",
+          "sha256": "e065d894b8e830ad07bad6505eb83abd6b494686b2cf8105c536daf7a5541c53"
+        },
+        "next_evidence": "原5ms完整候选及重启血缘保留。新增楔形实际质量/能量重算；静压与原实验总压定义、源支持、敏感性和公共激活输运风险未解。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B07-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-25T12:02:01.469545+00:00",
+        "last_observed_time_s": 0.005,
+        "target_time_s": 0.005,
+        "budget_wall_s": 14400,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "已取得实际运行诊断：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete;probe:3:probe_window_incomplete;probe:4:probe_window_incomplete;probe:5:probe_window_incomplete;probe:6:probe_window_incomplete;probe:7:probe_window_incomplete;probe:8:probe_window_incomplete",
+        "已取得SL-99-5原报告并核对小尺度腔室/通道；三次0.11kg试验42行出版表已转录，total/static测点及报告15.52缩尺口径已区分"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-historical/B07-2-build.json",
+          "sha256": "64030fce3b359a12825903b061096ee0828f8d2b2e033adfbec3d983d3784b0e"
+        },
+        {
+          "path": "references/review/round4/B07-2-restart-lineage.json",
+          "sha256": "f04fcecc3cecbe99ddab30147713bd34b8856363e643d4e99a5c4d57b5e27d02"
+        },
+        {
+          "path": "references/runs/20261022-b07-round3-2/B07-2-audit.json",
+          "sha256": "a3f9095375938bc242635d2cf5142be0304cbaf0df18645c87eff790c7c9b4de"
+        },
+        {
+          "path": "references/experiments/joachim-1999/primary_source_verification.json",
+          "sha256": "d3108c8185156becea95046d2e9c42e60a6760a834dd401c1ffa1bd4e857a536"
+        }
+      ],
+      "blocked_reasons": [
+        "原5ms、9个测点及递归重启血缘已经重新通过真实输入/哈希/窗口核验，新增于此前21题快照之后。仍缺物理/敏感性/实验压力定义证据，不能因完成就批准。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "source_mass_and_support:Actual wedge mass, angular-volume scaling and nominal source differences reported; physical source resolution/uncertainty not accepted.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B07-2.json",
+          "sha256": "f767d72b1e6ab1e80f4b08dec26e662dca81cc70c55150df02a4886feed44d12"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "原5ms和全部9测点已完整生成并核验多次重启血缘；仍待楔形物理、敏感性和科学批准。"
+      },
+      "round4_blocked_reasons_retained": [
+        "原试验不匹配移动源/改通道变体；AB7/AB9总压不能评分当前P6/P7静压，5ms也不覆盖原表长时峰值/冲量；转录仍待独立复核",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B07-2.json",
+          "sha256": "cc5f1f899481f5884d378ed1d7e8082e71ec8300f4a66bd17a053675577d2c3f"
+        },
+        "next_evidence": "原5ms、9个测点及递归重启血缘已经重新通过真实输入/哈希/窗口核验，新增于此前21题快照之后。仍缺物理/敏感性/实验压力定义证据，不能因完成就批准。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B08-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:36:39.924540+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b08/B08-1-build.json",
+          "sha256": "30179e47681d1916f54ebe91687de788e53dce5f8c3f6f9c46123720584be682"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b08/B08-1-audit.json",
+          "sha256": "b675867a4a15bb72a20544db06c1973522ab881470c319b3d99208fb45e5f706"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b08/B08-1-physics.json",
+          "sha256": "5d055b5e182e79fe2c1b11631e4d1b2bad500f5019cd91098063fb99432c8b92"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B08-1-physics.json",
+          "sha256": "5d055b5e182e79fe2c1b11631e4d1b2bad500f5019cd91098063fb99432c8b92"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B08-1.json",
+          "sha256": "6480c08a8c37a4522162ca241f6d5bab50ad2b6d3e7cc0a0844167146d37325a"
+        },
+        "completed_validation_checks": [
+          "boundary",
+          "repeat",
+          "space",
+          "timehalf"
+        ],
+        "next_evidence": "完整验证运行已归档：boundary, repeat, space, timehalf；四类运行齐全，敏感性接受依据仍需闭合。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B08-1.json",
+          "sha256": "6f9fd5cf13ffe0386ecc7b6695fe02bd3cae76c08031b07d339f156616cf5d79"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B08-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:37:32.800424+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b08/B08-2-build.json",
+          "sha256": "d8d31cbc4c6d905e5910e320de27168fcf1068355ce601614c6015588810422c"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b08/B08-2-audit.json",
+          "sha256": "98d049a0fdbe11eca8bfb2dfa9b1c91ee5e2fefd2e213eb769050aa1d909057f"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b08/B08-2-physics.json",
+          "sha256": "d1a4ac31655f694362819bf33a3d289c81cefa4ce490429d93f09e5fdfba65d4"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B08-2-physics.json",
+          "sha256": "d1a4ac31655f694362819bf33a3d289c81cefa4ce490429d93f09e5fdfba65d4"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B08-2.json",
+          "sha256": "ba4363b71068e1603409836e8f1c07c411861988310592ceef24c72fc83f7916"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "完整验证运行已归档：尚无；尚缺完整 repeat, space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B08-2.json",
+          "sha256": "367379fd9973285f95b975ef5a7ff66274428d082b2012357706c5f15e8017b9"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B09-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:47:12.498026+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b09/B09-1-build.json",
+          "sha256": "226f3f36529cd3f5d548ad8d849ad70f946a53c830dfd8381d79b00dea395581"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b09/B09-1-audit.json",
+          "sha256": "3b1d6f1d624cee6531ecfd4646381959bf6324494c7a91de249ceef91a195a09"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b09/B09-1-physics.json",
+          "sha256": "ea6b4f0a78852779e89497686d7f3777734a3a521a41af6a133ad54a595c4141"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B09-1-physics.json",
+          "sha256": "ea6b4f0a78852779e89497686d7f3777734a3a521a41af6a133ad54a595c4141"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B09-1.json",
+          "sha256": "5c6cae3c3025ece21fe2ff4be0c7238124a305ea76a6afda57e8213d872e8bcc"
+        },
+        "completed_validation_checks": [
+          "repeat"
+        ],
+        "next_evidence": "完整验证运行已归档：repeat；尚缺完整 space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B09-1.json",
+          "sha256": "eb5012d0b64b258458672855d5589ccdb314f4c2a09bc2820102401993749082"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B09-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T06:47:07.133094+00:00",
+        "last_observed_time_s": 0.0015,
+        "target_time_s": 0.0015,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b09/B09-2-build.json",
+          "sha256": "31b1bddc033f9242ee9abfb42086324b479e0a2afb1bd1a040a405dc471c8f92"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b09/B09-2-audit.json",
+          "sha256": "bfc238fe4b3ff4d078e4a75130d1bb14f0821049ca593cd8e0cc6cc2f3be81df"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b09/B09-2-physics.json",
+          "sha256": "8b39c9c0080e051dcc2b724b6d1cc71140783c659fb896727212bb014f1baf80"
+        }
+      ],
+      "blocked_reasons": [
+        "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Meaningful shared mixture temperature reaches0K in actual matched-model fields; a positive final field cannot erase the transient. The full native pressure causal control is materially sensitive.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B09-2-physics.json",
+          "sha256": "8b39c9c0080e051dcc2b724b6d1cc71140783c659fb896727212bb014f1baf80"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B09-2.json",
+          "sha256": "baa5772b68dd3b70d810d50344aab0b0cc1f04e5409040606291452524f9169c"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "完整验证运行已归档：尚无；尚缺完整 repeat, space, timehalf, boundary 配对证据。已实测早期T达到0 K，须定位温度限制及内能修正，不能以末场正值替代全过程物理检查。开放边界通量为步末诊断；未证明精确RK收支，正式误差限未冻结。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B09-2.json",
+          "sha256": "4779e263d6530c3c410a685314c79c7731b772cd6c4de39095ac3c6917525e08"
+        },
+        "next_evidence": "五步同模型场已发现0K。公共面插值→激活率越界→负温→焓重置路径已在B02-1直接闭合；本变体仍须保留自身适用的空间、时间步、边界与源质量/能量检查，未完成验证不能以重复一致替代。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B10-1",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T07:34:17.271688+00:00",
+        "last_observed_time_s": 0.0022774797814881,
+        "target_time_s": 0.003,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": false
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": false,
+      "gold_generated": false,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "已取得实际运行诊断：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "历史blastWall已找回；Beyer ADP005331原文及Test4无棚8lbC4表已恢复，当前作者场景与原试验不同，不套用其实验误差",
+        "已定位实际低密度高温单元并冻结检查点字段哈希；另建仅改变vanAlbada为Minmod的独立诊断，装药/几何/3ms目标不变",
+        "数值检查B10-1-minmod（20261022-b10-stability）实际到0.003s/0.003s；完整工程检查通过，尚非收敛批准",
+        "独立Minmod诊断已完成原3ms，保留原/新版本温度历史与字段哈希；仅完成运行不能批准其热力学或压力精度"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b10/B10-1-build.json",
+          "sha256": "6b155ff8f98c2da32e3615716d8bfe970b11a2c2b67f3061ac8c892265bbe3ea"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b10/B10-1-audit.json",
+          "sha256": "626416d331bc1eed7010f206a7287e8ab7f561cf817028de21ef5790804d422e"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b10/B10-1-physics.json",
+          "sha256": "0b4884a4571b58130b5568220dec65ce0f9bda484aa969da03750816bcf6f8aa"
+        },
+        {
+          "path": "references/experiments/beyer-1986/primary_source_verification.json",
+          "sha256": "97c1ae12264e54e30339691a664a9f21c81f0f4eb555b26ff200f932d968071c"
+        },
+        {
+          "path": "docs/B10-1-checkpoint-diagnostic.json",
+          "sha256": "1c61348c8222d229d569c35091e18b1ca38379379587bd4d58f5d624993e8c22"
+        },
+        {
+          "path": "references/runs/20261022-b10-stability/B10-1-minmod-audit.json",
+          "sha256": "51e9cb8db9b93c4dae9d9eb27535fd599c6aaafaf1427307a0f64c2ceee2ae5a"
+        },
+        {
+          "path": "references/review/round3-numerical/B10-1-thermal-history.json",
+          "sha256": "ea78c8ff8c830955ee40d420a3a17d4f543aa8be7350cff5a8b7aa5764d2115e"
+        },
+        {
+          "path": "references/review/round3-numerical/B10-1-minmod-thermal-history.json",
+          "sha256": "0cdfef0b44e2d681f76904fad4276de502e13debb9e86c9e49c270ab923ec504"
+        }
+      ],
+      "blocked_reasons": [
+        "原3ms任务仅保存至1.8ms，热点127687K且约110.32MJ/kg内能；共享混合T不能按不活跃相豁免。Minmod/时间步对照独立保留，未完成窗口和未解热力学问题均阻止Gold。",
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "reference_identity:reference_identity requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [],
+      "round4_scientific_evidence": [
+        {
+          "path": "references/review/round4/science/B10-matched-time-thermal.json",
+          "sha256": "6a7c22b2c4dca437a4a3a8e8c838daa53945c207497491dfd9cc721109fcf804"
+        }
+      ],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B10-1.json",
+          "sha256": "3e507a077bc5da98389ff8e1949713bc4fdd62b863ccc912ec29fe6c31e8e5af"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "原版1.8ms热点约127687K，扣除动能后仍约110.32MJ/kg内能；Minmod及减半时间控制保持独立诊断，均不能覆盖原未完成任务。"
+      },
+      "round4_blocked_reasons_retained": [
+        "检查点0.0018s最高温127687.03585410603K；后续时间步缩小。正值/有限值不足以证明物理可信，须解决低密度热力学/数值问题；Minmod诊断不是当前任务Gold",
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B10-1.json",
+          "sha256": "8a3ab041f88c40047a42416f72d2fff38f6b426bad7490e47aa53324f2d16001"
+        },
+        "next_evidence": "原3ms任务仅保存至1.8ms，热点127687K且约110.32MJ/kg内能；共享混合T不能按不活跃相豁免。Minmod/时间步对照独立保留，未完成窗口和未解热力学问题均阻止Gold。",
+        "common_C4_transport_risk": true
+      }
+    },
+    {
+      "task_id": "B10-2",
+      "updated_at": "2026-10-27",
+      "previous_status": "blocked",
+      "observed_run_progress": {
+        "captured_utc": "2026-10-22T07:13:47.673748+00:00",
+        "last_observed_time_s": 0.003,
+        "target_time_s": 0.003,
+        "budget_wall_s": 3600,
+        "run_ended": true,
+        "solver_completed": true
+      },
+      "source_verified": true,
+      "contract_frozen": false,
+      "reference_input_built": true,
+      "reference_run_complete": true,
+      "gold_generated": true,
+      "gold_validated": false,
+      "ready": false,
+      "resolved": [
+        "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+        "真实完整求解与基础场/探针检查通过",
+        "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+        "历史blastWall已找回；Beyer ADP005331原文及Test4无棚8lbC4表已恢复，当前作者场景与原试验不同，不套用其实验误差"
+      ],
+      "evidence": [
+        {
+          "path": "references/construction/20261022-fixed-b10/B10-2-build.json",
+          "sha256": "aabd4cdc3d95ffb31b1fe22b93b21778b5d41b3d621c589fe7fb6bc983e77df4"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b10/B10-2-audit.json",
+          "sha256": "2f6bcad7d15747c68f72b0b8c37d0171d5f503268896299fc3f66d3847845d3a"
+        },
+        {
+          "path": "references/runs/20261022-fixed-b10/B10-2-physics.json",
+          "sha256": "f36eb2e29af50ed0e8cd38cd247db16616c5864a7d6a286b1ca2927c072ad1dc"
+        },
+        {
+          "path": "references/experiments/beyer-1986/primary_source_verification.json",
+          "sha256": "97c1ae12264e54e30339691a664a9f21c81f0f4eb555b26ff200f932d968071c"
+        }
+      ],
+      "blocked_reasons": [
+        "原3ms候选保留；保存场最高20362.5K，需结合实际密度/相组成/能量和EOS有效范围核查，仍缺本题完整敏感性证据。",
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "digitization_status": null,
+      "numerical_review_status": "numerical_review_pending",
+      "scientific_review_ready": false,
+      "scientific_review_status": "technical_evidence_incomplete",
+      "technical_actions": [
+        "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+        "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+        "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+        "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+        "repeatability:repeatability requires independently justified task-specific evidence",
+        "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+      ],
+      "human_decisions": [
+        "模型与物理假设的独立科学判断",
+        "有独立依据后的逐测点误差阈值签核"
+      ],
+      "candidate_diagnostic_evidence": [
+        {
+          "path": "references/review/round4/candidates/B10-2-physics.json",
+          "sha256": "f36eb2e29af50ed0e8cd38cd247db16616c5864a7d6a286b1ca2927c072ad1dc"
+        }
+      ],
+      "round4_scientific_evidence": [],
+      "round5": {
+        "evidence_packet": {
+          "path": "references/review/round5/tasks/B10-2.json",
+          "sha256": "6d266f03b8af3892afd726461559c501878c035a06ab861a4becfcdc710a1efe"
+        },
+        "completed_validation_checks": [],
+        "next_evidence": "保留本变体原3ms完整候选；不能从B10-1诊断推定本题科学通过，仍缺本题空间、时间步、边界和热力学适用性证据。"
+      },
+      "round4_blocked_reasons_retained": [
+        "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结；重复性未完成",
+        "人工科学复核pending；不能由自动脚本批准",
+        "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+      ],
+      "round6": {
+        "evidence_packet": {
+          "path": "references/review/round6/tasks/B10-2.json",
+          "sha256": "7aa0a6a487a033ecaf4a155a02ee9ce29e2059abc813bfe34c8bb83a81c68403"
+        },
+        "next_evidence": "原3ms候选保留；保存场最高20362.5K，需结合实际密度/相组成/能量和EOS有效范围核查，仍缺本题完整敏感性证据。",
+        "common_C4_transport_risk": true
+      }
+    }
+  ],
+  "count_policy": "Only authenticated complete original candidates; no diagnostic/author surrogate counted."
+}

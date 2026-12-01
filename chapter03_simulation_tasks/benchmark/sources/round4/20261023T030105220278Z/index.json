@@ -1,0 +1,461 @@
+{
+  "requests": [
+    {
+      "task_id": "A06",
+      "label": "conference",
+      "url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+      "requested_utc": "2026-10-23T03:01:05.221790+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 403,
+      "final_url": "https://oaktrust.library.tamu.edu/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/download",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+        "Referrer-Policy": "same-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "set-cookie": "__cf_bm=6UMfyGoMF5ACjbkza8cEh9y6CxjQHGAt.vjlunAkeFk-1792724477.5762548-1.0.1.1-_sB6o2gkyyHNO66oaeqALCahj9yI58hICk3nTR86zUMfHBJkXtrre7to72yUMlQehWOLi.d.XMs7tYn2FjywzA8IjfL9PLQaHg82pZnwR0KgRIooi4fC7e8LPRyrT7t0; HttpOnly; SameSite=None; Secure; Path=/; Domain=library.tamu.edu; Expires=Fri, 23 Oct 2026 03:31:17 GMT",
+        "Server": "cloudflare",
+        "CF-RAY": "a4ed7f10db031085-HKG"
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A06-conference.body",
+        "sha256": "9953dfb4f06580f7160511bf68a03b016786d7cee9d36a435a69228da81df922",
+        "size_bytes": 5514
+      },
+      "starts_with_pdf": false,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:18.022769+00:00"
+    },
+    {
+      "task_id": "A06",
+      "label": "journal-openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jlp.2017.06.021",
+      "requested_utc": "2026-10-23T03:01:05.222797+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 200,
+      "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jlp.2017.06.021",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:15 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "16376",
+        "Connection": "close",
+        "CF-Ray": "a4ed7f012a05e2e7-HKG",
+        "CF-Cache-Status": "DYNAMIC",
+        "Access-Control-Allow-Origin": "*",
+        "Server": "cloudflare",
+        "Via": "2.0 heroku-router",
+        "X-RateLimit-Cost-USD": "0",
+        "X-RateLimit-Credits-Used": "0",
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Limit-USD": "0.1",
+        "X-RateLimit-Onetime-Remaining": "0",
+        "X-RateLimit-Prepaid-Remaining-USD": "0",
+        "X-RateLimit-Remaining": "990",
+        "X-RateLimit-Remaining-USD": "0.099",
+        "X-RateLimit-Reset": "75525",
+        "access-control-allow-headers": "Accept, Accept-Language, Accept-Encoding, Authorization, Content-Type, X-OpenAlex-UI, X-Impersonate-User",
+        "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+        "access-control-expose-headers": "Cache-Control, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Onetime-Remaining, X-RateLimit-Credits-Used, X-RateLimit-Credits-Required, X-RateLimit-Reset, X-RateLimit-Limit-USD, X-RateLimit-Remaining-USD, X-RateLimit-Prepaid-Remaining-USD, X-RateLimit-Cost-USD, X-RateLimit-Cost-Required-USD, Retry-After, Location, Content-Disposition, X-OpenAlex-UI-Token",
+        "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+        "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=N84GwWasEQVSeq8EY93Wj2h4c94WxA%2BQKO8xPG0NlUs%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1792724475\"}],\"max_age\":3600}",
+        "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=N84GwWasEQVSeq8EY93Wj2h4c94WxA%2BQKO8xPG0NlUs%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1792724475\""
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A06-journal-openalex.body",
+        "sha256": "c5dd8d92c2d6a28d074fd686123d47420eeefe458ebed2b9f191077841743e4f",
+        "size_bytes": 16376
+      },
+      "starts_with_pdf": false,
+      "open_access_metadata": {
+        "doi": "https://doi.org/10.1016/j.jlp.2017.06.021",
+        "title": "Experimental investigation of blast wave propagation in an urban environment",
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "best_oa_location": null,
+        "locations": [
+          {
+            "id": "doi:10.1016/j.jlp.2017.06.021",
+            "doi": "https://doi.org/10.1016/j.jlp.2017.06.021",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1016/j.jlp.2017.06.021",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S97378760",
+              "display_name": "Journal of Loss Prevention in the Process Industries",
+              "issn_l": "0950-4230",
+              "issn": [
+                "0950-4230",
+                "1873-3352"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "anvur-scientific",
+                "cwts-core",
+                "dongbi-a",
+                "jufo-1",
+                "norway-1",
+                "poland-100",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320990",
+              "host_organization_name": "Elsevier BV",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320990"
+              ],
+              "host_organization_lineage_names": [
+                "Elsevier BV"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Loss Prevention in the Process Industries",
+            "raw_type": "journal-article"
+          },
+          {
+            "id": "pmh:oai:oaktrust.library.tamu.edu:1969.1/193615",
+            "doi": null,
+            "is_oa": false,
+            "landing_page_url": "https://hdl.handle.net/1969.1/193615",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S4306400291",
+              "display_name": "OakTrust (Texas A&M University Libraries)",
+              "issn_l": null,
+              "issn": null,
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": false,
+              "listed_in": [],
+              "host_organization": "https://openalex.org/I91045830",
+              "host_organization_name": "Texas A&M University",
+              "host_organization_lineage": [
+                "https://openalex.org/I91045830"
+              ],
+              "host_organization_lineage_names": [],
+              "type": "repository"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "submittedVersion",
+            "is_accepted": false,
+            "is_published": false,
+            "raw_source_name": "",
+            "raw_type": "Papers"
+          }
+        ]
+      },
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:16.505489+00:00"
+    },
+    {
+      "task_id": "A07",
+      "label": "original-core",
+      "url": "https://core.ac.uk/download/pdf/155787692.pdf",
+      "requested_utc": "2026-10-23T03:01:05.223824+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 403,
+      "final_url": "https://core.ac.uk/download/pdf/155787692.pdf",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:16 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "5514",
+        "Connection": "close",
+        "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+        "Cf-Mitigated": "challenge",
+        "Content-Security-Policy": "default-src 'none'; script-src 'nonce-qOxQ52tZwsGRVI33CpfsZy' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+        "Server": "cloudflare",
+        "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+        "Cross-Origin-Embedder-Policy": "require-corp",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Cross-Origin-Resource-Policy": "same-origin",
+        "Origin-Agent-Cluster": "?1",
+        "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
+        "Referrer-Policy": "same-origin",
+        "Server-Timing": "chlray;desc=\"a4ed7f0a6c290f24\"",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bB0agGyJNhdGszDUQidupwyt%2Fsc52e0gJupWdCeGyZ3OImlIqWm2oLYZeGoaSz0DbTWnyGIq2ZTxBdcf1FfPr%2BPk2vYq1sIE1n5V%2BnP0Mnq5N2KwIpEf60%2Bm9b6qWXrC1w%2FciKIX0rWD\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "CF-RAY": "a4ed7f0a6c290f24-HKG",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A07-original-core.body",
+        "sha256": "7fb1ba24647e32e3a989f931e29fffc34b217eb0bbb4d13c0e503e35dc870a75",
+        "size_bytes": 5514
+      },
+      "starts_with_pdf": false,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:17.039478+00:00"
+    },
+    {
+      "task_id": "A07",
+      "label": "cranfield-search",
+      "url": "https://dspace.lib.cranfield.ac.uk/server/api/discover/search/objects?query=Brittle&size=20",
+      "requested_utc": "2026-10-23T03:01:05.223824+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 403,
+      "final_url": "https://dspace.lib.cranfield.ac.uk/server/api/discover/search/objects?query=Brittle&size=20",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:17 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": "5647",
+        "Connection": "close",
+        "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+        "Cf-Mitigated": "challenge",
+        "Content-Security-Policy": "default-src 'none'; script-src 'nonce-TfFWs6Auci7r8pwBTw5zqL' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+        "Server": "cloudflare",
+        "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+        "Cross-Origin-Embedder-Policy": "require-corp",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Cross-Origin-Resource-Policy": "same-origin",
+        "Origin-Agent-Cluster": "?1",
+        "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
+        "Referrer-Policy": "same-origin",
+        "Server-Timing": "chlray;desc=\"a4ed7f0dbe5d37d3\"",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RUvpgeEKnZHFlH3eg65J0lCjxwbyfvFN2cBw8HIUCmcYSFsI4zXwVKOrkcDxclE3YKi02GX879LIWJRyTzMBDMDtGU2mVbu8e86v2jRtN%2BEkhu5H9izm93h9amvu82lZKR201kj2nt8Z62qjmNmhIMuvpx%2F35qXd\"}]}",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "CF-RAY": "a4ed7f0dbe5d37d3-HKG"
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A07-cranfield-search.body",
+        "sha256": "d90bab586381e59d24d21ff2a2dc0fbf5cc1f1025c78244f1fc3090eb7c4ad0c",
+        "size_bytes": 5647
+      },
+      "starts_with_pdf": false,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:17.446073+00:00"
+    },
+    {
+      "task_id": "A08",
+      "label": "cordis-report",
+      "url": "https://cordis.europa.eu/project/id/312718/reporting",
+      "requested_utc": "2026-10-23T03:01:16.505995+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 200,
+      "final_url": "https://cordis.europa.eu/project/id/312718/reporting",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:36 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Vary": "Accept-Encoding",
+        "Cache-Control": "max-age=0, must-revalidate, private",
+        "Expires": "Fri, 23 Oct 2026 03:01:36 GMT",
+        "Set-Cookie": "PHPSESSID=963baf8b7774596b4e87bc9074d9239c; expires=Fri, 23 Oct 2026 11:01:36 GMT; Max-Age=28800; path=/; secure; httponly; samesite=strict",
+        "Link": "</.well-known/api-catalog>; rel=\"api-catalog\"",
+        "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Allow-Header": "Access-Control-Allow-Headers, Origin,Accept, X-Requested-With, Content-Type, Access-Control-Request-Method, Access-Control-Request-Headers",
+        "Access-Control-Allow-Methods": "GET,HEAD,OPTIONS,POST,PUT",
+        "Access-Control-Allow-Origin": "*",
+        "Expect-CT": "max-age=0",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SameOrigin",
+        "X-XSS-Protection": "1; mode=block",
+        "Content-Security-Policy": "default-src https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://ec.europa.eu:443 https://opanalytics.containers.piwik.pro/consent/stats https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu data:; base-uri https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; style-src 'unsafe-inline' https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://europa.eu:443 https://webtools.europa.eu:443; font-src data: https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; img-src data: https://pbs.twimg.com:443 https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://webtools.europa.eu:443 https://webanalytics.europa.eu:443 https://webgate.ec.europa.eu/fpfis/piwik/ https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu https://gisco-services.ec.europa.eu/maps/tiles/; media-src data: https://video.twimg.com:443 https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://webtools.europa.eu:443; script-src 'unsafe-eval' 'unsafe-inline' https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://sdc-cordis.mainstrat.com:443 https://europa.eu:443 https://ec.europa.eu:443 https://webtools.europa.eu:443 https://webanalytics.europa.eu:443 https://webgate.ec.europa.eu/fpfis/piwik/ https://opanalytics.containers.piwik.pro https://opanalytics.piwik.pro https://analytics.webanalytics.op.europa.eu; form-action https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; frame-ancestors https://cordis.europa.eu:443 https://www.cordis.europa.eu:443; object-src 'none'; connect-src https://jackson.webtools.europa.eu/rest/etrans/translate https://cordis.europa.eu:443 https://www.cordis.europa.eu:443 https://analytics.webanalytics.op.europa.eu/ https://opanalytics.containers.piwik.pro/ https://opanalytics.piwik.pro/ https://gisco-services.ec.europa.eu/api https://webanalytics.europa.eu/piwik.php https://webtools.europa.eu https://europa.eu https://sentry.ingest.ppe.k8s.iisahost.net; frame-src https://webtools.europa.eu/crs/iframe/ https://www.youtube-nocookie.com/embed/ https://europa.eu https://cordis.europa.eu/previewer/preview/ https://www.cordis.europa.eu/previewer/preview/ https://cordis.europa.eu/ https://www.cordis.europa.eu https://audiovisual.ec.europa.eu/embed/index.html https://audiovisual.ec.europa.eu/corporateplayer/index.html https://op.helpdesk.iisahost.net/contact/; report-uri https://cordis.europa.eu/csp-report/report; "
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A08-cordis-report.body",
+        "sha256": "91a35c4287cb1bf0e3f5c87a956c33f66b82f7f19bdc68e84e65829d6e0f4678",
+        "size_bytes": 215943
+      },
+      "starts_with_pdf": false,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:38.493172+00:00"
+    },
+    {
+      "task_id": "A08",
+      "label": "pilot-brief",
+      "url": "http://www.reconass.eu/Newsletters/RECONASS%20-%20The%20Pilot%20Test%20(brief_report).pdf",
+      "requested_utc": "2026-10-23T03:01:17.040475+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 200,
+      "final_url": "https://reconass.eu/Newsletters/RECONASS%20-%20The%20Pilot%20Test%20(brief_report).pdf",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:49 GMT",
+        "Content-Type": "application/pdf",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "x-powered-by": "PHP/8.2.34",
+        "etag": "\"e6aba79c3079bbb9e6820f2ec4a20937\"",
+        "Cache-Control": "public, max-age=31536000",
+        "last-modified": "Sun, 25 Feb 2024 17:42:25 17FebGMT",
+        "Server": "cloudflare",
+        "platform": "hostinger",
+        "panel": "hpanel",
+        "content-security-policy": "upgrade-insecure-requests",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "x-turbo-charged-by": "LiteSpeed",
+        "cf-cache-status": "MISS",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Server-Timing": "cfCacheStatus;desc=\"MISS\"",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wRFf1FIC78HyN%2B6J6ygKrHr1Tzrh47POy1n7E9TcM%2BjJyMx%2Fa50GbOugYfph8Emgk789VUzkKI0ourSBPfjBfncnH2bFQdTTyXLuOfkYDhisux1hc298U%2BWairHCkGWKVTSrRtUOoD33EQ%3D%3D\"}]}",
+        "CF-RAY": "a4ed7fd06bbad8fd-HKG"
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A08-pilot-brief.body",
+        "sha256": "02699318a3ac7b112553b26eafb1fc32dd2b8adbd34fda20c59013c5f6012344",
+        "size_bytes": 1048576
+      },
+      "starts_with_pdf": true,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:53.327700+00:00"
+    },
+    {
+      "task_id": "A09",
+      "label": "openalex",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jobe.2021.103111",
+      "requested_utc": "2026-10-23T03:01:17.447073+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 200,
+      "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.jobe.2021.103111",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:27 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "16812",
+        "Connection": "close",
+        "CF-Ray": "a4ed7f4a98f5e5d4-HKG",
+        "CF-Cache-Status": "DYNAMIC",
+        "Access-Control-Allow-Origin": "*",
+        "Server": "cloudflare",
+        "Via": "2.0 heroku-router",
+        "X-RateLimit-Cost-USD": "0",
+        "X-RateLimit-Credits-Used": "0",
+        "X-RateLimit-Limit": "1000",
+        "X-RateLimit-Limit-USD": "0.1",
+        "X-RateLimit-Onetime-Remaining": "0",
+        "X-RateLimit-Prepaid-Remaining-USD": "0",
+        "X-RateLimit-Remaining": "990",
+        "X-RateLimit-Remaining-USD": "0.099",
+        "X-RateLimit-Reset": "75513",
+        "access-control-allow-headers": "Accept, Accept-Language, Accept-Encoding, Authorization, Content-Type, X-OpenAlex-UI, X-Impersonate-User",
+        "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+        "access-control-expose-headers": "Cache-Control, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Onetime-Remaining, X-RateLimit-Credits-Used, X-RateLimit-Credits-Required, X-RateLimit-Reset, X-RateLimit-Limit-USD, X-RateLimit-Remaining-USD, X-RateLimit-Prepaid-Remaining-USD, X-RateLimit-Cost-USD, X-RateLimit-Cost-Required-USD, Retry-After, Location, Content-Disposition, X-OpenAlex-UI-Token",
+        "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+        "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=6uTaBVMxugRqSMPUPPyNAbZFVJVhRVsZkpvq9zCAi4c%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1792724486\"}],\"max_age\":3600}",
+        "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=6uTaBVMxugRqSMPUPPyNAbZFVJVhRVsZkpvq9zCAi4c%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1792724486\""
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A09-openalex.body",
+        "sha256": "962a26dd15bee9298a5657a2c06f58874978f74b8b40c271642f9106848f247d",
+        "size_bytes": 16812
+      },
+      "starts_with_pdf": false,
+      "open_access_metadata": {
+        "doi": "https://doi.org/10.1016/j.jobe.2021.103111",
+        "title": "Investigations of blast loads on a two-storeyed building with a gable roof: Full-scale experiments and numerical study",
+        "open_access": {
+          "is_oa": false,
+          "oa_status": "closed",
+          "oa_url": null,
+          "any_repository_has_fulltext": false
+        },
+        "best_oa_location": null,
+        "locations": [
+          {
+            "id": "doi:10.1016/j.jobe.2021.103111",
+            "doi": "https://doi.org/10.1016/j.jobe.2021.103111",
+            "is_oa": false,
+            "landing_page_url": "https://doi.org/10.1016/j.jobe.2021.103111",
+            "pdf_url": null,
+            "source": {
+              "id": "https://openalex.org/S2764478331",
+              "display_name": "Journal of Building Engineering",
+              "issn_l": "2352-7102",
+              "issn": [
+                "2352-7102"
+              ],
+              "is_oa": false,
+              "is_in_doaj": false,
+              "is_core": true,
+              "listed_in": [
+                "anvur-class-a",
+                "anvur-scientific",
+                "cwts-core",
+                "dongbi-b",
+                "jufo-1",
+                "ki-jl-1",
+                "norway-1",
+                "poland-140",
+                "russia-white-list-1",
+                "vabb-shw"
+              ],
+              "host_organization": "https://openalex.org/P4310320990",
+              "host_organization_name": "Elsevier BV",
+              "host_organization_lineage": [
+                "https://openalex.org/P4310320990"
+              ],
+              "host_organization_lineage_names": [
+                "Elsevier BV"
+              ],
+              "type": "journal"
+            },
+            "license": null,
+            "license_id": null,
+            "version": "publishedVersion",
+            "is_accepted": true,
+            "is_published": true,
+            "raw_source_name": "Journal of Building Engineering",
+            "raw_type": "journal-article"
+          }
+        ]
+      },
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:27.954188+00:00"
+    },
+    {
+      "task_id": "A09",
+      "label": "publisher",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352710221009694",
+      "requested_utc": "2026-10-23T03:01:18.022769+00:00",
+      "license": "Not established by retrieval; source attribution and redistribution review required.",
+      "http_status": 403,
+      "final_url": "https://www.sciencedirect.com/science/article/pii/S2352710221009694",
+      "headers": {
+        "Date": "Fri, 23 Oct 2026 03:01:28 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "close",
+        "Cache-Control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "Expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+        "Referrer-Policy": "same-origin",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Strict-Transport-Security": "max-age=2678400; preload",
+        "X-Content-Type-Options": "nosniff",
+        "set-cookie": "__cf_bm=BtUFLxCMWLpTQw1IjAwMC2qmulLHm.Hci0EwsSrCmZY-1792724488.6581256-1.0.1.1-0QL50YZ8dJDhozs2LWKQyt0ogdckQ.yY1tkwoj3Oir.geGT77JPZ1IkpMd0bW0WA9EDMG1MmklK8XD459Y0IBcNqcEf3W0.sF_f8HudjUxVpoDjsfzYxtM7wNg.O2OYR; HttpOnly; SameSite=None; Secure; Path=/; Domain=sciencedirect.com; Expires=Fri, 23 Oct 2026 03:31:28 GMT",
+        "tdm-policy": "https://www.elsevier.com/tdm/tdmrep-policy.json",
+        "tdm-reservation": "1",
+        "Server": "cloudflare",
+        "CF-RAY": "a4ed7f561820d84a-HKG"
+      },
+      "body": {
+        "path": "sources/round4/20261023T030105220278Z/A09-publisher.body",
+        "sha256": "995e2af6c3280b7d660d4d940f43e90920767409d7a10e17be06a6aa87a49c52",
+        "size_bytes": 832804
+      },
+      "starts_with_pdf": false,
+      "outcome": "retrieved_body_not_scientific_verification",
+      "finished_utc": "2026-10-23T03:01:36.396358+00:00"
+    }
+  ],
+  "new_experimental_scoring_assets": 0,
+  "policy": "A returned body is not necessarily a paper. Preserve denied/empty responses; never fabricate source measurements."
+}

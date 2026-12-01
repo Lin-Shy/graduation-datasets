@@ -1,0 +1,8 @@
+{
+  "task_id": "COUETTE-START01",
+  "version": "1.2",
+  "release": "v1.2/READY.snapshot.json",
+  "release_sha256": "3f5d715c85e0fad2631170381bf0a4e56f1825a356d108b9f3992bd7675626a6",
+  "public_archive": "v1.2/public.zip",
+  "public_sha256": "3092668eab4d3dc01fce4ef74ac3f6554b5c051ce81d41188f639694863ff85f"
+}

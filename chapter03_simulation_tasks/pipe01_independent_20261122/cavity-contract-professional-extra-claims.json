@@ -1,0 +1,13 @@
+{
+  "mesh_counts_verified": {
+    "points": 722,
+    "faces": 1332,
+    "internal faces": 612,
+    "cells": 324
+  },
+  "last_courant_mean": 0.01891011487,
+  "last_courant_max": 0.07753845349,
+  "README_courant_rounding_correct": true,
+  "registered_fields_already_have_boundaryField": true,
+  "pressure_reference_does_not_imply_zero_spatial_mean": true
+}

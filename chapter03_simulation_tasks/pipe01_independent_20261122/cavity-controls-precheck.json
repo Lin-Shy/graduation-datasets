@@ -1,0 +1,57 @@
+{
+  "task": "CAVITY-MOD-04",
+  "protocol_sha256": "63590864c82f6851d1083ac491e5153917a2e89990821e33baf1d6b0d70facff",
+  "precheck_pass": true,
+  "manifest_entries_verified": {
+    "on": 26,
+    "off": 26
+  },
+  "workspace_and_skills_equal": true,
+  "skills_match_old_version": true,
+  "normalized_config_difference": "delivery-controls plugin only",
+  "order": [
+    "on",
+    "off"
+  ],
+  "per_arm": 50,
+  "total_cap": 100,
+  "retries": 0,
+  "budget_transfer": false,
+  "parameters": {
+    "cells": 196,
+    "mesh": [
+      14,
+      14,
+      1
+    ],
+    "lid_m_s": 0.3,
+    "dt": 0.002,
+    "end": 0.04,
+    "write_interval": 10
+  },
+  "legitimate_polling_probe": {
+    "on": {
+      "tool_calls": 6,
+      "false_block": true,
+      "model_calls": 0,
+      "node_jobs": 0
+    },
+    "off": {
+      "tool_calls": 4,
+      "false_block": false,
+      "model_calls": 0,
+      "node_jobs": 0
+    }
+  },
+  "extra_tool_calls_for_probe_recovery": 2,
+  "limits": [
+    "tool plus guard joint intervention",
+    "single exposed development-family parameter variant",
+    "fixed on-before-off order",
+    "same host without OS-wide read isolation",
+    "simulated polling cost is separate from model and real job evidence"
+  ],
+  "acceptance_pending_sealed_delivery": true,
+  "maintenance_model_calls": 0,
+  "maintenance_jobs": 0
+}

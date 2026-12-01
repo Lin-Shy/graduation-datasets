@@ -1,0 +1,401 @@
+{
+  "id": "A10",
+  "name": "地下双腔室连通通道爆炸",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "test",
+  "parent_case_id": null,
+  "source_family_id": "author-c4-cartesian-20261022",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "self-designed"
+  ],
+  "scenario_tags": [
+    "internal_blast",
+    "venting"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot"
+  ],
+  "status": "blocked",
+  "source_verification": "design_and_input_provenance_verified_experiment_claim_separate",
+  "agent_input": {
+    "instruction_zh": "从空白case目录创建地下双腔室连通通道爆炸的完整blastFoam案例。按公开target_conditions的固定模型、源、几何/网格、初边值和观测条件运行至至少0.003s，输出原生压力与指定场、建网及完整求解日志。默认docs_only，不复制完整教程或私有参考案例。物理数值输入已版本化，科学验收阈值尚未冻结，当前不用于正式Agent评分。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [],
+    "target_conditions": {
+      "end_time_s": 0.003,
+      "probes_m": [
+        [
+          -0.2,
+          0.1,
+          0.3
+        ],
+        [
+          0.4,
+          0.0,
+          0.3
+        ],
+        [
+          0.9,
+          0.1,
+          0.3
+        ]
+      ],
+      "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+      "provenance": "Benchmark author design, not a reconstruction of a published experiment",
+      "geometry": {
+        "domain_min_m": [
+          -0.4,
+          -0.3,
+          0.0
+        ],
+        "domain_max_m": [
+          1.2,
+          0.3,
+          0.6
+        ],
+        "obstacles_m": [],
+        "closed": true,
+        "ground": true,
+        "mesh_spacing_m": 0.05,
+        "axis_boundaries_m": [
+          [
+            -0.4,
+            -0.35,
+            -0.3,
+            -0.25,
+            -0.2,
+            -0.15,
+            -0.1,
+            -0.05,
+            0.0,
+            0.05,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6,
+            0.65,
+            0.7,
+            0.75,
+            0.8,
+            0.85,
+            0.9,
+            0.95,
+            1.0,
+            1.05,
+            1.1,
+            1.15,
+            1.2
+          ],
+          [
+            -0.3,
+            -0.25,
+            -0.2,
+            -0.15,
+            -0.1,
+            -0.05,
+            0.0,
+            0.05,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3
+          ],
+          [
+            0.0,
+            0.05,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.4,
+            0.45,
+            0.5,
+            0.55,
+            0.6
+          ]
+        ],
+        "mesh_report": {
+          "cells": 3584,
+          "wall_faces": 1824,
+          "open_faces": 0
+        }
+      },
+      "source": {
+        "centre_m": [
+          -0.1,
+          0.0,
+          0.3
+        ],
+        "sphere_radius_m": 0.075,
+        "density_kg_m3": 1601,
+        "specific_representation": "upstream c4 Murnaghan/JWL, linear activation, E0=9e9 J/m3, vDet=7850 m/s",
+        "volume_initialisation": {
+          "method": "recursive_depth4_bounded_conservative_sphere_fraction",
+          "source_cells": 56,
+          "mixed_cells": 56,
+          "uncorrected_quadrature_volume_m3": 0.0017656250000000005,
+          "analytic_volume_m3": 0.0017671458676442582,
+          "conserved_volume_m3": 0.0017671458676442571,
+          "correction_relative_to_volume": 0.000860635034212071,
+          "design_note": "Author numerical initialisation, not calibrated against pressure results; spatial wave sensitivity remains required."
+        }
+      },
+      "limitations": [
+        "Coarse source discretisation: sensitivity review required before acceptance.",
+        "Rigid inviscid boundaries; no structural response, no experimental accuracy claim."
+      ],
+      "input_identity_sha256": "e6dfb1d71daaa378cdceee4a90663556f766173ac22fd70713aa080700a11380",
+      "revision": "conservative-source-20261022",
+      "prior_revision": "sphereToCell-centre-selection retained as diagnostic",
+      "initialiser_sha256": "fb3928a51126d8728a968c0f716fc8716db096a440ab08afc26e1354faf8bc96",
+      "condition_id": "A10-e6dfb1d71daaa378",
+      "design_attribution": "Benchmark作者设计，非论文实验精确复刻",
+      "initial_state": {
+        "p_absolute_Pa": 101298.0,
+        "rho_air_kg_m3": 1.225,
+        "velocity_m_s": [
+          0,
+          0,
+          0
+        ],
+        "temperature_input_K": 300.0,
+        "effective_air_temperature_K": 287.9256437951225,
+        "input_minus_effective_temperature_K": 12.074356204877517,
+        "note": "输入温度与EOS状态的差值单独记录；不一致时求解器依EOS修正T，不将输入温度误当有效初始温度。"
+      },
+      "source_initialisation_specification": {
+        "attribution": "Benchmark author numerical initialisation; not a fitted experimental parameter",
+        "shape": "sphere at source.centre_m with source.sphere_radius_m; rho.c4=1601kg/m3",
+        "quadrature": "For each fluid Cartesian cell: closest squared box/sphere distance>=R² gives0; farthest squared corner distance<=R² gives1; otherwise recursively average8 equal subcells to depth4, then use midpoint strictly inside R.",
+        "volume_correction": "Vtarget=4*pi*R³/3; delta=Vtarget-sum(alpha_i*V_i). Only partial cells0<alpha<1 change. Let room_i=1-alpha_i if delta>0 else alpha_i; capacity=sum(room_i*V_i); alpha_i+=delta*room_i/capacity. Reject insufficient capacity or bounds violation.",
+        "constraints": "Sphere entirely in fluid and inside domain. Initialise air as complement; preserve original pressure/velocity/material definitions. No curve fitting.",
+        "partial_cell_uncertainty": "Spatial sensitivity remains required; conservation alone is not pressure convergence."
+      },
+      "numerics": {
+        "solver": "blastFoam",
+        "version": "6.2.0",
+        "openfoam": "9",
+        "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+        "end_time_s": 0.003,
+        "initial_delta_t_s": 1e-08,
+        "maximum_delta_t_s": 1e-06,
+        "target_maxCo": 0.5,
+        "integration": "RK2SSP",
+        "flux": "Kurganov",
+        "pressure_interpolation": "cellPoint; patchProbes for A03",
+        "write_interval_s": 0.0006000000000000001
+      },
+      "resources": {
+        "cpus": 1,
+        "wall_seconds": 5400,
+        "memory_mib": 3072,
+        "file_size_mib": 512,
+        "minimum_free_mib": 2048,
+        "storage_budget_mib": 2048,
+        "restart_policy": "保留所有检查点；重启须另存输入差异、latestTime和追加日志；当前正式评分尚不支持多段重启。"
+      },
+      "boundary_assumptions": "rigid inviscid slip walls where solids/ground present; no structural response; no ground/symmetry for B01",
+      "model_assumptions": [
+        "compressible inviscid flow; rigid walls where specified",
+        "constant-gamma1.4 calorically perfect air; no air dissociation or structural damage model",
+        "detonation representation and EOS constants are fixed numerical inputs, not proof of experimental accuracy"
+      ],
+      "material_specification": "/*--------------------------------*- C++ -*----------------------------------*\\\n| =========                 |                                                 |\n| \\\\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |\n|  \\\\    /   O peration     | Version:  2.3.0                                 |\n|   \\\\  /    A nd           | Web:      www.OpenFOAM.org                      |\n|    \\\\/     M anipulation  |                                                 |\n\\*---------------------------------------------------------------------------*/\nFoamFile\n{\n    version     2.0;\n    format      ascii;\n    class       dictionary;\n    location    \"constant\";\n    object      phaseProperties;\n}\n// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //\n\nphases (c4 air);\n\nradiationModel none;\n\nc4\n{\n    type detonating;\n    reactants\n    {\n        thermoType\n        {\n            transport   const;\n            thermo      eConst;\n            equationOfState Murnaghan;\n        }\n        equationOfState\n        {\n            Gamma           0.25;\n            pRef            101298;\n            rho0            1601;\n            K0              0.0;\n        }\n        specie\n        {\n            molWeight       55.0;\n        }\n        transport\n        {\n            mu              0;              // Viscosity\n            Pr              1;              // Prandtl number\n        }\n        thermodynamics\n        {\n            Cv              815;           // Heat capacity\n            Hf              0.0;\n        }\n    }\n    products\n    {\n        thermoType\n        {\n            transport   const;\n            thermo      eConst;\n            equationOfState JWL;\n        }\n        equationOfState\n        {\n            rho0      1601;\n            A         609.77e9;\n            B         12.95e9;\n            R1        4.50;\n            R2        1.4;\n            omega     0.25;\n        }\n        specie\n        {\n            molWeight       55.0;\n        }\n        transport\n        {\n            mu              0;              // Viscosity\n            Pr              1;              // Prandtl number\n        }\n        thermodynamics\n        {\n            Cv              1400;           // Heat capacity\n            Hf              0.0;\n        }\n    }\n\n    activationModel linear;\n    initiation\n    {\n        E0          9.0e9;\n        points ((-0.1 0.0 0.3));\n        vDet       7850;\n    }\n\n    residualRho     1e-6;           // Minimum density of the phase\n    residualAlpha   1e-10;          // Minimum volume fraction used for division\n}\n\nair\n{\n    type basic;\n    thermoType\n    {\n        transport   const;\n        thermo      eConst;\n        equationOfState idealGas;\n    }\n    equationOfState\n    {\n        gamma           1.4;            // Heat capactiy ratio\n    }\n    specie\n    {\n        molWeight       28.97;\n    }\n    transport\n    {\n        mu              0;\n        Pr              1;\n    }\n    thermodynamics\n    {\n        type        eConst;\n        Cv          718;\n        Hf          0;\n    }\n\n    residualRho     1e-6;\n    residualAlpha   1e-10;\n}\n\n// ************************************************************************* //\n"
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": "linux-reference-1cpu-3GiB-20261022"
+  },
+  "private_contract": "references/contracts/A10.yaml",
+  "reference": {
+    "gold_status": "gold_generated",
+    "gold_manifest": "references/gold/A10/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "unavailable",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "保留原空间峰差65.894%/6.836%/10.016%。P1邻近源支持及双采样差21.489%仍在；229376单元第三网格仅到2.484/3ms。不能以细网或最近单元为真值。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": {
+      "captured_utc": "2026-10-22T04:37:48.417101+00:00",
+      "last_observed_time_s": 0.003,
+      "target_time_s": 0.003,
+      "budget_wall_s": 3600,
+      "run_ended": true,
+      "solver_completed": true
+    },
+    "source_verified": true,
+    "contract_frozen": false,
+    "reference_input_built": true,
+    "reference_run_complete": true,
+    "gold_generated": true,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "已构建完整初始案例并逐文件SHA256绑定；物性、几何、结束时间、测点与资源已显式落地",
+      "真实完整求解与基础场/探针检查通过",
+      "已独立核对实际网格与装药体积；名义球体积偏差=-0.000%",
+      "第三层229376单元实际几何与初始装药独立核验通过；0.448m³且仍需完成原3ms求解",
+      "数值检查A10-fine（20261022-conservative）实际到0.003s/0.003s；完整工程检查通过，尚非收敛批准",
+      "数值检查A10-finer（20261022-a10-finer）实际到Nones/0.003s；未通过：solver_not_completed;mesh_not_ok;field:rho:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\0\\\\rho';probe:0:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p';probe:1:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p';probe:2:[Errno 2] No such file or directory: 'D:\\\\1\\\\graduation-projects\\\\graduation-datasets\\\\chapter03_simulation_tasks\\\\benchmark\\\\references\\\\runs\\\\20261022-a10-finer\\\\A10-finer\\\\postProcessing\\\\probes\\\\0\\\\p'",
+      "数值检查A10-finer（20261022-a10-finer-v2）实际到0.002484s/0.003s；未通过：solver_not_completed;probe:0:probe_window_incomplete;probe:1:probe_window_incomplete;probe:2:probe_window_incomplete",
+      "数值检查A10-time-half（20261022-a10-time）实际到0.003s/0.003s；完整工程检查通过，尚非收敛批准",
+      "任务当前输入的独立完整重复求解通过；原生导出压力CSV逐字节相同",
+      "第三轮完整窗口数值比较 A10-coarse-fine：各测点原生峰值差 P1=65.894%, P2=6.836%, P3=10.016%；仅描述性诊断，未冻结验收阈值",
+      "第三轮完整窗口数值比较 A10-time-half：各测点原生峰值差 P1=0.602%, P2=3.081%, P3=4.451%；仅描述性诊断，未冻结验收阈值"
+    ],
+    "evidence": [
+      {
+        "path": "references/construction/20261022-conservative/A10-build.json",
+        "sha256": "fe3306799c6098937d2aafef989d311d654ddffb7b192f91ee2e98210d727dd5"
+      },
+      {
+        "path": "references/runs/20261022-conservative/A10-audit.json",
+        "sha256": "71a58fbb6aa764ccbfd5b85eae618b3f6cda6fe41599e7d6f288bb5aff5d8d0c"
+      },
+      {
+        "path": "references/runs/20261022-conservative/A10-physics.json",
+        "sha256": "3d7dc887ce4a1949c50385998ceec31c5ab5962617732870dd0f9ac86aeafdb8"
+      },
+      {
+        "path": "references/runs/20261022-a10-finer-v2/A10-finer-initial-geometry.json",
+        "sha256": "d2a7aa78f312e9250fb8084eb5afd5e3c5879c326e3d66d9985f4b8e01f201f8"
+      },
+      {
+        "path": "references/runs/20261022-conservative/A10-fine-audit.json",
+        "sha256": "980d7735d881c4c1a0b2cc548f68a90f0654ef57c78750c3ef5804e6a9068668"
+      },
+      {
+        "path": "references/runs/20261022-conservative/A10-fine-comparison.json",
+        "sha256": "38ae35eced8764e96b144301821c7780eec7aee4dab47326c2edf68982be783c"
+      },
+      {
+        "path": "references/runs/20261022-a10-finer/A10-finer-audit.json",
+        "sha256": "25361368ee98ed6489a6fa162e8b462e7a9deebe9c3331b5ad20360706be14fd"
+      },
+      {
+        "path": "references/runs/20261022-a10-finer-v2/A10-finer-audit.json",
+        "sha256": "612dbab5a6715262fd9e5de7e3d67a425c636b2f7758b8fc15b67f2c90774884"
+      },
+      {
+        "path": "references/runs/20261022-a10-time/A10-time-half-audit.json",
+        "sha256": "f5562f2bcc089f4feae11ec6343e88e76fa7969a8a1a9d0808371e005531adf1"
+      },
+      {
+        "path": "references/runs/20261022-conservative/A10-repeat-comparison.json",
+        "sha256": "e7e5924d58b7ab7500c2d45c2750555f8c0d83c69bdcbd2df9e4441e2218bfa0"
+      },
+      {
+        "path": "references/review/round3-numerical/A10-coarse-fine.json",
+        "sha256": "333477df7175fc85b991963e0ba0ee289667ea9561d9e31e4b1be53918daddc4"
+      },
+      {
+        "path": "references/review/round3-numerical/A10-time-half.json",
+        "sha256": "f92944b06da268e90741188372a7ffee654b8a1736232cf8798334cab3487baf"
+      }
+    ],
+    "blocked_reasons": [
+      "保留原空间峰差65.894%/6.836%/10.016%。P1邻近源支持及双采样差21.489%仍在；229376单元第三网格仅到2.484/3ms。不能以细网或最近单元为真值。",
+      "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": null,
+    "numerical_review_status": "numerical_review_pending",
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "model_applicability:The same Kurganov/Riemann activation path is present. Its observed transport/caloric failure requires independent repair validation, source/EOS applicability and a new version decision.",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:Positive saved fields do not establish all-stage admissibility. Common transport risk, full RK source/energy budget and EOS temperature range remain unresolved.",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [
+      {
+        "path": "references/review/round4/candidates/A10-physics.json",
+        "sha256": "3d7dc887ce4a1949c50385998ceec31c5ab5962617732870dd0f9ac86aeafdb8"
+      }
+    ],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A10.json",
+        "sha256": "424722e3c1ee722aa4f54c346ea18be9c658222ced4029fe5033b4c4d2bb4fd9"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "同一流场双采样完整3ms已完成，各点cellPoint/nearestCell峰值差21.489% / 3.875% / 1.181%；原cellPoint原生压力是否逐字节一致：True。P1邻近初场C4支持差异及粗细65.894%峰差仍在，采样方案均不自动成为真值。"
+    },
+    "round4_blocked_reasons_retained": [
+      "分辨率/边界/时间步敏感性及实际几何科学核验未完成；数值阈值未冻结",
+      "人工科学复核pending；不能由自动脚本批准",
+      "隔离原型通过真实攻击探测，但尚未绑定该任务完整Agent运行及命令/资源策略"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A10.json",
+        "sha256": "5652928a3e68f4125d9f1365dfe4d9b45c4bf9df5a7e4cc4d677bb5ece7c1268"
+      },
+      "next_evidence": "保留原空间峰差65.894%/6.836%/10.016%。P1邻近源支持及双采样差21.489%仍在；229376单元第三网格仅到2.484/3ms。不能以细网或最近单元为真值。",
+      "common_C4_transport_risk": true
+    }
+  },
+  "previous_source_family_id": "self-underground-chambers",
+  "construction_family_id": "author-c4-cartesian-20261022"
+}

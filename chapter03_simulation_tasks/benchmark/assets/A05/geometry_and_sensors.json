@@ -1,0 +1,405 @@
+{
+  "source": "sources/downloaded/johansson-pdf-20261022.pdf",
+  "source_sha256": "60e1d44c49cf2f18fc947d032f2c7e9c889229fc0902f5756d889c26734068c2",
+  "evidence": "PDF pp2-3, Figures1-2; explicit author coordinate transform",
+  "coordinate_system": "right-handed: x right, y up in top view, z vertical; origin at source location #4 on ground",
+  "condition": "0.4 kg Sprangdeg m/46 at location #4, height0.2m",
+  "source_m": [
+    0,
+    0,
+    0.2
+  ],
+  "boxes": [
+    {
+      "id": "A",
+      "min_m": [
+        -3.45,
+        1.15,
+        0.0
+      ],
+      "max_m": [
+        -1.1500000000000004,
+        3.4499999999999997,
+        2.3
+      ]
+    },
+    {
+      "id": "B",
+      "min_m": [
+        1.15,
+        1.15,
+        0.0
+      ],
+      "max_m": [
+        3.4499999999999997,
+        3.4499999999999997,
+        2.3
+      ]
+    },
+    {
+      "id": "C",
+      "min_m": [
+        -3.45,
+        -3.45,
+        0.0
+      ],
+      "max_m": [
+        -1.1500000000000004,
+        -1.1500000000000004,
+        2.3
+      ]
+    },
+    {
+      "id": "D",
+      "min_m": [
+        1.15,
+        -3.45,
+        0.0
+      ],
+      "max_m": [
+        3.4499999999999997,
+        -1.1500000000000004,
+        2.3
+      ]
+    }
+  ],
+  "sensors": [
+    {
+      "sensor_id": "BA1L",
+      "position_m": [
+        -2.3,
+        3.45,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA1C",
+      "position_m": [
+        -2.3,
+        3.45,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA2L",
+      "position_m": [
+        -1.15,
+        2.3,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA3L",
+      "position_m": [
+        -2.3,
+        1.15,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA3C",
+      "position_m": [
+        -2.3,
+        1.15,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA4L",
+      "position_m": [
+        -3.4499999999999997,
+        2.3,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA4C",
+      "position_m": [
+        -3.4499999999999997,
+        2.3,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA5R",
+      "position_m": [
+        -2.3,
+        2.3,
+        2.3
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "sensor_id": "BB1L",
+      "position_m": [
+        2.3,
+        3.45,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB1C",
+      "position_m": [
+        2.3,
+        3.45,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB2L",
+      "position_m": [
+        3.4499999999999997,
+        2.3,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB3L",
+      "position_m": [
+        2.3,
+        1.15,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB3C",
+      "position_m": [
+        2.3,
+        1.15,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB4L",
+      "position_m": [
+        1.15,
+        2.3,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB4C",
+      "position_m": [
+        1.15,
+        2.3,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BB5R",
+      "position_m": [
+        2.3,
+        2.3,
+        2.3
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "sensor_id": "BA6L",
+      "position_m": [
+        -3.25,
+        1.15,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BA7L",
+      "position_m": [
+        -3.45,
+        1.35,
+        0.2
+      ],
+      "normal_from_solid_to_fluid": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BC2C",
+      "position_m": [
+        -1.15,
+        -2.3,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "BD2C",
+      "position_m": [
+        3.45,
+        -2.3,
+        1.15
+      ],
+      "normal_from_solid_to_fluid": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "sensor_id": "FF01",
+      "position_m": [
+        -1.15,
+        0,
+        0.0
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ],
+      "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+    },
+    {
+      "sensor_id": "FF02",
+      "position_m": [
+        -2.3,
+        0,
+        0.0
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ],
+      "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+    },
+    {
+      "sensor_id": "FF03",
+      "position_m": [
+        -4.6,
+        0,
+        0.0
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ],
+      "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+    },
+    {
+      "sensor_id": "FF12",
+      "position_m": [
+        -6.9,
+        0,
+        0.0
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ],
+      "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+    },
+    {
+      "sensor_id": "FF13",
+      "position_m": [
+        -4.6,
+        2.3,
+        0.0
+      ],
+      "normal_from_solid_to_fluid": [
+        0,
+        0,
+        1
+      ],
+      "elevation_note": "nominal ground plane; wooden gauge-board thickness is not stated"
+    }
+  ],
+  "source_level": "primary paper, factual reconstruction; no raw waves",
+  "review": "awaiting independent geometry/transcription review",
+  "limitations": [
+    "The paper states explosive mixture1500kg/m3 but numerical PETN1770kg/m3; JWL A/B/R coefficients not in Table1.",
+    "Do not mislabel remapped AUTODYN initial states as a blastFoam Gold.",
+    "No source scaling to 1:200; A05 remains1:5."
+  ]
+}

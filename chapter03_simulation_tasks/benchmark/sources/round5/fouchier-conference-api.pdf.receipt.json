@@ -1,0 +1,12 @@
+{
+  "retrieved_utc": "2026-10-25T08:26:06.666227+00:00",
+  "source_url": "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/756be5bb-a470-4115-8ea7-0a3ed40a5b90/content",
+  "http_status": 403,
+  "tool": "curl.exe using Windows certificate trust",
+  "body_path": "sources/round5/fouchier-conference-api.pdf",
+  "bytes": 5489,
+  "sha256": "95e8f68a7dd713a508c57f5f1acfd28c67dd9437a0b650855ba6068e11141ffe",
+  "pdf_signature": false,
+  "complete_pdf_eof": false,
+  "scientific_acceptance": false
+}

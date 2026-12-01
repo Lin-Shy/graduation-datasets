@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-commit",
+  "url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/commits/main",
+  "accessed_at": "2026-10-21T13:22:10.801641+00:00",
+  "http_status": 200,
+  "final_url": "https://api.github.com/repos/NLR-Theseus/cfdllmbench/commits/main",
+  "path": "sources/downloaded/foam-commit.json",
+  "size_bytes": 4149,
+  "sha256": "5d2e4c23ab9db81ee3038dabfcf12b21484059e4673cdba0132148b2c422d0f8",
+  "content_type": "application/json; charset=utf-8"
+}

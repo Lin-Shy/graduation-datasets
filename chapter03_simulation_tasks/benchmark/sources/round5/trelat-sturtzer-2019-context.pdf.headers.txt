@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Date: Sun, 25 Oct 2026 09:16:23 GMT
+Server: Apache/2.4.25 (Debian)
+Expires: 0
+Cache-Control: private
+X-Content-Type-Options: nosniff
+X-Frame-Options: SameOrigin
+Content-Disposition: attachment; filename="sse090406f.pdf"
+Content-Length: 4417846
+Content-Transfer-Encoding: binary
+Pragma: no-cache
+Accept-Ranges: bytes
+Content-Type: application/pdf
+

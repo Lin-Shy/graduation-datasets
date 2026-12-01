@@ -1,0 +1,192 @@
+{
+  "id": "A04",
+  "name": "直角建筑转角后方爆炸载荷",
+  "version": "1.0.0-candidate",
+  "level": "advanced",
+  "split": "dev",
+  "parent_case_id": null,
+  "source_family_id": "gajewski-corner",
+  "experiment_id": null,
+  "asset_hashes": [],
+  "source_refs": [
+    "gajewski"
+  ],
+  "scenario_tags": [
+    "building_external",
+    "barrier"
+  ],
+  "change_dimensions": [
+    "source",
+    "geometry",
+    "mesh",
+    "boundary",
+    "materials",
+    "time_controls",
+    "probe/postprocess"
+  ],
+  "scorable_quantities": [
+    "pressure_history",
+    "peak_overpressure",
+    "arrival_time",
+    "field_snapshot",
+    "positive_impulse"
+  ],
+  "status": "blocked",
+  "source_verification": "partially_verified",
+  "agent_input": {
+    "instruction_zh": "从空白 case 目录建立直角建筑转角后方爆炸载荷的完整 blastFoam 数值仿真。根据允许提供的物理与几何资料自行创建场、物性、边界、网格和控制配置，完成求解与指定测点后处理。默认 docs_only，不复制教程工程。当前候选尚缺冻结工况，不得推测参数执行正式评测。",
+    "input_mode": "empty_case",
+    "initial_case_manifest": null,
+    "permitted_reference_policy": "docs_only",
+    "allowed_geometry_assets": [],
+    "target_conditions": {
+      "selected_case": "day1/200g-TNT/B1/repeats1-3",
+      "charge_mass_kg": 0.2,
+      "charge_dimensions_m": null,
+      "published_conflicting_dimensions_mm": [
+        5,
+        2.5,
+        10
+      ],
+      "charge_height_m": 1.35,
+      "walls_extent_m": [
+        4,
+        4,
+        2.7
+      ],
+      "wall_thickness_m": 0.2,
+      "source_front_wall_standoff_m": 0.5,
+      "source_side_wall_offset_m": 1.0,
+      "B1_downstream_corner_distance_m": 0.5,
+      "B_gauge_side_wall_offset_m": 0.35,
+      "gauge_height_m": 1.35,
+      "day1_temperature_C": 3.8,
+      "day1_pressure_Pa": 101000,
+      "coordinate_map": null,
+      "EOS": null,
+      "comparison_window_s": null,
+      "selection_state": "primary_table_fixed_condition_source_dimensions_unresolved"
+    },
+    "required_deliverables": [
+      "complete_case",
+      "solver_outputs",
+      "pressure_histories",
+      "postprocessing_report"
+    ],
+    "public_materials": []
+  },
+  "runtime": {
+    "blastfoam_version": "6.2.0",
+    "blastfoam_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+    "openfoam_version": "9",
+    "solver": "blastFoam",
+    "resource_profile_id": null
+  },
+  "private_contract": "references/contracts/A04.yaml",
+  "reference": {
+    "gold_status": "pending_gold",
+    "gold_manifest": "references/gold/A04/reference.yaml",
+    "experiment_refs": [],
+    "experimental_available_form": "R2_published_table_and_R3_extracted_figures_review_pending",
+    "thresholds_frozen": false
+  },
+  "provenance": {
+    "source_commit": null,
+    "input_sha256": null,
+    "curated_by": "Codex / specification v1.0; not human scientific validation"
+  },
+  "unresolved": [
+    "原200g TNT与5×2.5×10mm尺寸矛盾未解。已执行预先批准的独立球形C4作者候选完整5ms窗口求解尝试；仍不是实验复现，且不能转作Dev训练。",
+    "客观科学证据、人工科学批准与正式合同冻结分别记录；目前没有正式ready任务。"
+  ],
+  "readiness_evidence": [],
+  "protocol_id": "docs_only",
+  "construction_progress": {
+    "updated_at": "2026-10-27",
+    "previous_status": "blocked",
+    "observed_run_progress": null,
+    "source_verified": false,
+    "contract_frozen": false,
+    "reference_input_built": false,
+    "reference_run_complete": false,
+    "gold_generated": false,
+    "gold_validated": false,
+    "ready": false,
+    "resolved": [
+      "已保存可复核的公开数值表与来源定位，未冒称原始测量波形",
+      "用户已确认该具体资产版本的视觉描点/叠加；哈希连续性核验通过：gajewski_day1_B1_trial2；不代表科学批准",
+      "第三轮已从合法原图提取1组R3数据并保存标定、原图点/路径、叠加图和不确定性；原始实验条件身份分别保留"
+    ],
+    "evidence": [
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/visual_review_user_confirmation.json",
+        "sha256": "610891f8a3bb3e0cf04a520b9b488e3827975753af9ae0e89a295d6d66cd827b"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitized_curve.csv",
+        "sha256": "06b86490ea957d51904d73e57c5aaeac63fcb99f21bea4159e61ba65c4c696b7"
+      },
+      {
+        "path": "references/experiments/round3-digitization/gajewski_day1_B1_trial2/digitization_quality.json",
+        "sha256": "cc6c8a7129abbd84b27e80a38b00b663d728fc35848ce8a339df91f4cef7538e"
+      }
+    ],
+    "blocked_reasons": [
+      "原200g TNT与5×2.5×10mm尺寸矛盾未解。已执行预先批准的独立球形C4作者候选完整5ms窗口求解尝试；仍不是实验复现，且不能转作Dev训练。",
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "digitization_status": "digitization_review_required",
+    "numerical_review_status": null,
+    "scientific_review_ready": false,
+    "scientific_review_status": "technical_evidence_incomplete",
+    "technical_actions": [
+      "complete_task_matched_run:No complete original task-matched physical window is authenticated.",
+      "model_applicability:model_applicability requires independently justified task-specific evidence",
+      "source_mass_and_support:source_mass_and_support requires independently justified task-specific evidence",
+      "mesh_and_boundary_sensitivity:mesh_and_boundary_sensitivity requires independently justified task-specific evidence",
+      "time_step_sensitivity:time_step_sensitivity requires independently justified task-specific evidence",
+      "all_required_sensors:all_required_sensors requires independently justified task-specific evidence",
+      "thermodynamics_and_conservation:thermodynamics_and_conservation requires independently justified task-specific evidence",
+      "repeatability:repeatability requires independently justified task-specific evidence",
+      "reference_identity:reference_identity requires independently justified task-specific evidence",
+      "threshold_basis:No independent, frozen task-specific pressure/convergence acceptance basis. Absolute Kelvin positivity, phase identities and IEEE construction checks do not supply a pressure error tolerance."
+    ],
+    "human_decisions": [
+      "如原实验不可复现，选择保留blocked或批准明确版本化的同物理族替代设计",
+      "模型与物理假设的独立科学判断",
+      "有独立依据后的逐测点误差阈值签核"
+    ],
+    "candidate_diagnostic_evidence": [],
+    "round4_scientific_evidence": [],
+    "round5": {
+      "evidence_packet": {
+        "path": "references/review/round5/tasks/A04.json",
+        "sha256": "13066db74e1353cd110ca5ca1a1b30695bd478cb61ea06294601fc2c3105faaf"
+      },
+      "completed_validation_checks": [],
+      "next_evidence": "原TNT 200g与打印mm尺寸矛盾未解。已另建0.2kg球形C4作者候选；它不是实验复现，且共享Test构造族，禁止作为Dev训练或原A04替代。"
+    },
+    "round4_blocked_reasons_retained": [
+      "已转录27试次Table2并固定day1/200g/B1的1–3重复；200g与5×2.5×10mm源尺寸矛盾仍未解决。",
+      "未建立匹配参考案例；表格到达定义与正相积分窗口未匹配，不能计算时程NRMSE。",
+      "R3物理量/单位/测点映射、时间定义、提取不确定性及事前误差限尚未批准；已有视觉确认不解除科学阻碍；局部可见曲线不代表完整波形，出版表对应标量优先"
+    ],
+    "round6": {
+      "evidence_packet": {
+        "path": "references/review/round6/tasks/A04.json",
+        "sha256": "18af6b66bdd48667f9096f970bfafdfb3b6446ef83ef073f5f47ab7920370df3"
+      },
+      "next_evidence": "原200g TNT与5×2.5×10mm尺寸矛盾未解。已执行预先批准的独立球形C4作者候选完整5ms窗口求解尝试；仍不是实验复现，且不能转作Dev训练。",
+      "common_C4_transport_risk": false
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "B03",
+  "name": "双装药多相爆轰",
+  "upstream_directory": "tutorials/blastFoam/twoChargeDetonation",
+  "source_commit": "4e6ee07a0c1fc4629ee7206804f4f1fe802ec64c",
+  "snapshot": "public/parent_cases/B03/20261022-v1/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.gas",
+      "sha256": "de7296d621cdc9005ce5b53d17ac2d4e08e4a1090d3a49d9835c5dae38b396bd"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.gas.orig",
+      "sha256": "de7296d621cdc9005ce5b53d17ac2d4e08e4a1090d3a49d9835c5dae38b396bd"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.RDX",
+      "sha256": "fc7eb30038a733e5375164175b6a2d183615d062d62d6c854b89484bb2a74865"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.RDX.orig",
+      "sha256": "fc7eb30038a733e5375164175b6a2d183615d062d62d6c854b89484bb2a74865"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.tnt",
+      "sha256": "0bb69d147d2c92dd44b020d1e38df80b7d2d7f70dc3c935fe111f825147518b4"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/alpha.tnt.orig",
+      "sha256": "0bb69d147d2c92dd44b020d1e38df80b7d2d7f70dc3c935fe111f825147518b4"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/p",
+      "sha256": "8161924203c39619854e5b5c435082e51903eee2dd276404648eccb2345e74ec"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/p.orig",
+      "sha256": "8161924203c39619854e5b5c435082e51903eee2dd276404648eccb2345e74ec"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.gas",
+      "sha256": "8631f43955b8c72a84f59fd49d23a36c45f421f7e64b5d6b2f30cdb748be99c6"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.gas.orig",
+      "sha256": "8631f43955b8c72a84f59fd49d23a36c45f421f7e64b5d6b2f30cdb748be99c6"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.RDX",
+      "sha256": "7913fddf56d6ec5d2141836916540a708928d2a4ee198ef4ecb2bc07bad27c54"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.RDX.orig",
+      "sha256": "7913fddf56d6ec5d2141836916540a708928d2a4ee198ef4ecb2bc07bad27c54"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.tnt",
+      "sha256": "1258d4896767807a950e0496f58f9c57fead50f430fbca386820d8c90c3f120a"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/rho.tnt.orig",
+      "sha256": "1258d4896767807a950e0496f58f9c57fead50f430fbca386820d8c90c3f120a"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/T",
+      "sha256": "7ff94ffcd78c3ceb955533203067922f3f19fbe0bfe1e037b49853e90885be7e"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/T.orig",
+      "sha256": "7ff94ffcd78c3ceb955533203067922f3f19fbe0bfe1e037b49853e90885be7e"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/U",
+      "sha256": "07cdc4f30268a71cf4f8340d5f338e12118ac650cd860361b884ca838c1e25bf"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/0/U.orig",
+      "sha256": "07cdc4f30268a71cf4f8340d5f338e12118ac650cd860361b884ca838c1e25bf"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/Allclean",
+      "sha256": "2bbc1730d0bc9a7c465d19ca2878cd0531012e77856accb69af2d5fa17021e02"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/Allrun",
+      "sha256": "87049e08bafeff420598365ca6df24c625fa04f8469cfd521b26c63f62a681d7"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/constant/dynamicMeshDict",
+      "sha256": "65fdb5a5987ae9f8475f27d14323bfe278424db3526b0d43f56661f25f44811a"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/constant/phaseProperties",
+      "sha256": "2de7919133d4f714160d0a1cd710cc376a8a9220196faf79f9373face6d654dd"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/README.md",
+      "sha256": "140225db7be7b062779dc6a7191de5ef630bc52af7abec83555dc6126eeb1033"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/system/blockMeshDict",
+      "sha256": "b7cb5c02d5aa4ba0685db693f49c24a9fb05cbcf5284cae44de67a8bed7735eb"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/system/controlDict",
+      "sha256": "8163d607f44a8abed2cfd8fc519d33c471e7ed2612b79acf59cd8d1c60b16ee3"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/system/fvSchemes",
+      "sha256": "ff62f0edfb6ef0461e1480673ac49abaabf5b67bb846a8f46c296d5fe12c347c"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/system/fvSolution",
+      "sha256": "c724716a2d5f9eb5685c3eaa213028939362c40b3c60e05969b0cce0d75692ed"
+    },
+    {
+      "path": "public/parent_cases/B03/20261022-v1/case/system/setFieldsDict",
+      "sha256": "d37099749c1da1e9e052615e8832795ea9e83d9d8361a07598451f0aaf42a5d3"
+    }
+  ],
+  "runnable_verified": true,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "真实完整母案例输出已归档，科学验收仍待完成",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam"
+  ],
+  "source_family_id": "two-charge",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "需完整母案例运行、两个变化工况和跨文件起爆模型核对。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-v1/B03-parent",
+    "build_record": "references/construction/20261022-v1/B03-parent-build.json",
+    "sha256": "ab1786004623d4c315cc5e9cd7ef1dbc7e1b452c2b64eb7319381b2f3593905a",
+    "physical_input_identity_sha256": "c9288223e751c56887bf41e2aacccd4cc69041b575e734b319f8a692470f9fee",
+    "target_time_s": 0.0005
+  },
+  "complete_run_evidence": {
+    "path": "references/runs/20261022-v1/B03-parent-audit.json",
+    "sha256": "2261c689e267e06641553155690372dde8563f391205f552adb5a5250deb8c63"
+  },
+  "semantic_revision_20261022": {
+    "basis": "保留官方双装药及5e-4s结束时间；两变体分别改变RDX位置与TNT活化阈值；说明性TNT参数未冒称标定。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B03-1",
+      "B03-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": "parent_cases/snapshots/twoChargeDetonation",
+    "files": [
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.gas.orig",
+        "sha256": "de7296d621cdc9005ce5b53d17ac2d4e08e4a1090d3a49d9835c5dae38b396bd",
+        "size_bytes": 1101
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.RDX.orig",
+        "sha256": "fc7eb30038a733e5375164175b6a2d183615d062d62d6c854b89484bb2a74865",
+        "size_bytes": 1101
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/alpha.tnt.orig",
+        "sha256": "0bb69d147d2c92dd44b020d1e38df80b7d2d7f70dc3c935fe111f825147518b4",
+        "size_bytes": 1101
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/p.orig",
+        "sha256": "8161924203c39619854e5b5c435082e51903eee2dd276404648eccb2345e74ec",
+        "size_bytes": 1147
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.gas.orig",
+        "sha256": "8631f43955b8c72a84f59fd49d23a36c45f421f7e64b5d6b2f30cdb748be99c6",
+        "size_bytes": 1099
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.RDX.orig",
+        "sha256": "7913fddf56d6ec5d2141836916540a708928d2a4ee198ef4ecb2bc07bad27c54",
+        "size_bytes": 1098
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/rho.tnt.orig",
+        "sha256": "1258d4896767807a950e0496f58f9c57fead50f430fbca386820d8c90c3f120a",
+        "size_bytes": 1098
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/T.orig",
+        "sha256": "7ff94ffcd78c3ceb955533203067922f3f19fbe0bfe1e037b49853e90885be7e",
+        "size_bytes": 1090
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/0/U.orig",
+        "sha256": "07cdc4f30268a71cf4f8340d5f338e12118ac650cd860361b884ca838c1e25bf",
+        "size_bytes": 1087
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/Allclean",
+        "sha256": "2bbc1730d0bc9a7c465d19ca2878cd0531012e77856accb69af2d5fa17021e02",
+        "size_bytes": 230
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/Allrun",
+        "sha256": "87049e08bafeff420598365ca6df24c625fa04f8469cfd521b26c63f62a681d7",
+        "size_bytes": 457
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/constant/dynamicMeshDict",
+        "sha256": "65fdb5a5987ae9f8475f27d14323bfe278424db3526b0d43f56661f25f44811a",
+        "size_bytes": 1120
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/constant/phaseProperties",
+        "sha256": "2de7919133d4f714160d0a1cd710cc376a8a9220196faf79f9373face6d654dd",
+        "size_bytes": 5355
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/README.md",
+        "sha256": "140225db7be7b062779dc6a7191de5ef630bc52af7abec83555dc6126eeb1033",
+        "size_bytes": 533
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/system/blockMeshDict",
+        "sha256": "b7cb5c02d5aa4ba0685db693f49c24a9fb05cbcf5284cae44de67a8bed7735eb",
+        "size_bytes": 1668
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/system/controlDict",
+        "sha256": "a8a9c52ff14172b3098e71475899f6e6b9faa11a633bc705af01978332f3323d",
+        "size_bytes": 1350
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/system/fvSchemes",
+        "sha256": "ff62f0edfb6ef0461e1480673ac49abaabf5b67bb846a8f46c296d5fe12c347c",
+        "size_bytes": 1762
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/system/fvSolution",
+        "sha256": "c724716a2d5f9eb5685c3eaa213028939362c40b3c60e05969b0cce0d75692ed",
+        "size_bytes": 1164
+      },
+      {
+        "path": "parent_cases/snapshots/twoChargeDetonation/system/setFieldsDict",
+        "sha256": "d37099749c1da1e9e052615e8832795ea9e83d9d8361a07598451f0aaf42a5d3",
+        "size_bytes": 1814
+      }
+    ]
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-v1/B03-parent-audit.json",
+    "sha256": "2261c689e267e06641553155690372dde8563f391205f552adb5a5250deb8c63"
+  },
+  "restart_lineage_evidence": null
+}

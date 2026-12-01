@@ -1,0 +1,106 @@
+{
+  "id": "B07",
+  "name": "ERDC 内部空气爆炸",
+  "upstream_directory": null,
+  "source_commit": null,
+  "snapshot": "public/parent_cases/B07/20261022-historical/case",
+  "files": [
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/alpha.c4",
+      "sha256": "25af546e1fa4e9144589a91421c57c1b135a8cd4df0598ed52cd65f76477edc7"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/p",
+      "sha256": "50d47089d0c11b5fbb4459132b78422ca9590465c4c8f484909aa8909c750909"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/rho.air",
+      "sha256": "495087f40d00d27f95d274fe423f1d49156d8c3f4ff7b92c69553cef8d6a620f"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/rho.c4",
+      "sha256": "94c4ce545af9b4fba845692806c7fc3d78d5834723b08d2e196e4884c948ec07"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/T",
+      "sha256": "3da5ab9d3f0f759db9d00342fcd2c0f39285510ba277cc8a184f495b18c7b5ab"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/0/U",
+      "sha256": "9d5852d5a4febe42a61c6df69653409581abb4dff5ae57d236922a8ce891a9a9"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/constant/dynamicMeshDict",
+      "sha256": "fd7a7802522cdcba3d26d2d752169d45e7b8cd0650091e6a2d5912bbf99d7b36"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/constant/phaseProperties",
+      "sha256": "57a893f651339a154772d13725444e0e6467700c45d00ef18f15976e4152836f"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/system/blockMeshDict",
+      "sha256": "ff4eeb08752c1261ea0c5eb5ff104cd40568d08a8e90f003fc2e589d29a1ec37"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/system/controlDict",
+      "sha256": "a459f7aa5cd746e05e30d6b2dad5b6669f5fcb4f3f4c3b2a360bc0840acf4b16"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/system/fvSchemes",
+      "sha256": "fb53a5c55c174098b418e8707a68d066fee05e73d34af9bcf0b409a459b7be8a"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/system/fvSolution",
+      "sha256": "dd888cbc46ab856f909b742139fde2062ccfe612ec0e30102b698359e31bfce4"
+    },
+    {
+      "path": "public/parent_cases/B07/20261022-historical/case/system/setFieldsDict",
+      "sha256": "33a7b728fd2db8ff0c53ccbff6df6bb2b8570d3de6a05018624b103d43a9565a"
+    }
+  ],
+  "runnable_verified": false,
+  "physical_semantics_verified": false,
+  "status": "blocked",
+  "unresolved": [
+    "母案例完整求解/导出尚未归档；远端进度另见continuation-progress.json",
+    "两个变体必须各自输入身份匹配并完成Gold、分辨率/边界敏感性、重复性、评分器与人工审核"
+  ],
+  "source_refs": [
+    "blastfoam",
+    "erdc",
+    "joachim"
+  ],
+  "source_family_id": "erdc",
+  "alternative_candidate": {
+    "type": "same_coverage_derived_parent",
+    "description": "锁定版无 expValidation；internalDetonation 不能自动认定 ERDC 同工况，需恢复报告匹配案例。",
+    "adopted": false
+  },
+  "candidate_initial_case": {
+    "path": "references/construction/20261022-historical/B07-parent",
+    "build_record": "references/construction/20261022-historical/B07-parent-build.json",
+    "sha256": "31058cfffd4840c90c0b57bbd31c4939c6a4c49fc9211839eb84985d3a7c8547",
+    "physical_input_identity_sha256": "be432b360e872322bf37144108d797cc5e1bf23bb436888c39157e7ffe983f7d",
+    "target_time_s": 0.005
+  },
+  "complete_run_evidence": null,
+  "semantic_revision_20261022": {
+    "basis": "从官方历史expValidation恢复轴对称腔体/隧道并迁移字典；现已取得Joachim原报告并区分缩尺/静总压，当前数值测点与5ms窗口仍不匹配原表长时指标。",
+    "scientific_adoption": "pending",
+    "task_ids_preserved": [
+      "B07-1",
+      "B07-2"
+    ],
+    "private_reference_not_public_agent_input": true
+  },
+  "previous_upstream_registration": {
+    "snapshot": null,
+    "files": []
+  },
+  "public_initial_files_verified": true,
+  "latest_run_diagnostic": {
+    "path": "references/runs/20261022-historical/B07-parent-audit.json",
+    "sha256": "2d411e8a3b97a3b6872f0ebe24a7a88ee37033082273c482731f0d17423ff90b"
+  },
+  "restart_lineage_evidence": null
+}

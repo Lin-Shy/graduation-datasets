@@ -1,0 +1,47 @@
+{
+  "task_id": null,
+  "version": "1.0.0",
+  "package_sha256": null,
+  "system": null,
+  "attempt": null,
+  "submission_manifest": null,
+  "overall": null,
+  "run_status": null,
+  "dimensions": {
+    "工程与运行": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    },
+    "变更或创建": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    },
+    "目标输出": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    },
+    "追溯": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    },
+    "人工补做": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    },
+    "数值精度": {
+      "verdict": null,
+      "evidence": [],
+      "reason": null
+    }
+  },
+  "human_actions": [],
+  "human_minutes": null,
+  "costs": {},
+  "after_repair": null,
+  "reviewer": null
+}

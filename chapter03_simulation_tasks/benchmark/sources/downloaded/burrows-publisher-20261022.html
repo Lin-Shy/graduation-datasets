@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ['tex2jax.js'],
+  jax: ['input/TeX','output/HTML-CSS'],
+  tex2jax: {
+    inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+    processEscapes: true,
+    processClass: 'tex2jax',
+    ignoreClass: 'html'
+  },
+  showProcessingMessages: false,
+  messageStyle: 'none'
+});
+</script><meta name="HandheldFriendly" content="true" />
+<link rel="shortlink" href="/node/14069" />
+<meta name="Generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="canonical" href="/journals/ijcmem/paper/10.2495/CMEM-V9-N4-365-380" />
+<meta name="MobileOptimized" content="width" />
+  <title>Partial Validation of CFD Blast Simulation in a Cityscape Environment Featuring Structural Failure | IIETA</title>
+  <style type="text/css" media="all">
+@import url("https://www.iieta.org/modules/system/system.base.css?tmmao6");
+@import url("https://www.iieta.org/modules/system/system.menus.css?tmmao6");
+@import url("https://www.iieta.org/modules/system/system.messages.css?tmmao6");
+@import url("https://www.iieta.org/modules/system/system.theme.css?tmmao6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.iieta.org/modules/comment/comment.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/date/date_api/date.css?tmmao6");
+@import url("https://www.iieta.org/modules/field/theme/field.css?tmmao6");
+@import url("https://www.iieta.org/modules/node/node.css?tmmao6");
+@import url("https://www.iieta.org/modules/search/search.css?tmmao6");
+@import url("https://www.iieta.org/modules/user/user.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/views/css/views.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/ckeditor/css/ckeditor.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/media/modules/media_wysiwyg/css/media_wysiwyg.base.css?tmmao6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.iieta.org/sites/all/modules/ctools/css/ctools.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/custom_search/custom_search.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/modules/journal_image_block/journal_image_block.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/js/meanmenu/meanmenu.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/libraries/superfish/css/superfish.css?tmmao6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.iieta.org/sites/all/themes/mytheme/bootstrap/css/bootstrap.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/js/flexslider/flexslider.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/style.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/style-blue.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/custom.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/custom2.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/custom_laoge.css?tmmao6");
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/cus_hy.css?tmmao6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/font-awesome.min.css?tmmao6");
+</style>
+
+<!--[if (IE 9)&(!IEMobile)]>
+<link type="text/css" rel="stylesheet" href="https://www.iieta.org/sites/all/themes/mytheme/css/ie9.css?tmmao6" media="all" />
+<![endif]-->
+<style type="text/css" media="all">
+@import url("https://www.iieta.org/sites/all/themes/mytheme/css/local.css?tmmao6");
+</style>
+
+  <!-- HTML5 element support for IE6-8 -->
+  <!--[if lt IE 9]>
+    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+  <script type="text/javascript" src="https://www.iieta.org/sites/all/modules/jquery_update/replace/jquery/1.10/jquery.min.js?v=1.10.2"></script>
+<script type="text/javascript" src="https://www.iieta.org/misc/jquery.once.js?v=1.2"></script>
+<script type="text/javascript" src="https://www.iieta.org/misc/drupal.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/misc/form.js?v=7.65"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/modules/spamspan/spamspan.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/modules/mathjax/mathjax.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/modules/custom_search/js/custom_search.js?tmmao6"></script>
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery(document).ready(function($) { 
+		$(window).scroll(function() {
+			if($(this).scrollTop() != 0) {
+				$("#toTop").addClass("show");	
+			} else {
+				$("#toTop").removeClass("show");
+			}
+		});
+		
+		$("#toTop").click(function() {
+			$("body,html").animate({scrollTop:0},800);
+		});	
+		
+		});
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery(document).ready(function($) { 
+
+			var	headerTopHeight = $("#header-top").outerHeight(),
+			headerHeight = $("#header").outerHeight();
+			
+			$(window).scroll(function() {
+			if(($(this).scrollTop() > headerTopHeight+headerHeight) && ($(window).width() > 767)) {
+				$("body").addClass("onscroll");
+				if (($("#site-name").length > 0) && ($("#logo").length > 0)) {
+					$(".onscroll #logo").addClass("hide");
+				}
+
+				if ($("#banner").length > 0) { 
+ 					$("#banner").css("marginTop", (headerHeight)+"px");
+				} else if ($("#page-intro").length > 0) {
+					$("#page-intro").css("marginTop", (headerHeight)+"px");
+				} else {
+					$("#page").css("marginTop", (headerHeight)+"px");
+				}
+			} else {
+				$("body").removeClass("onscroll");
+				$("#logo").removeClass("hide");
+				$("#page,#banner,#page-intro").css("marginTop", (0)+"px");
+			}
+			});
+		});
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/js/meanmenu/jquery.meanmenu.fork.js?tmmao6"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery(document).ready(function($) {
+
+			$("#main-navigation .sf-menu, #main-navigation .content>ul.menu, #main-navigation ul.main-menu").wrap("<div class='meanmenu-wrapper'></div>");
+			$("#main-navigation .meanmenu-wrapper").meanmenu({
+				meanScreenWidth: "767",
+				meanRemoveAttrs: true,
+				meanMenuContainer: "#header-inside",
+				meanMenuClose: ""
+			});
+
+			$("#header-top .sf-menu, #header-top .content>ul.menu").wrap("<div class='header-top-meanmenu-wrapper'></div>");
+			$("#header-top .header-top-meanmenu-wrapper").meanmenu({
+				meanScreenWidth: "767",
+				meanRemoveAttrs: true,
+				meanMenuContainer: "#header-top-inside",
+				meanMenuClose: ""
+			});
+
+		});
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+
+        (function($) {
+		Drupal.FieldGroup = Drupal.FieldGroup || {};
+		Drupal.FieldGroup.Effects = Drupal.FieldGroup.Effects || {};
+
+            Drupal.FieldGroup.Effects.processAccordion = {
+              execute: function (context, settings, type) {
+                $("div.field-group-accordion-wrapper", context).once("fieldgroup-effects", function () {
+                  var wrapper = $(this);
+
+                  wrapper.accordion({
+                    heightStyle: "content",
+                    autoHeight: true,
+                    active: ".field-group-accordion-active",
+                    collapsible: true,
+                    changestart: function(event, ui) {
+                      if ($(this).hasClass("effect-none")) {
+                        ui.options.animated = false;
+                      }
+                      else {
+                        ui.options.animated = "slide";
+                      }
+                    }
+                  });
+                });
+              }
+            }
+	
+    	})(jQuery);
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/libraries/superfish/jquery.hoverIntent.minified.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/libraries/superfish/supposition.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/libraries/superfish/superfish.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/libraries/superfish/supersubs.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/modules/superfish/superfish.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/js/flexslider/jquery.flexslider.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/js/jquery.browser.min.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/bootstrap/js/popper.min.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/bootstrap/js/bootstrap.min.js?tmmao6"></script>
+<script type="text/javascript" src="https://www.iieta.org/sites/all/themes/mytheme/js/custom.js?tmmao6"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"mytheme","theme_token":"NCll4ajNx6CFIV5jWqKSDUZHvEd9ep3JeOuOD8bPSYk","js":{"sites\/all\/modules\/jquery_update\/replace\/jquery\/1.10\/jquery.min.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/form.js":1,"sites\/all\/modules\/spamspan\/spamspan.js":1,"sites\/all\/modules\/mathjax\/mathjax.js":1,"sites\/all\/modules\/custom_search\/js\/custom_search.js":1,"https:\/\/cdnjs.cloudflare.com\/ajax\/libs\/mathjax\/2.7.0\/MathJax.js?config=TeX-AMS-MML_HTMLorMML":1,"0":1,"1":1,"sites\/all\/themes\/mytheme\/js\/meanmenu\/jquery.meanmenu.fork.js":1,"2":1,"3":1,"sites\/all\/libraries\/superfish\/jquery.hoverIntent.minified.js":1,"sites\/all\/libraries\/superfish\/supposition.js":1,"sites\/all\/libraries\/superfish\/superfish.js":1,"sites\/all\/libraries\/superfish\/supersubs.js":1,"sites\/all\/modules\/superfish\/superfish.js":1,"sites\/all\/themes\/mytheme\/js\/flexslider\/jquery.flexslider.js":1,"sites\/all\/themes\/mytheme\/js\/jquery.browser.min.js":1,"sites\/all\/themes\/mytheme\/bootstrap\/js\/popper.min.js":1,"sites\/all\/themes\/mytheme\/bootstrap\/js\/bootstrap.min.js":1,"sites\/all\/themes\/mytheme\/js\/custom.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"modules\/comment\/comment.css":1,"sites\/all\/modules\/date\/date_api\/date.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ckeditor\/css\/ckeditor.css":1,"sites\/all\/modules\/media\/modules\/media_wysiwyg\/css\/media_wysiwyg.base.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/custom_search\/custom_search.css":1,"sites\/all\/modules\/journal_image_block\/journal_image_block.css":1,"sites\/all\/themes\/mytheme\/js\/meanmenu\/meanmenu.css":1,"sites\/all\/libraries\/superfish\/css\/superfish.css":1,"sites\/all\/themes\/mytheme\/bootstrap\/css\/bootstrap.css":1,"sites\/all\/themes\/mytheme\/js\/flexslider\/flexslider.css":1,"sites\/all\/themes\/mytheme\/css\/style.css":1,"sites\/all\/themes\/mytheme\/css\/style-blue.css":1,"sites\/all\/themes\/mytheme\/css\/custom.css":1,"sites\/all\/themes\/mytheme\/css\/custom2.css":1,"sites\/all\/themes\/mytheme\/css\/custom_laoge.css":1,"sites\/all\/themes\/mytheme\/css\/cus_hy.css":1,"sites\/all\/themes\/mytheme\/css\/font-awesome.min.css":1,"sites\/all\/themes\/mytheme\/css\/ie9.css":1,"sites\/all\/themes\/mytheme\/css\/local.css":1}},"custom_search":{"form_target":"_self","solr":0},"superfish":{"1":{"id":"1","sf":{"animation":{"opacity":"show"},"speed":"\u0027fast\u0027","autoArrows":false,"dropShadows":false,"disableHI":false},"plugins":{"supposition":true,"bgiframe":false,"supersubs":{"minWidth":"13","maxWidth":"27","extraWidth":1}}}},"urlIsAjaxTrusted":{"\/node\/14069":true}});
+//--><!]]>
+</script>
+</head>
+<body class="html not-front not-logged-in two-sidebars page-node page-node- page-node-14069 node-type-journal-paper no-banner sff-7 slff-7 hff-7 pff-7 form-style-1" >
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    <div id="toTop"><i class="fa fa-angle-up"></i></div>
+
+<!-- #header -->
+<header id="header"  role="banner" class="clearfix">
+    <div class="container">
+        
+        <!-- #header-inside -->
+        <div id="header-inside" class="clearfix">
+            <div class="row">
+            
+                <div class="col-sm-4">
+                    <!-- #header-inside-left -->
+                    <div id="header-inside-left" class="clearfix">
+
+                                        <div id="logo">
+                    <a href="/" title="Home" rel="home"> <img src="https://www.iieta.org/sites/default/files/logo2.jpg" alt="Home" /> </a>
+                    </div>
+                                        
+                                        
+                                        
+                      
+
+                    </div>
+                    <!-- EOF:#header-inside-left -->
+                </div>
+                
+                <div class="col-sm-6">
+                    <!-- #header-inside-right -->
+                    <div id="header-inside-right" class="clearfix">
+
+                        <!-- #main-navigation -->
+                        <div id="main-navigation" class="clearfix">
+                            <nav role="navigation"> 
+                                                                  <div class="region region-navigation">
+    <div id="block-superfish-1" class="block block-superfish clearfix">
+
+    
+  <div class="content">
+    <ul id="superfish-1" class="menu sf-menu sf-main-menu sf-horizontal sf-style-none sf-total-items-6 sf-parent-items-2 sf-single-items-4"><li id="menu-753-1" class="first odd sf-item-1 sf-depth-1 sf-total-children-2 sf-parent-children-1 sf-single-children-1 menuparent"><a href="/About" class="sf-depth-1 menuparent">About</a><ul><li id="menu-2773-1" class="first odd sf-item-1 sf-depth-2 sf-no-children"><a href="http://iieta.org/About/About Iieta" title="" class="sf-depth-2">About Iieta</a></li><li id="menu-2774-1" class="last even sf-item-2 sf-depth-2"><a href="/About/Policies" class="sf-depth-2">Policies</a></li></ul></li><li id="menu-754-1" class="middle even sf-item-2 sf-depth-1 sf-total-children-5 sf-parent-children-0 sf-single-children-5 menuparent"><a href="/Services" class="sf-depth-1 menuparent">Services</a><ul><li id="menu-1334-1" class="first odd sf-item-1 sf-depth-2 sf-no-children"><a href="/Services/Subscription" class="sf-depth-2">Subscription</a></li><li id="menu-1335-1" class="middle even sf-item-2 sf-depth-2 sf-no-children"><a href="/Services/Fast%20Track" class="sf-depth-2">Fast Track</a></li><li id="menu-1336-1" class="middle odd sf-item-3 sf-depth-2 sf-no-children"><a href="/Services/Language%20Support" class="sf-depth-2">Language Support</a></li><li id="menu-1337-1" class="middle even sf-item-4 sf-depth-2 sf-no-children"><a href="/Services/Conference%20Services" class="sf-depth-2">Conference Services</a></li><li id="menu-1338-1" class="last odd sf-item-5 sf-depth-2 sf-no-children"><a href="/Services/Publication%20Services" class="sf-depth-2">Publication Services</a></li></ul></li><li id="menu-2695-1" class="middle odd sf-item-3 sf-depth-1 sf-no-children"><a href="/Journals" title="" class="sf-depth-1">Journals</a></li><li id="menu-2761-1" class="middle even sf-item-4 sf-depth-1 sf-no-children"><a href="http://iieta.org/Conferences" title="" class="sf-depth-1">CONFERENCES</a></li><li id="menu-757-1" class="middle odd sf-item-5 sf-depth-1 sf-no-children"><a href="/Books" class="sf-depth-1">Books</a></li><li id="menu-908-1" class="last even sf-item-6 sf-depth-1 sf-no-children"><a href="http://www.iieta.org/ojs/" title="" class="sf-depth-1">Submission</a></li></ul>  </div>
+</div>
+  </div>
+                                                            </nav>
+                        </div>
+                        <!-- EOF: #main-navigation -->
+
+                    </div>
+                    <!-- EOF:#header-inside-right -->                        
+                </div>
+				
+				<div class="col-sm-2">
+					
+						<!-- #header-inside-right2 -->
+						<div id="header-inside-right2" class="clearfix">
+							<div class="header-inside-right2-area">                    
+								  <div class="region region-header-inside-right2">
+    <div id="block-search-form" class="block block-search clearfix">
+
+    
+  <div class="content">
+    <form class="search-form" role="search" action="/node/14069" method="post" id="search-block-form" accept-charset="UTF-8"><div><div class="container-inline">
+      <h2 class="element-invisible">Search form</h2>
+    <div class="form-item form-type-textfield form-item-search-block-form">
+ <input onblur="if (this.value == &#039;&#039;) {this.value = &#039;Search for &#039;;}" onfocus="if (this.value == &#039;Search for &#039;) {this.value = &#039;&#039;;}" type="text" id="edit-search-block-form--2" name="search_block_form" value="Search for " size="15" maxlength="128" class="form-text" />
+</div>
+<div class="form-actions form-wrapper" id="edit-actions"><input value="" type="submit" id="edit-submit" name="op" class="form-submit" /></div><fieldset class="custom_search-popup form-wrapper" id="edit-popup"><div class="fieldset-wrapper"><div class="form-item form-type-select form-item-custom-search-types">
+  <label for="edit-custom-search-types">Search IIETA Content </label>
+ <select class="custom-search-selector custom-search-types form-select" id="edit-custom-search-types" name="custom_search_types"><option value="c-all" selected="selected">-Any-</option><option value="c-article">Article</option><option value="c-page">Basic page</option><option value="c-blog">Blog entry</option><option value="c-mt_course">Journal</option><option value="c-mt_event">Event</option><option value="c-mt_feature">Feature</option></select>
+</div>
+</div></fieldset>
+<input type="hidden" name="form_build_id" value="form-xUOsbv4hjaP7Gso8rEEglz9rIdGkVV9WJ5xMGw6V5CQ" />
+<input type="hidden" name="form_id" value="search_block_form" />
+</div>
+</div></form>  </div>
+</div>
+  </div>
+							</div>
+						</div>
+						<!-- EOF:#header-top-right -->
+									</div>
+				
+				
+         
+            </div>
+        </div>
+        <!-- EOF: #header-inside -->
+
+    </div>
+</header>
+<!-- EOF: #header -->
+
+
+<div id="page-intro" class="clearfix"> <div id="page-intro-inside" class="clearfix internal-banner no-internal-banner-image"><div class="container"><div class="row"><div class="col-md-12">
+	            <div id="breadcrumb" class="clearfix"><div id="breadcrumb-inside" class="clearfix"><div><a href="/">Home</a> <span class="breadcrumb-separator"></span><a href="/Journals">Journals</a> <span class="breadcrumb-separator"></span><a href="/Journals/IJCMEM">IJCMEM</a> <span class="breadcrumb-separator"></span>Partial Validation of CFD Blast Simulation in a Cityscape Environment Featuring Structural Failure</div></div></div></div></div></div></div></div>
+<!-- #page -->
+<div id="page" class="clearfix">
+
+    <!-- #messages-console -->
+        <!-- EOF: #messages-console -->
+
+    
+    <!-- #main-content -->
+    <div id="main-content">
+        <div class="container">
+
+            <div class="row">
+
+                                <aside class="col-md-2 sidebar-first">
+                    <!--#sidebar-->
+                    <section id="sidebar-first" class="sidebar clearfix">
+                      <div class="region region-sidebar-first">
+    <div id="block-menu-menu-ijcmem" class="block block-menu clearfix">
+
+    <h2 class="title">IJCMEM</h2>
+  
+  <div class="content">
+    <ul class="menu"><li class="first leaf"><a href="/Journals/IJCMEM" title="">About</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Aims%20and%20Scope" title="">Aims and Scope</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Editorial%20Board" title="">Editorial Board</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Instructions%20for%20Authors" title="">Instructions for Authors</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Article%20Processing%20Charge" title="">Article Processing Charge</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Publication%20Ethics%20and%20Malpractice%20Statement" title="">Publication Ethics</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Submission" title="">Submission</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Current" title="">Current Issue</a></li>
+<li class="leaf"><a href="/Journals/IJCMEM/Archive/Vol-13-No-2-2025" title="">Archive</a></li>
+<li class="last leaf"><a href="http://iieta.org/sites/default/files/IJCMEM Citation List (2023-2024.3).pdf" title="">Citation List</a></li>
+</ul>  </div>
+</div>
+<div id="block-block-170" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="tex2jax"><div id="block-block-31">
+<p><span style="font-size:14px;"><strong>JOURNAL METRICS</strong></span></p>
+<p class="rtejustify"><span style="font-size:12px;">CiteScore 2024: </span><strong>1.7</strong><span style="font-size:12px;"> </span> <span class="tooltips">ℹ<span class="tooltiptext"><strong>CiteScore:</strong><br /><br />
+CiteScore is the number of citations received by a journal in one year to documents published in the three previous years, divided by the number of documents indexed in Scopus published in those same three years.</span></span></p>
+<p class="rtejustify"><span style="font-size:12px;">SCImago Journal Rank (SJR) 2024: </span><strong>0.215</strong><span style="font-size:12px;"> </span> <span class="tooltips">ℹ<span class="tooltiptext"><strong>SCImago Journal Rank (SJR):</strong><br /><br />
+The SJR is a size-independent prestige indicator that ranks journals by their 'average prestige per article'. It is based on the idea that 'all citations are not created equal'. SJR is a measure of scientific influence of journals that accounts for both the number of citations received by a journal and the importance or prestige of the journals where such citations come from It measures the scientific influence of the average article in a journal, it expresses how central to the global scientific discussion an average article of the journal is.</span></span></p>
+<p class="rtejustify"><span style="font-size:12px;">Source Normalized Impact per Paper (SNIP) 2024: </span><strong>0.432</strong><span style="font-size:12px;"> </span> <span class="tooltips">ℹ<span class="tooltiptext"><strong>Source Normalized Impact per Paper(SNIP):</strong><br /><br />
+SNIP measures a source’s contextual citation impact by weighting citations based on the total number of citations in a subject field. It helps you make a direct comparison of sources in different subject fields. SNIP takes into account characteristics of the source's subject field, which is the set of documents citing that source.</span></span></p>
+</div>
+</div>  </div>
+</div>
+<div id="block-block-32" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="tex2jax"><p><img alt="" data-delta="1" data-fid="162930" data-media-element="1" src="https://iieta.org/sites/default/files/styles/inline_image/public/medias/2025-04/1744106249035.jpg?itok=40Tu_JiS" typeof="foaf:Image" /></p>
+<style type="text/css">
+<!--/*--><![CDATA[/* ><!--*/
+#block-block-32 {
+    margin-top: -27px;
+    width: 100%;
+    padding-bottom: 0;
+    padding-top: 8px;
+}
+#block-block-32 .content {
+    display: block !important;
+}
+
+/*--><!]]>*/
+</style></div>  </div>
+</div>
+<div id="block-journal-image-block-journal-image-block" class="block block-journal-image-block clearfix">
+
+    
+  <div class="content">
+    <a href="https://www.scimagojr.com/journalsearch.php?q=21100903186&amp;tip=sid&amp;clean=0" class="custom-image-link"><img typeof="foaf:Image" src="https://www.iieta.org/sites/default/files/ijcmem.png" alt="" /></a>  </div>
+</div>
+  </div>
+                    </section>
+                    <!--EOF:#sidebar-->
+                </aside>
+                
+                <section class="col-md-8">
+
+                    <!-- #promoted -->
+                                        <!-- EOF: #promoted -->
+
+                    <!-- #main -->
+                    <div id="main" class="clearfix">
+
+                                                <h1 class="title" id="page-title">Partial Validation of CFD Blast Simulation in a Cityscape Environment Featuring Structural Failure</h1>                        
+                        <!-- #tabs -->
+                                                    <div class="tabs">
+                                                        </div>
+                                                <!-- EOF: #tabs -->
+
+                        
+                        <!-- #action links -->
+                                                <!-- EOF: #action links -->
+
+                         
+                          <div class="region region-content">
+    <div id="block-system-main" class="block block-system clearfix">
+
+    
+  <div class="content">
+    <div class="row paper-wrapper">
+  <div class="col-sm-9 paper-left">
+    <div class="paper-title">
+	Partial Validation of CFD Blast Simulation in a Cityscape Environment Featuring Structural Failure	</div>
+	<div class="paper-author"><div class="field field-name-field-author-full field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><div class="tex2jax"><p><span class="popupWindowFrom" idval="1">Stephanie Jeanne Burrows</span> <strong>| </strong><span class="popupWindowFrom" idval="1">Shaun Anthony Forth</span> <strong>| </strong><span class="popupWindowFrom" idval="2">Robert Philip Sheldon</span></p>
+</div></div></div></div></div>
+	<div class="paper-author"><div class="field field-name-field-affiliation field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><div class="tex2jax"><div id="popupWindow1">Cranfield University, Centre for Simulation and Analytics, UK</div><br />
+<div id="popupWindow2">Cranfield University, Centre for Defence Engineering, UK</div><br />
+</div></div></div></div></div>
+	<div class="paper-author"></div>
+	<div class="pager-page-doi">
+	  <span class="paper-page" style="float:left;"><div class="field field-name-field-page field-type-text field-label-inline clearfix"><div class="field-label">Page:&nbsp;</div><div class="field-items"><div class="field-item even">365-380</div></div></div></span>
+	  <span class="split pager-split" style="float:left;margin-left:17px;margin-right:17px;">|</span>
+	  <span class="paper-doi" style="float:left;"><div class="field field-name-field-doi field-type-text field-label-inline clearfix"><div class="field-label">DOI:&nbsp;</div><div class="field-items"><div class="field-item even">https://doi.org/10.2495/CMEM-V9-N4-365-380</div></div></div></span>
+	</div>
+		
+	<div class="paper-date" style="clear:both;">
+	<div class="field field-name-field-received-txt field-type-text field-label-inline clearfix"><div class="field-label">Received:&nbsp;</div><div class="field-items"><div class="field-item even">N/A</div></div></div>	<span class="split">|</span>
+	<div class="field field-name-field-revised-txt field-type-text field-label-above"><div class="field-label">Revised:&nbsp;</div><div class="field-items"><div class="field-item even">N/A</div></div></div>	<span class="split">|</span>
+	<div class="field field-name-field-accepted-txt field-type-text field-label-inline clearfix"><div class="field-label">Accepted:&nbsp;</div><div class="field-items"><div class="field-item even">N/A</div></div></div>	<span class="split">|</span>
+	<div class="field field-name-field-available-online-txt field-type-text field-label-above"><div class="field-label">Available online:&nbsp;</div><div class="field-items"><div class="field-item even">N/A</div></div></div>	<span class="split">|</span>
+	
+	<a style="font-weight:bold;" href="javascript:;" data-toggle="popover" data-html="true" data-placement="top" data-content="Burrows, S.J., Forth, S.A., Sheldon, R.P. (2021). Partial validation of CFD blast simulation in a cityscape environment featuring structural failure. International Journal of Computational Methods and Experimental Measurements, Vol. 9, No. 4, pp. 365-380. https://doi.org/10.2495/CMEM-V9-N4-365-380<div class='copy'><buttom class='btn btn-primary'>Copy</buttom></div>" data-placement="left">Citation</a>	
+	</div>	
+	<div class="paper-special-txt"">
+	  <div class="field field-name-field-special-issue-text field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><div class="tex2jax"><p>© 2021 IIETA. This article is published by IIETA and is licensed under the CC BY 4.0 license (<a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a>).</p>
+</div></div></div></div>	</div>
+  </div>
+  <div class="col-sm-3 paper-right">
+    <div class="paper-download"><div class="field field-name-field-pdf field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class="download-file clear-block"><a href="/download/file/fid/94790">cmem090407f.pdf</a></div></div></div></div></div>
+	<div class="paper-access">
+			  <p><i class="fa fa-unlock-alt" aria-hidden="true"></i><span>OPEN ACCESS</span></p>
+     	
+	<div class="old-web-link" style="visibility: hidden;">https://www.witpress.com/elibrary/cmem-volumes/9/4/2829</div>
+		
+	
+		
+
+	</div>
+  </div>
+</div>
+<div class="paper-abstract">
+  <div class="field field-name-field-abstract field-type-text-long field-label-above"><div class="field-label">Abstract:&nbsp;</div><div class="field-items"><div class="field-item even"><div class="tex2jax"><p class="rtejustify">We demonstrate the capabilities of computational fluid dynamics (CFD) and a pressure-impulse failure model to predict blast loading and structural damage in a geometrically complex cityscape. The simulated loading is compared against experimental results for 69 g PE4 in a 1/50<sup>th</sup> scale model with wood-framed and plywood-faced buildings; data were collected from 11 pressure gauges throughout. In the initial simulation, geometric features were modeled as perfectly rigid, whereas buildings in the experiment failed: the resulting differences between the model and experiment allowed us to evaluate CFD when failure occurs. Simulated peak pressures during the first positive phase were still within 20% of experiment at most pressure gauges. However, errors in first phase impulses were around 40%, suggesting that building-failure effects are greater toward the phase end. Then, to model building-failure effects, we attempted to fit pressure-impulse failure curves to the plywood-faces: this proved too simplistic to produce realistic blast wave behavior due to the various, complex failure modes. This work illustrates key limitations of available CFD software and the pressure-impulse fail- ure model – both industry-standard tools to determine structural response to blast. We conclude that stronger coupling between blast loading and structural response is needed where significant failure occurs.</p>
+</div></div></div></div></div>
+<div class="paper-abstract">
+  <div class="field field-name-field-keywords field-type-text-long field-label-above"><div class="field-label">Keywords:&nbsp;</div><div class="field-items"><div class="field-item even"><div class="tex2jax"><p><em>CFD, finite-volume method, severe blast problems, structural failure, validation</em></p>
+</div></div></div></div></div>
+<div class="paper-html-content">
+  </div>
+<div class="paper-references">
+  <div class="field field-name-field-references field-type-text-with-summary field-label-above paper-html-content  clearfix">
+  <div class="sub_item">
+  <div class="sub_title">&nbsp;&nbsp;References <span class="collepsed">  </span></div>
+  <div class="sub_content">       <div class="field-item even"><div class="tex2jax"><p>[1] Forth, S.A., Johnson, S., Burrows, S.J. &amp; Sheldon, R.P., Cranfield University Centre of Excellence in Counterterrorism. Enhancing CBRNE Safety &amp; Security: Proceedings of the SICC 2017 Conference, eds. A. Malizia &amp; M. D’Arienzo, Springer International Publishing: Cham, pp. 317–323, 2018. https://doi.org/10.1007/978-3-319-91791-7<br /><br />
+[2] Folkman, C., Terrorism modeling and risk management. Presented at RAA Catastrophe Modeling Conference, Orlando, USA, 2014. Online. www.slideshare.net/RMS_News/ terrorism-modeling-risk-management-presented-at-theraas-cat-modeling-confer- ence-2014. Accessed on: 5 Jan. 2018.<br /><br />
+[3] Remennikov, A.M. &amp; Rose, T.A., Modelling blast loads  on  buildings  in  complex city geometries. Computers &amp; Structures, 83(27), pp. 2197–2205, 2005. https://doi. org/10.1016/j.compstruc.2005.04.003<br /><br />
+[4] Rose, T. &amp; Smith, P.,  Influence of the principal geometrical parameters of straight  city streets on positive and negative phase blast wave impulses. International Journal of Impact Engineering, 27(4), pp. 359–376, 2002. https://doi.org/10.1016/S0734- 743X(01)00060-4<br /><br />
+[5] Forth, S., ProSAir computational blast loading tool website. Cranfield University, Shrivenham, UK. www.cranfield.ac.uk/facilities/cds-prosair-computational-blast-load- ing-tool. Accessed on: 5 Jan. 2018.<br /><br />
+[6] Rose, T.A., An Approach to the evaluation of blast loads on finite and semi-infinite structures. PhD Thesis, Cranfield University, Cranfield Defence and Security, Shriven- ham, UK, 2010. https://dspace.lib.cranfield.ac.uk/handle/1826/4262<br /><br />
+[7] Forth, S., ProSAir 2018.4 User Guide. Cranfield Defence and Security, Cranfield Uni- versity, Shrivenham, UK, 2018.<br /><br />
+[8] Smith, P., Rose, T. &amp; Brittle, M., Analysis of a generic cityscape using an adaptive mesh CFD code. Proceedings of the 12th International Symposium on Interaction of the Effect of Munitions with Structures, ISIEMS: New Orleans, LA, USA, 2005.<br /><br />
+[9] Brittle, M., Blast propagation in a geometrically complex environment. Master’s thesis, Cranfield University, Shrivenham, UK, 2004.<br /><br />
+[10] S.J. Burrows, Forth, S. &amp; Sheldon, R., Data for “Partial Validation of CFD Blast Sim- ulation in a Cityscape Environment Featuring Structural Failure”. Cranfield Online Research Data (CORD), 2019. http://dx.doi.org/10.17862/cranfield.rd.8175026<br /><br />
+[11] LeVeque, R.J., Finite Volume Methods for Hyperbolic Problems. Cambridge Texts in Applied Mathematics, Cambridge University Press, 2002.<br /><br />
+[12] UN - Safeguard, Kingery Bulmash Blast Parameter Calculator. United Nations Office for Disarmament Affairs, New York. Online. www.un.org/disarmament/un-saferguard/ kingery-bulmash/. Accessed on: 13 Sep. 2017.<br /><br />
+[13] Smith, D. &amp; Cormie, D., Design of glazing. Blast Effects on Buildings, eds. G. Mays, P.D. Smith &amp; D. Cormie, Thomas Telford Ltd, pp. 177–215, 2nd edition, 2009. https:// doi.org/10.1680/beob2e.35218.0009</p>
+</div></div>
+     </div>
+  </div>
+</div></div>
+<script type="text/javascript">
+(function($) { 
+  $(function() {
+	var oldWebLink = $(this).find('.old-web-link').text();
+	if(oldWebLink !== null && typeof oldWebLink === "string" && oldWebLink.length) {
+	  console.log(oldWebLink);
+	  $(".paper-download a").attr("href",oldWebLink);
+	}
+  });
+})(jQuery);	
+</script>  </div>
+</div>
+  </div>
+                                                
+                    </div>
+                    <!-- EOF:#main -->
+
+                </section>
+
+                                <aside class="col-md-2 sidebar-second">
+                    <!--#sidebar-->
+                    <section id="sidebar-second" class="sidebar clearfix">
+                      <div class="region region-sidebar-second">
+    <div id="block-block-171" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="tex2jax"><div id="rightSidebar">
+<div class="block" id="sidebarUser">
+<form action="http://iieta.org/ojs/index.php/index/login/signIn" method="post">
+<table><tbody><tr><td><label for="sidebar-username">Username</label></td>
+<td><input class="textField" id="sidebar-username" maxlength="32" name="username" size="12" type="text" value="" /></td>
+</tr><tr><td><label for="sidebar-password">Password</label></td>
+<td><input class="textField" id="sidebar-password" name="password" size="12" type="password" value="" /></td>
+</tr><tr><td colspan="2"><input id="remember" name="remember" type="checkbox" value="1" /><label for="remember">Remember me</label></td>
+</tr><tr><td colspan="2"><input class="button" type="submit" value="Login" /></td>
+</tr></tbody></table></form>
+</div>
+<div class="block" id="sidebarNavigation">
+<div class="blockTitle"><span>Journal Content</span></div>
+<form action="http://www.iieta.org/ojs/index.php/ijcmem/search/search" id="simpleSearchForm" method="post">
+<table id="simpleSearchInput"><tbody><tr><td class="searchTd">
+<select class="selectMenu" id="searchField" name="searchField" size="1"><option label="All" value="query">All</option><option label="Authors" value="authors">Authors</option><option label="Title" value="title">Title</option><option label="Abstract" value="abstract">Abstract</option><option label="Index terms" value="indexTerms">Index terms</option><option label="Full Text" value="galleyFullText">Full Text</option></select><p> <input class="textField" id="simpleQuery" maxlength="255" name="simpleQuery" size="15" type="text" value="" /></p></td>
+<td><input class="button searchButton" type="submit" value="Search" /></td>
+</tr></tbody></table></form>
+<p><span class="blockSubtitle">Browse</span></p>
+<ul><li><a href="http://www.iieta.org/ojs/index.php/ijcmem/issue/archive">By Issue</a></li>
+<li><a href="http://www.iieta.org/ojs/index.php/ijcmem/issue/archive">By Title</a></li>
+<li><a href="http://www.iieta.org/ojs/index.php/ijcmem/issue/archive">By Author</a></li>
+<li><a href="http://www.iieta.org/ojs">Other Journals</a></li>
+</ul></div>
+<div class="block" id="sidebarInformation">
+<div class="blockTitle"><span>Information</span></div>
+<ul><li><a href="http://www.iieta.org/ojs/index.php/ijcmem/information/readers">For Readers</a></li>
+<li><a href="http://www.iieta.org/ojs/index.php/ijcmem/information/authors">For Authors</a></li>
+<li><a href="http://www.iieta.org/ojs/index.php/ijcmem/information/librarians">For Librarians</a></li>
+</ul></div>
+</div>
+</div>  </div>
+</div>
+  </div>
+                    </section>
+                    <!--EOF:#sidebar-->
+                </aside>
+                                
+            </div>
+
+        </div>
+    </div>
+    <!-- EOF:#main-content -->
+
+</div>
+<!-- EOF: #page -->
+
+
+<div id="subfooter" class="clearfix">
+	<div class="container">
+		
+		<!-- #subfooter-inside -->
+		<div id="subfooter-inside" class="clearfix">
+            <div class="row">
+    			<div class="col-md-8">
+                    <!-- #subfooter-left -->
+                                        <div class="subfooter-area left">
+                      <div class="region region-sub-footer-left">
+    <div id="block-block-27" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="col-md-3">
+<p><strong><a href="http://www.iieta.org/contact">CONTACT</a></strong></p>
+
+<p>Phone: + 1 825 436 9306</p>
+
+<p>Email: info@iieta.org</p>
+</div>
+
+<div class="col-md-2">
+<p><strong><a href="http://www.iieta.org/about">ABOUT</a></strong></p>
+
+<p><a href="/Membership">Membership</a></p>
+
+<p><a href="/Societies">Societies</a></p>
+
+<p><a href="/Recruit">Recruit</a></p>
+
+<p><a href="/Contact">Contact</a></p>
+</div>
+
+<div class="col-md-2">
+<p><strong><a href="http://www.iieta.org/services">SERVICES</a></strong></p>
+
+<p><a href="/Services/Subscription">Subscription</a></p>
+
+<p><a href="/Services/Fast%20Track">Fast track</a></p>
+
+<p><a href="/Services/Language%20Support">Language support</a></p>
+
+<p><a href="/Services/Conference%20Services">Conference</a></p>
+</div>
+
+<div class="col-md-1">
+<p><strong><a href="http://www.iieta.org/journals">JOURNALS</a></strong></p>
+
+<p><a href="/Journals/TS">TS</a></p>
+
+<p><a href="/Journals/IJSDP">IJSDP</a></p>
+
+<p><a href="/Journals/IJHT">IJHT</a></p>
+
+<p><a href="/Journals/MMEP">MMEP</a></p>
+</div>
+
+<div class="col-md-1">
+<p>&nbsp;</p>
+
+<p><a href="/Journals/ACSM">ACSM</a></p>
+
+<p><a href="/Journals/EJEE">EJEE</a></p>
+
+<p><a href="/Journals/ISI">ISI</a></p>
+
+<p><a href="/Journals/I2M">I2M</a></p>
+</div>
+
+<div class="col-md-1">
+<p>&nbsp;</p>
+
+<p><a href="/Journals/JESA">JESA</a></p>
+
+<p><a href="/Journals/RCMA">RCMA</a></p>
+
+<p><a href="/Journals/IJSSE">IJSSE</a></p>
+
+<p><a href="/Journals/IJDNE">IJDNE</a></p>
+</div>
+
+<div class="col-md-1">
+<p>&nbsp;</p>
+
+<p><a href="/Journals/RIA">RIA</a></p>
+
+<p><a href="/Journals/EESRJ">EESRJ</a></p>
+
+<p><a href="/Journals/RCES">RCES</a></p>
+
+<p><a href="/Journals/AMA_A">AMA_A</a></p>
+
+</div>
+<div class="col-md-1">
+<p>&nbsp;</p>
+
+<p><a href="/Journals/AMA_B">AMA_B</a></p>
+
+<p><a href="/Journals/AMA_C">AMA_C</a></p>
+
+<p><a href="/Journals/MMC_A">MMC_A</a></p>
+
+<p><a href="/Journals/MMC_B">MMC_B</a></p>
+</div>  </div>
+</div>
+  </div>
+                    </div>
+                                        <!-- EOF: #subfooter-left -->
+    			</div>
+    			<div class="col-md-4">
+                    <!-- #subfooter-right -->
+                                        <div class="subfooter-area right">
+                      <div class="region region-footer">
+    <div id="block-block-28" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="tex2jax"><form action="" class="footer_form" method="get">
+<p>Please sign up to receive notifications on new issues and newsletters from IIETA</p>
+<p>Select Journal/Journals:</p>
+<select multiple="multiple" size="2"><option value="IJHT">IJHT</option><option value="MMEP">MMEP</option><option value="ACSM">ACSM</option><option value="EJEE">EJEE</option><option value="ISI">ISI</option><option value="I2M">I2M</option><option value="JESA">JESA</option><option value="RCMA">RCMA</option><option value="RIA">RIA</option><option value="TS">TS</option><option value="IJSDP">IJSDP</option><option value="IJSSE">IJSSE</option><option value="IJDNE">IJDNE</option><option value="JNMES">JNMES</option><option value="IJES">IJES</option><option value="EESRJ">EESRJ</option><option value="RCES">RCES</option><option value="AMA_A">AMA_A</option><option value="AMA_B">AMA_B</option><option value="AMA_C">AMA_C</option><option value="AMA_D">AMA_D</option><option value="MMC_A">MMC_A</option><option value="MMC_B">MMC_B</option><option value="MMC_C">MMC_C</option><option value="MMC_D">MMC_D</option></select><p> <input name="user-email" placeholder="Please enter your email address" type="email" /><input type="submit" value="Subscribe" /> </p></form>
+</div>  </div>
+</div>
+  </div>
+                    </div>
+                                        <!-- EOF: #subfooter-right -->
+    			</div>
+            </div>
+		</div> 
+		<!-- EOF: #subfooter-inside -->
+	
+	</div>
+</div><!-- EOF:#subfooter -->
+ <div class="footer_copyright">   <div class="region region-footer-copyright">
+    <div id="block-block-29" class="block block-block clearfix">
+
+    
+  <div class="content">
+    <div class="tex2jax"><p>Copyright © 2026 IIETA. All Rights Reserved.</p>
+</div>  </div>
+</div>
+  </div>
+</div>
+  </body>
+</html>

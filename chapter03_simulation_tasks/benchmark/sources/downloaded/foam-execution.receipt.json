@@ -1,0 +1,11 @@
+{
+  "source_id": "foam-execution",
+  "url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/execution_report.py",
+  "accessed_at": "2026-10-21T13:36:30.872372+00:00",
+  "http_status": 200,
+  "final_url": "https://raw.githubusercontent.com/NLR-Theseus/cfdllmbench/40807ed0c3539561f4f06e513329998b85b5bade/FoamBench/execution_report.py",
+  "path": "sources/downloaded/foam-execution.txt",
+  "size_bytes": 3905,
+  "sha256": "ba5e07bd92548366a8f1c3b5de32f4901fa71a679419cb23fac3e9469df8fb43",
+  "content_type": "text/plain; charset=utf-8"
+}

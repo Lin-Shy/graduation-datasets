@@ -1,0 +1,32 @@
+{
+  "professional": {
+    "package_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+    "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/professional/submission.zip",
+    "submission_sha256": "7c3f4a9657c5b43cb48e81b0138a25866395fbc58676e72eafb0c6a685ee9e2d",
+    "score": {
+      "id": "C3X15",
+      "pass": true,
+      "fields": {
+        "terms": true,
+        "amount": true,
+        "decision": true,
+        "evidence": true
+      }
+    }
+  },
+  "general": {
+    "package_sha256": "487258620005bc920aee94412105a552c808efc877ee029049cbc112906f28a7",
+    "submission": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/expansion_public_increment_20261121/C3X15/general/submission.zip",
+    "submission_sha256": "fef194cde06cdf8f405918817c650216a9c27eb6e44382f6fa3a521bfb6e3a52",
+    "score": {
+      "id": "C3X15",
+      "pass": false,
+      "fields": {
+        "terms": false,
+        "amount": true,
+        "decision": true,
+        "evidence": true
+      }
+    }
+  }
+}

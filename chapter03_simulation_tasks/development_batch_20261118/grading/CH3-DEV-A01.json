@@ -1,0 +1,9 @@
+{
+  "id": "CH3-DEV-A01",
+  "version": "1.0.0",
+  "family": "tabulated-gas",
+  "lane": "CFD",
+  "title": "双时刻中心线",
+  "exposure": "既有开发题；真实模型逐题暴露未知",
+  "zip": "CH3-DEV-A01-1.0.0.zip"
+}

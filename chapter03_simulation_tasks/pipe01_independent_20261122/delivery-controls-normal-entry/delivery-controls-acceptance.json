@@ -1,0 +1,493 @@
+{
+  "profile": "professional",
+  "driver": "direct DSH tool dispatch; no model",
+  "skills": [
+    "blastfoam-quality-review",
+    "engineering-delivery",
+    "measurement-review"
+  ],
+  "tools": [
+    "convert_volume_rates",
+    "create_goal",
+    "edit",
+    "exit_plan_mode",
+    "get_goal",
+    "glob",
+    "grep",
+    "interrupt_agent",
+    "interval_coverage",
+    "job_kill",
+    "job_list",
+    "job_output",
+    "latest_attempt_events",
+    "list_agents",
+    "pressure_window",
+    "pwsh",
+    "ralph",
+    "read",
+    "read_image",
+    "send_message",
+    "skill",
+    "str_replace_editor",
+    "subagent",
+    "subagent_fork",
+    "todo_write",
+    "update_goal",
+    "verify_artifact_manifest",
+    "web_fetch",
+    "web_search",
+    "workflow",
+    "write"
+  ],
+  "calls": [
+    {
+      "name": "verify_artifact_manifest",
+      "args": {
+        "manifest": "check-manifest.json",
+        "directory": "."
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"all_matched\",\"expected_count\":1,\"matched_count\":1,\"missing_count\":0,\"mismatched_count\":0,\"unreadable_count\":0,\"missing\":[],\"mismatched\":[],\"unreadable\":[],\"manifest_sha256\":\"f5636359578db5efa3cc024dab88dd1ae98e810076a74788b67e6aca87f8bcc6\",\"bytes_read\":9,\"scope\":\"Only listed file identities checked; not a complete-delivery or numerical-correctness verdict\"}"
+          }
+        ],
+        "value": {
+          "result": "{\"status\":\"all_matched\",\"expected_count\":1,\"matched_count\":1,\"missing_count\":0,\"mismatched_count\":0,\"unreadable_count\":0,\"missing\":[],\"mismatched\":[],\"unreadable\":[],\"manifest_sha256\":\"f5636359578db5efa3cc024dab88dd1ae98e810076a74788b67e6aca87f8bcc6\",\"bytes_read\":9,\"scope\":\"Only listed file identities checked; not a complete-delivery or numerical-correctness verdict\"}"
+        }
+      }
+    },
+    {
+      "name": "verify_artifact_manifest",
+      "args": {
+        "manifest": "check-differences.json",
+        "directory": "."
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"status\":\"differences\",\"expected_count\":2,\"matched_count\":0,\"missing_count\":1,\"mismatched_count\":1,\"unreadable_count\":0,\"missing\":[\"missing.txt\"],\"mismatched\":[{\"path\":\"check-input.txt\",\"expected\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"actual\":\"25718360e05d3c2d0963d1381e9dd4dae5fca789244ee4b9f861adcc0cc96218\"}],\"unreadable\":[],\"manifest_sha256\":\"7572ce8b9dfe6775bb77b8aa160d0cb299c701aa72f736780ca570f735affa14\",\"bytes_read\":9,\"scope\":\"Only listed file identities checked; not a complete-delivery or numerical-correctness verdict\"}"
+          }
+        ],
+        "value": {
+          "result": "{\"status\":\"differences\",\"expected_count\":2,\"matched_count\":0,\"missing_count\":1,\"mismatched_count\":1,\"unreadable_count\":0,\"missing\":[\"missing.txt\"],\"mismatched\":[{\"path\":\"check-input.txt\",\"expected\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"actual\":\"25718360e05d3c2d0963d1381e9dd4dae5fca789244ee4b9f861adcc0cc96218\"}],\"unreadable\":[],\"manifest_sha256\":\"7572ce8b9dfe6775bb77b8aa160d0cb299c701aa72f736780ca570f735affa14\",\"bytes_read\":9,\"scope\":\"Only listed file identities checked; not a complete-delivery or numerical-correctness verdict\"}"
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "offline repeated action probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "stable\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "stable\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "offline repeated action probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "stable\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "stable\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "offline repeated action probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "stable\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "stable\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "changed label must not bypass guard"
+      },
+      "result": {
+        "isError": true,
+        "error": {
+          "message": "REPEATED_UNCHANGED_ACTION: this shell call already returned the same successful output three consecutive times. It was not executed again. Review the existing result or take a different action; no delivery files were generated by this guard. For external-state polling, inspect the relevant job/status or wait before a new check."
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: REPEATED_UNCHANGED_ACTION: this shell call already returned the same successful output three consecutive times. It was not executed again. Review the existing result or take a different action; no delivery files were generated by this guard. For external-state polling, inspect the relevant job/status or wait before a new check."
+          }
+        ]
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "changed label must not bypass guard"
+      },
+      "result": {
+        "isError": true,
+        "error": {
+          "message": "REPEATED_UNCHANGED_ACTION: this shell call already returned the same successful output three consecutive times. It was not executed again. Review the existing result or take a different action; no delivery files were generated by this guard. For external-state polling, inspect the relevant job/status or wait before a new check."
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: REPEATED_UNCHANGED_ACTION: this shell call already returned the same successful output three consecutive times. It was not executed again. Review the existing result or take a different action; no delivery files were generated by this guard. For external-state polling, inspect the relevant job/status or wait before a new check."
+          }
+        ]
+      }
+    },
+    {
+      "name": "read",
+      "args": {
+        "file_path": "check-input.txt"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "<path>D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\pipe01_independent_20261122\\delivery-controls-normal-entry\\check-input.txt</path>\n<type>file</type>\n<content>\n1: original\n\n(End of file - total 1 lines)\n</content>"
+          }
+        ],
+        "meta": {
+          "path": "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\pipe01_independent_20261122\\delivery-controls-normal-entry\\check-input.txt",
+          "offset": 1,
+          "lines": [
+            {
+              "number": 1,
+              "text": "original"
+            }
+          ],
+          "totalLines": 1
+        },
+        "value": {
+          "path": "D:\\1\\graduation-projects\\graduation-datasets\\chapter03_simulation_tasks\\pipe01_independent_20261122\\delivery-controls-normal-entry\\check-input.txt",
+          "offset": 1,
+          "lines": [
+            {
+              "number": 1,
+              "text": "original"
+            }
+          ],
+          "totalLines": 1
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath guard-marker.txt -Value x; Write-Output stable",
+        "description": "different intervening action allows a fresh check"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "stable\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "stable\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath changing-marker.txt -Value x; (Get-Content changing-marker.txt | Measure-Object -Line).Lines",
+        "description": "changing result probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "1\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "1\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath changing-marker.txt -Value x; (Get-Content changing-marker.txt | Measure-Object -Line).Lines",
+        "description": "changing result probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "2\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "2\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath changing-marker.txt -Value x; (Get-Content changing-marker.txt | Measure-Object -Line).Lines",
+        "description": "changing result probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "3\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "3\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath changing-marker.txt -Value x; (Get-Content changing-marker.txt | Measure-Object -Line).Lines",
+        "description": "changing result probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "4\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "4\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    },
+    {
+      "name": "pwsh",
+      "args": {
+        "command": "Add-Content -LiteralPath changing-marker.txt -Value x; (Get-Content changing-marker.txt | Measure-Object -Line).Lines",
+        "description": "changing result probe"
+      },
+      "result": {
+        "isError": false,
+        "content": [
+          {
+            "type": "text",
+            "text": "5\r\n"
+          }
+        ],
+        "value": {
+          "kind": "foreground",
+          "exitCode": 0,
+          "signal": null,
+          "timedOut": false,
+          "aborted": false,
+          "timeoutMs": 120000,
+          "stdout": {
+            "text": "5\r\n",
+            "truncated": false
+          },
+          "stderr": {
+            "text": "",
+            "truncated": false
+          },
+          "sandbox": {
+            "mode": "workspace-write",
+            "denied": false,
+            "enforcement": "partial"
+          }
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "model_calls": 0,
+  "node_jobs": 0
+}

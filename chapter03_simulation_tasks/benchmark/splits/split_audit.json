@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "counts": {
+    "tasks": 30,
+    "advanced": 10,
+    "basic": 20,
+    "test": 24,
+    "dev": 6
+  },
+  "errors": [],
+  "leakage": [],
+  "mapping_sha256": "90c9881b32843d232379fe2a2fa38e968c753a5a1877c5ac27ff1d3849dbe6ed",
+  "construction_family_mapping_sha256": "6a3fe031a5ef6ec9edd6f1afc47ac2d7a5f00bfcd74ec0095485d60d5e6bf510",
+  "claim": "held-out tasks, source-group-aware split"
+}

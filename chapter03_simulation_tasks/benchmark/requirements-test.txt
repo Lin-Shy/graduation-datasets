@@ -1,0 +1,4 @@
+pytest>=7.4,<10
+jsonschema>=4.18,<5
+# Optional, only needed for non-JSON YAML edited by a curator:
+PyYAML>=6,<7

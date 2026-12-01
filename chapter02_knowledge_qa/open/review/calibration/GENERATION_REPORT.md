@@ -1,6 +1,6 @@
 # 当前校准60任务生成与传输恢复
 
-2026-11-04最新：已实现并应用自动传输重试。每请求最多3次尝试，单次600秒，退避5秒/15秒；只重试超时、连接中断、HTTP 408/429/5xx及进程中断，不根据回答内容重试。原16条传输问题按独立执行补充协议恢复，原44份回答未重跑或改动。当前60任务为59份完整回答、1条模型输出失败、0条传输未解决；校准任务结果齐备、待人工评分。查询512、输出2048、题集100＋200及Gold/binding不变。全部派发已关闭，验收、全量与AI裁判未启动，真人标签为空。
+2026-11-04最新：已实现并应用自动传输重试。每请求最多3次尝试，单次600秒，退避5秒/15秒；只重试超时、连接中断、HTTP 408/429/5xx及进程中断，不根据回答内容重试。原16条传输问题按独立执行补充协议恢复，原44份回答未重跑或改动。当前60任务为59份完整回答、1条模型输出失败、0条传输未解决；校准任务结果齐备、待人工评分。查询512、输出2048、题集100＋200及参考答案/binding不变。全部派发已关闭，验收、全量与评审模型未启动，真人标签为空。
 
 |模型|完整回答|模型输出失败|
 |---|---:|---:|
@@ -10,13 +10,13 @@
 
 “完整回答”仅指完整交付、严格动作解析完成，不代表内容正确或已获评分。固定任务分母为60，不另抽题、不替换模型失败，不混用首轮55份回答。当前可评阅59份回答及1条失败记录，传输未解决0条；不能把60条任务说成60份有效回答。
 
-唯一模型失败为Llama-3.1-8B的N66-03（BM25单步，M档）：正常返回`finish_reason=length`，输出2048 tokens。没有针对该内容失败继续重试。裁判对照应明确实际可评分回答只有59份，失败记录单列，不据此宣称60份有效裁判样本。
+唯一模型失败为Llama-3.1-8B的N66-03（BM25单步，M档）：正常返回`finish_reason=length`，输出2048 tokens。没有针对该内容失败继续重试。评审模型对照应明确实际可评分回答只有59份，失败记录单列，不据此宣称60份有效评审模型样本。
 
 ## 人工入口
 
-打开[index.html](index.html)，载入`calibration/packets.json`。匿名材料保留原题、必要点、Gold来源和模型提交的引用，隐藏模型、方法、预算和AI分数。1条模型失败按原规则保留失败状态，计算端EAS/Strict为0；真人标签目前全部空白，不把机器检查当作人评。验收60任务仍未生成、未解锁。可保存草稿；完整导出仍要求真人完成全部评分项。
+打开[index.html](index.html)，载入`calibration/packets.json`。匿名材料保留原题、必要点、参考答案来源和模型提交的引用，隐藏模型、方法、预算和AI分数。1条模型失败按原规则保留失败状态，计算端EAS/Strict为0；真人标签目前全部空白，不把机器检查当作人评。验收60任务仍未生成、未解锁。可保存草稿；完整导出仍要求真人完成全部评分项。
 
-开放100与客观200及分类配额不变。校准60任务仍为三模型各20、四能力类×五配置各一份；direct12份、S/M/L各16份。两阶段题目ID分离仅用于回答裁判校准和验收，不是题集开发/测试划分。300条题目资料复核pending状态不因本轮改变。
+开放100与客观200及分类配额不变。校准60任务仍为三模型各20、四能力类×五配置各一份；direct12份、S/M/L各16份。两阶段题目ID分离仅用于回答评审模型校准和验收，不是题集开发/测试划分。300条题目资料复核pending状态不因本轮改变。
 
 ## 恢复与协议
 
@@ -26,7 +26,7 @@
 
 原92次实际传输含15次超时，其服务端输出与使用量仍未知；一次已终止的保存故障恢复另有10条本地保存错误和8条停止时在途记录，单独保留，不能从最终成功数反推这些请求没有执行，也不把未知用量记0。详见[自动重试及持久化修正](TRANSPORT_RETRY_REPORT.md)。
 
-所有请求、独立attempt、选定响应体、claim/result和来源绑定均保留。当前恢复原始目录为`recoveries/a1d2e3a24d9c/模型/任务ID前16位/`，完整任务ID在claim/result中校验。生成进程仍禁止Gold/authoring/review输入，没有调用AI裁判或生成真人标签。46项离线测试、bundle 3项测试、隔离profile及MCP检查通过。
+所有请求、独立attempt、选定响应体、claim/result和来源绑定均保留。当前恢复原始目录为`recoveries/a1d2e3a24d9c/模型/任务ID前16位/`，完整任务ID在claim/result中校验。生成进程仍禁止参考答案/authoring/review输入，没有调用评审模型或生成真人标签。46项离线测试、bundle 3项测试、隔离profile及MCP检查通过。
 
 ## 核验与历史
 
@@ -36,6 +36,6 @@
 & .\PrincipiaBlastFoam-DSH\.local\knowledge-qa-venv\Scripts\python.exe -X utf8 graduation-datasets/chapter02_knowledge_qa/open/review/calibration/tools/verify_transport_recovery.py --binding
 ```
 
-`administration/transport_recovery_generation_check.json`和`transport_recovery_binding_check.json`是当前完整性回执，`cohort_transport_recovery.json`记录仅填入原16条空缺的过程。原44份逐样本内容不变，回答质量和裁判验收尚未完成。
+`administration/transport_recovery_generation_check.json`和`transport_recovery_binding_check.json`是当前完整性执行记录，`cohort_transport_recovery.json`记录仅填入原16条空缺的过程。原44份逐样本内容不变，回答质量和评审模型验收尚未完成。
 
 原始60任务的93条请求记录、77份HTTP响应和15条未知保持原样，generation_check与binding_check仍表示当时44＋16的阶段。该阶段匿名材料已由`release/frozen/d658134e6df5053454ed78893523eb25320d8354dec558f689d4dacc4524ccf2/calibration_materials/manifest.json`按逻辑路径和哈希保留。更早cadc协议的55回答＋5失败及238份原始JSON也仍保留，未填入当前批次。合成42请求的严格失败标准和判定未改。

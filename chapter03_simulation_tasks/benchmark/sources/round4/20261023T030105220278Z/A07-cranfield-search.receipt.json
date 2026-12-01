@@ -1,0 +1,40 @@
+{
+  "task_id": "A07",
+  "label": "cranfield-search",
+  "url": "https://dspace.lib.cranfield.ac.uk/server/api/discover/search/objects?query=Brittle&size=20",
+  "requested_utc": "2026-10-23T03:01:05.223824+00:00",
+  "license": "Not established by retrieval; source attribution and redistribution review required.",
+  "http_status": 403,
+  "final_url": "https://dspace.lib.cranfield.ac.uk/server/api/discover/search/objects?query=Brittle&size=20",
+  "headers": {
+    "Date": "Fri, 23 Oct 2026 03:01:17 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Content-Length": "5647",
+    "Connection": "close",
+    "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+    "Cf-Mitigated": "challenge",
+    "Content-Security-Policy": "default-src 'none'; script-src 'nonce-TfFWs6Auci7r8pwBTw5zqL' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+    "Server": "cloudflare",
+    "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+    "Cross-Origin-Embedder-Policy": "require-corp",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Resource-Policy": "same-origin",
+    "Origin-Agent-Cluster": "?1",
+    "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
+    "Referrer-Policy": "same-origin",
+    "Server-Timing": "chlray;desc=\"a4ed7f0dbe5d37d3\"",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RUvpgeEKnZHFlH3eg65J0lCjxwbyfvFN2cBw8HIUCmcYSFsI4zXwVKOrkcDxclE3YKi02GX879LIWJRyTzMBDMDtGU2mVbu8e86v2jRtN%2BEkhu5H9izm93h9amvu82lZKR201kj2nt8Z62qjmNmhIMuvpx%2F35qXd\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "CF-RAY": "a4ed7f0dbe5d37d3-HKG"
+  },
+  "body": {
+    "path": "sources/round4/20261023T030105220278Z/A07-cranfield-search.body",
+    "sha256": "d90bab586381e59d24d21ff2a2dc0fbf5cc1f1025c78244f1fc3090eb7c4ad0c",
+    "size_bytes": 5647
+  },
+  "starts_with_pdf": false,
+  "outcome": "retrieved_body_not_scientific_verification",
+  "finished_utc": "2026-10-23T03:01:17.446073+00:00"
+}

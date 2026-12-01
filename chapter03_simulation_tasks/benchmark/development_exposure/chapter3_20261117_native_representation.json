@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-17",
+  "chapter": 3,
+  "purpose": "offline candidate screening: native capability selection and parameterized input compilation",
+  "exposed": [
+    {"id": "B01-2", "materials": ["public mesh_axes.json", "historical v11 blockMeshDict and generator", "historical native sessions"], "status": "development failure sample, not one of nine admitted scenes"},
+    {"id": "S10", "materials": ["staged blockMeshDict"], "status": "already native multi-grading; wedge outside compiler scope"},
+    {"id": "S11", "materials": ["staged blockMeshDict"], "status": "geometry applicability unresolved; no conversion"}
+  ],
+  "evaluation_inputs_exported_to_model": false,
+  "new_model_calls": 0,
+  "new_cluster_jobs": 0,
+  "formal_pass_decisions": 0,
+  "evidence": "graduation-experiment-results/chapter3_end_to_end_evaluation/dsh/research_20261117_offline/native_representation",
+  "claim_boundary": "One development example and synthetic mathematical tests; no agent or physical simulation improvement demonstrated. Previous null results retained."
+}

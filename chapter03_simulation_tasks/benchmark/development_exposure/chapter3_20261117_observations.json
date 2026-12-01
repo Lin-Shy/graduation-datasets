@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-17",
+  "actor": "chapter3 researcher; no tested-agent calls",
+  "purpose": "offline observation presentation ablation; budget32/128/512 fixed before replay",
+  "scenes": [
+    {
+      "scene": "S10",
+      "source": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-Ground-RP80/job-8953576/collection-pyxz4uv3/evidence/case/postProcessing/groundPressure/0/p",
+      "sha256": "c6ebc6685c9a6b1414e2a1084ccaa37e550e5b5a98d46af848facf993a5271d6",
+      "window_s": [
+        0,
+        0.003
+      ]
+    },
+    {
+      "scene": "S11",
+      "source": "chapter03_simulation_tasks/benchmark/case_reviews/Fouchier2020-StraightStreet-RP80/distal_y_grid_20261109/job-8976290-20261110_012357-a_7qfs5d/p",
+      "sha256": "60a4fb3a63838e3931ba5f910a9727eea760de699526ac64a8dba8d64fc11b36",
+      "window_s": [
+        0,
+        0.005
+      ]
+    }
+  ],
+  "related_researcher_reads": [
+    "S10 peak_score.json",
+    "S11 summary.json",
+    "chapter4 offline reference audit README (researcher-only; not imported into chapter3 agent)"
+  ],
+  "unseen_evaluation_claim": false,
+  "notes": "Two same-source development scenes; raw curves used to develop observation extractor. No new numerical reference or scoring qualification."
+}

@@ -1,0 +1,30 @@
+{
+  "H_m": 0.1,
+  "Lx_m": 0.05,
+  "Lz_m": 0.01,
+  "cells": [
+    2,
+    64,
+    1
+  ],
+  "deltaT_s": 0.001,
+  "endTime_s": 0.1,
+  "initial_internal_U": [
+    0,
+    0,
+    0
+  ],
+  "initial_p": 0,
+  "lower_U_m_s": 0,
+  "nu_m2_s": 0.01,
+  "output_times_s": [
+    0.05,
+    0.1
+  ],
+  "profile_max_abs_error_m_s": 0.002,
+  "reconstruction_abs_tolerance": 1e-10,
+  "task_id": "COUETTE-START01",
+  "transverse_max_abs_m_s": 1e-06,
+  "upper_U_m_s": 0.2,
+  "x_spread_max_abs_m_s": 1e-06
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.2",
+  "parent_public_sha256": "93c90e6610a3c518034cc2079fed479c7a128ab0a7e15ed3d4c231c71b5bec0d",
+  "parent_lock_sha256": "f8cbcbbff930fc00679fd42bb252d35ca1ece12095befaeff273c831dd5d5dc0",
+  "public_sha256": "3092668eab4d3dc01fce4ef74ac3f6554b5c051ce81d41188f639694863ff85f",
+  "changes": [
+    "Explicit uncompressed ASCII native field and mesh requirement"
+  ],
+  "unchanged": [
+    "Physical settings",
+    "Numeric tolerances",
+    "Required receipt path"
+  ],
+  "files": {
+    "public\\settings.json": "63bf1176f51131e62daef6a851225e3301b523929f49428a4cc8bd382f6306e9",
+    "public\\TASK.md": "4798ad1b72316be7a3427e95098b82a453eb561723a5a753191e7f41225ee18d",
+    "public.zip": "3092668eab4d3dc01fce4ef74ac3f6554b5c051ce81d41188f639694863ff85f"
+  }
+}
