@@ -1,0 +1,13 @@
+{
+  "subset_id": "chapter3-blast-dev-pilot-6-v1.2",
+  "total_tasks": 6,
+  "design": "Strictly exposed_dev tasks covering L1/L2/L3, E/M/D, local solver, HPC 8-rank MPI, and archive readout",
+  "task_ids": [
+    "C3B-L1-E01",
+    "C3B-L1-M03",
+    "C3B-L1-D01",
+    "C3B-L2-M01",
+    "C3B-L2-D02",
+    "C3B-L3-M03"
+  ]
+}

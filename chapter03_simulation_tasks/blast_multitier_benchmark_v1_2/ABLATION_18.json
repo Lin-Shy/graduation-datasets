@@ -1,0 +1,25 @@
+{
+  "subset_id": "chapter3-blast-ablation-orthogonal-18-v1.2",
+  "total_tasks": 18,
+  "design": "Balanced 3 tiers (L1/L2/L3) x 3 target channels (end_to_end/modify_extract/diagnose_repair) x 2 tasks (1 exposed_dev + 1 unseen_reserve where available)",
+  "task_ids": [
+    "C3B-L1-E01",
+    "C3B-L1-E02",
+    "C3B-L1-M01",
+    "C3B-L1-M02",
+    "C3B-L1-D01",
+    "C3B-L1-D02",
+    "C3B-L2-E02",
+    "C3B-L2-E01",
+    "C3B-L2-M01",
+    "C3B-L2-M03",
+    "C3B-L2-D02",
+    "C3B-L2-D01",
+    "C3B-L3-E01",
+    "C3B-L3-E02",
+    "C3B-L3-M01",
+    "C3B-L3-M02",
+    "C3B-L3-D03",
+    "C3B-L3-D01"
+  ]
+}

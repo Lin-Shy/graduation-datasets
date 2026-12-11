@@ -1,9 +1,0 @@
-{
-  "id": "CH3-DEV-B11",
-  "version": "1.0.0",
-  "family": "kristoffersen-2024",
-  "lane": "读出仿真",
-  "title": "S01 读出量化",
-  "exposure": "已做本地人工审核与工程开发，具体系统逐题读取未知",
-  "zip": "CH3-DEV-B11-1.0.0.zip"
-}

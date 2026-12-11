@@ -1,9 +1,0 @@
-{
-  "id": "CH3-DEV-B22",
-  "version": "1.0.0",
-  "family": "van-dorsselaer-2018",
-  "lane": "读出仿真",
-  "title": "S12 采集写出抽取",
-  "exposure": "已做本地人工审核与工程开发，具体系统逐题读取未知；已用于旧试点输入或假模型演练",
-  "zip": "CH3-DEV-B22-1.0.0.zip"
-}

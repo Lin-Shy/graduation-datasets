@@ -1,9 +1,0 @@
-{
-  "id": "CH3-DEV-B21",
-  "version": "1.0.0",
-  "family": "fouchier-2020",
-  "lane": "读出仿真",
-  "title": "S11 读出量化",
-  "exposure": "已做本地人工审核与工程开发，具体系统逐题读取未知",
-  "zip": "CH3-DEV-B21-1.0.0.zip"
-}
